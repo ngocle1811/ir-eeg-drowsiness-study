@@ -1,0 +1,19 @@
+{
+  "run_id": null,
+  "allowed_roots": [],
+  "held_out_subject_ids": [],
+  "generation_provider": "manual_import",
+  "review_provider": "manual",
+  "model": "gemini-omni-1.2-flash",
+  "external_execution_enabled": false,
+  "gemini_key_env": "GEMINI_API_KEY",
+  "review_key_env": "IR_REVIEW_API_KEY",
+  "flow": {
+    "url": "https://labs.google/fx/tools/flow",
+    "cdp_url_env": "IR_FLOW_CDP_URL",
+    "locators": {},
+    "verified_session": false,
+    "note": "Chưa kiểm phiên thật. Không có selector giả; điền từ giao diện đã quan sát.",
+    "download_dir": "~/Downloads"
+  }
+}

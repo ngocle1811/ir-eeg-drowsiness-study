@@ -1,0 +1,160 @@
+{
+  "contract_version": "2026-11-25-v1-locked",
+  "locked_before_modeling": true,
+  "primary_target": {
+    "name": "pvt_lapse_500ms",
+    "display_name_vi": "Phản ứng chậm PVT (PVT lapse ≥ 500 ms)",
+    "scientific_meaning": "Dự đoán nhân quả tại thời điểm xuất hiện kích thích PVT t xem người tham gia có rơi vào lỗi chậm phản ứng (attentional lapse: local_rt >= 0.500 s) hay không, chỉ từ dữ liệu camera (hoặc EEG lúc huấn luyện thầy) trong lịch sử [t-30, t) trước khi kích thích xuất hiện. Đầu ra biểu thị nguy cơ phản ứng chậm theo quy ước PVT lâm sàng (Basner & Dinges, 2011), KHÔNG phải chẩn đoán giấc ngủ, nhãn O, hay xác suất tai nạn khi lái xe thực.",
+    "class_0_meaning": "Phản ứng bình thường trong PVT (0.100 s <= local_rt < 0.500 s)",
+    "class_1_meaning": "Phản ứng chậm / PVT lapse (local_rt >= 0.500 s)",
+    "sample_and_decision_unit": "Một sự kiện kích thích PVT tại mốc t (t >= 30.0 s kể từ đầu phiên)",
+    "label_source": "DROZY/pvt-rt/{subject}-{session}.csv (local_rt = response_time - stimulus_time)",
+    "label_source_reference": "Basner & Dinges (2011), Sleep 34(5):581-591; Massoz et al. (2016) DROZY",
+    "threshold_seconds": 0.5,
+    "false_start_exclusion_seconds": 0.1,
+    "ambiguous_handling": "Không có vùng bỏ trống ambiguous nhân tạo vì ngưỡng 500 ms là chuẩn nhị phân lâm sàng cố định; thay vào đó, báo cáo phân tích lỗi bắt buộc tách riêng các khoảng RT (<350 ms, 350–450 ms, 450–500 ms sát ngưỡng, 500–650 ms, 650–1000 ms, >=1000 ms) để minh bạch hành vi quanh ranh giới.",
+    "why_cui_binary_rt_not_selected": "Quy ước tham khảo Cui (local_rt & global_rt_90s < 1.5*alert_rt vs > 2.5*alert_rt theo phiên) chỉ tạo 8 mẫu lớp 1 trên đúng 2/13 người phát triển (người 7: 4, người 9: 4; 11/13 người có 0 mẫu dương), không đạt ngưỡng tối thiểu >=3 người/lớp và làm bất khả thi LOPO/OOF."
+  },
+  "auxiliary_reference_targets": {
+    "kss_session": "Đối chiếu phụ cấp phiên (tương quan giữa tỷ lệ dự đoán lapse cấp phiên và điểm KSS 1–9; giữ đúng đơn vị phiên, không thay thế kết luận chính).",
+    "observer_O_historical": "Đối chiếu phụ với tập O lịch sử (247 / 185 đoạn của 6 người) trên các cửa sổ giao thời gian tương ứng; không ép vượt cổng O cũ."
+  },
+  "timing_and_causality": {
+    "history_seconds_camera": 30.0,
+    "history_interval_camera": "[t - 30.0, t)",
+    "history_seconds_eeg_long": 30.0,
+    "history_interval_eeg_long": "[t - 30.0, t)",
+    "eeg_short_window_seconds": 3.0,
+    "eeg_short_grid": "10 đoạn không chồng 3 giây trong [t - 30.0, t), gồm đoạn gần nhất [t - 3.0, t)",
+    "causal_strict_cutoff": "Mọi khung video và mẫu EEG có thời điểm >= t đều bị loại bỏ hoàn toàn.",
+    "time_source_video": "DROZY/timestamps/{key}.txt cột elapsedtime (ms kể từ đầu PVT); không dùng thời gian phát MP4.",
+    "time_source_pvt": "DROZY/pvt-rt/{key}.csv (stim_s = stimulus_time - header_start_time).",
+    "time_alignment_camera_eeg": "eeg_s = source_s + cam_sync_offset_s (căn ngoại tuyến bằng Cam-Sync và kiểm đối chiếu chéo bằng cạnh rơi PVT-Resp trong EDF).",
+    "offline_alignment_disclosure": "Căn đồng hồ bằng Cam-Sync toàn phiên là căn ngoại tuyến; tín hiệu đầu vào mô hình vẫn hoàn toàn nhân quả trong [t-30, t)."
+  },
+  "quality_and_sync_rules": {
+    "sync_criteria_joint": {
+      "abs_cam_offset_ms_max": 20.0,
+      "cam_p95_abs_ms_max": 30.0,
+      "cam_unique_fraction_min": 0.95,
+      "pvt_resp_p95_abs_ms_max": 30.0,
+      "pvt_resp_unique_fraction_min": 0.95,
+      "verified_dev_sessions_pass": 29,
+      "excluded_dev_sessions_sync_uncertain": [
+        "4-2",
+        "5-3",
+        "6-3",
+        "8-2"
+      ]
+    },
+    "camera_coverage_min_fraction": 0.8,
+    "eye_gap_limit_formula": "2.5 * median_frame_dt (khoảng 167 ms ở 15 fps, 83 ms ở 30 fps); nối tối đa 1 khung thiếu nhưng không tính thời gian thiếu vào thời lượng nhắm.",
+    "eeg_qc_policy": "Ghi đơn vị µV; phát hiện đoạn phẳng/bão hòa/mất mẫu/bước nhảy; mốc 150–200 µV chỉ gắn cờ phân tích, không tự động xóa mọi đoạn khó.",
+    "rejection_accounting": "Mẫu bị loại do thiếu độ phủ mắt/đồng bộ/nhiễu không được tính là dự đoán đúng; báo riêng độ phủ và hiệu quả trên mẫu đủ điều kiện."
+  },
+  "subject_splits": {
+    "development_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "n_dev_subjects": 13,
+    "holdout_subjects": [
+      1
+    ],
+    "holdout_status": "held_out_from_new_development_cycle_not_previously_unseen",
+    "holdout_audit_file": "holdout_history_audit.md",
+    "outer_cv_dev": "Leave-One-Person-Out (LOPO, 13 lượt ngoài trên người 2..14; giữ trọn người gồm mọi phiên/mẫu).",
+    "inner_validation": "3-fold StratifiedGroupKFold (chia theo người trên 12 người còn lại trong mỗi lượt ngoài; giữ cân bằng tỷ lệ dương giữa 3 nhóm 4 người).",
+    "teacher_oof_protocol": "Trong lượt ngoài giữ X, chia 12 người học thành 4 nhóm 3 người (loại đồng thời X và nhóm chứa Y khỏi mọi bước học/chuẩn hóa/chọn cấu hình/tinh chỉnh DROZY để sinh xác suất OOF cho Y).",
+    "session_aggregation_rule": "Không gộp phiên cho chỉ số chính (đơn vị chính là 1 kích thích PVT); chỉ gộp trung bình xác suất cấp phiên cho bảng đối chiếu phụ KSS."
+  },
+  "evaluation_and_gates": {
+    "primary_metric": "person_balanced_accuracy = 0.5 * (mean_over_pos_subjects(recall_s) + mean_over_neg_subjects(specificity_s))",
+    "secondary_metrics": [
+      "person_mean_recall",
+      "person_mean_fpr",
+      "person_mean_brier",
+      "pooled_balanced_accuracy",
+      "pooled_macro_f1",
+      "pooled_brier",
+      "pooled_roc_auc",
+      "coverage_fraction",
+      "bootstrap_95ci_by_person_1000"
+    ],
+    "threshold_selection": {
+      "grid": [
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "priority_rule": "Ưu tiên ngưỡng đạt person_recall >= 0.80 và person_fpr <= 0.20 trên validation trong; trong nhóm đạt chọn person_BA cao nhất, hòa chọn person_Brier thấp hơn rồi mô hình đơn giản hơn. Nếu không ngưỡng nào đạt, chọn ngưỡng tối đa person_BA và gắn nhãn 'chưa đạt mức vận hành nghiên cứu'."
+    },
+    "gate_teacher_to_S5": {
+      "delta_person_ba_min": 0.03,
+      "delta_person_brier_max": 0.0,
+      "delta_person_recall_min": -0.02,
+      "delta_person_fpr_max": 0.02,
+      "require_same_direction_both_seeds_for_nn": true
+    },
+    "gate_student_C_vs_A": {
+      "delta_person_ba_min": 0.03,
+      "delta_person_brier_max": 0.0,
+      "delta_person_recall_min": -0.02,
+      "delta_person_fpr_max": 0.02,
+      "require_same_direction_both_seeds_for_nn": true
+    },
+    "nn_seeds": [
+      11,
+      29
+    ],
+    "distillation_alpha_fixed": 0.3
+  },
+  "experiment_budget": {
+    "camera_candidates": [
+      "A0_prior",
+      "A_quality_shortcut_audit",
+      "A1_ear_pfld_lr",
+      "A2_eye_prob_lr",
+      "A3_temporal_split_lr",
+      "A4_1dcnn_2seeds"
+    ],
+    "eeg_candidates": [
+      "E0_long_30s_lr",
+      "E0_short_3s_lr",
+      "E1_cnn_scratch_2seeds",
+      "E2_cnn_cui_pretrain_2seeds"
+    ],
+    "teacher_candidates": [
+      "B_best_eeg_only",
+      "T_fusion_cam_plus_eeg_oof_lr"
+    ],
+    "cnn_max_epochs": 50,
+    "cnn_early_stop_patience": 8,
+    "no_post_hoc_target_switch": true
+  }
+}

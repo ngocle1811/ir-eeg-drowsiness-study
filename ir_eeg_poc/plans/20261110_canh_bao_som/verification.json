@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "plans": 10,
+  "cases": 40,
+  "prompts_verified": 240,
+  "all_plan_tabs_opened": true,
+  "copy_status": "Đã sao chép",
+  "local_links_valid": true,
+  "mobile_no_page_overflow": true,
+  "js_errors": [],
+  "source_files_unchanged": true,
+  "no_video_generation_or_training": true,
+  "vietnamese_camera_choices_verified": true,
+  "table_column_readability_checked": true
+}

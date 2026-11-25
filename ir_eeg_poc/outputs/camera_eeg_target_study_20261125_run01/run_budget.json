@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-11-25",
+  "hardware": "CPU only (16 logical threads, no CUDA GPU)",
+  "measured_benchmarks": {
+    "s4_cui_11fold_lopo_and_pretrain_actual_s": 186.69,
+    "s4_drozy_eeg_extract_2502_actual_s": 15.5,
+    "s4_drozy_eeg_1fold_bench_actual_s": 25.55,
+    "s2_eye_extract_10workers_cv2dnn_fps": 176.1,
+    "s2_cv2dnn_vs_ort_max_abs_diff": {
+      "pfld": 2.38e-7,
+      "open_closed_eye": 1.10e-7
+    }
+  },
+  "planned_runs": {
+    "S2_dev_eye_extraction_uniform15hz": {
+      "sessions": 33,
+      "subjects": "2..14 (13 dev subjects; Person 1 excluded until S6)",
+      "sampling_cadence": "Uniform 15 Hz (stride=1 for native 15fps sessions, stride=2 for native 30fps sessions; 24 S2 review clips run at 100% native 15/30 fps)",
+      "rationale_uniform15hz": "Aligns temporal sampling grid (d=66.7ms, gap_limit=167ms) between 15fps dark and 30fps bright sessions while retaining full blink resolution (>=100ms) and keeping compute within ~30 min.",
+      "frames_est": 294000,
+      "workers": 8,
+      "est_minutes": 30.0
+    },
+    "S2_human_review_pack": {
+      "clips": 24,
+      "clip_duration_s": "5-10s at 100% native 15/30 fps",
+      "split": "16 dev-diagnostic (8 subjects) + 8 re-check (5 separate subjects)",
+      "est_minutes": 1.5
+    },
+    "S3_camera_A0_to_A4": {
+      "outer_folds": 13,
+      "inner_val_folds_linear": 3,
+      "nn_seeds": [11, 29],
+      "models": ["A0_prior", "A_quality_shortcut", "A1_ear_pfld_lr", "A2_eye_prob_lr", "A3_temporal_split_lr", "A4_1dcnn_2seeds"],
+      "est_minutes": 3.0
+    },
+    "S4_eeg_E0_to_E2_and_teacher": {
+      "outer_folds": 13,
+      "nn_seeds": [11, 29],
+      "models": ["E0_long_30s_lr", "E0_short_3s_grid_lr", "E1_cnn_scratch_2seeds", "E2_cnn_cui_2seeds", "T_fusion_cam_eeg_oof_lr"],
+      "est_minutes": 6.0
+    },
+    "S5_distillation_conditional": {
+      "condition": "Run ONLY if best Teacher B/T beats Camera_A on paired 2,502 synced DEV samples by >= +3.0 pp person_BA, Brier not worse, recall drop <= 2.0 pp, FPR increase <= 2.0 pp.",
+      "oof_splits": "13 outer x 4 teacher_oof folds (9 fit / 3 target, strictly excluding both X and Y)",
+      "est_minutes_if_triggered": 10.0
+    },
+    "S6_holdout_person1_unlock_and_reload_verify": {
+      "condition": "Unlock Person 1 ONLY AFTER final_lock.json is written.",
+      "sessions": 3,
+      "est_minutes": 3.0
+    }
+  }
+}

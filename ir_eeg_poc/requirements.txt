@@ -1,0 +1,11 @@
+numpy==2.5.4
+scipy==1.17.1
+opencv-python-headless==5.0.0.93
+scikit-learn==1.9.0
+matplotlib==3.11.2
+pyedflib==0.1.42
+onnx==1.17.0
+onnxruntime==1.20.1
+esp-ppq==1.3.11
+joblib==1.5.3
+imageio-ffmpeg==0.6.0

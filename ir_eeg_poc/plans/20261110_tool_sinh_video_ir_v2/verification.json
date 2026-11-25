@@ -1,0 +1,23 @@
+{
+  "status": "planning_artifacts_and_local_extraction_verified",
+  "scenario_count": 44,
+  "old_scenarios_preserved": 40,
+  "added_scenarios": 4,
+  "stage_A_requests": 8,
+  "stage_B_requests": 12,
+  "reference_demo_frames": 4,
+  "source_hashes_unchanged": true,
+  "frame_pts_match_verified_maps": true,
+  "extracted_png_pixels_match_decode": true,
+  "empty_observation_labels": true,
+  "flow_estimate_credits_20": 480,
+  "api_output_estimate_usd_20": 11.2,
+  "generated_new_videos": 0,
+  "uploaded_real_assets": 0,
+  "paid_api_calls": 0,
+  "target_camera": "OV5647 NoIR",
+  "target_camera_footage_available": false,
+  "generation_tool_implemented": false,
+  "provider_adapters_live_tested": false,
+  "limitation": "Structural validation and four-frame local extraction only; no generated video quality or training effectiveness claim."
+}

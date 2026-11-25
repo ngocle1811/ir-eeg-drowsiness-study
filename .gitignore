@@ -1,0 +1,72 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv*/
+ir_eeg_poc/.venv*/
+
+# Temp & chat attachments (local only)
+.codex-attachments/
+tmp_flow_review/
+tmp_plan_transfer_*/
+
+# Raw datasets & licensed data (NEVER push DROZY/Cui/MRL/UTA/SEED-VIG to GitHub!)
+ir_eeg_poc/data/
+*.mp4
+*.avi
+*.mov
+*.edf
+*.mat
+*.zip
+*.tar
+*.gz
+*.7z
+
+# Heavy binary caches, model weights & local-only DROZY face crops
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.espdl
+ir_eeg_poc/experiments/*/artifacts/
+ir_eeg_poc/plans/20261110_tool_sinh_video_ir_v2/reference_demo/*.png
+ir_eeg_poc/plans/20261110_tool_sinh_video_ir_v2/reference_demo/*.jpg
+
+# Ignore heavy outputs by default, selectively allow lightweight code/reports/results/figures
+ir_eeg_poc/outputs/*
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/
+ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/*
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/*.md
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/*.json
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/*.csv
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/code/
+ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/code/__pycache__/
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s3_camera/
+ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s3_camera/*
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s3_camera/*.json
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s3_camera/*.csv
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s4_eeg/
+ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s4_eeg/*
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s4_eeg/*.json
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s4_eeg/*.csv
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s6_final/
+ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s6_final/*
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s6_final/*.json
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s6_final/*.csv
+!ir_eeg_poc/outputs/camera_eeg_target_study_20261125_run01/s6_final/figures/
+
+# Allow lightweight code/reports/metrics/figures for upcoming v2 study runs (NEVER raw crops/weights/caches)
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/
+ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/*
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/*.md
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/*.json
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/*.csv
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/code/
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/
+ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/*
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/*.json
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/*.csv
+!ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/figures/

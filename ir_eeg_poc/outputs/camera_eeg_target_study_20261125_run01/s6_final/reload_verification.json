@@ -1,0 +1,9 @@
+{
+  "status": "PASSED",
+  "model_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\s6_final\\final_locked_camera_A.joblib",
+  "sha256_verified": "be57fbab071aae0beaf0b104d2f31dc2687f484f9c5dca18027861ab3443f484",
+  "n_examples_verified": 5,
+  "max_abs_prob_diff": 5.669222267745688e-07,
+  "all_decisions_exact_match": true,
+  "depends_on_eeg_or_labels": false
+}

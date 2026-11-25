@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Xưởng IR · Kết nối tab Flow",
+  "version": "0.3.0",
+  "description": "Nối đúng tab Flow bạn chọn với công cụ chạy trên máy. Dùng hồ sơ Chrome hiện có, không đọc cookie hay mật khẩu.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1:8766/*"],
+  "background": {"service_worker": "worker.js"},
+  "action": {"default_title": "Kết nối tab Flow với Xưởng IR", "default_popup": "popup.html"}
+}

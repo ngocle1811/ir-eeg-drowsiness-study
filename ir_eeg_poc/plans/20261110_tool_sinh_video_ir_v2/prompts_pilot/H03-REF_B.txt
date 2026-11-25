@@ -1,0 +1,8 @@
+Create one continuous eight-second observation clip at natural speed. This is a controlled staged scene, not evidence of real sleepiness.
+REFERENCE USE: {{reference_role_instructions}}
+CAMERA APPEARANCE: {{camera_appearance_description}}
+CHANNEL POLICY: {{measured_color_or_gray_policy}}
+Keep the measured framing, face scale, background, viewpoint and illumination pattern. Do not add a car cabin if the reference is a laboratory. Do not change the face scale to make eye recognition easier.
+ACTION: With eyes visibly open, deliberately lower the chin and look at an imaginary dashboard, then return to the original position. Motion is controlled and purposeful.
+One steady mounted-camera view unless this scenario explicitly tests camera motion. No cuts, cinematic lighting, zoom, portrait blur, face beautification, slow motion, thermal heatmap or invented green night-vision tint. Preserve the source's actual color cast or grayscale as specified above. Do not invent sensor wavelength or create extra hidden eyelid detail. Maintain plausible consistent eyelids, eyes, mouth and hands.
+Timing is a requested movement, not a ground-truth annotation; it will be measured from the actual output. No O0/O1/O2 score, KSS score or claim of physiological drowsiness. Audio is irrelevant to this visual task.

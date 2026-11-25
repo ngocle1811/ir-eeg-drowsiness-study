@@ -1,0 +1,37 @@
+{
+  "study_id": "camera_eeg_target_study_20261125_run01",
+  "target_contract_file": "target_contract.json",
+  "eye_protocol_file": "eye_protocol.json",
+  "split_manifest_file": "split_manifest.json",
+  "run_budget_file": "run_budget.json",
+  "eeg_filter_spec_file": "s4_eeg/eeg_filter_spec.json",
+  "cui_channel_mapping_file": "channel_mapping.json",
+  "camera_A_protocol": {
+    "candidates": [
+      "A0_prior",
+      "A_pure_quality_only",
+      "A_quality_plus_disagree",
+      "A1_ear_pfld_lr",
+      "A2_eye_prob_lr",
+      "A3_temporal_split_lr",
+      "A4_1dcnn (seeds 11, 29)"
+    ],
+    "inner_validation": "Identical 3-fold 12-subject OOF CV across all candidates (fixed bug where A4 originally used max-epoch on 1 inner fold).",
+    "selected_camera_A": "A3_temporal_split_lr",
+    "regularization": "L2 LogisticRegression C=1.0, lbfgs, person-then-class sample weighting, train-only median imputation and StandardScaler."
+  },
+  "eeg_and_teacher_protocol": {
+    "eeg_candidates": [
+      "E0_long_30s_lr",
+      "E0_short_3s_grid_lr",
+      "E1_cnn_scratch (seeds 11, 29)",
+      "E2_cnn_cui_pretrain (seeds 11, 29)"
+    ],
+    "cnn_architecture": "Conv1d(5,4,k=1) -> Conv1d(4,8,k=64,groups=4) -> ReLU -> BatchNorm1d(8,track_running_stats=True) -> GAP -> Linear(8,2)",
+    "cnn_budget": "max 50 epochs, early stopping patience 8, Adam lr=1e-3, wd=1e-4, batch_size=64, seeds=[11,29]",
+    "fusion_teacher": "LogisticRegression(C=1.0) trained strictly on inner-OOF logits of Camera_A and EEG_B (never in-sample predictions).",
+    "s5_distillation_gate": "delta_person_BA >= +0.03, delta_person_Brier <= 0, delta_person_recall >= -0.02, delta_person_FPR <= +0.02, same direction both seeds if NN.",
+    "s5_executed": false
+  },
+  "final_lock_file": "final_lock.json"
+}

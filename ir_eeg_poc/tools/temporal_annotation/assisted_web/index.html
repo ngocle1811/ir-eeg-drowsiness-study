@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rà biểu hiện video</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div><h1>Rà biểu hiện video</h1><p id="snapshot" role="status">Mở công cụ từ tệp khởi động.</p></div>
+    <a id="export" class="button" href="/api/export" hidden>Xuất kết quả và lịch sử</a>
+  </header>
+  <p id="startupHelp" class="notice">Trong File Explorer, vào <code>D:\test_cam\ir_eeg_poc\outputs\assisted_review_20261108</code> và nhấp đúp <strong>MO_RA_BIEU_HIEN.cmd</strong>. Dùng tab trình duyệt tự mở và giữ cửa sổ lệnh mở trong lúc rà.</p>
+  <p id="progress" class="progress" aria-live="polite" hidden></p>
+  <main id="review" hidden>
+    <aside class="panel" aria-label="Danh sách rà">
+      <h2>Danh sách rà</h2>
+      <div class="filters">
+        <label>Danh sách <select id="mode">
+          <option value="regions">Khoảng cần xem</option><option value="candidates">Gợi ý biểu hiện</option>
+          <option value="hints">Nhận xét đã lưu</option>
+          <option value="manual">Biểu hiện thêm tay</option>
+        </select></label>
+        <label>Phiên <select id="sessionFilter"><option value="">Tất cả</option></select></label>
+        <label>Ưu tiên <select id="priorityFilter"><option value="">Tất cả</option><option value="1">O2 hoặc cần xem lại</option><option value="2">O1 và lân cận</option><option value="3">Mẫu kiểm O0</option><option value="4">Ngoài vùng ưu tiên</option></select></label>
+        <label>Tiến độ <select id="statusFilter"><option value="">Tất cả</option><option value="pending">Chờ xử lý</option><option value="saved">Đã lưu quyết định</option></select></label>
+      </div>
+      <div id="scope" class="row" hidden><span id="scopeText"></span><button id="clearScope">Xem tất cả</button></div>
+      <p id="count"></p>
+      <div id="items"></div>
+    </aside>
+    <section class="panel" aria-label="Video và quyết định">
+      <div class="row between"><h2 id="title">Chọn một mục</h2><button id="next" disabled>Mục tiếp theo</button></div>
+      <p id="reason"></p>
+      <p id="ratings" class="muted"></p>
+      <p id="gap" class="notice" hidden></p>
+      <div id="assistantNote" class="notice" hidden>
+        <p id="assistantText"></p><a id="assistantImage" target="_blank" rel="noopener">Mở bảng ảnh đã xem</a>
+      </div>
+      <div id="workspace" hidden>
+        <div class="media">
+          <div><video id="video" preload="metadata" controls playsinline></video></div>
+          <div id="frameBox"><img id="frameImage" alt="Ảnh nguồn đang chọn" hidden><span id="framePlaceholder">Bấm “Lấy ảnh nguồn” để xem từng khung hình.</span></div>
+        </div>
+        <p id="clock" aria-live="polite"></p>
+        <div class="row">
+          <button id="play">Phát đoạn đang chọn</button><button id="around">Phát thêm 3 giây mỗi phía</button>
+          <label>Tốc độ <select id="speed"><option value="1">1×</option><option value="0.5">0,5×</option><option value="0.25">0,25×</option></select></label>
+        </div>
+        <div id="hintPanel" class="hint-panel" hidden>
+          <h3>Nhận xét cho khoảng đang xem</h3>
+          <p>Viết điều bạn thấy. Máy sẽ tìm mốc gợi ý trong khoảng này.</p>
+          <label class="notes">Nhận xét <textarea id="hintNote" rows="2" maxlength="2000" placeholder="Ví dụ: Có vài lần nhắm mắt và chớp liên tiếp"></textarea></label>
+          <button class="primary" id="saveHint">Lưu nhận xét</button>
+          <p id="hintMessage" role="status" aria-live="polite"></p>
+          <div id="hintResults" hidden>
+            <p id="hintSummary"></p>
+            <ul id="hintMatches"></ul>
+          </div>
+        </div>
+        <details id="technicalTools"><summary>Xem từng ảnh hoặc chỉnh nhãn chi tiết</summary>
+        <div class="row">
+          <button id="exact">Lấy ảnh nguồn</button><button id="prevFrame">Ảnh trước</button><button id="nextFrame">Ảnh sau</button>
+          <button id="zoom" aria-pressed="false">Phóng ảnh nguồn 2×</button>
+          <label>Giây nguồn <input id="seek" type="number" min="0" step="0.001"></label><button id="jump">Đến mốc</button>
+        </div>
+        <p id="frameInfo" class="muted"></p>
+        <label class="notes">Ghi chú <textarea id="note" rows="2" maxlength="2000" placeholder="Ghi dấu hiệu bạn thấy hoặc lý do chưa chắc / bỏ gợi ý"></textarea></label>
+        <div id="regionTools" hidden>
+          <div class="row"><button id="nearby">Gợi ý trong đoạn này</button><button id="manual">Thêm biểu hiện tại đây</button></div>
+          <h3>Lưu phạm vi đã xem</h3>
+          <p>Chỉ lưu khi đã xem cả khoảng đang chọn. Biểu hiện tìm được lưu riêng.</p>
+          <div class="row">
+            <label>Chất lượng <select id="coverageStatus"><option value="pending">Chưa rà</option><option value="reviewed">Đã rà, nhìn đủ</option><option value="limited">Đã rà, có giới hạn</option><option value="unobservable">Không nhìn được</option></select></label>
+            <button class="primary" id="saveCoverage">Lưu phạm vi</button>
+          </div>
+        </div>
+        <div id="eventTools" hidden>
+          <h3>Lưu quyết định về biểu hiện</h3>
+          <div class="row">
+            <label>Biểu hiện <select id="type"><option value="eye_closed">Mắt gần khép</option><option value="yawn">Ngáp</option><option value="head_nod">Gật hoặc rũ đầu</option><option value="blur">Hình mờ</option><option value="eye_occluded">Mắt bị che</option><option value="face_turned">Mặt quay đi</option><option value="face_missing">Mất mặt</option></select></label>
+            <label id="sideLabel">Bên mắt của người trong video <select id="side"><option value="unknown">Chưa rõ</option><option value="both">Cả hai</option><option value="left">Trái</option><option value="right">Phải</option></select></label>
+          </div>
+          <div class="row">
+            <button id="inspectStart">Xem ảnh đầu gợi ý</button><button id="inspectEnd">Xem ảnh cuối gợi ý</button>
+            <button id="setStart" disabled>Đặt bắt đầu</button><button id="setEnd" disabled>Đặt kết thúc</button>
+          </div>
+          <p id="bounds"></p>
+          <div class="row"><button id="goStart" disabled>Mở mốc bắt đầu đã đặt</button><button id="goEnd" disabled>Mở mốc kết thúc đã đặt</button></div>
+          <div class="row">
+            <label>Quyết định <select id="eventStatus"><option value="pending">Chờ xử lý</option><option value="confirmed">Xác nhận</option><option value="uncertain">Chưa chắc</option><option value="rejected">Bỏ gợi ý</option></select></label>
+            <button class="primary" id="saveEvent">Lưu quyết định</button>
+          </div>
+        </div>
+        </details>
+      </div>
+      <p id="message" role="status" aria-live="polite"></p>
+      <details id="historyPanel" hidden><summary id="historyTitle">Lịch sử mục này</summary><ol id="history"></ol></details>
+    </section>
+  </main>
+</body>
+</html>

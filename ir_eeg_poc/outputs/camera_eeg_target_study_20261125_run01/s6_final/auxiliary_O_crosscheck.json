@@ -1,0 +1,28 @@
+{
+  "rule": "nearest_DEV_PVT_stimulus_within_5.0s_of_O_window_end_no_interpolation",
+  "total_O247_windows": 247,
+  "unmatched_no_synced_stim_within_5s": 62,
+  "by_O_class": {
+    "O0": {
+      "n_matched": 85,
+      "mean_A3_lapse_prob": 0.5435,
+      "A3_pred_pos_rate": 0.6471,
+      "true_pvt_lapse500_rate": 0.0706,
+      "median_true_rt_s": 0.342
+    },
+    "O1": {
+      "n_matched": 45,
+      "mean_A3_lapse_prob": 0.6885,
+      "A3_pred_pos_rate": 1.0,
+      "true_pvt_lapse500_rate": 0.3333,
+      "median_true_rt_s": 0.377
+    },
+    "O2": {
+      "n_matched": 55,
+      "mean_A3_lapse_prob": 0.6902,
+      "A3_pred_pos_rate": 0.9636,
+      "true_pvt_lapse500_rate": 0.6364,
+      "median_true_rt_s": 0.556
+    }
+  }
+}

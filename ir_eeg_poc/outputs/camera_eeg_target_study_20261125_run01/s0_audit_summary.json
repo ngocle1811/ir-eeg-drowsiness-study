@@ -1,0 +1,147 @@
+{
+  "holdout_history_facts": {
+    "kss_image_5s_splits": [
+      {
+        "fold": 0,
+        "p1_role": "validation",
+        "train_subjects": [
+          2,
+          4,
+          7,
+          9,
+          11,
+          12,
+          13
+        ],
+        "validation_subjects": [
+          1,
+          5,
+          6
+        ],
+        "test_subjects": [
+          3,
+          8,
+          10,
+          14
+        ]
+      },
+      {
+        "fold": 1,
+        "p1_role": "test",
+        "train_subjects": [
+          4,
+          5,
+          9,
+          10,
+          12,
+          13,
+          14
+        ],
+        "validation_subjects": [
+          3,
+          7,
+          8
+        ],
+        "test_subjects": [
+          1,
+          2,
+          6,
+          11
+        ]
+      },
+      {
+        "fold": 2,
+        "p1_role": "validation",
+        "train_subjects": [
+          2,
+          6,
+          10,
+          11,
+          14
+        ],
+        "validation_subjects": [
+          1,
+          3,
+          8
+        ],
+        "test_subjects": [
+          4,
+          5,
+          7,
+          9,
+          12,
+          13
+        ]
+      }
+    ],
+    "kss_sequence_30s_splits": [
+      {
+        "fold": 0,
+        "p1_role": "validation"
+      },
+      {
+        "fold": 1,
+        "p1_role": "test"
+      },
+      {
+        "fold": 2,
+        "p1_role": "validation"
+      }
+    ],
+    "kss_image_5s_p1_test_rows": 6,
+    "preview_html_uses_1_1": true,
+    "exp_20261028_camera_screening_v1_json_mentions": [
+      "experiments\\20261028_camera_screening_v1\\artifacts\\legacy_audit.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\per_subject.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\session_inventory.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\evaluation\\fold1_G30_seed11.predictions.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\evaluation\\fold1_G30_seed29.predictions.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\evaluation\\fold1_G30_seed47.predictions.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\evaluation\\fold1_G5_seed11.predictions.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\evaluation\\fold1_G5_seed29.predictions.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\evaluation\\fold1_G5_seed47.predictions.json",
+      "experiments\\20261028_camera_screening_v1\\artifacts\\evaluation\\fold1_I30_seed11.predictions.json"
+    ],
+    "exp_20261030_E4A_eye_from_scratch_json_mentions": [
+      "experiments\\20261030_E4A_eye_from_scratch\\artifacts\\development_preview.json",
+      "experiments\\20261030_E4A_eye_from_scratch\\artifacts\\per_subject.json",
+      "experiments\\20261030_E4A_eye_from_scratch\\artifacts\\preflight.json",
+      "experiments\\20261030_E4A_eye_from_scratch\\artifacts\\review_samples.json",
+      "experiments\\20261030_E4A_eye_from_scratch\\artifacts\\evaluation\\fold1_E30_seed11.predictions.json",
+      "experiments\\20261030_E4A_eye_from_scratch\\artifacts\\evaluation\\fold1_E30_seed29.predictions.json",
+      "experiments\\20261030_E4A_eye_from_scratch\\artifacts\\evaluation\\fold1_E30_seed47.predictions.json"
+    ],
+    "exp_20261109_eye_detail_ab_json_mentions": [],
+    "current_O_247_subjects": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "current_O_247_has_p1": false,
+    "kss_aux_20261118_type": "list",
+    "kss_aux_20261118_mentions_p1": true
+  },
+  "dev_subjects": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "holdout_subjects": [
+    1
+  ],
+  "n_dev_sessions_present": 33,
+  "n_dev_sessions_cam_sync_ok": 29
+}

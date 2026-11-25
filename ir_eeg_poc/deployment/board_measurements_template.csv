@@ -1,0 +1,1 @@
+run_id,model,firmware_commit,esp_dl_version,esp_idf_version,cpu_mhz,cores,camera_name,camera_resolution,camera_fps,observe_seconds,capture_ms,detect_ms,crop_resize_quantize_ms,cnn_ms,postprocess_ms,total_compute_ms,internal_heap_before_bytes,internal_heap_min_bytes,psram_before_bytes,psram_min_bytes,stack_high_water_bytes,model_test_pass,notes

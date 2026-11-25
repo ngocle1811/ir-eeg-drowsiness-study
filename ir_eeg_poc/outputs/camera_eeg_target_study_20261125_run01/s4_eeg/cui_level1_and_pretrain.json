@@ -1,0 +1,244 @@
+{
+  "bn_eval_invariance_max_diff": 2.384185791015625e-07,
+  "cui_lopo_summary": {
+    "E0_cui_logpower_lr": {
+      "person_ba": 0.646,
+      "person_recall": 0.6881,
+      "person_fpr": 0.3961,
+      "person_brier": 0.2521,
+      "pooled_ba": 0.5993,
+      "pooled_auc": 0.6413
+    },
+    "CNN_cui_seed11": {
+      "person_ba": 0.6551,
+      "person_recall": 0.6324,
+      "person_fpr": 0.3221,
+      "person_brier": 0.2281,
+      "pooled_ba": 0.6208,
+      "pooled_auc": 0.6802
+    },
+    "CNN_cui_seed29": {
+      "person_ba": 0.6911,
+      "person_recall": 0.7068,
+      "person_fpr": 0.3246,
+      "person_brier": 0.2332,
+      "pooled_ba": 0.6454,
+      "pooled_auc": 0.6642
+    }
+  },
+  "cui_lopo_folds": [
+    {
+      "heldout": "cui_01",
+      "val": [
+        "cui_02",
+        "cui_07"
+      ],
+      "lr_thr": 0.55,
+      "CNN_cui_seed11": {
+        "best_epoch": 4,
+        "thr": 0.75,
+        "val_ba": 0.6407
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 48,
+        "thr": 0.6,
+        "val_ba": 0.6816
+      }
+    },
+    {
+      "heldout": "cui_02",
+      "val": [
+        "cui_03",
+        "cui_08"
+      ],
+      "lr_thr": 0.4,
+      "CNN_cui_seed11": {
+        "best_epoch": 11,
+        "thr": 0.5,
+        "val_ba": 0.6794
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 31,
+        "thr": 0.55,
+        "val_ba": 0.6801
+      }
+    },
+    {
+      "heldout": "cui_03",
+      "val": [
+        "cui_04",
+        "cui_09"
+      ],
+      "lr_thr": 0.55,
+      "CNN_cui_seed11": {
+        "best_epoch": 13,
+        "thr": 0.5,
+        "val_ba": 0.7897
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 8,
+        "thr": 0.5,
+        "val_ba": 0.8076
+      }
+    },
+    {
+      "heldout": "cui_04",
+      "val": [
+        "cui_05",
+        "cui_10"
+      ],
+      "lr_thr": 0.3,
+      "CNN_cui_seed11": {
+        "best_epoch": 2,
+        "thr": 0.45,
+        "val_ba": 0.8171
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 3,
+        "thr": 0.45,
+        "val_ba": 0.8185
+      }
+    },
+    {
+      "heldout": "cui_05",
+      "val": [
+        "cui_06",
+        "cui_11"
+      ],
+      "lr_thr": 0.45,
+      "CNN_cui_seed11": {
+        "best_epoch": 3,
+        "thr": 0.5,
+        "val_ba": 0.6985
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 18,
+        "thr": 0.55,
+        "val_ba": 0.7011
+      }
+    },
+    {
+      "heldout": "cui_06",
+      "val": [
+        "cui_07",
+        "cui_01"
+      ],
+      "lr_thr": 0.4,
+      "CNN_cui_seed11": {
+        "best_epoch": 26,
+        "thr": 0.4,
+        "val_ba": 0.757
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 4,
+        "thr": 0.45,
+        "val_ba": 0.7447
+      }
+    },
+    {
+      "heldout": "cui_07",
+      "val": [
+        "cui_08",
+        "cui_02"
+      ],
+      "lr_thr": 0.8,
+      "CNN_cui_seed11": {
+        "best_epoch": 44,
+        "thr": 0.6,
+        "val_ba": 0.7118
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 13,
+        "thr": 0.6,
+        "val_ba": 0.6859
+      }
+    },
+    {
+      "heldout": "cui_08",
+      "val": [
+        "cui_09",
+        "cui_03"
+      ],
+      "lr_thr": 0.55,
+      "CNN_cui_seed11": {
+        "best_epoch": 6,
+        "thr": 0.45,
+        "val_ba": 0.7517
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 9,
+        "thr": 0.45,
+        "val_ba": 0.7527
+      }
+    },
+    {
+      "heldout": "cui_09",
+      "val": [
+        "cui_10",
+        "cui_04"
+      ],
+      "lr_thr": 0.5,
+      "CNN_cui_seed11": {
+        "best_epoch": 4,
+        "thr": 0.5,
+        "val_ba": 0.7202
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 2,
+        "thr": 0.45,
+        "val_ba": 0.7465
+      }
+    },
+    {
+      "heldout": "cui_10",
+      "val": [
+        "cui_11",
+        "cui_05"
+      ],
+      "lr_thr": 0.45,
+      "CNN_cui_seed11": {
+        "best_epoch": 11,
+        "thr": 0.4,
+        "val_ba": 0.7516
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 11,
+        "thr": 0.45,
+        "val_ba": 0.7692
+      }
+    },
+    {
+      "heldout": "cui_11",
+      "val": [
+        "cui_01",
+        "cui_06"
+      ],
+      "lr_thr": 0.5,
+      "CNN_cui_seed11": {
+        "best_epoch": 35,
+        "thr": 0.3,
+        "val_ba": 0.7903
+      },
+      "CNN_cui_seed29": {
+        "best_epoch": 29,
+        "thr": 0.4,
+        "val_ba": 0.7791
+      }
+    }
+  ],
+  "pretrain_checkpoints": {
+    "seed11": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\s4_eeg\\cui_pretrain_5ch_seed11.pt",
+      "best_epoch": 6,
+      "cui_val_person_ba": 0.7441,
+      "elapsed_s": 9.36
+    },
+    "seed29": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\s4_eeg\\cui_pretrain_5ch_seed29.pt",
+      "best_epoch": 26,
+      "cui_val_person_ba": 0.7621,
+      "elapsed_s": 17.15
+    }
+  },
+  "total_elapsed_s": 186.69
+}

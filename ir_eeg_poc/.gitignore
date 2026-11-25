@@ -1,0 +1,13 @@
+.venv*/
+data/
+__pycache__/
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.mp4
+*.edf
+*.mat
+*.zip

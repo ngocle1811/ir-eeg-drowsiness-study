@@ -1,0 +1,232 @@
+{
+  "models_locked": {
+    "yunet": {
+      "source_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\research_execution_20261105\\dmd\\eye_pilot_03\\face_detection_yunet_2026may.onnx",
+      "locked_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\face_detection_yunet_2026may.onnx",
+      "size_bytes": 229738,
+      "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0"
+    },
+    "pfld": {
+      "source_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\pfld_eye_20261113_run01\\models\\pfld.onnx",
+      "locked_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\pfld.onnx",
+      "size_bytes": 2913155,
+      "sha256": "1dced238bd58395ab37b0a500338a33938ff0ec4e424752d4d86987e3b87b339"
+    },
+    "open_closed_eye": {
+      "source_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\friend_eye_audit_20261124_run01\\reference\\open_closed_eye_official.onnx",
+      "locked_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\open_closed_eye_official.onnx",
+      "size_bytes": 46164,
+      "sha256": "4daa100034482525a26c9afb9297c16580a531189e66e3d2b2ac7d32becfd593"
+    }
+  },
+  "libraries": {
+    "cv2": "5.0.0",
+    "onnxruntime": "1.20.1",
+    "numpy": "2.5.4",
+    "av": "18.1.0"
+  },
+  "equivalence_vs_phong_desktop": {
+    "n_frames_compared_on_drozy_2_1": 60,
+    "max_abs_diff_p_closed_36": 2.723995817799363e-08,
+    "max_abs_diff_p_closed_42": 1.2958905025450829e-09,
+    "max_abs_diff_ear_pair": 0.0,
+    "historical_source_comparison_max_diff": null
+  },
+  "unit_tests_hysteresis_gap_2p5d": {
+    "15fps": {
+      "gap_limit_ms": 166.67,
+      "test0_0missing_obs_s": 1.2,
+      "test1_1missing_obs_s": 1.1333,
+      "test1_1missing_unk_s": 0.0667,
+      "test2_2missing_events_broken": 2,
+      "test3_3noface_events_broken": 2,
+      "test4_unknown_start_passed": true
+    },
+    "30fps": {
+      "gap_limit_ms": 83.33,
+      "test0_0missing_obs_s": 1.2,
+      "test1_1missing_obs_s": 1.1667,
+      "test1_1missing_unk_s": 0.0333,
+      "test2_2missing_events_broken": 2,
+      "test3_3noface_events_broken": 2,
+      "test4_unknown_start_passed": true
+    }
+  },
+  "yunet_comparison": {
+    "dev_subjects_used": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      14
+    ],
+    "agg_0.80": {
+      "both_scored_clean": 3319,
+      "total_frames": 3324,
+      "no_face": 5
+    },
+    "agg_0.85": {
+      "both_scored_clean": 3306,
+      "total_frames": 3324,
+      "no_face": 18
+    },
+    "regression_4_2": {
+      "0.8": {
+        "frames_in_289_290": 22,
+        "valid_in_289_290": 22,
+        "events": [
+          {
+            "start_s": 288.019,
+            "end_s": 288.0555,
+            "completed": false,
+            "observed_closed_s": 0.0365,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.0365,
+            "n_valid_frames": 1,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          },
+          {
+            "start_s": 288.4585,
+            "end_s": 288.7935,
+            "completed": true,
+            "observed_closed_s": 0.335,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.335,
+            "n_valid_frames": 5,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          },
+          {
+            "start_s": 289.1265,
+            "end_s": 290.5265,
+            "completed": true,
+            "observed_closed_s": 1.4,
+            "bridged_unknown_s": 0.0,
+            "span_s": 1.4,
+            "n_valid_frames": 21,
+            "is_long": true,
+            "is_long_with_uncertainty": true
+          },
+          {
+            "start_s": 290.991,
+            "end_s": 291.06,
+            "completed": true,
+            "observed_closed_s": 0.069,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.069,
+            "n_valid_frames": 1,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          },
+          {
+            "start_s": 292.384,
+            "end_s": 292.451,
+            "completed": true,
+            "observed_closed_s": 0.067,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.067,
+            "n_valid_frames": 1,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          },
+          {
+            "start_s": 292.651,
+            "end_s": 292.7175,
+            "completed": true,
+            "observed_closed_s": 0.0665,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.0665,
+            "n_valid_frames": 1,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          }
+        ]
+      },
+      "0.85": {
+        "frames_in_289_290": 22,
+        "valid_in_289_290": 22,
+        "events": [
+          {
+            "start_s": 288.019,
+            "end_s": 288.0555,
+            "completed": false,
+            "observed_closed_s": 0.0365,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.0365,
+            "n_valid_frames": 1,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          },
+          {
+            "start_s": 288.4585,
+            "end_s": 288.7935,
+            "completed": true,
+            "observed_closed_s": 0.335,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.335,
+            "n_valid_frames": 5,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          },
+          {
+            "start_s": 289.1265,
+            "end_s": 290.5265,
+            "completed": true,
+            "observed_closed_s": 1.4,
+            "bridged_unknown_s": 0.0,
+            "span_s": 1.4,
+            "n_valid_frames": 21,
+            "is_long": true,
+            "is_long_with_uncertainty": true
+          },
+          {
+            "start_s": 290.991,
+            "end_s": 291.06,
+            "completed": true,
+            "observed_closed_s": 0.069,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.069,
+            "n_valid_frames": 1,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          },
+          {
+            "start_s": 292.384,
+            "end_s": 292.451,
+            "completed": true,
+            "observed_closed_s": 0.067,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.067,
+            "n_valid_frames": 1,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          },
+          {
+            "start_s": 292.651,
+            "end_s": 292.7175,
+            "completed": true,
+            "observed_closed_s": 0.0665,
+            "bridged_unknown_s": 0.0,
+            "span_s": 0.0665,
+            "n_valid_frames": 1,
+            "is_long": false,
+            "is_long_with_uncertainty": false
+          }
+        ]
+      }
+    }
+  },
+  "locked_yunet_threshold": 0.8,
+  "crop_spec": "Phong face_pipeline.cpp exact square crop: center=mean(6 eye pts), side=2*eye_width, rotated along corner axis, bilinear to 32x32 RGB565-gray, norm=(px-127)/255, replicated 3ch.",
+  "hysteresis_spec": {
+    "enter_closed_gt": 0.6,
+    "exit_closed_lt": 0.4,
+    "start_and_post_gap_state": "unknown",
+    "apply_on": "raw_p_closed_pair"
+  },
+  "gap_limit_spec": "2.5 * median_frame_dt (~167ms at 15fps, ~83ms at 30fps); bridge at most 1 missing frame when both sides closed, keep unobserved time as unknown.",
+  "elapsed_s": 379.86
+}

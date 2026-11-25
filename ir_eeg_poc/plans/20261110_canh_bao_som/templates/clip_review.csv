@@ -1,0 +1,2 @@
+﻿clip_id,reviewer_id,review_time,source_kind,requested_action,observed_action,eye_state_left,eye_state_right,pair_eye_state,mouth_action,head_motion,visibility,native_quality,model_crop_quality,start_s_proposed,end_s_proposed,start_s_accepted,end_s_accepted,boundary_uncertainty,onset_unobserved,offset_unobserved,label_origin,self_reported_KSS,review_status,decision,notes
+,,,,,,,,,,,,,,,,,,,,,,,not_reviewed,,

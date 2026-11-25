@@ -1,0 +1,205 @@
+{
+  "common_channels_locked_order": [
+    "Fz",
+    "Cz",
+    "C3",
+    "C4",
+    "Pz"
+  ],
+  "drozy_channels_reference": "A1 (International 10-20 system, per DROZY README.md); fs=512 Hz; unit=uV",
+  "cui_30_channels_verified_from_author_code": [
+    "Fp1",
+    "Fp2",
+    "F7",
+    "F3",
+    "Fz",
+    "F4",
+    "F8",
+    "FT7",
+    "FC3",
+    "FCZ",
+    "FC4",
+    "FT8",
+    "T3",
+    "C3",
+    "Cz",
+    "C4",
+    "T4",
+    "TP7",
+    "CP3",
+    "CPz",
+    "CP4",
+    "TP8",
+    "T5",
+    "P3",
+    "PZ",
+    "P4",
+    "T6",
+    "O1",
+    "Oz",
+    "O2"
+  ],
+  "cui_to_drozy_exact_indices": {
+    "Fz": 4,
+    "Cz": 14,
+    "C3": 13,
+    "C4": 15,
+    "Pz": 24
+  },
+  "cui_resolved_shape_discrepancy": "Figshare description mentioned '20 x 384' typo in text, but actual unbalanced_dataset.mat EEGsample is verified shape (2952, 30, 384) matching all 30 channels in LeaveOneOut_acc.py.",
+  "cui_sampling_rate_hz": 128,
+  "cui_segment_length_samples": 384,
+  "cui_segment_length_seconds": 3.0,
+  "cui_unit_empirical_verification": {
+    "cui_5ch_std": 10.266,
+    "cui_5ch_mean": -0.0533,
+    "cui_5ch_p05_p50_p95_abs": [
+      0.505,
+      5.589,
+      20.177
+    ],
+    "cui_5ch_max_abs": 369.902,
+    "cui_per_ch_std": {
+      "Fz": 10.541,
+      "Cz": 10.761,
+      "C3": 9.911,
+      "C4": 10.065,
+      "Pz": 10.028
+    },
+    "cui_band_fracs": {
+      "1-4Hz": 0.2828,
+      "4-8Hz": 0.1436,
+      "8-12Hz": 0.244,
+      "12-30Hz": 0.1513,
+      "30-45Hz": 0.0487,
+      "45-64Hz": 0.012
+    }
+  },
+  "drozy_dev_sample_comparison": {
+    "drozy_dims": {
+      "Fz": "uV",
+      "Cz": "uV",
+      "C3": "uV",
+      "C4": "uV",
+      "Pz": "uV"
+    },
+    "drozy_std_uV": 23.29,
+    "drozy_p05_p50_p95_abs_uV": [
+      0.801,
+      8.973,
+      35.61
+    ],
+    "drozy_per_ch_std_uV": {
+      "Fz": 30.142,
+      "Cz": 22.922,
+      "C3": 21.525,
+      "C4": 20.699,
+      "Pz": 19.656
+    },
+    "drozy_band_fracs": {
+      "1-4Hz": 0.4293,
+      "4-8Hz": 0.3022,
+      "8-12Hz": 0.1277,
+      "12-30Hz": 0.0903,
+      "30-45Hz": 0.0227,
+      "45-64Hz": 0.013
+    }
+  },
+  "cui_subject_distribution": [
+    {
+      "person_id": "cui_01",
+      "raw_subindex": 1,
+      "n_total": 190,
+      "n_alert_0": 94,
+      "n_drowsy_1": 96,
+      "pos_frac": 0.5053
+    },
+    {
+      "person_id": "cui_02",
+      "raw_subindex": 2,
+      "n_total": 429,
+      "n_alert_0": 363,
+      "n_drowsy_1": 66,
+      "pos_frac": 0.1538
+    },
+    {
+      "person_id": "cui_03",
+      "raw_subindex": 3,
+      "n_total": 255,
+      "n_alert_0": 75,
+      "n_drowsy_1": 180,
+      "pos_frac": 0.7059
+    },
+    {
+      "person_id": "cui_04",
+      "raw_subindex": 4,
+      "n_total": 192,
+      "n_alert_0": 118,
+      "n_drowsy_1": 74,
+      "pos_frac": 0.3854
+    },
+    {
+      "person_id": "cui_05",
+      "raw_subindex": 5,
+      "n_total": 273,
+      "n_alert_0": 161,
+      "n_drowsy_1": 112,
+      "pos_frac": 0.4103
+    },
+    {
+      "person_id": "cui_06",
+      "raw_subindex": 6,
+      "n_total": 199,
+      "n_alert_0": 83,
+      "n_drowsy_1": 116,
+      "pos_frac": 0.5829
+    },
+    {
+      "person_id": "cui_07",
+      "raw_subindex": 7,
+      "n_total": 154,
+      "n_alert_0": 51,
+      "n_drowsy_1": 103,
+      "pos_frac": 0.6688
+    },
+    {
+      "person_id": "cui_08",
+      "raw_subindex": 8,
+      "n_total": 370,
+      "n_alert_0": 238,
+      "n_drowsy_1": 132,
+      "pos_frac": 0.3568
+    },
+    {
+      "person_id": "cui_09",
+      "raw_subindex": 9,
+      "n_total": 400,
+      "n_alert_0": 243,
+      "n_drowsy_1": 157,
+      "pos_frac": 0.3925
+    },
+    {
+      "person_id": "cui_10",
+      "raw_subindex": 10,
+      "n_total": 246,
+      "n_alert_0": 192,
+      "n_drowsy_1": 54,
+      "pos_frac": 0.2195
+    },
+    {
+      "person_id": "cui_11",
+      "raw_subindex": 11,
+      "n_total": 244,
+      "n_alert_0": 113,
+      "n_drowsy_1": 131,
+      "pos_frac": 0.5369
+    }
+  ],
+  "cui_exact_duplicates": 0,
+  "preprocessing_and_reference_caveats": [
+    "Cao/Cui dataset uses 30-channel EEG from a 32-channel Quik-Cap (10-20 system) referenced to linked mastoids A1+A2 (per Cao et al. 2019 Scientific Data), whereas DROZY EEG is referenced to A1 only.",
+    "Cao/Cui pre-processed dataset applied offline 1-50 Hz FIR/bandpass filtering, 128 Hz downsampling, and ICA artifact removal (offline, non-causal). Therefore Cui pretraining is valid for learning EEG representations, NOT proof of online real-time EEG preprocessing.",
+    "DROZY EEG evaluation in S4 strictly uses causal one-way 1-45 Hz Butterworth bandpass (sosfilt) + decimation to 128 Hz strictly within [t-30, t) with zero future leakage.",
+    "Cui labels come from a 90-minute VR lane-keeping driving task (1.5x/2.5x alert_rt), which is a different task from DROZY 10-minute PVT lapses (>=500 ms). The source classification head is replaced on DROZY fine-tuning and labels are NEVER pooled."
+  ]
+}

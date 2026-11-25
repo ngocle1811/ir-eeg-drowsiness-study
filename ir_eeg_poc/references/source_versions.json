@@ -1,0 +1,31 @@
+[
+  {
+    "name": "SACD",
+    "repo": "SPIresearch/SACD",
+    "commit": "015c0dcfd1584ca0ec315d6f05282945e98bfca4",
+    "url": "https://raw.githubusercontent.com/SPIresearch/SACD/015c0dcfd1584ca0ec315d6f05282945e98bfca4/README.md",
+    "checked": true
+  },
+  {
+    "name": "InterpretableCNN",
+    "repo": "cuijiancorbin/EEG-based-Cross-Subject-Driver-Drowsiness-Recognition-with-an-Interpretable-CNN",
+    "commit": "81dec1bdee035f6e5ecbc0d8fc2861ef8beca6a0",
+    "url": "https://raw.githubusercontent.com/cuijiancorbin/EEG-based-Cross-Subject-Driver-Drowsiness-Recognition-with-an-Interpretable-CNN/81dec1bdee035f6e5ecbc0d8fc2861ef8beca6a0/README.md",
+    "checked": true
+  },
+  {
+    "name": "ESP-DL",
+    "repo": "espressif/esp-dl",
+    "commit": "17e9abb1c59cd66b77b4bdb95587abcfafbb124a",
+    "url": "https://raw.githubusercontent.com/espressif/esp-dl/17e9abb1c59cd66b77b4bdb95587abcfafbb124a/operator_support_state.md",
+    "checked": true
+  },
+  {
+    "name": "DROZY",
+    "url": "https://orbi.uliege.be/bitstream/2268/191620/4/DROZY.zip",
+    "source_content_length": null,
+    "local_bytes": 2463610084,
+    "last_modified": "Fri, 12 Aug 2022 12:18:40 GMT",
+    "same_size": null
+  }
+]

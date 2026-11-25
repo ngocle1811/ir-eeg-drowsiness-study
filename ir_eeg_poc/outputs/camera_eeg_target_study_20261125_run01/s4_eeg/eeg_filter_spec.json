@@ -1,0 +1,27 @@
+{
+  "channels": [
+    "Fz",
+    "Cz",
+    "C3",
+    "C4",
+    "Pz"
+  ],
+  "fs_raw": 512.0,
+  "fs_out": 128.0,
+  "decim": 4,
+  "attenuation_db": {
+    "1Hz": -3.01,
+    "10Hz": -0.0,
+    "30Hz": -0.01,
+    "45Hz": -3.01,
+    "64Hz": -26.39,
+    "100Hz": -63.27
+  },
+  "impulse_99pct_settle_s": 0.305,
+  "group_delay_ms": {
+    "4Hz": 40.91,
+    "10Hz": 22.22,
+    "20Hz": 20.36
+  },
+  "elapsed_s": 15.55
+}

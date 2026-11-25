@@ -1,0 +1,88 @@
+{
+  "locked_at_utc": "2026-11-25T11:52:13Z",
+  "locked_before_opening_person_1": true,
+  "target_contract_sha256": "1515012e5d3ee0030dd94d52758f4a0aa568f31b449ad6ef857eb50b290dbd82",
+  "eye_protocol_sha256": "4f79fb917ec6fed38741fe29e524701bb079290b5e0d15ffeb3404edee1bed64",
+  "split_manifest_sha256": "f9149033f9c24d1a20b4a041dbd3548b9254ad5abfd9a4104097b655ae1b505e",
+  "results_dev_sha256": "bfc6b75be550025462a82106a385fe45c16b91760a31309d95027666c3713d05",
+  "target": "pvt_lapse_500ms",
+  "sample_unit": "Một sự kiện kích thích PVT tại mốc t (t >= 30.0 s kể từ đầu phiên)",
+  "dev_subjects_trained": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "holdout_subject_to_evaluate_once": [
+    1
+  ],
+  "holdout_independence_status": "held_out_from_new_development_cycle_not_previously_unseen_see_holdout_history_audit",
+  "eye_models_locked": {
+    "yunet": {
+      "source_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\research_execution_20261105\\dmd\\eye_pilot_03\\face_detection_yunet_2026may.onnx",
+      "locked_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\face_detection_yunet_2026may.onnx",
+      "size_bytes": 229738,
+      "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0"
+    },
+    "pfld": {
+      "source_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\pfld_eye_20261113_run01\\models\\pfld.onnx",
+      "locked_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\pfld.onnx",
+      "size_bytes": 2913155,
+      "sha256": "1dced238bd58395ab37b0a500338a33938ff0ec4e424752d4d86987e3b87b339"
+    },
+    "open_closed_eye": {
+      "source_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\friend_eye_audit_20261124_run01\\reference\\open_closed_eye_official.onnx",
+      "locked_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\open_closed_eye_official.onnx",
+      "size_bytes": 46164,
+      "sha256": "4daa100034482525a26c9afb9297c16580a531189e66e3d2b2ac7d32becfd593"
+    }
+  },
+  "yunet_threshold_locked": 0.8,
+  "eye_sampling_cadence": "uniform15hz (stride=1 for 15fps, stride=2 for 30fps)",
+  "history_seconds": 30.0,
+  "min_eye_coverage_30s": 0.8,
+  "hysteresis_and_gap_rule": "enter>0.60, exit<0.40, gap_limit=2.5*d, unknown never counted as closed",
+  "s5_distillation_executed": false,
+  "final_primary_model_role": "Camera_A",
+  "locked_models": {
+    "Camera_A": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\s6_final\\final_locked_camera_A.joblib",
+      "sha256": "be57fbab071aae0beaf0b104d2f31dc2687f484f9c5dca18027861ab3443f484",
+      "model_name": "A3_temporal_split_lr",
+      "threshold": 0.5,
+      "dev_oof_meets_ops_80_20": false,
+      "feature_names": [
+        "last5_pp_mean",
+        "last5_pp_q90",
+        "last5_pp_max",
+        "last5_closed_frac",
+        "last5_longest_closed_s",
+        "base25_pp_mean",
+        "base25_pp_q90",
+        "base25_closed_frac",
+        "delta_pp_mean",
+        "delta_closed_frac",
+        "last5_ear_mean",
+        "last5_ear_q10",
+        "base25_ear_mean",
+        "base25_ear_q10",
+        "delta_ear_mean",
+        "hyst_n_long_30s",
+        "hyst_n_completed_30s",
+        "hyst_longest_30s",
+        "eye_disagree_last5",
+        "coverage_30s"
+      ]
+    }
+  },
+  "hardware_scope_disclaimer": "Desktop CPU evaluation ONLY; INT8 quantization and ESP32-P4 latency/RAM NOT measured in this study."
+}

@@ -1,0 +1,17 @@
+{
+  "observed_ui": "flow_20261110_vi",
+  "settings": "button[aria-label=\"Điều kiện kích hoạt cài đặt\"]",
+  "prompt": "flow-rich-text-editor [contenteditable=\"true\"][role=\"textbox\"]",
+  "model_value": "flow-prompt-box-settings button[aria-label=\"Chọn nhóm mô hình\"]",
+  "duration_value": "flow-prompt-box-settings .duration-slider-value",
+  "resolution_value": "flow-prompt-box-settings flow-toggles[aria-label=\"Độ phân giải video\"] button[aria-checked=\"true\"] .toggle-text",
+  "outputs_value": "flow-prompt-box-settings flow-toggles[aria-label=\"Số lượng kết quả đầu ra\"] button[aria-checked=\"true\"] .toggle-text",
+  "quote": "flow-prompt-box-settings .credit-cost-link",
+  "generate": "button[aria-label=\"Bắt đầu tạo\"]",
+  "result_mode": "flow_edit_route",
+  "result_cards": "flow-video-tile",
+  "result_id_attribute": "data-ir-result-id",
+  "reference_upload_verified": false,
+  "upload_path_observed": true,
+  "add_reference": "button[aria-label=\"Thêm thành phần vào ô nhập câu lệnh\"]"
+}

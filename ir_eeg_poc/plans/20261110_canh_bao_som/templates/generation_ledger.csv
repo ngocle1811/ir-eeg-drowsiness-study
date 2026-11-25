@@ -1,0 +1,2 @@
+﻿attempt_id,request_id,source_family_id,derived_from_real_subject_id,parent_clip_id,reference_id,provider,model_version,prompt_file,prompt_sha256,requested_duration_s,actual_duration_s,actual_width,actual_height,actual_fps,frame_time_source,file_path,file_sha256,retry_of,cost_actual,currency,usage_rights_source,generation_status,notes
+,,,,,,,,,,,,,,,,,,,,,,,
