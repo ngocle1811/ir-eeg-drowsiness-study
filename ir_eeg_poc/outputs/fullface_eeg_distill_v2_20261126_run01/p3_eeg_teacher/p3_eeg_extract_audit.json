@@ -1,0 +1,37 @@
+{
+  "causality_test_max_diff": 0.0,
+  "n_m1a_minutes": 244,
+  "n_synced_sessions": 29,
+  "eeg_tab_dim": 574,
+  "nofz_tab_dim": 456,
+  "eog_tab_dim": 34,
+  "aux_targets_names": [
+    "log_theta_alpha_over_beta",
+    "std_logpower_theta_10x3s",
+    "std_logpower_alpha_10x3s",
+    "log_eog_sem_power_0p3_1p5Hz"
+  ],
+  "aux_targets_finite_all": true,
+  "aux_targets_std": [
+    0.4933,
+    0.1978,
+    0.1582,
+    1.0167
+  ],
+  "mean_abs_corr_EEG_vs_EOGV_across_29_sessions": {
+    "Fz": 0.1203,
+    "Cz": 0.0874,
+    "C3": 0.0907,
+    "C4": 0.0869,
+    "Pz": 0.062
+  },
+  "mean_abs_corr_EEG_vs_EOGH_across_29_sessions": {
+    "Fz": 0.0975,
+    "Cz": 0.0668,
+    "C3": 0.0697,
+    "C4": 0.071,
+    "Pz": 0.0505
+  },
+  "note_no_fz": "Removing Fz tests sensitivity to frontal EOG leakage; remaining channels (Cz, C3, C4, Pz) still retain non-zero EOG correlation and are NOT certified artifact-free EEG.",
+  "elapsed_s": 12.0
+}

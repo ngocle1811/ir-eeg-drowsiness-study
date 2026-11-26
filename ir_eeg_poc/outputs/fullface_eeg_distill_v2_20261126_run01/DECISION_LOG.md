@@ -51,3 +51,18 @@
 - **Mất 30% camera (3 seed `[101, 202, 303]`):** ở ngưỡng sạch `≥ 80%` từ chối `100%`; ở ngưỡng suy giảm `≥ 50%` phục vụ `100%`, `A_net` giữ `AUC = 0,8040` (`pBA = 0,6201`) so với `A0` (`AUC = 0,6549`, `pBA = 0,5000`).
 - **M2b:** Chưa có nhãn duyệt người thật (`NOT_HUMAN_EVALUATED`); ghi nhận kỹ thuật `0,0` cảnh báo/giờ ở 10 phiên `KSS ≤ 3` so với `27,43` cảnh báo mắt/giờ ở 14 phiên `KSS ≥ 7`.
 - **Trạng thái P0–P2:** **ĐẠT** — gắn tag `v2-p2-camera-baseline` và tách nhánh `exp/v2-p3-eeg-gated-teacher`.
+
+---
+
+## Cập nhật P3 — EEG, EEG+EOG, Thầy ghép có cổng & Hai cổng độc lập (`exp/v2-p3-eeg-gated-teacher`)
+
+- **Nhánh nguồn:** `v2-p2-camera-baseline` (`b253408`).
+- **Kiểm thử bắt buộc:** nhân quả bộ lọc EEG/EOG `max_diff = 0.00e+00`; `B2EEGNetGRU30s` single-vs-batch invariance `max_diff = 0.00e+00`.
+- **Kết quả chính `M1a-assess` Mode 0 (`N = 244` phút):**
+  - `B1_eeg_rich_tab` tăng mạnh từ `0,5914` (no-EA) lên **`0,7549`** với `online-adapt` Streaming EA nhân quả (mắt mở `0,8060`). `B1_psg_full_tab` đạt `0,6711` (no-EA) → **`0,7845`** (`online-adapt` EA, mắt mở `0,8176`). `B1_eog_only_tab` đạt `0,7269`.
+  - Mạng sâu `B2_eegnet_gru_30s` trên 244 phút yếu hơn `B1` (`0,549–0,622`, trong đó Cui 3s pretrain + online-EA đạt `0,6068` > scratch online-EA `0,5590`).
+  - Thầy ghép có cổng Nested OOF không thắng camera `A_best` (`0,8213`) trên toàn tập: `T_gated_eeg = 0,8181` (`ΔAUC = −0,0032`, 95% CI `[−0,1583, +0,0973]`, `pBA = 0,5625`, mắt mở `0,7761`), `T_gated_psg = 0,7900` (`ΔAUC = −0,0313`), `T_gated_nofz = 0,7059`.
+- **Trạng thái hai cổng độc lập:**
+  - **Cổng KD (P3.2):** `T_gated_eeg` đạt **`1/13` lượt ngoài** (Người 8), `T_gated_psg` đạt **`1/13` lượt ngoài** (Người 8), `T_gated_nofz` đạt `0/13`. P4 chỉ bật KD ở đúng lượt đạt cổng và fallback `C_aux` ở 12 lượt tắt.
+  - **Cổng AUX (P3.3 — độc lập KD):** **AUX-core MỞ** (chạy cố định `C_aux_eeg`, `C_aux_psg`, và `C_aux_shifted_control`); **AUX-evidence KHÔNG mở thêm biến thể dò tìm** (chuỗi phiên ≤ 9 phút có xu hướng thời gian, `p = undefined`, dấu tương quan cá nhân phân tán).
+- **Trạng thái P3:** **HOÀN TẤT** — gắn tag `v2-p3-teacher-evaluated` và tách nhánh `exp/v2-p4-crossmodal-distill`.
