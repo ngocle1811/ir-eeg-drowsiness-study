@@ -22,3 +22,15 @@
   - 1 lượt học `A_net` (30 epoch, M1a) = `3.448 s`; 1 lượt `B2_eegnet_gru_30s` (25 epoch, M1a) = `9.141 s`.
   - Tổng dự kiến toàn bộ P1–P6 (kể cả P5 dữ liệu sẵn có trên đĩa): ~`305.9 phút` (`5.1 giờ` tường máy).
 - **Trạng thái P0:** **ĐẠT** — đủ điều kiện đi tiếp sang P1 (hợp đồng chạy được, chống rò rỉ đạt, bài chính có đủ 2 lớp trên mọi lượt học/chọn nội bộ).
+
+---
+
+## Cập nhật P1 — Trích xuất 4 luồng toàn khuôn mặt & kiểm tra chất lượng
+
+- **Đầu ra cục bộ (gitignored):** 33 tệp `p1_fullface/traces/{key}.npz` (291.457 khung @ uniform 15 Hz, người 2–14; tuyệt đối không có Người 1) và 22 ảnh kiểm duyệt cục bộ trong `p1_fullface/human_review_pack/`.
+- **Khớp luồng mắt legacy với `run01`:** `max_abs_diff_p_closed_pair = 0.0`, `max_abs_diff_ear_pair = 0.0` (ĐẠT `< 1e-6`).
+- **Sửa lỗi kỹ thuật `solvePnP` (lưu vết minh bạch):** Lần trích đầu tiên dùng dấu `-Z` trong mô hình 3D 6 điểm (ngược quy ước trục `+Z` vào cảnh của OpenCV), dẫn tới `pnp_ok ≈ 0%`. Đã sửa thành `+Z` với `SOLVEPNP_EPNP + SOLVEPNP_ITERATIVE` trong `p1_extract_fullface_ir.py` và tính lại trực tiếp từ 68 điểm mốc đã lưu (`p1_recompute_pnp_from_landmarks.py`), đạt `pnp_ok = 99,81%` (sai số chiếu lại trung vị ~2,6–4,0 pixel).
+- **Độ phủ kỹ thuật 4 luồng:** mắt `99,809%`, miệng trong khung `99,809%`, `solvePnP` `99,809%`, đồng tử khi mắt mở `100,0%` (32×32 và 64×64 ảnh nguồn). Đây là chẩn đoán kỹ thuật, không thay thế nhãn duyệt người thật (`p1_human_qc_audit.csv` đang ở trạng thái `PENDING_HUMAN_REVIEW`).
+- **Đối chiếu đồng thuận với `DROZY annotations-auto` (không phải chuẩn tuyệt đối):** `roll r = 0,9571` (`MAE = 0,97°`), `pitch_proxy r = 0,9505`, `yaw_proxy r = 0,9181`, `ear_pair r = 0,7895` (`MAE = 0,059`), `mar_outer r = 0,6184` (`MAE = 0,033`, thấp hơn mức tham khảo 0,75 — cần lưu ý giới hạn khi diễn giải nhánh miệng).
+- **Tương quan nội bộ đồng tử với EOG dải 0,3–1,5 Hz (13 lượt học 12 người, không nhìn người ngoài):** trung bình `Spearman ρ = 0,0877` (crop 32×32) và `0,0987` (crop 64×64 nguồn) — tương quan rất yếu; giữ biến thể phụ 64×64 khóa sẵn để so sánh nội bộ ở P2.
+- **Trạng thái P1:** **ĐẠT** — đủ điều kiện sang P2.
