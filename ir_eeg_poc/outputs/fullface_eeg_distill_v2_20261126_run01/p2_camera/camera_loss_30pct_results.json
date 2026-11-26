@@ -1,0 +1,827 @@
+{
+  "per_loss_seed": {
+    "101": {
+      "mean_cov_min_after_30pct_loss": 0.681,
+      "refusal_rate_at_strict_80pct": 1.0,
+      "served_rate_at_strict_80pct": 0.0,
+      "served_n_at_strict_80pct": 0,
+      "refusal_rate_at_degraded_50pct": 0.0,
+      "served_n_at_degraded_50pct": 244,
+      "all_extracted_n": 244,
+      "models": {
+        "A0_run01_eye": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6657,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6952,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6657,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6952,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A1_eye_kin_lr": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6925,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.184,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2094,
+            "within_person_auc_mean": 0.6654,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6925,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.184,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2094,
+            "within_person_auc_mean": 0.6654,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s11": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.724,
+            "pooled_ba": 0.6959,
+            "pooled_brier": 0.1546,
+            "pooled_acc": 0.7705,
+            "person_ba": 0.6727,
+            "person_recall": 0.55,
+            "person_fpr": 0.2046,
+            "person_brier": 0.166,
+            "within_person_auc_mean": 0.7057,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.724,
+            "pooled_ba": 0.6959,
+            "pooled_brier": 0.1546,
+            "pooled_acc": 0.7705,
+            "person_ba": 0.6727,
+            "person_recall": 0.55,
+            "person_fpr": 0.2046,
+            "person_brier": 0.166,
+            "within_person_auc_mean": 0.7057,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s29": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.724,
+            "pooled_ba": 0.6959,
+            "pooled_brier": 0.1546,
+            "pooled_acc": 0.7705,
+            "person_ba": 0.6727,
+            "person_recall": 0.55,
+            "person_fpr": 0.2046,
+            "person_brier": 0.166,
+            "within_person_auc_mean": 0.7057,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.724,
+            "pooled_ba": 0.6959,
+            "pooled_brier": 0.1546,
+            "pooled_acc": 0.7705,
+            "person_ba": 0.6727,
+            "person_recall": 0.55,
+            "person_fpr": 0.2046,
+            "person_brier": 0.166,
+            "within_person_auc_mean": 0.7057,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s47": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.724,
+            "pooled_ba": 0.6959,
+            "pooled_brier": 0.1546,
+            "pooled_acc": 0.7705,
+            "person_ba": 0.6727,
+            "person_recall": 0.55,
+            "person_fpr": 0.2046,
+            "person_brier": 0.166,
+            "within_person_auc_mean": 0.7057,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.724,
+            "pooled_ba": 0.6959,
+            "pooled_brier": 0.1546,
+            "pooled_acc": 0.7705,
+            "person_ba": 0.6727,
+            "person_recall": 0.55,
+            "person_fpr": 0.2046,
+            "person_brier": 0.166,
+            "within_person_auc_mean": 0.7057,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s11": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8112,
+            "pooled_ba": 0.5415,
+            "pooled_brier": 0.1487,
+            "pooled_acc": 0.7992,
+            "person_ba": 0.5831,
+            "person_recall": 0.2125,
+            "person_fpr": 0.0462,
+            "person_brier": 0.1686,
+            "within_person_auc_mean": 0.7955,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8112,
+            "pooled_ba": 0.5415,
+            "pooled_brier": 0.1487,
+            "pooled_acc": 0.7992,
+            "person_ba": 0.5831,
+            "person_recall": 0.2125,
+            "person_fpr": 0.0462,
+            "person_brier": 0.1686,
+            "within_person_auc_mean": 0.7955,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s29": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7807,
+            "pooled_ba": 0.6315,
+            "pooled_brier": 0.1425,
+            "pooled_acc": 0.8197,
+            "person_ba": 0.6351,
+            "person_recall": 0.3375,
+            "person_fpr": 0.0673,
+            "person_brier": 0.1525,
+            "within_person_auc_mean": 0.7761,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7807,
+            "pooled_ba": 0.6315,
+            "pooled_brier": 0.1425,
+            "pooled_acc": 0.8197,
+            "person_ba": 0.6351,
+            "person_recall": 0.3375,
+            "person_fpr": 0.0673,
+            "person_brier": 0.1525,
+            "within_person_auc_mean": 0.7761,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s47": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.823,
+            "pooled_ba": 0.6734,
+            "pooled_brier": 0.1209,
+            "pooled_acc": 0.832,
+            "person_ba": 0.6422,
+            "person_recall": 0.375,
+            "person_fpr": 0.0907,
+            "person_brier": 0.1219,
+            "within_person_auc_mean": 0.7738,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.823,
+            "pooled_ba": 0.6734,
+            "pooled_brier": 0.1209,
+            "pooled_acc": 0.832,
+            "person_ba": 0.6422,
+            "person_recall": 0.375,
+            "person_fpr": 0.0907,
+            "person_brier": 0.1219,
+            "within_person_auc_mean": 0.7738,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        }
+      }
+    },
+    "202": {
+      "mean_cov_min_after_30pct_loss": 0.6809,
+      "refusal_rate_at_strict_80pct": 1.0,
+      "served_rate_at_strict_80pct": 0.0,
+      "served_n_at_strict_80pct": 0,
+      "refusal_rate_at_degraded_50pct": 0.0,
+      "served_n_at_degraded_50pct": 244,
+      "all_extracted_n": 244,
+      "models": {
+        "A0_run01_eye": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6376,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6395,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6376,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6395,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A1_eye_kin_lr": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6733,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6359,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6733,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6359,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s11": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7212,
+            "pooled_ba": 0.6748,
+            "pooled_brier": 0.1547,
+            "pooled_acc": 0.75,
+            "person_ba": 0.6538,
+            "person_recall": 0.525,
+            "person_fpr": 0.2174,
+            "person_brier": 0.1626,
+            "within_person_auc_mean": 0.6517,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7212,
+            "pooled_ba": 0.6748,
+            "pooled_brier": 0.1547,
+            "pooled_acc": 0.75,
+            "person_ba": 0.6538,
+            "person_recall": 0.525,
+            "person_fpr": 0.2174,
+            "person_brier": 0.1626,
+            "within_person_auc_mean": 0.6517,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s29": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7212,
+            "pooled_ba": 0.6748,
+            "pooled_brier": 0.1547,
+            "pooled_acc": 0.75,
+            "person_ba": 0.6538,
+            "person_recall": 0.525,
+            "person_fpr": 0.2174,
+            "person_brier": 0.1626,
+            "within_person_auc_mean": 0.6517,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7212,
+            "pooled_ba": 0.6748,
+            "pooled_brier": 0.1547,
+            "pooled_acc": 0.75,
+            "person_ba": 0.6538,
+            "person_recall": 0.525,
+            "person_fpr": 0.2174,
+            "person_brier": 0.1626,
+            "within_person_auc_mean": 0.6517,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s47": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7212,
+            "pooled_ba": 0.6748,
+            "pooled_brier": 0.1547,
+            "pooled_acc": 0.75,
+            "person_ba": 0.6538,
+            "person_recall": 0.525,
+            "person_fpr": 0.2174,
+            "person_brier": 0.1626,
+            "within_person_auc_mean": 0.6517,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7212,
+            "pooled_ba": 0.6748,
+            "pooled_brier": 0.1547,
+            "pooled_acc": 0.75,
+            "person_ba": 0.6538,
+            "person_recall": 0.525,
+            "person_fpr": 0.2174,
+            "person_brier": 0.1626,
+            "within_person_auc_mean": 0.6517,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s11": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.808,
+            "pooled_ba": 0.5329,
+            "pooled_brier": 0.1506,
+            "pooled_acc": 0.7992,
+            "person_ba": 0.5721,
+            "person_recall": 0.1875,
+            "person_fpr": 0.0433,
+            "person_brier": 0.17,
+            "within_person_auc_mean": 0.7767,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.808,
+            "pooled_ba": 0.5329,
+            "pooled_brier": 0.1506,
+            "pooled_acc": 0.7992,
+            "person_ba": 0.5721,
+            "person_recall": 0.1875,
+            "person_fpr": 0.0433,
+            "person_brier": 0.17,
+            "within_person_auc_mean": 0.7767,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s29": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7807,
+            "pooled_ba": 0.6376,
+            "pooled_brier": 0.1437,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.6365,
+            "person_recall": 0.35,
+            "person_fpr": 0.0769,
+            "person_brier": 0.1536,
+            "within_person_auc_mean": 0.7546,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7807,
+            "pooled_ba": 0.6376,
+            "pooled_brier": 0.1437,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.6365,
+            "person_recall": 0.35,
+            "person_fpr": 0.0769,
+            "person_brier": 0.1536,
+            "within_person_auc_mean": 0.7546,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s47": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8209,
+            "pooled_ba": 0.6845,
+            "pooled_brier": 0.1223,
+            "pooled_acc": 0.8361,
+            "person_ba": 0.6547,
+            "person_recall": 0.4,
+            "person_fpr": 0.0907,
+            "person_brier": 0.1229,
+            "within_person_auc_mean": 0.7853,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8209,
+            "pooled_ba": 0.6845,
+            "pooled_brier": 0.1223,
+            "pooled_acc": 0.8361,
+            "person_ba": 0.6547,
+            "person_recall": 0.4,
+            "person_fpr": 0.0907,
+            "person_brier": 0.1229,
+            "within_person_auc_mean": 0.7853,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        }
+      }
+    },
+    "303": {
+      "mean_cov_min_after_30pct_loss": 0.6807,
+      "refusal_rate_at_strict_80pct": 1.0,
+      "served_rate_at_strict_80pct": 0.0,
+      "served_n_at_strict_80pct": 0,
+      "refusal_rate_at_degraded_50pct": 0.0,
+      "served_n_at_degraded_50pct": 244,
+      "all_extracted_n": 244,
+      "models": {
+        "A0_run01_eye": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6615,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6668,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6615,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6668,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A1_eye_kin_lr": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6894,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6526,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.6894,
+            "pooled_ba": 0.5,
+            "pooled_brier": 0.1844,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.5,
+            "person_recall": 0.0,
+            "person_fpr": 0.0,
+            "person_brier": 0.2097,
+            "within_person_auc_mean": 0.6526,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s11": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7159,
+            "pooled_ba": 0.6723,
+            "pooled_brier": 0.1584,
+            "pooled_acc": 0.7459,
+            "person_ba": 0.6311,
+            "person_recall": 0.525,
+            "person_fpr": 0.2629,
+            "person_brier": 0.1674,
+            "within_person_auc_mean": 0.6895,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7159,
+            "pooled_ba": 0.6723,
+            "pooled_brier": 0.1584,
+            "pooled_acc": 0.7459,
+            "person_ba": 0.6311,
+            "person_recall": 0.525,
+            "person_fpr": 0.2629,
+            "person_brier": 0.1674,
+            "within_person_auc_mean": 0.6895,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s29": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7159,
+            "pooled_ba": 0.6723,
+            "pooled_brier": 0.1584,
+            "pooled_acc": 0.7459,
+            "person_ba": 0.6311,
+            "person_recall": 0.525,
+            "person_fpr": 0.2629,
+            "person_brier": 0.1674,
+            "within_person_auc_mean": 0.6895,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7159,
+            "pooled_ba": 0.6723,
+            "pooled_brier": 0.1584,
+            "pooled_acc": 0.7459,
+            "person_ba": 0.6311,
+            "person_recall": 0.525,
+            "person_fpr": 0.2629,
+            "person_brier": 0.1674,
+            "within_person_auc_mean": 0.6895,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A3_fullface_hgb_s47": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7159,
+            "pooled_ba": 0.6723,
+            "pooled_brier": 0.1584,
+            "pooled_acc": 0.7459,
+            "person_ba": 0.6311,
+            "person_recall": 0.525,
+            "person_fpr": 0.2629,
+            "person_brier": 0.1674,
+            "within_person_auc_mean": 0.6895,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7159,
+            "pooled_ba": 0.6723,
+            "pooled_brier": 0.1584,
+            "pooled_acc": 0.7459,
+            "person_ba": 0.6311,
+            "person_recall": 0.525,
+            "person_fpr": 0.2629,
+            "person_brier": 0.1674,
+            "within_person_auc_mean": 0.6895,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s11": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8137,
+            "pooled_ba": 0.5304,
+            "pooled_brier": 0.1518,
+            "pooled_acc": 0.7951,
+            "person_ba": 0.5697,
+            "person_recall": 0.1875,
+            "person_fpr": 0.0481,
+            "person_brier": 0.1721,
+            "within_person_auc_mean": 0.79,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8137,
+            "pooled_ba": 0.5304,
+            "pooled_brier": 0.1518,
+            "pooled_acc": 0.7951,
+            "person_ba": 0.5697,
+            "person_recall": 0.1875,
+            "person_fpr": 0.0481,
+            "person_brier": 0.1721,
+            "within_person_auc_mean": 0.79,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s29": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.768,
+            "pooled_ba": 0.6401,
+            "pooled_brier": 0.1458,
+            "pooled_acc": 0.8197,
+            "person_ba": 0.6389,
+            "person_recall": 0.35,
+            "person_fpr": 0.0721,
+            "person_brier": 0.156,
+            "within_person_auc_mean": 0.7828,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.768,
+            "pooled_ba": 0.6401,
+            "pooled_brier": 0.1458,
+            "pooled_acc": 0.8197,
+            "person_ba": 0.6389,
+            "person_recall": 0.35,
+            "person_fpr": 0.0721,
+            "person_brier": 0.156,
+            "within_person_auc_mean": 0.7828,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        },
+        "A_net_s47": {
+          "served_cov50": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8295,
+            "pooled_ba": 0.6734,
+            "pooled_brier": 0.1218,
+            "pooled_acc": 0.832,
+            "person_ba": 0.6484,
+            "person_recall": 0.3875,
+            "person_fpr": 0.0907,
+            "person_brier": 0.1228,
+            "within_person_auc_mean": 0.7917,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "all_extracted": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8295,
+            "pooled_ba": 0.6734,
+            "pooled_brier": 0.1218,
+            "pooled_acc": 0.832,
+            "person_ba": 0.6484,
+            "person_recall": 0.3875,
+            "person_fpr": 0.0907,
+            "person_brier": 0.1228,
+            "within_person_auc_mean": 0.7917,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          }
+        }
+      }
+    }
+  },
+  "aggregate_3_loss_seeds": {
+    "mean_refusal_rate_strict_80pct": 1.0,
+    "mean_served_rate_degraded_50pct": 1.0,
+    "models_mean_auc_on_degraded_50pct": {
+      "A0_run01_eye": {
+        "pooled_auc": 0.6549,
+        "person_ba": 0.5
+      },
+      "A1_eye_kin_lr": {
+        "pooled_auc": 0.6851,
+        "person_ba": 0.5
+      },
+      "A3_fullface_hgb": {
+        "pooled_auc": 0.7204,
+        "person_ba": 0.6525
+      },
+      "A_net": {
+        "pooled_auc": 0.804,
+        "person_ba": 0.6201
+      }
+    }
+  }
+}

@@ -34,3 +34,20 @@
 - **Đối chiếu đồng thuận với `DROZY annotations-auto` (không phải chuẩn tuyệt đối):** `roll r = 0,9571` (`MAE = 0,97°`), `pitch_proxy r = 0,9505`, `yaw_proxy r = 0,9181`, `ear_pair r = 0,7895` (`MAE = 0,059`), `mar_outer r = 0,6184` (`MAE = 0,033`, thấp hơn mức tham khảo 0,75 — cần lưu ý giới hạn khi diễn giải nhánh miệng).
 - **Tương quan nội bộ đồng tử với EOG dải 0,3–1,5 Hz (13 lượt học 12 người, không nhìn người ngoài):** trung bình `Spearman ρ = 0,0877` (crop 32×32) và `0,0987` (crop 64×64 nguồn) — tương quan rất yếu; giữ biến thể phụ 64×64 khóa sẵn để so sánh nội bộ ở P2.
 - **Trạng thái P1:** **ĐẠT** — đủ điều kiện sang P2.
+
+---
+
+## Cập nhật P2 — Đối chứng chỉ camera (hoàn tất nhánh `exp/v2-p0-p2-fullface-camera`)
+
+- **Kiểm thử bất biến & nhân quả:** `FullfaceTCNGRU` single-vs-batch `max_diff = 0.00e+00`; cắt tương lai tại `t = 180s` `max_diff = 0.00e+00`.
+- **Kết quả chính `M1a-assess` Mode 0 (tập giao `N = 244` phút, 45 dương):**
+  - `A_pure_quality_only`: `AUC = 0,5121`, `person_BA = 0,4846` (không có đường tắt chất lượng).
+  - `A0_run01_eye`: `AUC = 0,7242`, `person_BA = 0,7055`, `Brier = 0,1855`, mắt mở `AUC = 0,5562`.
+  - **`A_net` (24 kênh cốt lõi, 3 seed `[11, 29, 47]`):** `AUC = 0,8186` (`[0,8620, 0,7696, 0,8243]`), `ΔAUC vs A0 = +0,0945` (95% CI `[+0,0220, +0,2117]`, cận dưới > 0), `person_BA = 0,6524`, `FPR = 19,9%`, `Brier = 0,1316`, mắt mở `AUC = 0,7261`.
+  - **`A_best` (chọn nội bộ từng lượt ngoài):** `AUC = 0,8213` (`ΔAUC = +0,0972`, 95% CI `[+0,0252, +0,2154]`), `person_BA = 0,6700`, `Brier = 0,1254`, mắt mở `AUC = 0,7408`.
+  - Thêm đồng tử 64×64 làm giảm điểm (`A4`: `0,8186 → 0,7796`), nên khóa 24 kênh cốt lõi cho P3–P4.
+  - Trên tập camera rộng (`33` phiên, `273` phút): `A_net`/`A_best` đạt `AUC = 0,8538`, `person_BA = 0,6816`, `Brier = 0,1215`.
+- **Mode 1 vs Mode 0:** Mode 1 làm giảm `A_net` trên `M1a` (`0,8186 → 0,7061`, CI âm) vì `[0, 60)` ở phiên buồn ngủ đã mang trạng thái mệt, trừ mốc xóa mức nền giữa phiên.
+- **Mất 30% camera (3 seed `[101, 202, 303]`):** ở ngưỡng sạch `≥ 80%` từ chối `100%`; ở ngưỡng suy giảm `≥ 50%` phục vụ `100%`, `A_net` giữ `AUC = 0,8040` (`pBA = 0,6201`) so với `A0` (`AUC = 0,6549`, `pBA = 0,5000`).
+- **M2b:** Chưa có nhãn duyệt người thật (`NOT_HUMAN_EVALUATED`); ghi nhận kỹ thuật `0,0` cảnh báo/giờ ở 10 phiên `KSS ≤ 3` so với `27,43` cảnh báo mắt/giờ ở 14 phiên `KSS ≥ 7`.
+- **Trạng thái P0–P2:** **ĐẠT** — gắn tag `v2-p2-camera-baseline` và tách nhánh `exp/v2-p3-eeg-gated-teacher`.
