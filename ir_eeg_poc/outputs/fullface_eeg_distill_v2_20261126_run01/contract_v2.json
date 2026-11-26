@@ -1,0 +1,1201 @@
+{
+  "schema_version": "2026-11-26-v2.1",
+  "plan_source_path": "D:/test_cam/ir_eeg_poc/plans/20261126_fullface_eeg_distill_v2/PROMPT_THUC_HIEN.md",
+  "plan_git_commit": "5128823850733b6c0a205573135c67cbaaae783d",
+  "iterative_development_disclosure": "Several exploratory numbers cited in plan v2 (Section 6.2) were viewed on the 13 DEV subjects prior to v2.1 and have no saved scripts on disk (marked unverified_diagnostic_hypothesis in evidence_registry.csv). Therefore, v2.1 is explicitly disclosed as iterative development on the 13 DROZY DEV subjects, not a pre-registered first-look study. Person 1 was also evaluated in run01 and earlier KSS rounds (holdout_history_audit.md) and serves as a post-lock supplementary check in P6.",
+  "primary_decision_endpoint": {
+    "task": "M1a_assess",
+    "mode": "Mode_0",
+    "label_definition": "mean(RT) >= 0.450 s over stimuli with BOTH stim_s >= a and resp_s < b in [a, b), requiring >= 3 valid responses; continuous auxiliary target mean(1/RT)",
+    "primary_metric": "pooled_oof_roc_auc_at_minute_level",
+    "secondary_required_metrics": [
+      "person_ba",
+      "person_fpr",
+      "person_brier",
+      "pooled_ba",
+      "pooled_brier",
+      "within_person_auc_defined_subjects"
+    ],
+    "minute_aggregation": "Two 30s halves [b-60, b-30) and [b-30, b) processed by shared 30s encoder; minute probability = mean(p_h1, p_h2); minute regression = mean(r_h1, r_h2); training loss and all metrics computed strictly at minute level.",
+    "n_samples_joint_mode0": 244,
+    "n_pos_joint_mode0": 45,
+    "pos_rate_joint_mode0": 0.1844,
+    "n_subjects_2class_joint_mode0": 8,
+    "primary_comparison_family": "EEG_only (Fz, Cz, C3, C4, Pz)",
+    "secondary_comparison_family": "EEG_plus_EOG (PSG-full 7ch: Fz, Cz, C3, C4, Pz, EOG-V, EOG-H)"
+  },
+  "tasks": {
+    "M1a_assess": {
+      "total_candidates": 297,
+      "eligible_cam_mode0": {
+        "n": 273,
+        "n0": 209,
+        "n1": 64,
+        "pos_rate": 0.2344
+      },
+      "eligible_joint_eeg_mode0": {
+        "n": 244,
+        "n0": 199,
+        "n1": 45,
+        "pos_rate": 0.1844
+      },
+      "eligible_joint_psg_mode0": {
+        "n": 243,
+        "n0": 199,
+        "n1": 44
+      },
+      "eligible_cam_mode1": {
+        "n": 273,
+        "n0": 209,
+        "n1": 64
+      },
+      "eligible_joint_eeg_mode1": {
+        "n": 244,
+        "n0": 199,
+        "n1": 45
+      },
+      "eyes_open_subset_joint_mode0": {
+        "n": 115,
+        "n0": 94,
+        "n1": 21
+      },
+      "n_subjects_with_both_classes_joint_mode0": 8,
+      "per_subject_joint_mode0": {
+        "2": {
+          "n": 24,
+          "n0": 24,
+          "n1": 0
+        },
+        "3": {
+          "n": 25,
+          "n0": 25,
+          "n1": 0
+        },
+        "4": {
+          "n": 17,
+          "n0": 7,
+          "n1": 10
+        },
+        "5": {
+          "n": 14,
+          "n0": 9,
+          "n1": 5
+        },
+        "6": {
+          "n": 17,
+          "n0": 16,
+          "n1": 1
+        },
+        "7": {
+          "n": 12,
+          "n0": 4,
+          "n1": 8
+        },
+        "8": {
+          "n": 18,
+          "n0": 13,
+          "n1": 5
+        },
+        "9": {
+          "n": 18,
+          "n0": 8,
+          "n1": 10
+        },
+        "10": {
+          "n": 18,
+          "n0": 18,
+          "n1": 0
+        },
+        "11": {
+          "n": 27,
+          "n0": 26,
+          "n1": 1
+        },
+        "12": {
+          "n": 9,
+          "n0": 9,
+          "n1": 0
+        },
+        "13": {
+          "n": 18,
+          "n0": 18,
+          "n1": 0
+        },
+        "14": {
+          "n": 27,
+          "n0": 22,
+          "n1": 5
+        }
+      },
+      "exclusion_breakdown": {
+        "camera_only_sync_uncertain__y0": 10,
+        "camera_only_sync_uncertain__y1": 19,
+        "eligible_joint_cam_eeg_psg__y0": 199,
+        "eligible_joint_cam_eeg_psg__y1": 44,
+        "excluded_cam_half_cov_lt_80pct__y0": 11,
+        "excluded_cam_half_cov_lt_80pct__y1": 13,
+        "joint_eeg_only_eog_qc_fail__y1": 1
+      },
+      "sensitivity_stim_in_minute": {
+        "n_flipped_labels": 0,
+        "strict_pos": 45,
+        "alt_pos": 45,
+        "n_boundary_responses_dropped_all_33_sessions": 14,
+        "dropped_rt_quantiles_s": {
+          "min": 0.274,
+          "p50": 0.4145,
+          "p90": 0.4977,
+          "max": 0.762,
+          "n_ge_500ms": 2
+        }
+      }
+    },
+    "M1a_forecast": {
+      "total_candidates": 297,
+      "eligible_cam_mode0": {
+        "n": 281,
+        "n0": 211,
+        "n1": 70,
+        "pos_rate": 0.2491
+      },
+      "eligible_joint_eeg_mode0": {
+        "n": 251,
+        "n0": 202,
+        "n1": 49,
+        "pos_rate": 0.1952
+      },
+      "eligible_joint_psg_mode0": {
+        "n": 251,
+        "n0": 202,
+        "n1": 49
+      },
+      "eligible_cam_mode1": {
+        "n": 249,
+        "n0": 185,
+        "n1": 64
+      },
+      "eligible_joint_eeg_mode1": {
+        "n": 222,
+        "n0": 176,
+        "n1": 46
+      },
+      "eyes_open_subset_joint_mode0": {
+        "n": 122,
+        "n0": 99,
+        "n1": 23
+      },
+      "n_subjects_with_both_classes_joint_mode0": 8,
+      "per_subject_joint_mode0": {
+        "2": {
+          "n": 24,
+          "n0": 24,
+          "n1": 0
+        },
+        "3": {
+          "n": 26,
+          "n0": 26,
+          "n1": 0
+        },
+        "4": {
+          "n": 17,
+          "n0": 7,
+          "n1": 10
+        },
+        "5": {
+          "n": 16,
+          "n0": 9,
+          "n1": 7
+        },
+        "6": {
+          "n": 18,
+          "n0": 16,
+          "n1": 2
+        },
+        "7": {
+          "n": 15,
+          "n0": 6,
+          "n1": 9
+        },
+        "8": {
+          "n": 18,
+          "n0": 13,
+          "n1": 5
+        },
+        "9": {
+          "n": 18,
+          "n0": 8,
+          "n1": 10
+        },
+        "10": {
+          "n": 18,
+          "n0": 18,
+          "n1": 0
+        },
+        "11": {
+          "n": 27,
+          "n0": 26,
+          "n1": 1
+        },
+        "12": {
+          "n": 9,
+          "n0": 9,
+          "n1": 0
+        },
+        "13": {
+          "n": 18,
+          "n0": 18,
+          "n1": 0
+        },
+        "14": {
+          "n": 27,
+          "n0": 22,
+          "n1": 5
+        }
+      },
+      "exclusion_breakdown": {
+        "camera_only_sync_uncertain__y0": 9,
+        "camera_only_sync_uncertain__y1": 21,
+        "eligible_joint_cam_eeg_psg__y0": 202,
+        "eligible_joint_cam_eeg_psg__y1": 49,
+        "excluded_cam_cov_lt_80pct__y0": 9,
+        "excluded_cam_cov_lt_80pct__y1": 7
+      }
+    },
+    "M1b_KSS": {
+      "total_candidates": 33,
+      "eligible_cam_mode0": {
+        "n": 25,
+        "n0": 14,
+        "n1": 11,
+        "pos_rate": 0.44
+      },
+      "eligible_joint_eeg_mode0": {
+        "n": 24,
+        "n0": 14,
+        "n1": 10,
+        "pos_rate": 0.4167
+      },
+      "eligible_joint_psg_mode0": {
+        "n": 24,
+        "n0": 14,
+        "n1": 10
+      },
+      "eligible_cam_mode1": {
+        "n": 25,
+        "n0": 14,
+        "n1": 11
+      },
+      "eligible_joint_eeg_mode1": {
+        "n": 24,
+        "n0": 14,
+        "n1": 10
+      },
+      "eyes_open_subset_joint_mode0": {
+        "n": 0,
+        "n0": 0,
+        "n1": 0
+      },
+      "n_subjects_with_both_classes_joint_mode0": 6,
+      "per_subject_joint_mode0": {
+        "2": {
+          "n": 2,
+          "n0": 1,
+          "n1": 1
+        },
+        "3": {
+          "n": 3,
+          "n0": 3,
+          "n1": 0
+        },
+        "4": {
+          "n": 2,
+          "n0": 1,
+          "n1": 1
+        },
+        "5": {
+          "n": 1,
+          "n0": 1,
+          "n1": 0
+        },
+        "6": {
+          "n": 2,
+          "n0": 2,
+          "n1": 0
+        },
+        "7": {
+          "n": 1,
+          "n0": 0,
+          "n1": 1
+        },
+        "8": {
+          "n": 2,
+          "n0": 1,
+          "n1": 1
+        },
+        "9": {
+          "n": 1,
+          "n0": 0,
+          "n1": 1
+        },
+        "10": {
+          "n": 2,
+          "n0": 1,
+          "n1": 1
+        },
+        "11": {
+          "n": 3,
+          "n0": 1,
+          "n1": 2
+        },
+        "12": {
+          "n": 1,
+          "n0": 1,
+          "n1": 0
+        },
+        "13": {
+          "n": 1,
+          "n0": 1,
+          "n1": 0
+        },
+        "14": {
+          "n": 3,
+          "n0": 1,
+          "n1": 2
+        }
+      },
+      "exclusion_breakdown": {
+        "camera_only_sync_uncertain__y1": 1,
+        "eligible_joint_cam_eeg_psg__y0": 14,
+        "eligible_joint_cam_eeg_psg__y1": 10,
+        "excluded_kss_6_neutral__y-1": 4,
+        "excluded_lt_80pct_valid_30s_segs__y0": 1,
+        "excluded_lt_80pct_valid_30s_segs__y1": 3
+      }
+    },
+    "M2a_PVT": {
+      "total_candidates": 3093,
+      "eligible_cam_mode0": {
+        "n": 2813,
+        "n0": 2359,
+        "n1": 454,
+        "pos_rate": 0.1614
+      },
+      "eligible_joint_eeg_mode0": {
+        "n": 2502,
+        "n0": 2161,
+        "n1": 341,
+        "pos_rate": 0.1363
+      },
+      "eligible_joint_psg_mode0": {
+        "n": 2498,
+        "n0": 2157,
+        "n1": 341
+      },
+      "eligible_cam_mode1": {
+        "n": 2505,
+        "n0": 2092,
+        "n1": 413
+      },
+      "eligible_joint_eeg_mode1": {
+        "n": 2225,
+        "n0": 1916,
+        "n1": 309
+      },
+      "eyes_open_subset_joint_mode0": {
+        "n": 1323,
+        "n0": 1174,
+        "n1": 149
+      },
+      "n_subjects_with_both_classes_joint_mode0": 13,
+      "per_subject_joint_mode0": {
+        "2": {
+          "n": 240,
+          "n0": 236,
+          "n1": 4
+        },
+        "3": {
+          "n": 270,
+          "n0": 253,
+          "n1": 17
+        },
+        "4": {
+          "n": 163,
+          "n0": 101,
+          "n1": 62
+        },
+        "5": {
+          "n": 162,
+          "n0": 122,
+          "n1": 40
+        },
+        "6": {
+          "n": 174,
+          "n0": 157,
+          "n1": 17
+        },
+        "7": {
+          "n": 141,
+          "n0": 83,
+          "n1": 58
+        },
+        "8": {
+          "n": 183,
+          "n0": 159,
+          "n1": 24
+        },
+        "9": {
+          "n": 176,
+          "n0": 129,
+          "n1": 47
+        },
+        "10": {
+          "n": 182,
+          "n0": 175,
+          "n1": 7
+        },
+        "11": {
+          "n": 264,
+          "n0": 232,
+          "n1": 32
+        },
+        "12": {
+          "n": 91,
+          "n0": 88,
+          "n1": 3
+        },
+        "13": {
+          "n": 186,
+          "n0": 184,
+          "n1": 2
+        },
+        "14": {
+          "n": 270,
+          "n0": 242,
+          "n1": 28
+        }
+      },
+      "exclusion_breakdown": {
+        "camera_only_sync_uncertain__y0": 198,
+        "camera_only_sync_uncertain__y1": 113,
+        "eligible_joint_cam_eeg_psg__y0": 2157,
+        "eligible_joint_cam_eeg_psg__y1": 341,
+        "excluded_eye_coverage_lt_80pct__y0": 104,
+        "excluded_eye_coverage_lt_80pct__y1": 35,
+        "excluded_lt_30s_history__y0": 120,
+        "excluded_lt_30s_history__y1": 21,
+        "joint_eeg_only_eog_qc_fail__y0": 4
+      }
+    }
+  },
+  "calibration_modes": {
+    "Mode_0_primary": {
+      "description": "No 60s personal calibration required; camera normalized using training-set stats and scale-invariant geometry; EEG reports both no-EA baseline and causal online-adapt Streaming EA (initialized from training covariance, updated on completed non-overlapping 3s blocks, reset per session)."
+    },
+    "Mode_1_secondary": {
+      "description": "Unsupervised session-start baseline using [0, 60) of each session (NOT assumed alert), frozen after 60s; valid iff >=80% coverage in [0, 60); fallback to Mode 0 when anchor invalid.",
+      "session_anchor_validity": {
+        "10-1": {
+          "cam_cov_0_60": 0.9934,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "10-3": {
+          "cam_cov_0_60": 0.9879,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "11-1": {
+          "cam_cov_0_60": 0.992,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "11-2": {
+          "cam_cov_0_60": 0.9695,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "11-3": {
+          "cam_cov_0_60": 0.9944,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "12-1": {
+          "cam_cov_0_60": 0.9968,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "13-1": {
+          "cam_cov_0_60": 0.9806,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "13-2": {
+          "cam_cov_0_60": 0.9967,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "14-1": {
+          "cam_cov_0_60": 0.9955,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "14-2": {
+          "cam_cov_0_60": 0.9837,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "14-3": {
+          "cam_cov_0_60": 0.9989,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "2-1": {
+          "cam_cov_0_60": 0.9923,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "2-2": {
+          "cam_cov_0_60": 0.9985,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "2-3": {
+          "cam_cov_0_60": 0.9755,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "3-1": {
+          "cam_cov_0_60": 0.9932,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "3-2": {
+          "cam_cov_0_60": 0.999,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "3-3": {
+          "cam_cov_0_60": 0.9989,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "4-1": {
+          "cam_cov_0_60": 0.9618,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "4-2": {
+          "cam_cov_0_60": 0.9831,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 0.9524,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 0.9524,
+          "psg_valid_0_60": true
+        },
+        "4-3": {
+          "cam_cov_0_60": 0.9957,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "5-1": {
+          "cam_cov_0_60": 0.9927,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "5-2": {
+          "cam_cov_0_60": 0.9448,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "5-3": {
+          "cam_cov_0_60": 0.8747,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "6-1": {
+          "cam_cov_0_60": 0.9987,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "6-2": {
+          "cam_cov_0_60": 0.9853,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "6-3": {
+          "cam_cov_0_60": 0.993,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "7-2": {
+          "cam_cov_0_60": 0.9801,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "7-3": {
+          "cam_cov_0_60": 0.9989,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "8-1": {
+          "cam_cov_0_60": 0.9977,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "8-2": {
+          "cam_cov_0_60": 0.9989,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "8-3": {
+          "cam_cov_0_60": 0.9942,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "9-2": {
+          "cam_cov_0_60": 0.9955,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        },
+        "9-3": {
+          "cam_cov_0_60": 0.9922,
+          "cam_valid_0_60": true,
+          "eeg_cov_0_60": 1.0,
+          "eeg_valid_0_60": true,
+          "psg_cov_0_60": 1.0,
+          "psg_valid_0_60": true
+        }
+      }
+    }
+  },
+  "qc_rules_locked": {
+    "camera_half_min_coverage": 0.8,
+    "physio_3s_block_validity": "finite, max(|raw_uV|) < 3000.0, min_ch_std(raw_uV) >= 0.1 uV; window valid iff >= 80% of 3s blocks valid and strictly within EDF duration.",
+    "eyes_open_subset_definition": "Locked legacy run01 eye stream in last 5s [end-5, end): coverage >= 0.80 AND hysteresis closed_fraction_of_observed == 0.0.",
+    "camera_loss_30pct_protocol": "On uniform 15 Hz grid, drop one continuous 3.0s block inside each 10.0s segment across the full session BEFORE windowing; dropout positions determined by seeds [101, 202, 303] independent of labels; no future fill; report refusal rate and common-served metrics.",
+    "m2b_eye_event_protocol": {
+      "hi_thr": 0.6,
+      "lo_thr": 0.4,
+      "gap_limit_mult": 2.5,
+      "long_closure_s": 1.2,
+      "human_labels_available": false,
+      "human_audit_status": "65/65 rows in run01 eye_event_audit.csv are PENDING_HUMAN_REVIEW; M2b reports technical alarm rates/hour (including KSS<=3 sessions) and runtime latency only, marked NOT_HUMAN_EVALUATED."
+    }
+  },
+  "threshold_and_selection_rules": {
+    "threshold_rule": "Grid [0.05..0.95 step 0.02] on inner OOF predictions (12 dev subjects): maximize person_BA; ties broken by lower person_FPR, then |thr - 0.5| smaller.",
+    "epoch_selection": "Select optimal epoch via 3-fold inner CV on 12 dev subjects (by inner OOF loss / AUC as locked per model), then refit on all 12 dev subjects for each seed [11, 29, 47] with the selected epoch count.",
+    "bootstrap_ci": "5,000 person-level bootstrap resamples (keeping all sessions/minutes of each sampled subject together, identical resample across paired models and seeds); drop resamples with <2 classes and report dropped fraction.",
+    "bn_invariance_rule": "NEVER use BatchNorm with track_running_stats=False; unit-test single-sample vs in-batch invariance < 1e-5.",
+    "causality_unit_test": "Truncate session at prediction timestamp t and perturb all future data > t: output at <= t must remain identical (<1e-7)."
+  },
+  "gates_locked": {
+    "P3_2_KD_gate_per_outer_fold_inner_OOF_M1a_Mode0": {
+      "comparison": "Teacher T vs A_best on same inner OOF M1a-assess Mode 0 samples",
+      "mean_3seeds_delta_auc_ge": 0.02,
+      "mean_3seeds_delta_ba_ge": 0.02,
+      "all_3_seeds_delta_auc_gt": 0.0,
+      "all_3_seeds_delta_ba_gt": 0.0,
+      "each_seed_delta_fpr_le": 0.02,
+      "mean_3seeds_delta_brier_le": 0.0,
+      "fallback_if_fail": "KD disabled in that outer fold; C_full_kd falls back to C_aux (if available) else A_net."
+    },
+    "P3_3_AUX_core_independent": {
+      "requires_teacher_win": false,
+      "allowed_fixed_models": [
+        "C_aux_eeg (lambda=0.25)",
+        "C_aux_psg (lambda=0.25)"
+      ],
+      "eeg_targets_default": [
+        "log((theta+alpha+eps)/(beta+eps))",
+        "std_logpower_theta_across_10x3s",
+        "std_logpower_alpha_across_10x3s"
+      ],
+      "psg_additional_target": [
+        "log_eog_sem_power_0p3_1p5Hz"
+      ]
+    },
+    "P3_3_AUX_evidence_for_extra_variant": {
+      "target_metric": "mean(1/RT) at minute level (M1a); NOT per-person KSS",
+      "min_valid_units_per_person": 10,
+      "stat_threshold_median_abs_rho_ge": 0.15,
+      "holm_adjusted_block_perm_p_lt": 0.05,
+      "note": "If p cannot be reliably computed due to short/trending series, mark p=undefined and keep AUX-core only."
+    },
+    "P4_benefit_gate_outer_OOF_M1a_Mode0": {
+      "comparison": "Internally-selected C procedure vs A_net on exact same M1a-assess Mode 0 outer OOF samples",
+      "mean_3seeds_delta_auc_ge": 0.015,
+      "mean_3seeds_delta_ba_ge": 0.02,
+      "all_3_seeds_delta_auc_gt": 0.0,
+      "all_3_seeds_delta_ba_gt": 0.0,
+      "each_seed_delta_fpr_le": 0.02,
+      "mean_3seeds_delta_brier_le": 0.0,
+      "statistical_evidence_criterion": "95% person-bootstrap CI lower bound of delta_AUC > 0 (otherwise report 'promising point estimate, not statistically confirmed')."
+    }
+  },
+  "split_verification": {
+    "run01_inner_single_class_issues_on_M1a": 0,
+    "inner_split_policy": "reused_run01_inner_folds_verified_2class_for_M1a_assess",
+    "min_inner_val_pos_m1a": 10,
+    "min_oof_target_pos_m1a": 6
+  },
+  "physio_session_qc": {
+    "10-1": {
+      "key": "10-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "10-3": {
+      "key": "10-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "11-1": {
+      "key": "11-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "11-2": {
+      "key": "11-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "11-3": {
+      "key": "11-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "12-1": {
+      "key": "12-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "13-1": {
+      "key": "13-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "13-2": {
+      "key": "13-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "14-1": {
+      "key": "14-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "14-2": {
+      "key": "14-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "14-3": {
+      "key": "14-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "2-1": {
+      "key": "2-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "2-2": {
+      "key": "2-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "2-3": {
+      "key": "2-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "3-1": {
+      "key": "3-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "3-2": {
+      "key": "3-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "3-3": {
+      "key": "3-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "4-1": {
+      "key": "4-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "4-2": {
+      "key": "4-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 107397,
+      "eog_sat_ge3000": 43224,
+      "eeg_valid_frac_all": 0.86,
+      "eog_valid_frac_all": 0.86
+    },
+    "4-3": {
+      "key": "4-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "5-1": {
+      "key": "5-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "5-2": {
+      "key": "5-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "5-3": {
+      "key": "5-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "6-1": {
+      "key": "6-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "6-2": {
+      "key": "6-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "6-3": {
+      "key": "6-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 430,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 0.985
+    },
+    "7-2": {
+      "key": "7-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "7-3": {
+      "key": "7-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "8-1": {
+      "key": "8-1",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 25,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 0.995
+    },
+    "8-2": {
+      "key": "8-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 1744,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 0.955
+    },
+    "8-3": {
+      "key": "8-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 1550,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 0.965
+    },
+    "9-2": {
+      "key": "9-2",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    },
+    "9-3": {
+      "key": "9-3",
+      "dur_s": 600.0,
+      "n_samples_512hz": 307200,
+      "eeg_nan": 0,
+      "eog_nan": 0,
+      "eeg_sat_ge3000": 0,
+      "eog_sat_ge3000": 0,
+      "eeg_valid_frac_all": 1.0,
+      "eog_valid_frac_all": 1.0
+    }
+  },
+  "p0_elapsed_s": 40.44
+}

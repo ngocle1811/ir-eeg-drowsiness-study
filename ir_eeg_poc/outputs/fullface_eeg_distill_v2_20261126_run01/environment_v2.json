@@ -1,0 +1,65 @@
+{
+  "timestamp_utc": "2026-11-26T03:50:49Z",
+  "git": {
+    "branch": "exp/v2-p0-p2-fullface-camera",
+    "head_commit": "5128823850733b6c0a205573135c67cbaaae783d",
+    "plan_v2_1_commit": "5128823850733b6c0a205573135c67cbaaae783d",
+    "main_commit": "36c08b13ea7cf1708413b591171f8db807a0d2b5"
+  },
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "cpu_count_logical": 22,
+  "ram_gb": 31.61,
+  "libraries": {
+    "torch": "2.13.0+cpu",
+    "torch_cuda_available": false,
+    "torch_default_threads": 4,
+    "cv2": "5.0.0",
+    "sklearn": "1.9.0",
+    "scipy": "1.17.1",
+    "pyedflib": "0.1.42",
+    "onnxruntime": "1.20.1",
+    "av": "18.1.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.5"
+  },
+  "locked_onnx_models": {
+    "face_detection_yunet_2026may.onnx": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\face_detection_yunet_2026may.onnx",
+      "size_bytes": 229738,
+      "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0",
+      "match": true
+    },
+    "pfld.onnx": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\pfld.onnx",
+      "size_bytes": 2913155,
+      "sha256": "1dced238bd58395ab37b0a500338a33938ff0ec4e424752d4d86987e3b87b339",
+      "match": true
+    },
+    "open_closed_eye_official.onnx": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\open_closed_eye_official.onnx",
+      "size_bytes": 46164,
+      "sha256": "4daa100034482525a26c9afb9297c16580a531189e66e3d2b2ac7d32becfd593",
+      "match": true
+    }
+  },
+  "run01_eye_protocol_sha256": "4f79fb917ec6fed38741fe29e524701bb079290b5e0d15ffeb3404edee1bed64",
+  "person1_guard_selftest": {
+    "blocked_person1_default": true,
+    "blocked_person1_without_lock": true,
+    "dev_subject2_allowed": true,
+    "kss_dev_excludes_person1": true
+  },
+  "m2a_original_reproduction": {
+    "n_samples": 2502,
+    "n_pos": 341,
+    "n_subjects": 13,
+    "recomputed_person_ba": 0.5698,
+    "reported_person_ba": 0.5698,
+    "recomputed_pooled_auc": 0.6454,
+    "reported_pooled_auc": 0.6454,
+    "recomputed_person_brier": 0.214,
+    "reported_person_brier": 0.214,
+    "status": "exact_match"
+  }
+}

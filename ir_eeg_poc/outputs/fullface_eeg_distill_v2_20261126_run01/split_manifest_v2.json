@@ -1,0 +1,3709 @@
+{
+  "schema_version": "2026-11-26-v2.1",
+  "dev_subjects": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "holdout_locked_until_P6": [
+    1
+  ],
+  "outer_cv_type": "LOPO_13_dev_subjects_exact_run01",
+  "inner_cv_type": "3fold_by_subject_4_val_8_train",
+  "teacher_oof_type": "4fold_by_subject_3_target_9_fit_strictly_excluding_X_and_Y",
+  "run01_inner_single_class_issues_on_M1a": 0,
+  "inner_split_policy": "reused_run01_inner_folds_verified_2class_for_M1a_assess",
+  "min_inner_val_pos_m1a": 10,
+  "min_oof_target_pos_m1a": 6,
+  "outer_folds": [
+    {
+      "outer_fold": 0,
+      "heldout_subject": 2,
+      "dev_pool_subjects": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        24,
+        0
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12
+          ],
+          "inner_val_subjects": [
+            7,
+            11,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            105,
+            31
+          ],
+          "inner_val_counts_m1a": [
+            70,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            4,
+            6,
+            8,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            130,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            45,
+            16
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            4,
+            6,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            3,
+            5,
+            9,
+            10
+          ],
+          "inner_train_counts_m1a": [
+            115,
+            30
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            5,
+            8,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              6,
+              9
+            ],
+            [
+              4,
+              10,
+              11
+            ],
+            [
+              7,
+              12,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            135,
+            35
+          ],
+          "oof_target_counts_m1a": [
+            40,
+            10
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            9,
+            11,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              4,
+              6,
+              10
+            ],
+            [
+              5,
+              7,
+              13
+            ],
+            [
+              3,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            132,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            43,
+            11
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            4,
+            10,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              12
+            ],
+            [
+              3,
+              7,
+              11
+            ],
+            [
+              5,
+              8,
+              13
+            ]
+          ],
+          "fit_counts_m1a": [
+            128,
+            30
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            15
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            6,
+            7
+          ],
+          "fit_inner_groups": [
+            [
+              9,
+              11,
+              13
+            ],
+            [
+              4,
+              5,
+              12
+            ],
+            [
+              8,
+              10,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            130,
+            36
+          ],
+          "oof_target_counts_m1a": [
+            45,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 1,
+      "heldout_subject": 3,
+      "dev_pool_subjects": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        25,
+        0
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12
+          ],
+          "inner_val_subjects": [
+            7,
+            11,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            104,
+            31
+          ],
+          "inner_val_counts_m1a": [
+            70,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "inner_train_counts_m1a": [
+            114,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            16
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            4,
+            6,
+            7,
+            8,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            5,
+            9,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            130,
+            30
+          ],
+          "inner_val_counts_m1a": [
+            44,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            5,
+            8,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              2,
+              6,
+              9
+            ],
+            [
+              4,
+              10,
+              11
+            ],
+            [
+              7,
+              12,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            134,
+            35
+          ],
+          "oof_target_counts_m1a": [
+            40,
+            10
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            2,
+            9,
+            11
+          ],
+          "fit_inner_groups": [
+            [
+              4,
+              6,
+              13
+            ],
+            [
+              5,
+              7,
+              12
+            ],
+            [
+              8,
+              10,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            116,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            58,
+            11
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13
+          ],
+          "oof_target_subjects": [
+            4,
+            12,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              13
+            ],
+            [
+              2,
+              7,
+              11
+            ],
+            [
+              5,
+              8,
+              10
+            ]
+          ],
+          "fit_counts_m1a": [
+            136,
+            30
+          ],
+          "oof_target_counts_m1a": [
+            38,
+            15
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            6,
+            7,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              9,
+              11,
+              13
+            ],
+            [
+              4,
+              5,
+              12
+            ],
+            [
+              2,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            136,
+            36
+          ],
+          "oof_target_counts_m1a": [
+            38,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 2,
+      "heldout_subject": 4,
+      "dev_pool_subjects": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        7,
+        10
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "inner_val_subjects": [
+            6,
+            7,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            132,
+            21
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            3,
+            9,
+            11
+          ],
+          "inner_train_counts_m1a": [
+            109,
+            24
+          ],
+          "inner_val_counts_m1a": [
+            83,
+            11
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            3,
+            6,
+            7,
+            9,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            5,
+            8,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            143,
+            25
+          ],
+          "inner_val_counts_m1a": [
+            49,
+            10
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            8,
+            11,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              12
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              5,
+              10,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            135,
+            29
+          ],
+          "oof_target_counts_m1a": [
+            57,
+            6
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            2,
+            5,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              12
+            ],
+            [
+              6,
+              7,
+              13
+            ],
+            [
+              8,
+              10,
+              11
+            ]
+          ],
+          "fit_counts_m1a": [
+            137,
+            25
+          ],
+          "oof_target_counts_m1a": [
+            55,
+            10
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            10,
+            11,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            6,
+            9,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              7,
+              10
+            ],
+            [
+              2,
+              11,
+              14
+            ],
+            [
+              5,
+              8,
+              13
+            ]
+          ],
+          "fit_counts_m1a": [
+            159,
+            24
+          ],
+          "oof_target_counts_m1a": [
+            33,
+            11
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            5,
+            6,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            7,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              12
+            ],
+            [
+              2,
+              11,
+              14
+            ],
+            [
+              5,
+              8,
+              13
+            ]
+          ],
+          "fit_counts_m1a": [
+            145,
+            27
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 3,
+      "heldout_subject": 5,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        9,
+        5
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "inner_val_subjects": [
+            6,
+            7,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            130,
+            26
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            3,
+            4,
+            11
+          ],
+          "inner_train_counts_m1a": [
+            108,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            82,
+            11
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            8,
+            9,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            142,
+            25
+          ],
+          "inner_val_counts_m1a": [
+            48,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            8,
+            11,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              2,
+              3,
+              9
+            ],
+            [
+              4,
+              6,
+              10
+            ],
+            [
+              7,
+              12,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            133,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            57,
+            6
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            2,
+            9,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              4,
+              12
+            ],
+            [
+              6,
+              7,
+              13
+            ],
+            [
+              8,
+              10,
+              11
+            ]
+          ],
+          "fit_counts_m1a": [
+            136,
+            25
+          ],
+          "oof_target_counts_m1a": [
+            54,
+            15
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            4,
+            6,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              10
+            ],
+            [
+              2,
+              7,
+              11
+            ],
+            [
+              8,
+              13,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            158,
+            29
+          ],
+          "oof_target_counts_m1a": [
+            32,
+            11
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            7,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              13
+            ],
+            [
+              4,
+              11,
+              12
+            ],
+            [
+              2,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            143,
+            32
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 4,
+      "heldout_subject": 6,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        16,
+        1
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            12
+          ],
+          "inner_val_subjects": [
+            7,
+            11,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            113,
+            30
+          ],
+          "inner_val_counts_m1a": [
+            70,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            3,
+            4,
+            8
+          ],
+          "inner_train_counts_m1a": [
+            114,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            69,
+            15
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            7,
+            8,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            5,
+            9,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            139,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            44,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            7,
+            9,
+            10,
+            11,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            5,
+            8,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              2,
+              3,
+              9
+            ],
+            [
+              4,
+              10,
+              11
+            ],
+            [
+              7,
+              12,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            143,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            40,
+            10
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            2,
+            9,
+            11
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              4,
+              10
+            ],
+            [
+              5,
+              7,
+              12
+            ],
+            [
+              8,
+              13,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            125,
+            33
+          ],
+          "oof_target_counts_m1a": [
+            58,
+            11
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13
+          ],
+          "oof_target_subjects": [
+            4,
+            12,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              13
+            ],
+            [
+              2,
+              7,
+              11
+            ],
+            [
+              5,
+              8,
+              10
+            ]
+          ],
+          "fit_counts_m1a": [
+            145,
+            29
+          ],
+          "oof_target_counts_m1a": [
+            38,
+            15
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            7,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              9,
+              11,
+              13
+            ],
+            [
+              4,
+              5,
+              12
+            ],
+            [
+              2,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            136,
+            36
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 5,
+      "heldout_subject": 7,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        4,
+        8
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "inner_val_subjects": [
+            4,
+            6,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            132,
+            21
+          ],
+          "inner_val_counts_m1a": [
+            63,
+            16
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            4,
+            5,
+            6,
+            8,
+            10,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            3,
+            9,
+            11
+          ],
+          "inner_train_counts_m1a": [
+            112,
+            26
+          ],
+          "inner_val_counts_m1a": [
+            83,
+            11
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            6,
+            9,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            5,
+            8,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            146,
+            27
+          ],
+          "inner_val_counts_m1a": [
+            49,
+            10
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            8,
+            11,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              10
+            ],
+            [
+              4,
+              6,
+              12
+            ],
+            [
+              2,
+              5,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            138,
+            31
+          ],
+          "oof_target_counts_m1a": [
+            57,
+            6
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            2,
+            5,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              13
+            ],
+            [
+              4,
+              6,
+              12
+            ],
+            [
+              8,
+              10,
+              11
+            ]
+          ],
+          "fit_counts_m1a": [
+            140,
+            27
+          ],
+          "oof_target_counts_m1a": [
+            55,
+            10
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            5,
+            8,
+            10,
+            11,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            6,
+            9,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              4,
+              13
+            ],
+            [
+              2,
+              11,
+              14
+            ],
+            [
+              5,
+              8,
+              10
+            ]
+          ],
+          "fit_counts_m1a": [
+            162,
+            26
+          ],
+          "oof_target_counts_m1a": [
+            33,
+            11
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            5,
+            6,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            4,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              12
+            ],
+            [
+              2,
+              11,
+              14
+            ],
+            [
+              5,
+              8,
+              13
+            ]
+          ],
+          "fit_counts_m1a": [
+            145,
+            27
+          ],
+          "oof_target_counts_m1a": [
+            50,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 6,
+      "heldout_subject": 8,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        13,
+        5
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            12
+          ],
+          "inner_val_subjects": [
+            6,
+            7,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            126,
+            26
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            5,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            3,
+            4,
+            11
+          ],
+          "inner_train_counts_m1a": [
+            104,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            82,
+            11
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            5,
+            9,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            142,
+            25
+          ],
+          "inner_val_counts_m1a": [
+            44,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            5,
+            11,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              2,
+              3,
+              9
+            ],
+            [
+              4,
+              6,
+              10
+            ],
+            [
+              7,
+              12,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            133,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            53,
+            6
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            2,
+            9,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              4,
+              12
+            ],
+            [
+              6,
+              7,
+              13
+            ],
+            [
+              5,
+              10,
+              11
+            ]
+          ],
+          "fit_counts_m1a": [
+            132,
+            25
+          ],
+          "oof_target_counts_m1a": [
+            54,
+            15
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            10,
+            11,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            4,
+            6,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              13
+            ],
+            [
+              2,
+              7,
+              11
+            ],
+            [
+              5,
+              10,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            154,
+            29
+          ],
+          "oof_target_counts_m1a": [
+            32,
+            11
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            6,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            7,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              13
+            ],
+            [
+              4,
+              11,
+              12
+            ],
+            [
+              2,
+              5,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            139,
+            32
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 7,
+      "heldout_subject": 9,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        8,
+        10
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            5,
+            8,
+            10,
+            11,
+            12
+          ],
+          "inner_val_subjects": [
+            6,
+            7,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            131,
+            21
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            3,
+            4,
+            11
+          ],
+          "inner_train_counts_m1a": [
+            109,
+            24
+          ],
+          "inner_val_counts_m1a": [
+            82,
+            11
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            5,
+            8,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            142,
+            25
+          ],
+          "inner_val_counts_m1a": [
+            49,
+            10
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            8,
+            11,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              4,
+              12
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              5,
+              10,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            134,
+            29
+          ],
+          "oof_target_counts_m1a": [
+            57,
+            6
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            2,
+            5,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              4,
+              12
+            ],
+            [
+              6,
+              7,
+              13
+            ],
+            [
+              8,
+              10,
+              11
+            ]
+          ],
+          "fit_counts_m1a": [
+            136,
+            25
+          ],
+          "oof_target_counts_m1a": [
+            55,
+            10
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            10,
+            11,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            4,
+            6,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              7,
+              10
+            ],
+            [
+              2,
+              11,
+              14
+            ],
+            [
+              5,
+              8,
+              13
+            ]
+          ],
+          "fit_counts_m1a": [
+            159,
+            24
+          ],
+          "oof_target_counts_m1a": [
+            32,
+            11
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            7,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              4,
+              6,
+              12
+            ],
+            [
+              2,
+              11,
+              14
+            ],
+            [
+              5,
+              8,
+              13
+            ]
+          ],
+          "fit_counts_m1a": [
+            144,
+            27
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 8,
+      "heldout_subject": 10,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        18,
+        0
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            12
+          ],
+          "inner_val_subjects": [
+            7,
+            11,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            111,
+            31
+          ],
+          "inner_val_counts_m1a": [
+            70,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            3,
+            5,
+            7,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "inner_train_counts_m1a": [
+            121,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            16
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            4,
+            6,
+            7,
+            8,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            3,
+            5,
+            9,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            130,
+            30
+          ],
+          "inner_val_counts_m1a": [
+            51,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            11,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            5,
+            8,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              6,
+              9
+            ],
+            [
+              2,
+              4,
+              11
+            ],
+            [
+              7,
+              12,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            141,
+            35
+          ],
+          "oof_target_counts_m1a": [
+            40,
+            10
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            2,
+            9,
+            11
+          ],
+          "fit_inner_groups": [
+            [
+              4,
+              6,
+              13
+            ],
+            [
+              5,
+              7,
+              12
+            ],
+            [
+              3,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            123,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            58,
+            11
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13
+          ],
+          "oof_target_subjects": [
+            4,
+            12,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              13
+            ],
+            [
+              3,
+              7,
+              11
+            ],
+            [
+              2,
+              5,
+              8
+            ]
+          ],
+          "fit_counts_m1a": [
+            143,
+            30
+          ],
+          "oof_target_counts_m1a": [
+            38,
+            15
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            6,
+            7
+          ],
+          "fit_inner_groups": [
+            [
+              9,
+              11,
+              13
+            ],
+            [
+              4,
+              5,
+              12
+            ],
+            [
+              2,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            136,
+            36
+          ],
+          "oof_target_counts_m1a": [
+            45,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 9,
+      "heldout_subject": 11,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        26,
+        1
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            12
+          ],
+          "inner_val_subjects": [
+            6,
+            7,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            113,
+            30
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            5,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            3,
+            4,
+            8
+          ],
+          "inner_train_counts_m1a": [
+            104,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            69,
+            15
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            5,
+            9,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            129,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            44,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            5,
+            8,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              2,
+              3,
+              9
+            ],
+            [
+              4,
+              6,
+              10
+            ],
+            [
+              7,
+              12,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            133,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            40,
+            10
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            2,
+            9,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              4,
+              12
+            ],
+            [
+              6,
+              7,
+              10
+            ],
+            [
+              5,
+              8,
+              13
+            ]
+          ],
+          "fit_counts_m1a": [
+            119,
+            29
+          ],
+          "oof_target_counts_m1a": [
+            54,
+            15
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            4,
+            6,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              2,
+              3,
+              9
+            ],
+            [
+              5,
+              7,
+              13
+            ],
+            [
+              8,
+              10,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            141,
+            33
+          ],
+          "oof_target_counts_m1a": [
+            32,
+            11
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            12,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            7,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              13
+            ],
+            [
+              4,
+              5,
+              12
+            ],
+            [
+              2,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            126,
+            36
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 10,
+      "heldout_subject": 12,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        9,
+        0
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "inner_val_subjects": [
+            7,
+            11,
+            13,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            120,
+            31
+          ],
+          "inner_val_counts_m1a": [
+            70,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "inner_train_counts_m1a": [
+            130,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            16
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            4,
+            6,
+            7,
+            8,
+            11,
+            13,
+            14
+          ],
+          "inner_val_subjects": [
+            3,
+            5,
+            9,
+            10
+          ],
+          "inner_train_counts_m1a": [
+            130,
+            30
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            14
+          ],
+          "oof_target_subjects": [
+            5,
+            8,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              6,
+              9
+            ],
+            [
+              2,
+              4,
+              11
+            ],
+            [
+              7,
+              10,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            150,
+            35
+          ],
+          "oof_target_counts_m1a": [
+            40,
+            10
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            2,
+            9,
+            11
+          ],
+          "fit_inner_groups": [
+            [
+              4,
+              6,
+              10
+            ],
+            [
+              5,
+              7,
+              13
+            ],
+            [
+              3,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            132,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            58,
+            11
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13
+          ],
+          "oof_target_subjects": [
+            4,
+            10,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              13
+            ],
+            [
+              3,
+              7,
+              11
+            ],
+            [
+              2,
+              5,
+              8
+            ]
+          ],
+          "fit_counts_m1a": [
+            143,
+            30
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            15
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            6,
+            7
+          ],
+          "fit_inner_groups": [
+            [
+              9,
+              10,
+              11
+            ],
+            [
+              4,
+              5,
+              13
+            ],
+            [
+              2,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            145,
+            36
+          ],
+          "oof_target_counts_m1a": [
+            45,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 11,
+      "heldout_subject": 13,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14
+      ],
+      "heldout_counts_m1a_joint": [
+        18,
+        0
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12
+          ],
+          "inner_val_subjects": [
+            2,
+            7,
+            11,
+            14
+          ],
+          "inner_train_counts_m1a": [
+            105,
+            31
+          ],
+          "inner_val_counts_m1a": [
+            76,
+            14
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            10,
+            11,
+            14
+          ],
+          "inner_val_subjects": [
+            4,
+            6,
+            8,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            136,
+            29
+          ],
+          "inner_val_counts_m1a": [
+            45,
+            16
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            4,
+            6,
+            7,
+            8,
+            11,
+            12,
+            14
+          ],
+          "inner_val_subjects": [
+            3,
+            5,
+            9,
+            10
+          ],
+          "inner_train_counts_m1a": [
+            121,
+            30
+          ],
+          "inner_val_counts_m1a": [
+            60,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            2,
+            5,
+            8
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              6,
+              9
+            ],
+            [
+              4,
+              10,
+              11
+            ],
+            [
+              7,
+              12,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            135,
+            35
+          ],
+          "oof_target_counts_m1a": [
+            46,
+            10
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            14
+          ],
+          "oof_target_subjects": [
+            9,
+            11,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              5,
+              7,
+              10
+            ],
+            [
+              3,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            138,
+            34
+          ],
+          "oof_target_counts_m1a": [
+            43,
+            11
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12
+          ],
+          "oof_target_subjects": [
+            4,
+            10,
+            14
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              12
+            ],
+            [
+              3,
+              7,
+              11
+            ],
+            [
+              2,
+              5,
+              8
+            ]
+          ],
+          "fit_counts_m1a": [
+            134,
+            30
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            15
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14
+          ],
+          "oof_target_subjects": [
+            3,
+            6,
+            7
+          ],
+          "fit_inner_groups": [
+            [
+              9,
+              10,
+              11
+            ],
+            [
+              4,
+              5,
+              12
+            ],
+            [
+              2,
+              8,
+              14
+            ]
+          ],
+          "fit_counts_m1a": [
+            136,
+            36
+          ],
+          "oof_target_counts_m1a": [
+            45,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "outer_fold": 12,
+      "heldout_subject": 14,
+      "dev_pool_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "heldout_counts_m1a_joint": [
+        22,
+        5
+      ],
+      "inner_val_folds": [
+        {
+          "inner_fold": 0,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            12
+          ],
+          "inner_val_subjects": [
+            6,
+            7,
+            11,
+            13
+          ],
+          "inner_train_counts_m1a": [
+            113,
+            30
+          ],
+          "inner_val_counts_m1a": [
+            64,
+            10
+          ]
+        },
+        {
+          "inner_fold": 1,
+          "inner_train_subjects": [
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "inner_val_subjects": [
+            2,
+            3,
+            4,
+            8
+          ],
+          "inner_train_counts_m1a": [
+            108,
+            25
+          ],
+          "inner_val_counts_m1a": [
+            69,
+            15
+          ]
+        },
+        {
+          "inner_fold": 2,
+          "inner_train_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            11,
+            13
+          ],
+          "inner_val_subjects": [
+            5,
+            9,
+            10,
+            12
+          ],
+          "inner_train_counts_m1a": [
+            133,
+            25
+          ],
+          "inner_val_counts_m1a": [
+            44,
+            15
+          ]
+        }
+      ],
+      "teacher_oof_folds": [
+        {
+          "oof_fold": 0,
+          "fit_subjects": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12
+          ],
+          "oof_target_subjects": [
+            5,
+            8,
+            13
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              10
+            ],
+            [
+              4,
+              6,
+              12
+            ],
+            [
+              2,
+              7,
+              11
+            ]
+          ],
+          "fit_counts_m1a": [
+            137,
+            30
+          ],
+          "oof_target_counts_m1a": [
+            40,
+            10
+          ]
+        },
+        {
+          "oof_fold": 1,
+          "fit_subjects": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            2,
+            9,
+            11
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              4,
+              12
+            ],
+            [
+              6,
+              7,
+              10
+            ],
+            [
+              5,
+              8,
+              13
+            ]
+          ],
+          "fit_counts_m1a": [
+            119,
+            29
+          ],
+          "oof_target_counts_m1a": [
+            58,
+            11
+          ]
+        },
+        {
+          "oof_fold": 2,
+          "fit_subjects": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13
+          ],
+          "oof_target_subjects": [
+            4,
+            6,
+            12
+          ],
+          "fit_inner_groups": [
+            [
+              3,
+              9,
+              13
+            ],
+            [
+              2,
+              7,
+              11
+            ],
+            [
+              5,
+              8,
+              10
+            ]
+          ],
+          "fit_counts_m1a": [
+            145,
+            29
+          ],
+          "oof_target_counts_m1a": [
+            32,
+            11
+          ]
+        },
+        {
+          "oof_fold": 3,
+          "fit_subjects": [
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11,
+            12,
+            13
+          ],
+          "oof_target_subjects": [
+            3,
+            7,
+            10
+          ],
+          "fit_inner_groups": [
+            [
+              6,
+              9,
+              13
+            ],
+            [
+              4,
+              11,
+              12
+            ],
+            [
+              2,
+              5,
+              8
+            ]
+          ],
+          "fit_counts_m1a": [
+            130,
+            32
+          ],
+          "oof_target_counts_m1a": [
+            47,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

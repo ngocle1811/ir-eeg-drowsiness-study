@@ -1,0 +1,24 @@
+# Nhật ký quyết định — Nhánh `exp/v2-p0-p2-fullface-camera`
+
+- **Nhánh nguồn:** `codex/plan-v2-1` (commit `5128823850733b6c0a205573135c67cbaaae783d`, tách từ `main` tại `36c08b13ea7cf1708413b591171f8db807a0d2b5`).
+- **Thư mục đầu ra cục bộ:** `D:/test_cam/ir_eeg_poc/outputs/fullface_eeg_distill_v2_20261126_run01/`.
+- **Giả thuyết nhánh P0–P2:** Đặc trưng toàn khuôn mặt (mắt + động học mí AVR + miệng MAR/diện tích + tư thế đầu/lông mày + đồng tử nếu hữu ích nội bộ) và mạng chuỗi thời gian (`A4_fullface_tcn_gru`) có thể cải thiện dự đoán trạng thái chậm phản ứng cấp phút (`M1a-assess`, Mode 0) so với chỉ dùng mắt đơn thuần.
+- **Công bố minh bạch về dữ liệu & lịch sử:**
+  - Người 1 bị chặn cứng tại bộ nạp (`p0_data_guard.py`) trong toàn bộ P0–P5; đồng thời công bố rõ Người 1 đã từng được đánh giá ở `run01` và các vòng KSS trước đó.
+  - Các số chẩn đoán trong mục 6.2 không có mã/đầu ra lưu trên đĩa được gắn nhãn `unverified_diagnostic_hypothesis` trong `evidence_registry.csv` (trừ `4.1 ms` xác minh là thời gian riêng PFLD `cv2.dnn`, không phải toàn bộ pipeline).
+- **Quy mô thực tế tính lại ở P0 (13 người phát triển 2–14):**
+  - **Bài chính `M1a-assess` (Mode 0, phút `[60,120)…[540,600)`, nhãn nghiêm ngặt cả kích thích và phản ứng trong phút, ≥3 phản ứng, `mean RT ≥ 450 ms`):**
+    - Tập giao đồng bộ Camera–EEG (`29` phiên): **`244` phút** (`199` âm, **`45` dương = 18.4%**), **`8/13` người** có đủ 2 lớp (những người chỉ có 1 lớp không gán AUC = 0,5 mà ghi không xác định; AUC gộp OOF vẫn hợp lệ).
+    - Tập chỉ camera rộng (`33` phiên): **`273` phút** (`64` dương).
+    - Độ nhạy biên phút: có `14` kích thích xuất hiện trong phút nhưng phản ứng kết thúc sau biên phút (trung vị RT = `0.4145 s`, có `2` phản ứng ≥ 500 ms), làm đổi nhãn ở `0` phút so với quy tắc `stim_in_minute` (sẽ báo cáo song song độ nhạy).
+    - Tập con mắt mở (`last5_closed = 0`, độ phủ 5s cuối ≥ 80%): `115` phút (`21` dương) ở `M1a-assess`; `1323` kích thích (`149` dương) ở `M2a-PVT`.
+  - **Bài phụ `M1a-forecast` (tập giao Mode 0):** `251` phút (`49` dương).
+  - **Bài phụ `M1b-KSS` (bỏ KSS=6, 18 đoạn 30s trong `[60,600)`, ≥80% hợp lệ):** `24` phiên đồng bộ (`14` lớp 0 vs `10` lớp 1).
+  - **Bài phụ `M2a-PVT`:** `M2a-original` (Mode 0, t ≥ 30s) = `2502` mẫu (`341` dương, khớp tái lập `run01` `A3 person_BA = 0.5698`, `AUC = 0.6454`); `M2a-mode-compare` (Mode 1, t ≥ 90s) = `2225` mẫu (`309` dương).
+  - **Bài phụ `M2b-eye/head`:** Thiếu nhãn duyệt người thật (`65/65` dòng `PENDING_HUMAN_REVIEW`); chỉ báo cáo đo kỹ thuật và ghi rõ chưa đánh giá theo nhãn người.
+- **Khóa phép chia `split_manifest_v2.json`:** Giữ nguyên 13 lượt ngoài từ `run01`. Chính sách chia nội bộ: `reused_run01_inner_folds_verified_2class_for_M1a_assess` (số mẫu dương nhỏ nhất ở lượt chọn nội bộ = `10`, ở lượt mục tiêu Teacher OOF = `6`).
+- **Ngân sách CPU đo thực tế (`run_budget_v2.json`):**
+  - Toàn pipeline P1 đo thực trên 12 luồng song song: `66.44 fps` (~`73.15 phút` cho 33 phiên uniform 15 Hz); một luồng đơn là `30.21 ms/khung` (so với `4.1 ms` chỉ riêng PFLD).
+  - 1 lượt học `A_net` (30 epoch, M1a) = `3.448 s`; 1 lượt `B2_eegnet_gru_30s` (25 epoch, M1a) = `9.141 s`.
+  - Tổng dự kiến toàn bộ P1–P6 (kể cả P5 dữ liệu sẵn có trên đĩa): ~`305.9 phút` (`5.1 giờ` tường máy).
+- **Trạng thái P0:** **ĐẠT** — đủ điều kiện đi tiếp sang P1 (hợp đồng chạy được, chống rò rỉ đạt, bài chính có đủ 2 lớp trên mọi lượt học/chọn nội bộ).
