@@ -1,0 +1,6434 @@
+{
+  "kd_gate_active_folds": {
+    "eeg": {
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": true,
+      "9": false,
+      "10": false,
+      "11": false,
+      "12": false,
+      "13": false,
+      "14": false
+    },
+    "psg": {
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": true,
+      "9": false,
+      "10": false,
+      "11": false,
+      "12": false,
+      "13": false,
+      "14": false
+    }
+  },
+  "hidden_alignment_status": "DEFERRED_PER_PLAN_P4 (KD active on only 1/13 folds; basic KD did not open broad teacher advantage)",
+  "max_aux_head_strip_diff": 0.0,
+  "standalone_camera_only_reload_verify": {
+    "passed": true,
+    "aux_weights_present": false,
+    "n_ref_samples_checked": 5,
+    "continuous_session_checked": "2-1",
+    "n_minutes_in_continuous_session": 9,
+    "max_diff_5ref": 0.0,
+    "max_diff_continuous_session": 0.0,
+    "max_diff_single_vs_batch": 7.450580596923828e-09,
+    "missing_frames_finite_valid_prob": true
+  },
+  "summary": {
+    "m0_C_aux_eeg": {
+      "mean3": {
+        "pooled_auc": 0.8112,
+        "pooled_auc_per_seed": [
+          0.8457,
+          0.7907,
+          0.7973
+        ],
+        "person_ba": 0.6483,
+        "person_ba_per_seed": [
+          0.7146,
+          0.6227,
+          0.6075
+        ],
+        "person_recall": 0.4667,
+        "person_recall_per_seed": [
+          0.575,
+          0.4375,
+          0.3875
+        ],
+        "person_fpr": 0.1701,
+        "person_fpr_per_seed": [
+          0.1457,
+          0.1921,
+          0.1726
+        ],
+        "person_brier": 0.134,
+        "person_brier_per_seed": [
+          0.1286,
+          0.136,
+          0.1375
+        ],
+        "pooled_ba": 0.6874,
+        "pooled_ba_per_seed": [
+          0.7508,
+          0.6705,
+          0.6408
+        ],
+        "pooled_brier": 0.1313,
+        "pooled_brier_per_seed": [
+          0.1248,
+          0.1327,
+          0.1363
+        ],
+        "within_person_auc_mean": 0.749,
+        "within_person_auc_mean_per_seed": [
+          0.7727,
+          0.7467,
+          0.7277
+        ],
+        "eyes_open_pooled_auc": 0.7102,
+        "eyes_open_person_ba": 0.5666
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8457,
+            "pooled_ba": 0.7508,
+            "pooled_brier": 0.1248,
+            "pooled_acc": 0.832,
+            "person_ba": 0.7146,
+            "person_recall": 0.575,
+            "person_fpr": 0.1457,
+            "person_brier": 0.1286,
+            "within_person_auc_mean": 0.7727,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0056
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.12,
+              "brier": 0.0581
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7,
+              "ba": 0.5429,
+              "recall": 0.8,
+              "fpr": 0.7143,
+              "brier": 0.2434
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.7778,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2426
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.9375,
+              "ba": 0.7812,
+              "recall": 1.0,
+              "fpr": 0.4375,
+              "brier": 0.4373
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0439
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6769,
+              "ba": 0.6308,
+              "recall": 0.8,
+              "fpr": 0.5385,
+              "brier": 0.2456
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.85,
+              "ba": 0.7,
+              "recall": 0.4,
+              "fpr": 0.0,
+              "brier": 0.1669
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0072
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.3846,
+              "ba": 0.4808,
+              "recall": 0.0,
+              "fpr": 0.0385,
+              "brier": 0.0789
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0017
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0143
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8545,
+              "ba": 0.7773,
+              "recall": 0.6,
+              "fpr": 0.0455,
+              "brier": 0.1267
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7482,
+            "pooled_ba": 0.6583,
+            "pooled_brier": 0.1688,
+            "pooled_acc": 0.7739,
+            "person_ba": 0.6653,
+            "person_recall": 0.4667,
+            "person_fpr": 0.136,
+            "person_brier": 0.1379,
+            "within_person_auc_mean": 0.7688,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7907,
+            "pooled_ba": 0.6705,
+            "pooled_brier": 0.1327,
+            "pooled_acc": 0.7992,
+            "person_ba": 0.6227,
+            "person_recall": 0.4375,
+            "person_fpr": 0.1921,
+            "person_brier": 0.136,
+            "within_person_auc_mean": 0.7467,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0417,
+              "brier": 0.0586
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0739
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.6857,
+              "ba": 0.5214,
+              "recall": 0.9,
+              "fpr": 0.8571,
+              "brier": 0.2575
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2398
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.6875,
+              "recall": 1.0,
+              "fpr": 0.625,
+              "brier": 0.2446
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.1017
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7077,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1954
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.3247
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0102
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.4615,
+              "recall": 0.0,
+              "fpr": 0.0769,
+              "brier": 0.0898
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0035
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0619
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8091,
+              "ba": 0.7545,
+              "recall": 0.6,
+              "fpr": 0.0909,
+              "brier": 0.107
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6778,
+            "pooled_ba": 0.5393,
+            "pooled_brier": 0.1681,
+            "pooled_acc": 0.7304,
+            "person_ba": 0.5148,
+            "person_recall": 0.1667,
+            "person_fpr": 0.1371,
+            "person_brier": 0.1362,
+            "within_person_auc_mean": 0.817,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7973,
+            "pooled_ba": 0.6408,
+            "pooled_brier": 0.1363,
+            "pooled_acc": 0.7787,
+            "person_ba": 0.6075,
+            "person_recall": 0.3875,
+            "person_fpr": 0.1726,
+            "person_brier": 0.1375,
+            "within_person_auc_mean": 0.7277,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.1667,
+              "brier": 0.0603
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2,
+              "brier": 0.0677
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7286,
+              "ba": 0.6643,
+              "recall": 0.9,
+              "fpr": 0.5714,
+              "brier": 0.2378
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.7333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2767
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.3153
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.0447
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6769,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1843
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2834
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0062
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.0754
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0069
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0552
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8455,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1731
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7047,
+            "pooled_ba": 0.5286,
+            "pooled_brier": 0.1653,
+            "pooled_acc": 0.713,
+            "person_ba": 0.5196,
+            "person_recall": 0.1667,
+            "person_fpr": 0.1275,
+            "person_brier": 0.131,
+            "within_person_auc_mean": 0.7815,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    },
+    "m0_C_aux_psg": {
+      "mean3": {
+        "pooled_auc": 0.8161,
+        "pooled_auc_per_seed": [
+          0.8524,
+          0.8029,
+          0.7931
+        ],
+        "person_ba": 0.6524,
+        "person_ba_per_seed": [
+          0.7026,
+          0.6369,
+          0.6176
+        ],
+        "person_recall": 0.4792,
+        "person_recall_per_seed": [
+          0.55,
+          0.475,
+          0.4125
+        ],
+        "person_fpr": 0.1744,
+        "person_fpr_per_seed": [
+          0.1448,
+          0.2012,
+          0.1773
+        ],
+        "person_brier": 0.1324,
+        "person_brier_per_seed": [
+          0.1257,
+          0.1328,
+          0.1387
+        ],
+        "pooled_ba": 0.7096,
+        "pooled_ba_per_seed": [
+          0.7483,
+          0.715,
+          0.6655
+        ],
+        "pooled_brier": 0.1299,
+        "pooled_brier_per_seed": [
+          0.1216,
+          0.1289,
+          0.1391
+        ],
+        "within_person_auc_mean": 0.7782,
+        "within_person_auc_mean_per_seed": [
+          0.8105,
+          0.7556,
+          0.7686
+        ],
+        "eyes_open_pooled_auc": 0.7258,
+        "eyes_open_person_ba": 0.5706
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8524,
+            "pooled_ba": 0.7483,
+            "pooled_brier": 0.1216,
+            "pooled_acc": 0.8279,
+            "person_ba": 0.7026,
+            "person_recall": 0.55,
+            "person_fpr": 0.1448,
+            "person_brier": 0.1257,
+            "within_person_auc_mean": 0.8105,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0071
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.08,
+              "brier": 0.038
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.8286,
+              "ba": 0.5929,
+              "recall": 0.9,
+              "fpr": 0.7143,
+              "brier": 0.1824
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.252
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.9375,
+              "ba": 0.7812,
+              "recall": 1.0,
+              "fpr": 0.4375,
+              "brier": 0.4499
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0363
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7077,
+              "ba": 0.5077,
+              "recall": 0.4,
+              "fpr": 0.3846,
+              "brier": 0.2422
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.75,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "brier": 0.1855
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0069
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.3846,
+              "ba": 0.4808,
+              "recall": 0.0,
+              "fpr": 0.0385,
+              "brier": 0.0787
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0013
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0306
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8545,
+              "ba": 0.6864,
+              "recall": 0.6,
+              "fpr": 0.2273,
+              "brier": 0.1231
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7528,
+            "pooled_ba": 0.6768,
+            "pooled_brier": 0.1619,
+            "pooled_acc": 0.7739,
+            "person_ba": 0.5938,
+            "person_recall": 0.325,
+            "person_fpr": 0.1374,
+            "person_brier": 0.1335,
+            "within_person_auc_mean": 0.8346,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8029,
+            "pooled_ba": 0.715,
+            "pooled_brier": 0.1289,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.6369,
+            "person_recall": 0.475,
+            "person_fpr": 0.2012,
+            "person_brier": 0.1328,
+            "within_person_auc_mean": 0.7556,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0281
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0798
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7,
+              "ba": 0.5,
+              "recall": 1.0,
+              "fpr": 1.0,
+              "brier": 0.2509
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 1.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2387
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.6562,
+              "recall": 1.0,
+              "fpr": 0.6875,
+              "brier": 0.2632
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.1071
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7077,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1976
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.7,
+              "recall": 0.4,
+              "fpr": 0.0,
+              "brier": 0.2684
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0095
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.4615,
+              "recall": 0.0,
+              "fpr": 0.0769,
+              "brier": 0.0962
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0043
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0771
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8,
+              "ba": 0.6773,
+              "recall": 0.4,
+              "fpr": 0.0455,
+              "brier": 0.1053
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.692,
+            "pooled_ba": 0.6477,
+            "pooled_brier": 0.1654,
+            "pooled_acc": 0.7565,
+            "person_ba": 0.5723,
+            "person_recall": 0.3,
+            "person_fpr": 0.1554,
+            "person_brier": 0.1359,
+            "within_person_auc_mean": 0.8321,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7931,
+            "pooled_ba": 0.6655,
+            "pooled_brier": 0.1391,
+            "pooled_acc": 0.791,
+            "person_ba": 0.6176,
+            "person_recall": 0.4125,
+            "person_fpr": 0.1773,
+            "person_brier": 0.1387,
+            "within_person_auc_mean": 0.7686,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.125,
+              "brier": 0.0533
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.16,
+              "brier": 0.1214
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.8143,
+              "ba": 0.6429,
+              "recall": 1.0,
+              "fpr": 0.7143,
+              "brier": 0.2047
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9778,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2758
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.337
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.05
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6462,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1878
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.55,
+              "recall": 0.1,
+              "fpr": 0.0,
+              "brier": 0.2554
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0055
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.0828
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0029
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0564
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8727,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1703
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7325,
+            "pooled_ba": 0.5762,
+            "pooled_brier": 0.1645,
+            "pooled_acc": 0.7304,
+            "person_ba": 0.5456,
+            "person_recall": 0.225,
+            "person_fpr": 0.1339,
+            "person_brier": 0.1305,
+            "within_person_auc_mean": 0.8723,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    },
+    "m0_C_aux_shifted_ctrl": {
+      "mean3": {
+        "pooled_auc": 0.8165,
+        "pooled_auc_per_seed": [
+          0.8503,
+          0.7904,
+          0.8088
+        ],
+        "person_ba": 0.635,
+        "person_ba_per_seed": [
+          0.682,
+          0.6173,
+          0.6056
+        ],
+        "person_recall": 0.4292,
+        "person_recall_per_seed": [
+          0.4875,
+          0.4125,
+          0.3875
+        ],
+        "person_fpr": 0.1592,
+        "person_fpr_per_seed": [
+          0.1235,
+          0.1779,
+          0.1762
+        ],
+        "person_brier": 0.132,
+        "person_brier_per_seed": [
+          0.1257,
+          0.1354,
+          0.1349
+        ],
+        "pooled_ba": 0.6838,
+        "pooled_ba_per_seed": [
+          0.7386,
+          0.6695,
+          0.6433
+        ],
+        "pooled_brier": 0.1282,
+        "pooled_brier_per_seed": [
+          0.1213,
+          0.1316,
+          0.1317
+        ],
+        "within_person_auc_mean": 0.7517,
+        "within_person_auc_mean_per_seed": [
+          0.7817,
+          0.7492,
+          0.7242
+        ],
+        "eyes_open_pooled_auc": 0.719,
+        "eyes_open_person_ba": 0.5461
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8503,
+            "pooled_ba": 0.7386,
+            "pooled_brier": 0.1213,
+            "pooled_acc": 0.8402,
+            "person_ba": 0.682,
+            "person_recall": 0.4875,
+            "person_fpr": 0.1235,
+            "person_brier": 0.1257,
+            "within_person_auc_mean": 0.7817,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0052
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.16,
+              "brier": 0.0641
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7429,
+              "ba": 0.5429,
+              "recall": 0.8,
+              "fpr": 0.7143,
+              "brier": 0.221
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.8222,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2351
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.9375,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.415
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0603
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6615,
+              "ba": 0.4846,
+              "recall": 0.2,
+              "fpr": 0.2308,
+              "brier": 0.2484
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.85,
+              "ba": 0.85,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "brier": 0.1699
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0049
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.3846,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.0765
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0018
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0259
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8545,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1066
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7609,
+            "pooled_ba": 0.7006,
+            "pooled_brier": 0.1642,
+            "pooled_acc": 0.7826,
+            "person_ba": 0.6038,
+            "person_recall": 0.3417,
+            "person_fpr": 0.1341,
+            "person_brier": 0.1342,
+            "within_person_auc_mean": 0.7893,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7904,
+            "pooled_ba": 0.6695,
+            "pooled_brier": 0.1316,
+            "pooled_acc": 0.8115,
+            "person_ba": 0.6173,
+            "person_recall": 0.4125,
+            "person_fpr": 0.1779,
+            "person_brier": 0.1354,
+            "within_person_auc_mean": 0.7492,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0417,
+              "brier": 0.045
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0758
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7143,
+              "ba": 0.5214,
+              "recall": 0.9,
+              "fpr": 0.8571,
+              "brier": 0.2392
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9556,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2386
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.6875,
+              "recall": 1.0,
+              "fpr": 0.625,
+              "brier": 0.2779
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.0968
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7077,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1938
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.825,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.3211
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0164
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.4808,
+              "recall": 0.0,
+              "fpr": 0.0385,
+              "brier": 0.0875
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0032
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0638
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.7909,
+              "ba": 0.7,
+              "recall": 0.4,
+              "fpr": 0.0,
+              "brier": 0.1011
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6783,
+            "pooled_ba": 0.5446,
+            "pooled_brier": 0.1683,
+            "pooled_acc": 0.7391,
+            "person_ba": 0.5182,
+            "person_recall": 0.1667,
+            "person_fpr": 0.1302,
+            "person_brier": 0.1368,
+            "within_person_auc_mean": 0.8294,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8088,
+            "pooled_ba": 0.6433,
+            "pooled_brier": 0.1317,
+            "pooled_acc": 0.7828,
+            "person_ba": 0.6056,
+            "person_recall": 0.3875,
+            "person_fpr": 0.1762,
+            "person_brier": 0.1349,
+            "within_person_auc_mean": 0.7242,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.1667,
+              "brier": 0.0537
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.16,
+              "brier": 0.0941
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7286,
+              "ba": 0.5929,
+              "recall": 0.9,
+              "fpr": 0.7143,
+              "brier": 0.2364
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.7111,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2768
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.3288
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.0537
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6923,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1843
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.825,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2925
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0016
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.0744
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0068
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0397
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8364,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1102
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7178,
+            "pooled_ba": 0.5286,
+            "pooled_brier": 0.1706,
+            "pooled_acc": 0.713,
+            "person_ba": 0.5164,
+            "person_recall": 0.1667,
+            "person_fpr": 0.1339,
+            "person_brier": 0.1338,
+            "within_person_auc_mean": 0.7669,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    },
+    "m0_C_full_kd_eeg": {
+      "mean3": {
+        "pooled_auc": 0.8107,
+        "pooled_auc_per_seed": [
+          0.8448,
+          0.7901,
+          0.7973
+        ],
+        "person_ba": 0.6503,
+        "person_ba_per_seed": [
+          0.7206,
+          0.6227,
+          0.6075
+        ],
+        "person_recall": 0.4667,
+        "person_recall_per_seed": [
+          0.575,
+          0.4375,
+          0.3875
+        ],
+        "person_fpr": 0.1662,
+        "person_fpr_per_seed": [
+          0.1339,
+          0.1921,
+          0.1726
+        ],
+        "person_brier": 0.1341,
+        "person_brier_per_seed": [
+          0.1287,
+          0.1361,
+          0.1375
+        ],
+        "pooled_ba": 0.689,
+        "pooled_ba_per_seed": [
+          0.7558,
+          0.6705,
+          0.6408
+        ],
+        "pooled_brier": 0.1313,
+        "pooled_brier_per_seed": [
+          0.1249,
+          0.1327,
+          0.1363
+        ],
+        "within_person_auc_mean": 0.7484,
+        "within_person_auc_mean_per_seed": [
+          0.7688,
+          0.7467,
+          0.7296
+        ],
+        "eyes_open_pooled_auc": 0.7097,
+        "eyes_open_person_ba": 0.5689
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8448,
+            "pooled_ba": 0.7558,
+            "pooled_brier": 0.1249,
+            "pooled_acc": 0.8402,
+            "person_ba": 0.7206,
+            "person_recall": 0.575,
+            "person_fpr": 0.1339,
+            "person_brier": 0.1287,
+            "within_person_auc_mean": 0.7688,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0056
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.12,
+              "brier": 0.0581
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7,
+              "ba": 0.5429,
+              "recall": 0.8,
+              "fpr": 0.7143,
+              "brier": 0.2434
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.7778,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2426
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.9375,
+              "ba": 0.7812,
+              "recall": 1.0,
+              "fpr": 0.4375,
+              "brier": 0.4373
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0439
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6462,
+              "ba": 0.7077,
+              "recall": 0.8,
+              "fpr": 0.3846,
+              "brier": 0.2469
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.85,
+              "ba": 0.7,
+              "recall": 0.4,
+              "fpr": 0.0,
+              "brier": 0.1669
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0072
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.3846,
+              "ba": 0.4808,
+              "recall": 0.0,
+              "fpr": 0.0385,
+              "brier": 0.0789
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0017
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0143
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8545,
+              "ba": 0.7773,
+              "recall": 0.6,
+              "fpr": 0.0455,
+              "brier": 0.1267
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7472,
+            "pooled_ba": 0.6636,
+            "pooled_brier": 0.1691,
+            "pooled_acc": 0.7826,
+            "person_ba": 0.6723,
+            "person_recall": 0.4667,
+            "person_fpr": 0.1221,
+            "person_brier": 0.1382,
+            "within_person_auc_mean": 0.7688,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7901,
+            "pooled_ba": 0.6705,
+            "pooled_brier": 0.1327,
+            "pooled_acc": 0.7992,
+            "person_ba": 0.6227,
+            "person_recall": 0.4375,
+            "person_fpr": 0.1921,
+            "person_brier": 0.1361,
+            "within_person_auc_mean": 0.7467,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0417,
+              "brier": 0.0586
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0739
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.6857,
+              "ba": 0.5214,
+              "recall": 0.9,
+              "fpr": 0.8571,
+              "brier": 0.2575
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2398
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.6875,
+              "recall": 1.0,
+              "fpr": 0.625,
+              "brier": 0.2446
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.1017
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7077,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1961
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.3247
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0102
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.4615,
+              "recall": 0.0,
+              "fpr": 0.0769,
+              "brier": 0.0898
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0035
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0619
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8091,
+              "ba": 0.7545,
+              "recall": 0.6,
+              "fpr": 0.0909,
+              "brier": 0.107
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6773,
+            "pooled_ba": 0.5393,
+            "pooled_brier": 0.1682,
+            "pooled_acc": 0.7304,
+            "person_ba": 0.5148,
+            "person_recall": 0.1667,
+            "person_fpr": 0.1371,
+            "person_brier": 0.1364,
+            "within_person_auc_mean": 0.817,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7973,
+            "pooled_ba": 0.6408,
+            "pooled_brier": 0.1363,
+            "pooled_acc": 0.7787,
+            "person_ba": 0.6075,
+            "person_recall": 0.3875,
+            "person_fpr": 0.1726,
+            "person_brier": 0.1375,
+            "within_person_auc_mean": 0.7296,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.1667,
+              "brier": 0.0603
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2,
+              "brier": 0.0677
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7286,
+              "ba": 0.6643,
+              "recall": 0.9,
+              "fpr": 0.5714,
+              "brier": 0.2378
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.7333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2767
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.3153
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.0447
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6923,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.185
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2834
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0062
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.0754
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0069
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0552
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8455,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1731
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7047,
+            "pooled_ba": 0.5286,
+            "pooled_brier": 0.1654,
+            "pooled_acc": 0.713,
+            "person_ba": 0.5196,
+            "person_recall": 0.1667,
+            "person_fpr": 0.1275,
+            "person_brier": 0.1312,
+            "within_person_auc_mean": 0.7815,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    },
+    "m0_C_full_kd_psg": {
+      "mean3": {
+        "pooled_auc": 0.8157,
+        "pooled_auc_per_seed": [
+          0.8524,
+          0.8019,
+          0.7927
+        ],
+        "person_ba": 0.6565,
+        "person_ba_per_seed": [
+          0.7151,
+          0.6369,
+          0.6176
+        ],
+        "person_recall": 0.4875,
+        "person_recall_per_seed": [
+          0.575,
+          0.475,
+          0.4125
+        ],
+        "person_fpr": 0.1744,
+        "person_fpr_per_seed": [
+          0.1448,
+          0.2012,
+          0.1773
+        ],
+        "person_brier": 0.1324,
+        "person_brier_per_seed": [
+          0.1258,
+          0.1325,
+          0.1388
+        ],
+        "pooled_ba": 0.7133,
+        "pooled_ba_per_seed": [
+          0.7594,
+          0.715,
+          0.6655
+        ],
+        "pooled_brier": 0.1298,
+        "pooled_brier_per_seed": [
+          0.1217,
+          0.1287,
+          0.1391
+        ],
+        "within_person_auc_mean": 0.7763,
+        "within_person_auc_mean_per_seed": [
+          0.8085,
+          0.7537,
+          0.7666
+        ],
+        "eyes_open_pooled_auc": 0.7261,
+        "eyes_open_person_ba": 0.5706
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8524,
+            "pooled_ba": 0.7594,
+            "pooled_brier": 0.1217,
+            "pooled_acc": 0.832,
+            "person_ba": 0.7151,
+            "person_recall": 0.575,
+            "person_fpr": 0.1448,
+            "person_brier": 0.1258,
+            "within_person_auc_mean": 0.8085,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0071
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.08,
+              "brier": 0.038
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.8286,
+              "ba": 0.5929,
+              "recall": 0.9,
+              "fpr": 0.7143,
+              "brier": 0.1824
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.252
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.9375,
+              "ba": 0.7812,
+              "recall": 1.0,
+              "fpr": 0.4375,
+              "brier": 0.4499
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0363
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6923,
+              "ba": 0.6077,
+              "recall": 0.6,
+              "fpr": 0.3846,
+              "brier": 0.2434
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.75,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "brier": 0.1855
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0069
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.3846,
+              "ba": 0.4808,
+              "recall": 0.0,
+              "fpr": 0.0385,
+              "brier": 0.0787
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0013
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0306
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8545,
+              "ba": 0.6864,
+              "recall": 0.6,
+              "fpr": 0.2273,
+              "brier": 0.1231
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7523,
+            "pooled_ba": 0.6768,
+            "pooled_brier": 0.1621,
+            "pooled_acc": 0.7739,
+            "person_ba": 0.5938,
+            "person_recall": 0.325,
+            "person_fpr": 0.1374,
+            "person_brier": 0.1338,
+            "within_person_auc_mean": 0.8346,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8019,
+            "pooled_ba": 0.715,
+            "pooled_brier": 0.1287,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.6369,
+            "person_recall": 0.475,
+            "person_fpr": 0.2012,
+            "person_brier": 0.1325,
+            "within_person_auc_mean": 0.7537,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0281
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0798
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7,
+              "ba": 0.5,
+              "recall": 1.0,
+              "fpr": 1.0,
+              "brier": 0.2509
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 1.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2387
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.6562,
+              "recall": 1.0,
+              "fpr": 0.6875,
+              "brier": 0.2632
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.1071
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6923,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1945
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.7,
+              "recall": 0.4,
+              "fpr": 0.0,
+              "brier": 0.2684
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0095
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.4615,
+              "recall": 0.0,
+              "fpr": 0.0769,
+              "brier": 0.0962
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0043
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0771
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8,
+              "ba": 0.6773,
+              "recall": 0.4,
+              "fpr": 0.0455,
+              "brier": 0.1053
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6935,
+            "pooled_ba": 0.6477,
+            "pooled_brier": 0.1652,
+            "pooled_acc": 0.7565,
+            "person_ba": 0.5723,
+            "person_recall": 0.3,
+            "person_fpr": 0.1554,
+            "person_brier": 0.1356,
+            "within_person_auc_mean": 0.8321,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7927,
+            "pooled_ba": 0.6655,
+            "pooled_brier": 0.1391,
+            "pooled_acc": 0.791,
+            "person_ba": 0.6176,
+            "person_recall": 0.4125,
+            "person_fpr": 0.1773,
+            "person_brier": 0.1388,
+            "within_person_auc_mean": 0.7666,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.125,
+              "brier": 0.0533
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.16,
+              "brier": 0.1214
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.8143,
+              "ba": 0.6429,
+              "recall": 1.0,
+              "fpr": 0.7143,
+              "brier": 0.2047
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9778,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2758
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.337
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.05
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6308,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1887
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.55,
+              "recall": 0.1,
+              "fpr": 0.0,
+              "brier": 0.2554
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0055
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.0828
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0029
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0564
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8727,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1703
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7325,
+            "pooled_ba": 0.5762,
+            "pooled_brier": 0.1645,
+            "pooled_acc": 0.7304,
+            "person_ba": 0.5456,
+            "person_recall": 0.225,
+            "person_fpr": 0.1339,
+            "person_brier": 0.1305,
+            "within_person_auc_mean": 0.8723,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    },
+    "m1_C_aux_eeg": {
+      "mean3": {
+        "pooled_auc": 0.7314,
+        "pooled_auc_per_seed": [
+          0.771,
+          0.7226,
+          0.7006
+        ],
+        "person_ba": 0.6535,
+        "person_ba_per_seed": [
+          0.7007,
+          0.6316,
+          0.6281
+        ],
+        "person_recall": 0.4625,
+        "person_recall_per_seed": [
+          0.525,
+          0.4125,
+          0.45
+        ],
+        "person_fpr": 0.1556,
+        "person_fpr_per_seed": [
+          0.1236,
+          0.1494,
+          0.1938
+        ],
+        "person_brier": 0.1513,
+        "person_brier_per_seed": [
+          0.1407,
+          0.1518,
+          0.1614
+        ],
+        "pooled_ba": 0.6515,
+        "pooled_ba_per_seed": [
+          0.716,
+          0.6207,
+          0.6178
+        ],
+        "pooled_brier": 0.1548,
+        "pooled_brier_per_seed": [
+          0.1442,
+          0.155,
+          0.1652
+        ],
+        "within_person_auc_mean": 0.7573,
+        "within_person_auc_mean_per_seed": [
+          0.7608,
+          0.7336,
+          0.7776
+        ],
+        "eyes_open_pooled_auc": 0.625,
+        "eyes_open_person_ba": 0.5087
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.771,
+            "pooled_ba": 0.716,
+            "pooled_brier": 0.1442,
+            "pooled_acc": 0.8033,
+            "person_ba": 0.7007,
+            "person_recall": 0.525,
+            "person_fpr": 0.1236,
+            "person_brier": 0.1407,
+            "within_person_auc_mean": 0.7608,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0833,
+              "brier": 0.0933
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0175
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 1.0,
+              "ba": 0.85,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "brier": 0.1444
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9556,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.2402
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.6875,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.3012
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0186
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7385,
+              "ba": 0.6615,
+              "recall": 0.4,
+              "fpr": 0.0769,
+              "brier": 0.1697
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.75,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "brier": 0.2023
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2222,
+              "brier": 0.0495
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.2308,
+              "ba": 0.4423,
+              "recall": 0.0,
+              "fpr": 0.1154,
+              "brier": 0.1626
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0209
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2222,
+              "brier": 0.2056
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.6364,
+              "ba": 0.6318,
+              "recall": 0.4,
+              "fpr": 0.1364,
+              "brier": 0.2028
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6788,
+            "pooled_ba": 0.6185,
+            "pooled_brier": 0.1726,
+            "pooled_acc": 0.7391,
+            "person_ba": 0.552,
+            "person_recall": 0.2583,
+            "person_fpr": 0.1544,
+            "person_brier": 0.1574,
+            "within_person_auc_mean": 0.7458,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7226,
+            "pooled_ba": 0.6207,
+            "pooled_brier": 0.155,
+            "pooled_acc": 0.7459,
+            "person_ba": 0.6316,
+            "person_recall": 0.4125,
+            "person_fpr": 0.1494,
+            "person_brier": 0.1518,
+            "within_person_auc_mean": 0.7336,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0624
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0255
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.9714,
+              "ba": 0.85,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "brier": 0.1579
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9778,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1939
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.875,
+              "ba": 0.5312,
+              "recall": 1.0,
+              "fpr": 0.9375,
+              "brier": 0.2815
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0116
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7538,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1729
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.5125,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.3268
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2222,
+              "brier": 0.0593
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.2692,
+              "ba": 0.4423,
+              "recall": 0.0,
+              "fpr": 0.1154,
+              "brier": 0.1312
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0219
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.1667,
+              "brier": 0.3018
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.5091,
+              "ba": 0.45,
+              "recall": 0.4,
+              "fpr": 0.5,
+              "brier": 0.2273
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.5902,
+            "pooled_ba": 0.4569,
+            "pooled_brier": 0.1912,
+            "pooled_acc": 0.6261,
+            "person_ba": 0.4622,
+            "person_recall": 0.1333,
+            "person_fpr": 0.2089,
+            "person_brier": 0.1686,
+            "within_person_auc_mean": 0.6504,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7006,
+            "pooled_ba": 0.6178,
+            "pooled_brier": 0.1652,
+            "pooled_acc": 0.7131,
+            "person_ba": 0.6281,
+            "person_recall": 0.45,
+            "person_fpr": 0.1938,
+            "person_brier": 0.1614,
+            "within_person_auc_mean": 0.7776,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0417,
+              "brier": 0.0928
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0238
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.9714,
+              "ba": 0.85,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "brier": 0.134
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 1.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2264
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.8125,
+              "ba": 0.5312,
+              "recall": 1.0,
+              "fpr": 0.9375,
+              "brier": 0.2623
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0174
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.8154,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1819
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.725,
+              "ba": 0.55,
+              "recall": 0.1,
+              "fpr": 0.0,
+              "brier": 0.2998
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.3333,
+              "brier": 0.1567
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.2692,
+              "ba": 0.4423,
+              "recall": 0.0,
+              "fpr": 0.1154,
+              "brier": 0.1284
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.1111,
+              "brier": 0.0405
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.3889,
+              "brier": 0.2642
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.6273,
+              "ba": 0.6045,
+              "recall": 0.8,
+              "fpr": 0.5909,
+              "brier": 0.2705
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6059,
+            "pooled_ba": 0.4939,
+            "pooled_brier": 0.2067,
+            "pooled_acc": 0.6261,
+            "person_ba": 0.5118,
+            "person_recall": 0.2583,
+            "person_fpr": 0.2347,
+            "person_brier": 0.1938,
+            "within_person_auc_mean": 0.76,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    },
+    "m1_C_aux_psg": {
+      "mean3": {
+        "pooled_auc": 0.7415,
+        "pooled_auc_per_seed": [
+          0.7764,
+          0.7283,
+          0.7198
+        ],
+        "person_ba": 0.6273,
+        "person_ba_per_seed": [
+          0.6504,
+          0.5939,
+          0.6375
+        ],
+        "person_recall": 0.4292,
+        "person_recall_per_seed": [
+          0.4,
+          0.4375,
+          0.45
+        ],
+        "person_fpr": 0.1747,
+        "person_fpr_per_seed": [
+          0.0992,
+          0.2497,
+          0.1751
+        ],
+        "person_brier": 0.1497,
+        "person_brier_per_seed": [
+          0.14,
+          0.1509,
+          0.1583
+        ],
+        "pooled_ba": 0.6406,
+        "pooled_ba_per_seed": [
+          0.7175,
+          0.5815,
+          0.6228
+        ],
+        "pooled_brier": 0.1531,
+        "pooled_brier_per_seed": [
+          0.1428,
+          0.1546,
+          0.1619
+        ],
+        "within_person_auc_mean": 0.7577,
+        "within_person_auc_mean_per_seed": [
+          0.759,
+          0.7325,
+          0.7816
+        ],
+        "eyes_open_pooled_auc": 0.6449,
+        "eyes_open_person_ba": 0.4971
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7764,
+            "pooled_ba": 0.7175,
+            "pooled_brier": 0.1428,
+            "pooled_acc": 0.8197,
+            "person_ba": 0.6504,
+            "person_recall": 0.4,
+            "person_fpr": 0.0992,
+            "person_brier": 0.14,
+            "within_person_auc_mean": 0.759,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0833,
+              "brier": 0.0977
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0181
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.9857,
+              "ba": 0.85,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "brier": 0.1257
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9556,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.2347
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.6875,
+              "ba": 0.3438,
+              "recall": 0.0,
+              "fpr": 0.3125,
+              "brier": 0.2929
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0329
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7385,
+              "ba": 0.6615,
+              "recall": 0.4,
+              "fpr": 0.0769,
+              "brier": 0.1722
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.75,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "brier": 0.1966
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2778,
+              "brier": 0.0535
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.2308,
+              "ba": 0.4423,
+              "recall": 0.0,
+              "fpr": 0.1154,
+              "brier": 0.1535
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0225
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.3333,
+              "brier": 0.2265
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.6364,
+              "ba": 0.6545,
+              "recall": 0.4,
+              "fpr": 0.0909,
+              "brier": 0.1932
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.696,
+            "pooled_ba": 0.6398,
+            "pooled_brier": 0.1679,
+            "pooled_acc": 0.7739,
+            "person_ba": 0.5586,
+            "person_recall": 0.2583,
+            "person_fpr": 0.1412,
+            "person_brier": 0.1549,
+            "within_person_auc_mean": 0.7458,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7283,
+            "pooled_ba": 0.5815,
+            "pooled_brier": 0.1546,
+            "pooled_acc": 0.668,
+            "person_ba": 0.5939,
+            "person_recall": 0.4375,
+            "person_fpr": 0.2497,
+            "person_brier": 0.1509,
+            "within_person_auc_mean": 0.7325,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.375,
+              "brier": 0.0639
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0262
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.9714,
+              "ba": 0.85,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "brier": 0.1214
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9778,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1874
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.875,
+              "ba": 0.5312,
+              "recall": 1.0,
+              "fpr": 0.9375,
+              "brier": 0.2569
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.0328
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7385,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1756
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.5375,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.321
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2222,
+              "brier": 0.0609
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.2692,
+              "ba": 0.4423,
+              "recall": 0.0,
+              "fpr": 0.1154,
+              "brier": 0.1392
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0244
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2778,
+              "brier": 0.3137
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.4909,
+              "ba": 0.3909,
+              "recall": 0.6,
+              "fpr": 0.8182,
+              "brier": 0.2381
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.619,
+            "pooled_ba": 0.425,
+            "pooled_brier": 0.1867,
+            "pooled_acc": 0.5739,
+            "person_ba": 0.425,
+            "person_recall": 0.1333,
+            "person_fpr": 0.2833,
+            "person_brier": 0.1666,
+            "within_person_auc_mean": 0.6937,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7198,
+            "pooled_ba": 0.6228,
+            "pooled_brier": 0.1619,
+            "pooled_acc": 0.7213,
+            "person_ba": 0.6375,
+            "person_recall": 0.45,
+            "person_fpr": 0.1751,
+            "person_brier": 0.1583,
+            "within_person_auc_mean": 0.7816,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2083,
+              "brier": 0.1063
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.025
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.9571,
+              "ba": 0.85,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "brier": 0.1264
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 1.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2201
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.8125,
+              "ba": 0.6562,
+              "recall": 1.0,
+              "fpr": 0.6875,
+              "brier": 0.221
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0433
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7846,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1816
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.775,
+              "ba": 0.55,
+              "recall": 0.1,
+              "fpr": 0.0,
+              "brier": 0.2793
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2778,
+              "brier": 0.1512
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.2692,
+              "ba": 0.4615,
+              "recall": 0.0,
+              "fpr": 0.0769,
+              "brier": 0.1297
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0489
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.3889,
+              "brier": 0.2563
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.6545,
+              "ba": 0.5818,
+              "recall": 0.8,
+              "fpr": 0.6364,
+              "brier": 0.2686
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6196,
+            "pooled_ba": 0.4992,
+            "pooled_brier": 0.1965,
+            "pooled_acc": 0.6348,
+            "person_ba": 0.5076,
+            "person_recall": 0.2583,
+            "person_fpr": 0.2432,
+            "person_brier": 0.1867,
+            "within_person_auc_mean": 0.7417,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    },
+    "m0_C_selected_eeg": {
+      "mean3": {
+        "pooled_auc": 0.8107,
+        "pooled_auc_per_seed": [
+          0.8448,
+          0.7901,
+          0.7973
+        ],
+        "person_ba": 0.6503,
+        "person_ba_per_seed": [
+          0.7206,
+          0.6227,
+          0.6075
+        ],
+        "person_recall": 0.4667,
+        "person_recall_per_seed": [
+          0.575,
+          0.4375,
+          0.3875
+        ],
+        "person_fpr": 0.1662,
+        "person_fpr_per_seed": [
+          0.1339,
+          0.1921,
+          0.1726
+        ],
+        "person_brier": 0.1341,
+        "person_brier_per_seed": [
+          0.1287,
+          0.1361,
+          0.1375
+        ],
+        "pooled_ba": 0.689,
+        "pooled_ba_per_seed": [
+          0.7558,
+          0.6705,
+          0.6408
+        ],
+        "pooled_brier": 0.1313,
+        "pooled_brier_per_seed": [
+          0.1249,
+          0.1327,
+          0.1363
+        ],
+        "within_person_auc_mean": 0.7484,
+        "within_person_auc_mean_per_seed": [
+          0.7688,
+          0.7467,
+          0.7296
+        ],
+        "eyes_open_pooled_auc": 0.7097,
+        "eyes_open_person_ba": 0.5689
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8448,
+            "pooled_ba": 0.7558,
+            "pooled_brier": 0.1249,
+            "pooled_acc": 0.8402,
+            "person_ba": 0.7206,
+            "person_recall": 0.575,
+            "person_fpr": 0.1339,
+            "person_brier": 0.1287,
+            "within_person_auc_mean": 0.7688,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0056
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.12,
+              "brier": 0.0581
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7,
+              "ba": 0.5429,
+              "recall": 0.8,
+              "fpr": 0.7143,
+              "brier": 0.2434
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.7778,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2426
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.9375,
+              "ba": 0.7812,
+              "recall": 1.0,
+              "fpr": 0.4375,
+              "brier": 0.4373
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0439
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6462,
+              "ba": 0.7077,
+              "recall": 0.8,
+              "fpr": 0.3846,
+              "brier": 0.2469
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.85,
+              "ba": 0.7,
+              "recall": 0.4,
+              "fpr": 0.0,
+              "brier": 0.1669
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0072
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.3846,
+              "ba": 0.4808,
+              "recall": 0.0,
+              "fpr": 0.0385,
+              "brier": 0.0789
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0017
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0143
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8545,
+              "ba": 0.7773,
+              "recall": 0.6,
+              "fpr": 0.0455,
+              "brier": 0.1267
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7472,
+            "pooled_ba": 0.6636,
+            "pooled_brier": 0.1691,
+            "pooled_acc": 0.7826,
+            "person_ba": 0.6723,
+            "person_recall": 0.4667,
+            "person_fpr": 0.1221,
+            "person_brier": 0.1382,
+            "within_person_auc_mean": 0.7688,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7901,
+            "pooled_ba": 0.6705,
+            "pooled_brier": 0.1327,
+            "pooled_acc": 0.7992,
+            "person_ba": 0.6227,
+            "person_recall": 0.4375,
+            "person_fpr": 0.1921,
+            "person_brier": 0.1361,
+            "within_person_auc_mean": 0.7467,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0417,
+              "brier": 0.0586
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0739
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.6857,
+              "ba": 0.5214,
+              "recall": 0.9,
+              "fpr": 0.8571,
+              "brier": 0.2575
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2398
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.6875,
+              "recall": 1.0,
+              "fpr": 0.625,
+              "brier": 0.2446
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.1017
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.7077,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1961
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.3247
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0102
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.4615,
+              "recall": 0.0,
+              "fpr": 0.0769,
+              "brier": 0.0898
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0035
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0619
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8091,
+              "ba": 0.7545,
+              "recall": 0.6,
+              "fpr": 0.0909,
+              "brier": 0.107
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6773,
+            "pooled_ba": 0.5393,
+            "pooled_brier": 0.1682,
+            "pooled_acc": 0.7304,
+            "person_ba": 0.5148,
+            "person_recall": 0.1667,
+            "person_fpr": 0.1371,
+            "person_brier": 0.1364,
+            "within_person_auc_mean": 0.817,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7973,
+            "pooled_ba": 0.6408,
+            "pooled_brier": 0.1363,
+            "pooled_acc": 0.7787,
+            "person_ba": 0.6075,
+            "person_recall": 0.3875,
+            "person_fpr": 0.1726,
+            "person_brier": 0.1375,
+            "within_person_auc_mean": 0.7296,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.1667,
+              "brier": 0.0603
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.2,
+              "brier": 0.0677
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7286,
+              "ba": 0.6643,
+              "recall": 0.9,
+              "fpr": 0.5714,
+              "brier": 0.2378
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.7333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2767
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.3153
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.0447
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6923,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.185
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2834
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0062
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.0754
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0069
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0552
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8455,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1731
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7047,
+            "pooled_ba": 0.5286,
+            "pooled_brier": 0.1654,
+            "pooled_acc": 0.713,
+            "person_ba": 0.5196,
+            "person_recall": 0.1667,
+            "person_fpr": 0.1275,
+            "person_brier": 0.1312,
+            "within_person_auc_mean": 0.7815,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    },
+    "m0_C_selected_psg": {
+      "mean3": {
+        "pooled_auc": 0.8157,
+        "pooled_auc_per_seed": [
+          0.8524,
+          0.8019,
+          0.7927
+        ],
+        "person_ba": 0.6565,
+        "person_ba_per_seed": [
+          0.7151,
+          0.6369,
+          0.6176
+        ],
+        "person_recall": 0.4875,
+        "person_recall_per_seed": [
+          0.575,
+          0.475,
+          0.4125
+        ],
+        "person_fpr": 0.1744,
+        "person_fpr_per_seed": [
+          0.1448,
+          0.2012,
+          0.1773
+        ],
+        "person_brier": 0.1324,
+        "person_brier_per_seed": [
+          0.1258,
+          0.1325,
+          0.1388
+        ],
+        "pooled_ba": 0.7133,
+        "pooled_ba_per_seed": [
+          0.7594,
+          0.715,
+          0.6655
+        ],
+        "pooled_brier": 0.1298,
+        "pooled_brier_per_seed": [
+          0.1217,
+          0.1287,
+          0.1391
+        ],
+        "within_person_auc_mean": 0.7763,
+        "within_person_auc_mean_per_seed": [
+          0.8085,
+          0.7537,
+          0.7666
+        ],
+        "eyes_open_pooled_auc": 0.7261,
+        "eyes_open_person_ba": 0.5706
+      },
+      "per_seed": {
+        "11": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8524,
+            "pooled_ba": 0.7594,
+            "pooled_brier": 0.1217,
+            "pooled_acc": 0.832,
+            "person_ba": 0.7151,
+            "person_recall": 0.575,
+            "person_fpr": 0.1448,
+            "person_brier": 0.1258,
+            "within_person_auc_mean": 0.8085,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0071
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.08,
+              "brier": 0.038
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.8286,
+              "ba": 0.5929,
+              "recall": 0.9,
+              "fpr": 0.7143,
+              "brier": 0.1824
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9333,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.252
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 0.9375,
+              "ba": 0.7812,
+              "recall": 1.0,
+              "fpr": 0.4375,
+              "brier": 0.4499
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "brier": 0.0363
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6923,
+              "ba": 0.6077,
+              "recall": 0.6,
+              "fpr": 0.3846,
+              "brier": 0.2434
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.75,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "brier": 0.1855
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0069
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.3846,
+              "ba": 0.4808,
+              "recall": 0.0,
+              "fpr": 0.0385,
+              "brier": 0.0787
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0013
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0306
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8545,
+              "ba": 0.6864,
+              "recall": 0.6,
+              "fpr": 0.2273,
+              "brier": 0.1231
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7523,
+            "pooled_ba": 0.6768,
+            "pooled_brier": 0.1621,
+            "pooled_acc": 0.7739,
+            "person_ba": 0.5938,
+            "person_recall": 0.325,
+            "person_fpr": 0.1374,
+            "person_brier": 0.1338,
+            "within_person_auc_mean": 0.8346,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "29": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.8019,
+            "pooled_ba": 0.715,
+            "pooled_brier": 0.1287,
+            "pooled_acc": 0.8156,
+            "person_ba": 0.6369,
+            "person_recall": 0.475,
+            "person_fpr": 0.2012,
+            "person_brier": 0.1325,
+            "within_person_auc_mean": 0.7537,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0281
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0798
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.7,
+              "ba": 0.5,
+              "recall": 1.0,
+              "fpr": 1.0,
+              "brier": 0.2509
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 1.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2387
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.6562,
+              "recall": 1.0,
+              "fpr": 0.6875,
+              "brier": 0.2632
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.1071
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6923,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1945
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.7,
+              "recall": 0.4,
+              "fpr": 0.0,
+              "brier": 0.2684
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0095
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.4615,
+              "recall": 0.0,
+              "fpr": 0.0769,
+              "brier": 0.0962
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0043
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0771
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8,
+              "ba": 0.6773,
+              "recall": 0.4,
+              "fpr": 0.0455,
+              "brier": 0.1053
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.6935,
+            "pooled_ba": 0.6477,
+            "pooled_brier": 0.1652,
+            "pooled_acc": 0.7565,
+            "person_ba": 0.5723,
+            "person_recall": 0.3,
+            "person_fpr": 0.1554,
+            "person_brier": 0.1356,
+            "within_person_auc_mean": 0.8321,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        },
+        "47": {
+          "full": {
+            "n": 244,
+            "n_pos": 45,
+            "pooled_auc": 0.7927,
+            "pooled_ba": 0.6655,
+            "pooled_brier": 0.1391,
+            "pooled_acc": 0.791,
+            "person_ba": 0.6176,
+            "person_recall": 0.4125,
+            "person_fpr": 0.1773,
+            "person_brier": 0.1388,
+            "within_person_auc_mean": 0.7666,
+            "n_subjects_auc_defined": 8,
+            "n_subjects_total": 13
+          },
+          "per_person": [
+            {
+              "subject": 2,
+              "n": 24,
+              "n0": 24,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.125,
+              "brier": 0.0533
+            },
+            {
+              "subject": 3,
+              "n": 25,
+              "n0": 25,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.16,
+              "brier": 0.1214
+            },
+            {
+              "subject": 4,
+              "n": 17,
+              "n0": 7,
+              "n1": 10,
+              "auc": 0.8143,
+              "ba": 0.6429,
+              "recall": 1.0,
+              "fpr": 0.7143,
+              "brier": 0.2047
+            },
+            {
+              "subject": 5,
+              "n": 14,
+              "n0": 9,
+              "n1": 5,
+              "auc": 0.9778,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.2758
+            },
+            {
+              "subject": 6,
+              "n": 17,
+              "n0": 16,
+              "n1": 1,
+              "auc": 1.0,
+              "ba": 0.625,
+              "recall": 1.0,
+              "fpr": 0.75,
+              "brier": 0.337
+            },
+            {
+              "subject": 7,
+              "n": 12,
+              "n0": 4,
+              "n1": 8,
+              "auc": 1.0,
+              "ba": 0.75,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "brier": 0.05
+            },
+            {
+              "subject": 8,
+              "n": 18,
+              "n0": 13,
+              "n1": 5,
+              "auc": 0.6308,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.1887
+            },
+            {
+              "subject": 9,
+              "n": 18,
+              "n0": 8,
+              "n1": 10,
+              "auc": 0.8375,
+              "ba": 0.55,
+              "recall": 0.1,
+              "fpr": 0.0,
+              "brier": 0.2554
+            },
+            {
+              "subject": 10,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0055
+            },
+            {
+              "subject": 11,
+              "n": 27,
+              "n0": 26,
+              "n1": 1,
+              "auc": 0.0,
+              "ba": 0.5,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "brier": 0.0828
+            },
+            {
+              "subject": 12,
+              "n": 9,
+              "n0": 9,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0,
+              "brier": 0.0029
+            },
+            {
+              "subject": 13,
+              "n": 18,
+              "n0": 18,
+              "n1": 0,
+              "auc": null,
+              "ba": null,
+              "recall": null,
+              "fpr": 0.0556,
+              "brier": 0.0564
+            },
+            {
+              "subject": 14,
+              "n": 27,
+              "n0": 22,
+              "n1": 5,
+              "auc": 0.8727,
+              "ba": 0.6,
+              "recall": 0.2,
+              "fpr": 0.0,
+              "brier": 0.1703
+            }
+          ],
+          "eyes_open": {
+            "n": 115,
+            "n_pos": 21,
+            "pooled_auc": 0.7325,
+            "pooled_ba": 0.5762,
+            "pooled_brier": 0.1645,
+            "pooled_acc": 0.7304,
+            "person_ba": 0.5456,
+            "person_recall": 0.225,
+            "person_fpr": 0.1339,
+            "person_brier": 0.1305,
+            "within_person_auc_mean": 0.8723,
+            "n_subjects_auc_defined": 5,
+            "n_subjects_total": 12
+          }
+        }
+      }
+    }
+  },
+  "p4_benefit_gates_vs_A_net": {
+    "m0_C_aux_eeg": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": -0.0074,
+      "mean_d_ba": -0.0042,
+      "mean_d_brier": 0.0024,
+      "all3_auc_gt0": false,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.8457,
+          "a_auc": 0.862,
+          "d_auc": -0.0163,
+          "c_ba": 0.7146,
+          "a_ba": 0.7208,
+          "d_ba": -0.0062,
+          "c_fpr": 0.1457,
+          "a_fpr": 0.1709,
+          "d_fpr": -0.0252,
+          "c_brier": 0.1286,
+          "a_brier": 0.1284,
+          "d_brier": 0.0002
+        },
+        "29": {
+          "c_auc": 0.7907,
+          "a_auc": 0.7696,
+          "d_auc": 0.0211,
+          "c_ba": 0.6227,
+          "a_ba": 0.6195,
+          "d_ba": 0.0032,
+          "c_fpr": 0.1921,
+          "a_fpr": 0.2484,
+          "d_fpr": -0.0563,
+          "c_brier": 0.136,
+          "a_brier": 0.1393,
+          "d_brier": -0.0033
+        },
+        "47": {
+          "c_auc": 0.7973,
+          "a_auc": 0.8243,
+          "d_auc": -0.027,
+          "c_ba": 0.6075,
+          "a_ba": 0.617,
+          "d_ba": -0.0095,
+          "c_fpr": 0.1726,
+          "a_fpr": 0.1785,
+          "d_fpr": -0.0059,
+          "c_brier": 0.1375,
+          "a_brier": 0.1271,
+          "d_brier": 0.0104
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": -0.0074,
+        "delta_auc_ci95": [
+          -0.0293,
+          0.0165
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": -0.0042,
+        "delta_person_ba_ci95": [
+          -0.03,
+          0.0152
+        ],
+        "delta_person_fpr_point": -0.0292,
+        "delta_person_fpr_ci95": [
+          -0.0735,
+          0.0017
+        ],
+        "delta_person_brier_point": 0.0024,
+        "delta_person_brier_ci95": [
+          -0.0106,
+          0.0124
+        ]
+      }
+    },
+    "m0_C_aux_psg": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": -0.0025,
+      "mean_d_ba": -0.0001,
+      "mean_d_brier": 0.0008,
+      "all3_auc_gt0": false,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.8524,
+          "a_auc": 0.862,
+          "d_auc": -0.0096,
+          "c_ba": 0.7026,
+          "a_ba": 0.7208,
+          "d_ba": -0.0182,
+          "c_fpr": 0.1448,
+          "a_fpr": 0.1709,
+          "d_fpr": -0.0261,
+          "c_brier": 0.1257,
+          "a_brier": 0.1284,
+          "d_brier": -0.0027
+        },
+        "29": {
+          "c_auc": 0.8029,
+          "a_auc": 0.7696,
+          "d_auc": 0.0333,
+          "c_ba": 0.6369,
+          "a_ba": 0.6195,
+          "d_ba": 0.0174,
+          "c_fpr": 0.2012,
+          "a_fpr": 0.2484,
+          "d_fpr": -0.0472,
+          "c_brier": 0.1328,
+          "a_brier": 0.1393,
+          "d_brier": -0.0065
+        },
+        "47": {
+          "c_auc": 0.7931,
+          "a_auc": 0.8243,
+          "d_auc": -0.0312,
+          "c_ba": 0.6176,
+          "a_ba": 0.617,
+          "d_ba": 0.0006,
+          "c_fpr": 0.1773,
+          "a_fpr": 0.1785,
+          "d_fpr": -0.0012,
+          "c_brier": 0.1387,
+          "a_brier": 0.1271,
+          "d_brier": 0.0116
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": -0.0025,
+        "delta_auc_ci95": [
+          -0.0382,
+          0.0221
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": -0.0001,
+        "delta_person_ba_ci95": [
+          -0.0326,
+          0.026
+        ],
+        "delta_person_fpr_point": -0.0249,
+        "delta_person_fpr_ci95": [
+          -0.079,
+          0.0114
+        ],
+        "delta_person_brier_point": 0.0008,
+        "delta_person_brier_ci95": [
+          -0.0131,
+          0.0133
+        ]
+      }
+    },
+    "m0_C_aux_shifted_ctrl": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": -0.0021,
+      "mean_d_ba": -0.0175,
+      "mean_d_brier": 0.0004,
+      "all3_auc_gt0": false,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.8503,
+          "a_auc": 0.862,
+          "d_auc": -0.0117,
+          "c_ba": 0.682,
+          "a_ba": 0.7208,
+          "d_ba": -0.0388,
+          "c_fpr": 0.1235,
+          "a_fpr": 0.1709,
+          "d_fpr": -0.0474,
+          "c_brier": 0.1257,
+          "a_brier": 0.1284,
+          "d_brier": -0.0027
+        },
+        "29": {
+          "c_auc": 0.7904,
+          "a_auc": 0.7696,
+          "d_auc": 0.0208,
+          "c_ba": 0.6173,
+          "a_ba": 0.6195,
+          "d_ba": -0.0022,
+          "c_fpr": 0.1779,
+          "a_fpr": 0.2484,
+          "d_fpr": -0.0705,
+          "c_brier": 0.1354,
+          "a_brier": 0.1393,
+          "d_brier": -0.0039
+        },
+        "47": {
+          "c_auc": 0.8088,
+          "a_auc": 0.8243,
+          "d_auc": -0.0155,
+          "c_ba": 0.6056,
+          "a_ba": 0.617,
+          "d_ba": -0.0114,
+          "c_fpr": 0.1762,
+          "a_fpr": 0.1785,
+          "d_fpr": -0.0023,
+          "c_brier": 0.1349,
+          "a_brier": 0.1271,
+          "d_brier": 0.0078
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": -0.0022,
+        "delta_auc_ci95": [
+          -0.0337,
+          0.0227
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": -0.0175,
+        "delta_person_ba_ci95": [
+          -0.0562,
+          0.0098
+        ],
+        "delta_person_fpr_point": -0.0401,
+        "delta_person_fpr_ci95": [
+          -0.1007,
+          0.0011
+        ],
+        "delta_person_brier_point": 0.0004,
+        "delta_person_brier_ci95": [
+          -0.0134,
+          0.0128
+        ]
+      }
+    },
+    "m0_C_full_kd_eeg": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": -0.0079,
+      "mean_d_ba": -0.0022,
+      "mean_d_brier": 0.0025,
+      "all3_auc_gt0": false,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.8448,
+          "a_auc": 0.862,
+          "d_auc": -0.0172,
+          "c_ba": 0.7206,
+          "a_ba": 0.7208,
+          "d_ba": -0.0002,
+          "c_fpr": 0.1339,
+          "a_fpr": 0.1709,
+          "d_fpr": -0.037,
+          "c_brier": 0.1287,
+          "a_brier": 0.1284,
+          "d_brier": 0.0003
+        },
+        "29": {
+          "c_auc": 0.7901,
+          "a_auc": 0.7696,
+          "d_auc": 0.0205,
+          "c_ba": 0.6227,
+          "a_ba": 0.6195,
+          "d_ba": 0.0032,
+          "c_fpr": 0.1921,
+          "a_fpr": 0.2484,
+          "d_fpr": -0.0563,
+          "c_brier": 0.1361,
+          "a_brier": 0.1393,
+          "d_brier": -0.0032
+        },
+        "47": {
+          "c_auc": 0.7973,
+          "a_auc": 0.8243,
+          "d_auc": -0.027,
+          "c_ba": 0.6075,
+          "a_ba": 0.617,
+          "d_ba": -0.0095,
+          "c_fpr": 0.1726,
+          "a_fpr": 0.1785,
+          "d_fpr": -0.0059,
+          "c_brier": 0.1375,
+          "a_brier": 0.1271,
+          "d_brier": 0.0104
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": -0.0079,
+        "delta_auc_ci95": [
+          -0.0308,
+          0.0162
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": -0.0022,
+        "delta_person_ba_ci95": [
+          -0.0279,
+          0.0172
+        ],
+        "delta_person_fpr_point": -0.0331,
+        "delta_person_fpr_ci95": [
+          -0.0854,
+          0.0017
+        ],
+        "delta_person_brier_point": 0.0025,
+        "delta_person_brier_ci95": [
+          -0.0103,
+          0.0124
+        ]
+      }
+    },
+    "m0_C_full_kd_psg": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": -0.003,
+      "mean_d_ba": 0.0041,
+      "mean_d_brier": 0.0008,
+      "all3_auc_gt0": false,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.8524,
+          "a_auc": 0.862,
+          "d_auc": -0.0096,
+          "c_ba": 0.7151,
+          "a_ba": 0.7208,
+          "d_ba": -0.0057,
+          "c_fpr": 0.1448,
+          "a_fpr": 0.1709,
+          "d_fpr": -0.0261,
+          "c_brier": 0.1258,
+          "a_brier": 0.1284,
+          "d_brier": -0.0026
+        },
+        "29": {
+          "c_auc": 0.8019,
+          "a_auc": 0.7696,
+          "d_auc": 0.0323,
+          "c_ba": 0.6369,
+          "a_ba": 0.6195,
+          "d_ba": 0.0174,
+          "c_fpr": 0.2012,
+          "a_fpr": 0.2484,
+          "d_fpr": -0.0472,
+          "c_brier": 0.1325,
+          "a_brier": 0.1393,
+          "d_brier": -0.0068
+        },
+        "47": {
+          "c_auc": 0.7927,
+          "a_auc": 0.8243,
+          "d_auc": -0.0316,
+          "c_ba": 0.6176,
+          "a_ba": 0.617,
+          "d_ba": 0.0006,
+          "c_fpr": 0.1773,
+          "a_fpr": 0.1785,
+          "d_fpr": -0.0012,
+          "c_brier": 0.1388,
+          "a_brier": 0.1271,
+          "d_brier": 0.0117
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": -0.003,
+        "delta_auc_ci95": [
+          -0.0391,
+          0.0221
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": 0.0041,
+        "delta_person_ba_ci95": [
+          -0.0225,
+          0.0262
+        ],
+        "delta_person_fpr_point": -0.0249,
+        "delta_person_fpr_ci95": [
+          -0.079,
+          0.0114
+        ],
+        "delta_person_brier_point": 0.0008,
+        "delta_person_brier_ci95": [
+          -0.0132,
+          0.0133
+        ]
+      }
+    },
+    "m1_C_aux_eeg": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": 0.0253,
+      "mean_d_ba": 0.0114,
+      "mean_d_brier": -0.0059,
+      "all3_auc_gt0": false,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.771,
+          "a_auc": 0.7585,
+          "d_auc": 0.0125,
+          "c_ba": 0.7007,
+          "a_ba": 0.6767,
+          "d_ba": 0.024,
+          "c_fpr": 0.1236,
+          "a_fpr": 0.1591,
+          "d_fpr": -0.0355,
+          "c_brier": 0.1407,
+          "a_brier": 0.1433,
+          "d_brier": -0.0026
+        },
+        "29": {
+          "c_auc": 0.7226,
+          "a_auc": 0.649,
+          "d_auc": 0.0736,
+          "c_ba": 0.6316,
+          "a_ba": 0.6069,
+          "d_ba": 0.0247,
+          "c_fpr": 0.1494,
+          "a_fpr": 0.2737,
+          "d_fpr": -0.1243,
+          "c_brier": 0.1518,
+          "a_brier": 0.168,
+          "d_brier": -0.0162
+        },
+        "47": {
+          "c_auc": 0.7006,
+          "a_auc": 0.7107,
+          "d_auc": -0.0101,
+          "c_ba": 0.6281,
+          "a_ba": 0.6425,
+          "d_ba": -0.0144,
+          "c_fpr": 0.1938,
+          "a_fpr": 0.1774,
+          "d_fpr": 0.0164,
+          "c_brier": 0.1614,
+          "a_brier": 0.1604,
+          "d_brier": 0.001
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": 0.0253,
+        "delta_auc_ci95": [
+          -0.0025,
+          0.0464
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": 0.0114,
+        "delta_person_ba_ci95": [
+          -0.0122,
+          0.0318
+        ],
+        "delta_person_fpr_point": -0.0479,
+        "delta_person_fpr_ci95": [
+          -0.0803,
+          -0.0171
+        ],
+        "delta_person_brier_point": -0.0059,
+        "delta_person_brier_ci95": [
+          -0.011,
+          -0.0011
+        ]
+      }
+    },
+    "m1_C_aux_psg": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": 0.0354,
+      "mean_d_ba": -0.0148,
+      "mean_d_brier": -0.0075,
+      "all3_auc_gt0": true,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.7764,
+          "a_auc": 0.7585,
+          "d_auc": 0.0179,
+          "c_ba": 0.6504,
+          "a_ba": 0.6767,
+          "d_ba": -0.0263,
+          "c_fpr": 0.0992,
+          "a_fpr": 0.1591,
+          "d_fpr": -0.0599,
+          "c_brier": 0.14,
+          "a_brier": 0.1433,
+          "d_brier": -0.0033
+        },
+        "29": {
+          "c_auc": 0.7283,
+          "a_auc": 0.649,
+          "d_auc": 0.0793,
+          "c_ba": 0.5939,
+          "a_ba": 0.6069,
+          "d_ba": -0.013,
+          "c_fpr": 0.2497,
+          "a_fpr": 0.2737,
+          "d_fpr": -0.024,
+          "c_brier": 0.1509,
+          "a_brier": 0.168,
+          "d_brier": -0.0171
+        },
+        "47": {
+          "c_auc": 0.7198,
+          "a_auc": 0.7107,
+          "d_auc": 0.0091,
+          "c_ba": 0.6375,
+          "a_ba": 0.6425,
+          "d_ba": -0.005,
+          "c_fpr": 0.1751,
+          "a_fpr": 0.1774,
+          "d_fpr": -0.0023,
+          "c_brier": 0.1583,
+          "a_brier": 0.1604,
+          "d_brier": -0.0021
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": 0.0355,
+        "delta_auc_ci95": [
+          -0.0053,
+          0.0675
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": -0.0148,
+        "delta_person_ba_ci95": [
+          -0.0459,
+          0.0105
+        ],
+        "delta_person_fpr_point": -0.0288,
+        "delta_person_fpr_ci95": [
+          -0.0825,
+          0.0142
+        ],
+        "delta_person_brier_point": -0.0075,
+        "delta_person_brier_ci95": [
+          -0.0172,
+          0.0011
+        ]
+      }
+    },
+    "m0_C_selected_eeg": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": -0.0079,
+      "mean_d_ba": -0.0022,
+      "mean_d_brier": 0.0025,
+      "all3_auc_gt0": false,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.8448,
+          "a_auc": 0.862,
+          "d_auc": -0.0172,
+          "c_ba": 0.7206,
+          "a_ba": 0.7208,
+          "d_ba": -0.0002,
+          "c_fpr": 0.1339,
+          "a_fpr": 0.1709,
+          "d_fpr": -0.037,
+          "c_brier": 0.1287,
+          "a_brier": 0.1284,
+          "d_brier": 0.0003
+        },
+        "29": {
+          "c_auc": 0.7901,
+          "a_auc": 0.7696,
+          "d_auc": 0.0205,
+          "c_ba": 0.6227,
+          "a_ba": 0.6195,
+          "d_ba": 0.0032,
+          "c_fpr": 0.1921,
+          "a_fpr": 0.2484,
+          "d_fpr": -0.0563,
+          "c_brier": 0.1361,
+          "a_brier": 0.1393,
+          "d_brier": -0.0032
+        },
+        "47": {
+          "c_auc": 0.7973,
+          "a_auc": 0.8243,
+          "d_auc": -0.027,
+          "c_ba": 0.6075,
+          "a_ba": 0.617,
+          "d_ba": -0.0095,
+          "c_fpr": 0.1726,
+          "a_fpr": 0.1785,
+          "d_fpr": -0.0059,
+          "c_brier": 0.1375,
+          "a_brier": 0.1271,
+          "d_brier": 0.0104
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": -0.0079,
+        "delta_auc_ci95": [
+          -0.0308,
+          0.0162
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": -0.0022,
+        "delta_person_ba_ci95": [
+          -0.0279,
+          0.0172
+        ],
+        "delta_person_fpr_point": -0.0331,
+        "delta_person_fpr_ci95": [
+          -0.0854,
+          0.0017
+        ],
+        "delta_person_brier_point": 0.0025,
+        "delta_person_brier_ci95": [
+          -0.0103,
+          0.0124
+        ]
+      }
+    },
+    "m0_C_selected_psg": {
+      "gate_pass": false,
+      "statistically_supported_ci_lo_gt_0": false,
+      "verdict": "GATE_NOT_PASSED",
+      "mean_d_auc": -0.003,
+      "mean_d_ba": 0.0041,
+      "mean_d_brier": 0.0008,
+      "all3_auc_gt0": false,
+      "all3_ba_gt0": false,
+      "all3_fpr_le_0p02": true,
+      "per_seed": {
+        "11": {
+          "c_auc": 0.8524,
+          "a_auc": 0.862,
+          "d_auc": -0.0096,
+          "c_ba": 0.7151,
+          "a_ba": 0.7208,
+          "d_ba": -0.0057,
+          "c_fpr": 0.1448,
+          "a_fpr": 0.1709,
+          "d_fpr": -0.0261,
+          "c_brier": 0.1258,
+          "a_brier": 0.1284,
+          "d_brier": -0.0026
+        },
+        "29": {
+          "c_auc": 0.8019,
+          "a_auc": 0.7696,
+          "d_auc": 0.0323,
+          "c_ba": 0.6369,
+          "a_ba": 0.6195,
+          "d_ba": 0.0174,
+          "c_fpr": 0.2012,
+          "a_fpr": 0.2484,
+          "d_fpr": -0.0472,
+          "c_brier": 0.1325,
+          "a_brier": 0.1393,
+          "d_brier": -0.0068
+        },
+        "47": {
+          "c_auc": 0.7927,
+          "a_auc": 0.8243,
+          "d_auc": -0.0316,
+          "c_ba": 0.6176,
+          "a_ba": 0.617,
+          "d_ba": 0.0006,
+          "c_fpr": 0.1773,
+          "a_fpr": 0.1785,
+          "d_fpr": -0.0012,
+          "c_brier": 0.1388,
+          "a_brier": 0.1271,
+          "d_brier": 0.0117
+        }
+      },
+      "bootstrap_5000_vs_A_net": {
+        "n_boot_requested": 5000,
+        "n_boot_valid": 5000,
+        "dropped_boot_frac": 0.0,
+        "delta_auc_point": -0.003,
+        "delta_auc_ci95": [
+          -0.0391,
+          0.0221
+        ],
+        "delta_auc_ci_lower_gt_0": false,
+        "delta_person_ba_point": 0.0041,
+        "delta_person_ba_ci95": [
+          -0.0225,
+          0.0262
+        ],
+        "delta_person_fpr_point": -0.0249,
+        "delta_person_fpr_ci95": [
+          -0.079,
+          0.0114
+        ],
+        "delta_person_brier_point": 0.0008,
+        "delta_person_brier_ci95": [
+          -0.0132,
+          0.0133
+        ]
+      }
+    }
+  },
+  "paired_bootstrap_5000_vs_A_best": {
+    "m0_C_aux_eeg": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0101,
+      "delta_auc_ci95": [
+        -0.0312,
+        0.0107
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0217,
+      "delta_person_ba_ci95": [
+        -0.0784,
+        0.0124
+      ],
+      "delta_person_fpr_point": -0.0607,
+      "delta_person_fpr_ci95": [
+        -0.1678,
+        0.002
+      ],
+      "delta_person_brier_point": 0.0086,
+      "delta_person_brier_ci95": [
+        0.0031,
+        0.0148
+      ]
+    },
+    "m0_C_aux_psg": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0052,
+      "delta_auc_ci95": [
+        -0.0385,
+        0.0177
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0176,
+      "delta_person_ba_ci95": [
+        -0.0903,
+        0.0256
+      ],
+      "delta_person_fpr_point": -0.0564,
+      "delta_person_fpr_ci95": [
+        -0.1728,
+        0.012
+      ],
+      "delta_person_brier_point": 0.007,
+      "delta_person_brier_ci95": [
+        -0.002,
+        0.0168
+      ]
+    },
+    "m0_C_aux_shifted_ctrl": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0048,
+      "delta_auc_ci95": [
+        -0.0291,
+        0.0164
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.035,
+      "delta_person_ba_ci95": [
+        -0.1097,
+        0.0099
+      ],
+      "delta_person_fpr_point": -0.0717,
+      "delta_person_fpr_ci95": [
+        -0.1974,
+        0.0017
+      ],
+      "delta_person_brier_point": 0.0066,
+      "delta_person_brier_ci95": [
+        -0.0023,
+        0.0157
+      ]
+    },
+    "m0_C_full_kd_eeg": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0106,
+      "delta_auc_ci95": [
+        -0.0322,
+        0.0106
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0198,
+      "delta_person_ba_ci95": [
+        -0.0744,
+        0.0127
+      ],
+      "delta_person_fpr_point": -0.0647,
+      "delta_person_fpr_ci95": [
+        -0.1796,
+        0.002
+      ],
+      "delta_person_brier_point": 0.0087,
+      "delta_person_brier_ci95": [
+        0.0031,
+        0.0149
+      ]
+    },
+    "m0_C_full_kd_psg": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0057,
+      "delta_auc_ci95": [
+        -0.0397,
+        0.0176
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0135,
+      "delta_person_ba_ci95": [
+        -0.0768,
+        0.0256
+      ],
+      "delta_person_fpr_point": -0.0564,
+      "delta_person_fpr_ci95": [
+        -0.1728,
+        0.012
+      ],
+      "delta_person_brier_point": 0.007,
+      "delta_person_brier_ci95": [
+        -0.002,
+        0.0168
+      ]
+    },
+    "m0_C_selected_eeg": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0106,
+      "delta_auc_ci95": [
+        -0.0322,
+        0.0106
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0198,
+      "delta_person_ba_ci95": [
+        -0.0744,
+        0.0127
+      ],
+      "delta_person_fpr_point": -0.0647,
+      "delta_person_fpr_ci95": [
+        -0.1796,
+        0.002
+      ],
+      "delta_person_brier_point": 0.0087,
+      "delta_person_brier_ci95": [
+        0.0031,
+        0.0149
+      ]
+    },
+    "m0_C_selected_psg": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0057,
+      "delta_auc_ci95": [
+        -0.0397,
+        0.0176
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0135,
+      "delta_person_ba_ci95": [
+        -0.0768,
+        0.0256
+      ],
+      "delta_person_fpr_point": -0.0564,
+      "delta_person_fpr_ci95": [
+        -0.1728,
+        0.012
+      ],
+      "delta_person_brier_point": 0.007,
+      "delta_person_brier_ci95": [
+        -0.002,
+        0.0168
+      ]
+    }
+  },
+  "c_selected_eeg_by_fold": {
+    "2": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.8193,
+        "m0_C_full_kd_eeg": 0.8193
+      }
+    },
+    "3": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.8051,
+        "m0_C_full_kd_eeg": 0.8051
+      }
+    },
+    "4": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.7981,
+        "m0_C_full_kd_eeg": 0.7981
+      }
+    },
+    "5": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.6905,
+        "m0_C_full_kd_eeg": 0.6905
+      }
+    },
+    "6": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.8061,
+        "m0_C_full_kd_eeg": 0.8061
+      }
+    },
+    "7": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.7724,
+        "m0_C_full_kd_eeg": 0.7724
+      }
+    },
+    "8": {
+      "winner": "m0_C_full_kd_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.6602,
+        "m0_C_full_kd_eeg": 0.6623
+      }
+    },
+    "9": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.7484,
+        "m0_C_full_kd_eeg": 0.7484
+      }
+    },
+    "10": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.8115,
+        "m0_C_full_kd_eeg": 0.8115
+      }
+    },
+    "11": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.7427,
+        "m0_C_full_kd_eeg": 0.7427
+      }
+    },
+    "12": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.813,
+        "m0_C_full_kd_eeg": 0.813
+      }
+    },
+    "13": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.7783,
+        "m0_C_full_kd_eeg": 0.7783
+      }
+    },
+    "14": {
+      "winner": "m0_C_aux_eeg",
+      "inner_aucs": {
+        "m0_C_aux_eeg": 0.7225,
+        "m0_C_full_kd_eeg": 0.7225
+      }
+    }
+  },
+  "c_selected_psg_by_fold": {
+    "2": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.8217,
+        "m0_C_full_kd_psg": 0.8217
+      }
+    },
+    "3": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.8096,
+        "m0_C_full_kd_psg": 0.8096
+      }
+    },
+    "4": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.7664,
+        "m0_C_full_kd_psg": 0.7664
+      }
+    },
+    "5": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.6992,
+        "m0_C_full_kd_psg": 0.6992
+      }
+    },
+    "6": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.8011,
+        "m0_C_full_kd_psg": 0.8011
+      }
+    },
+    "7": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.7697,
+        "m0_C_full_kd_psg": 0.7697
+      }
+    },
+    "8": {
+      "winner": "m0_C_full_kd_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.667,
+        "m0_C_full_kd_psg": 0.675
+      }
+    },
+    "9": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.7555,
+        "m0_C_full_kd_psg": 0.7555
+      }
+    },
+    "10": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.8052,
+        "m0_C_full_kd_psg": 0.8052
+      }
+    },
+    "11": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.7419,
+        "m0_C_full_kd_psg": 0.7419
+      }
+    },
+    "12": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.8242,
+        "m0_C_full_kd_psg": 0.8242
+      }
+    },
+    "13": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.7831,
+        "m0_C_full_kd_psg": 0.7831
+      }
+    },
+    "14": {
+      "winner": "m0_C_aux_psg",
+      "inner_aucs": {
+        "m0_C_aux_psg": 0.7164,
+        "m0_C_full_kd_psg": 0.7164
+      }
+    }
+  },
+  "elapsed_s": 2867.57
+}

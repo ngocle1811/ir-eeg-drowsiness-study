@@ -66,3 +66,16 @@
   - **Cổng KD (P3.2):** `T_gated_eeg` đạt **`1/13` lượt ngoài** (Người 8), `T_gated_psg` đạt **`1/13` lượt ngoài** (Người 8), `T_gated_nofz` đạt `0/13`. P4 chỉ bật KD ở đúng lượt đạt cổng và fallback `C_aux` ở 12 lượt tắt.
   - **Cổng AUX (P3.3 — độc lập KD):** **AUX-core MỞ** (chạy cố định `C_aux_eeg`, `C_aux_psg`, và `C_aux_shifted_control`); **AUX-evidence KHÔNG mở thêm biến thể dò tìm** (chuỗi phiên ≤ 9 phút có xu hướng thời gian, `p = undefined`, dấu tương quan cá nhân phân tán).
 - **Trạng thái P3:** **HOÀN TẤT** — gắn tag `v2-p3-teacher-evaluated` và tách nhánh `exp/v2-p4-crossmodal-distill`.
+
+---
+
+## Cập nhật P4 — Trò chỉ camera & Cổng lợi ích P4 (`exp/v2-p4-crossmodal-distill`)
+
+- **Nhánh nguồn:** `v2-p3-teacher-evaluated` (`ac03279`).
+- **Kết quả bài chính `M1a-assess` Mode 0 (`N = 244` phút, 3 seed `[11, 29, 47]`, so trực tiếp `A_net = 0,8186`, `pBA = 0,6524`):**
+  - Họ chính `EEG-only`: `C_aux_eeg = 0,8112` (`ΔAUC = −0,0074`, CI `[−0,0293, +0,0165]`), `C_full_kd_eeg` (bật KD ở 1/13 lượt P8) = `0,8107` (`ΔAUC = −0,0079`), `C_selected_eeg = 0,8107` → **KHÔNG ĐẠT Cổng P4**.
+  - Họ phụ `EEG+EOG`: `C_aux_psg = 0,8161` (`ΔAUC = −0,0025`, CI `[−0,0382, +0,0221]`), `C_full_kd_psg = 0,8157` (`ΔAUC = −0,0030`) → **KHÔNG ĐẠT Cổng P4**.
+  - Đối chứng cơ chế dịch lệch thời gian `C_aux_shifted_ctrl = 0,8165` (tương đương `C_aux_eeg`), củng cố kết luận âm ở Mode 0.
+  - Chế độ phụ Mode 1 (không đổi cổng chính): `m1_C_aux_eeg = 0,7314` (`+0,0253` vs `A_net` Mode 1 `0,7061`), `m1_C_aux_psg = 0,7415` (`+0,0354`), đều chưa đạt cổng P4 và thấp xa `A_net` Mode 0.
+- **Kiểm tra chạy độc lập chỉ camera:** ĐẠT (`head_aux` đã gỡ sạch, `max_diff = 0,0` trên 5 mẫu tham chiếu và 1 phiên liên tục 9 phút, không đọc EEG/EOG/nhãn).
+- **Quyết định:** Giữ kết quả âm trung thực của P4, hoãn căn chỉnh tầng ẩn, giữ ứng viên chỉ camera thuần **`A_net` (24 kênh, Mode 0)** cho khóa cuối P6. Gắn tag `v2-p4-distill-result`.
