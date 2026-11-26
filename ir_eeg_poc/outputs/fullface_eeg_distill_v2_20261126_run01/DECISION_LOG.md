@@ -66,3 +66,15 @@
   - **Cổng KD (P3.2):** `T_gated_eeg` đạt **`1/13` lượt ngoài** (Người 8), `T_gated_psg` đạt **`1/13` lượt ngoài** (Người 8), `T_gated_nofz` đạt `0/13`. P4 chỉ bật KD ở đúng lượt đạt cổng và fallback `C_aux` ở 12 lượt tắt.
   - **Cổng AUX (P3.3 — độc lập KD):** **AUX-core MỞ** (chạy cố định `C_aux_eeg`, `C_aux_psg`, và `C_aux_shifted_control`); **AUX-evidence KHÔNG mở thêm biến thể dò tìm** (chuỗi phiên ≤ 9 phút có xu hướng thời gian, `p = undefined`, dấu tương quan cá nhân phân tán).
 - **Trạng thái P3:** **HOÀN TẤT** — gắn tag `v2-p3-teacher-evaluated` và tách nhánh `exp/v2-p4-crossmodal-distill`.
+
+---
+
+## Cập nhật P5A-1 — Khảo sát cấu hình điện cực trên Cui (`exp/v2-p5a-eeg-hardware-cui`)
+
+- **Nhánh nguồn:** `v2-p3-teacher-evaluated` (`ac03279`). Không tải thêm dữ liệu ngoài.
+- **Kết quả chính trên 11 người Cui LOPO (đoạn 3 giây):**
+  - `B1` phổ 3s: `5ch_drozy` = `0,6770` → `7ch_drozy_plus_O1_O2` = **`0,7196`** (`ΔAUC = +0,0426`, 95% CI `[+0,0075, +0,0685]`) và vượt đối chứng cùng 7 kênh không chẩm `7ch_drozy_plus_F3_F4_ctrl` (`0,6461`, `ΔAUC = +0,0734`, CI `[+0,0337, +0,1042]`).
+  - `EEGNet 3s` (3 seed): `5ch_drozy` = `0,7123` (`1.657` params) → `7ch_drozy_plus_O1_O2` = **`0,7174`** (`pBA = 0,7063`, `1.673` params) vs `7ch_drozy_plus_F3_F4_ctrl` = `0,7022` (`pBA = 0,6857`, `1.673` params).
+  - `4ch_O1_O2_Fp1_Fp2` yếu nhất (`0,6089` / `0,6417`); `30ch` vs `27ch_no_occipital` tương đương trên `B1` (`0,7463` vs `0,7487`).
+- **Giới hạn bắt buộc:** Chỉ phản ánh ảnh hưởng cấu hình kênh trên Cui với thuật toán 3s này, không phải trần phần cứng DROZY.
+- **Trạng thái P5A-1:** **HOÀN TẤT** — gắn tag `v2-p5a-cui-channels`. Nhánh tùy chọn **P5A-2 (SEED-VIG)** chưa tải vì cần người dùng xác nhận nguồn, giấy phép và dung lượng trước tải.
