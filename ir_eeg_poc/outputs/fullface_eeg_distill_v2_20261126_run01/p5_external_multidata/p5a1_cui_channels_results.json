@@ -1,0 +1,1059 @@
+{
+  "scope_disclaimer": "Measures the effect of EEG electrode configuration on the Cui driving dataset (11 subjects, 3s offline-ICA segments) using these specific 3s algorithms (B1 spectral logistic and 3s EEGNet). Does NOT define a DROZY hardware ceiling and does NOT predict exact DROZY gains from adding occipital electrodes.",
+  "n_samples": 2952,
+  "n_subjects": 11,
+  "eval_invariance_max_diff": 7.450580596923828e-09,
+  "B1_3s_spectral": {
+    "30ch_full": {
+      "n_channels": 30,
+      "channels": [
+        "Fp1",
+        "Fp2",
+        "F7",
+        "F3",
+        "Fz",
+        "F4",
+        "F8",
+        "FT7",
+        "FC3",
+        "FCZ",
+        "FC4",
+        "FT8",
+        "T3",
+        "C3",
+        "Cz",
+        "C4",
+        "T4",
+        "TP7",
+        "CP3",
+        "CPz",
+        "CP4",
+        "TP8",
+        "T5",
+        "P3",
+        "PZ",
+        "P4",
+        "T6",
+        "O1",
+        "Oz",
+        "O2"
+      ],
+      "b1_n_features": 240,
+      "b1_n_params": 241,
+      "metrics": {
+        "n": 2952,
+        "n_pos": 1221,
+        "pooled_auc": 0.7463,
+        "pooled_ba": 0.7059,
+        "pooled_brier": 0.2224,
+        "pooled_acc": 0.7033,
+        "person_ba": 0.6925,
+        "person_recall": 0.7064,
+        "person_fpr": 0.3213,
+        "person_brier": 0.2294,
+        "within_person_auc_mean": 0.7561,
+        "n_subjects_auc_defined": 11,
+        "n_subjects_total": 11
+      }
+    },
+    "27ch_no_occipital": {
+      "n_channels": 27,
+      "channels": [
+        "Fp1",
+        "Fp2",
+        "F7",
+        "F3",
+        "Fz",
+        "F4",
+        "F8",
+        "FT7",
+        "FC3",
+        "FCZ",
+        "FC4",
+        "FT8",
+        "T3",
+        "C3",
+        "Cz",
+        "C4",
+        "T4",
+        "TP7",
+        "CP3",
+        "CPz",
+        "CP4",
+        "TP8",
+        "T5",
+        "P3",
+        "PZ",
+        "P4",
+        "T6"
+      ],
+      "b1_n_features": 216,
+      "b1_n_params": 217,
+      "metrics": {
+        "n": 2952,
+        "n_pos": 1221,
+        "pooled_auc": 0.7487,
+        "pooled_ba": 0.7023,
+        "pooled_brier": 0.219,
+        "pooled_acc": 0.6978,
+        "person_ba": 0.6803,
+        "person_recall": 0.7077,
+        "person_fpr": 0.3472,
+        "person_brier": 0.2284,
+        "within_person_auc_mean": 0.7392,
+        "n_subjects_auc_defined": 11,
+        "n_subjects_total": 11
+      }
+    },
+    "4ch_O1_O2_Fp1_Fp2": {
+      "n_channels": 4,
+      "channels": [
+        "O1",
+        "O2",
+        "Fp1",
+        "Fp2"
+      ],
+      "b1_n_features": 32,
+      "b1_n_params": 33,
+      "metrics": {
+        "n": 2952,
+        "n_pos": 1221,
+        "pooled_auc": 0.6089,
+        "pooled_ba": 0.5994,
+        "pooled_brier": 0.2635,
+        "pooled_acc": 0.6067,
+        "person_ba": 0.6386,
+        "person_recall": 0.5816,
+        "person_fpr": 0.3043,
+        "person_brier": 0.2511,
+        "within_person_auc_mean": 0.703,
+        "n_subjects_auc_defined": 11,
+        "n_subjects_total": 11
+      }
+    },
+    "5ch_drozy": {
+      "n_channels": 5,
+      "channels": [
+        "Fz",
+        "Cz",
+        "C3",
+        "C4",
+        "PZ"
+      ],
+      "b1_n_features": 40,
+      "b1_n_params": 41,
+      "metrics": {
+        "n": 2952,
+        "n_pos": 1221,
+        "pooled_auc": 0.677,
+        "pooled_ba": 0.6438,
+        "pooled_brier": 0.2416,
+        "pooled_acc": 0.6446,
+        "person_ba": 0.6771,
+        "person_recall": 0.6511,
+        "person_fpr": 0.2968,
+        "person_brier": 0.2378,
+        "within_person_auc_mean": 0.7595,
+        "n_subjects_auc_defined": 11,
+        "n_subjects_total": 11
+      }
+    },
+    "7ch_drozy_plus_O1_O2": {
+      "n_channels": 7,
+      "channels": [
+        "Fz",
+        "Cz",
+        "C3",
+        "C4",
+        "PZ",
+        "O1",
+        "O2"
+      ],
+      "b1_n_features": 56,
+      "b1_n_params": 57,
+      "metrics": {
+        "n": 2952,
+        "n_pos": 1221,
+        "pooled_auc": 0.7196,
+        "pooled_ba": 0.6453,
+        "pooled_brier": 0.2271,
+        "pooled_acc": 0.6497,
+        "person_ba": 0.6792,
+        "person_recall": 0.6389,
+        "person_fpr": 0.2805,
+        "person_brier": 0.2223,
+        "within_person_auc_mean": 0.7817,
+        "n_subjects_auc_defined": 11,
+        "n_subjects_total": 11
+      }
+    },
+    "7ch_drozy_plus_F3_F4_ctrl": {
+      "n_channels": 7,
+      "channels": [
+        "Fz",
+        "Cz",
+        "C3",
+        "C4",
+        "PZ",
+        "F3",
+        "F4"
+      ],
+      "b1_n_features": 56,
+      "b1_n_params": 57,
+      "metrics": {
+        "n": 2952,
+        "n_pos": 1221,
+        "pooled_auc": 0.6461,
+        "pooled_ba": 0.5982,
+        "pooled_brier": 0.2579,
+        "pooled_acc": 0.5874,
+        "person_ba": 0.65,
+        "person_recall": 0.6789,
+        "person_fpr": 0.3789,
+        "person_brier": 0.2525,
+        "within_person_auc_mean": 0.7351,
+        "n_subjects_auc_defined": 11,
+        "n_subjects_total": 11
+      }
+    }
+  },
+  "EEGNet_3s_mean3": {
+    "30ch_full": {
+      "n_channels": 30,
+      "channels": [
+        "Fp1",
+        "Fp2",
+        "F7",
+        "F3",
+        "Fz",
+        "F4",
+        "F8",
+        "FT7",
+        "FC3",
+        "FCZ",
+        "FC4",
+        "FT8",
+        "T3",
+        "C3",
+        "Cz",
+        "C4",
+        "T4",
+        "TP7",
+        "CP3",
+        "CPz",
+        "CP4",
+        "TP8",
+        "T5",
+        "P3",
+        "PZ",
+        "P4",
+        "T6",
+        "O1",
+        "Oz",
+        "O2"
+      ],
+      "eegnet_n_params": 1857,
+      "mean3": {
+        "pooled_auc": 0.7041,
+        "pooled_auc_per_seed": [
+          0.7077,
+          0.7017,
+          0.703
+        ],
+        "person_ba": 0.6857,
+        "person_ba_per_seed": [
+          0.6839,
+          0.6839,
+          0.6894
+        ],
+        "person_recall": 0.6513,
+        "person_recall_per_seed": [
+          0.6427,
+          0.6939,
+          0.6172
+        ],
+        "person_fpr": 0.2798,
+        "person_fpr_per_seed": [
+          0.275,
+          0.3262,
+          0.2383
+        ],
+        "person_brier": 0.2281,
+        "person_brier_per_seed": [
+          0.2232,
+          0.233,
+          0.2281
+        ],
+        "within_person_auc_mean": 0.7713,
+        "within_person_auc_mean_per_seed": [
+          0.759,
+          0.7779,
+          0.7769
+        ]
+      },
+      "per_seed": {
+        "11": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7077,
+          "pooled_ba": 0.6731,
+          "pooled_brier": 0.2309,
+          "pooled_acc": 0.6795,
+          "person_ba": 0.6839,
+          "person_recall": 0.6427,
+          "person_fpr": 0.275,
+          "person_brier": 0.2232,
+          "within_person_auc_mean": 0.759,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "29": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7017,
+          "pooled_ba": 0.6568,
+          "pooled_brier": 0.2461,
+          "pooled_acc": 0.6538,
+          "person_ba": 0.6839,
+          "person_recall": 0.6939,
+          "person_fpr": 0.3262,
+          "person_brier": 0.233,
+          "within_person_auc_mean": 0.7779,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "47": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.703,
+          "pooled_ba": 0.6573,
+          "pooled_brier": 0.2352,
+          "pooled_acc": 0.6629,
+          "person_ba": 0.6894,
+          "person_recall": 0.6172,
+          "person_fpr": 0.2383,
+          "person_brier": 0.2281,
+          "within_person_auc_mean": 0.7769,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        }
+      }
+    },
+    "27ch_no_occipital": {
+      "n_channels": 27,
+      "channels": [
+        "Fp1",
+        "Fp2",
+        "F7",
+        "F3",
+        "Fz",
+        "F4",
+        "F8",
+        "FT7",
+        "FC3",
+        "FCZ",
+        "FC4",
+        "FT8",
+        "T3",
+        "C3",
+        "Cz",
+        "C4",
+        "T4",
+        "TP7",
+        "CP3",
+        "CPz",
+        "CP4",
+        "TP8",
+        "T5",
+        "P3",
+        "PZ",
+        "P4",
+        "T6"
+      ],
+      "eegnet_n_params": 1833,
+      "mean3": {
+        "pooled_auc": 0.7368,
+        "pooled_auc_per_seed": [
+          0.7455,
+          0.7009,
+          0.7639
+        ],
+        "person_ba": 0.7028,
+        "person_ba_per_seed": [
+          0.7198,
+          0.6773,
+          0.7112
+        ],
+        "person_recall": 0.6922,
+        "person_recall_per_seed": [
+          0.7217,
+          0.6663,
+          0.6885
+        ],
+        "person_fpr": 0.2866,
+        "person_fpr_per_seed": [
+          0.282,
+          0.3117,
+          0.2662
+        ],
+        "person_brier": 0.2105,
+        "person_brier_per_seed": [
+          0.2078,
+          0.2287,
+          0.195
+        ],
+        "within_person_auc_mean": 0.7727,
+        "within_person_auc_mean_per_seed": [
+          0.7849,
+          0.7671,
+          0.7662
+        ]
+      },
+      "per_seed": {
+        "11": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7455,
+          "pooled_ba": 0.7064,
+          "pooled_brier": 0.2171,
+          "pooled_acc": 0.7033,
+          "person_ba": 0.7198,
+          "person_recall": 0.7217,
+          "person_fpr": 0.282,
+          "person_brier": 0.2078,
+          "within_person_auc_mean": 0.7849,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "29": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7009,
+          "pooled_ba": 0.6576,
+          "pooled_brier": 0.2363,
+          "pooled_acc": 0.6555,
+          "person_ba": 0.6773,
+          "person_recall": 0.6663,
+          "person_fpr": 0.3117,
+          "person_brier": 0.2287,
+          "within_person_auc_mean": 0.7671,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "47": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7639,
+          "pooled_ba": 0.7026,
+          "pooled_brier": 0.2054,
+          "pooled_acc": 0.7046,
+          "person_ba": 0.7112,
+          "person_recall": 0.6885,
+          "person_fpr": 0.2662,
+          "person_brier": 0.195,
+          "within_person_auc_mean": 0.7662,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        }
+      }
+    },
+    "4ch_O1_O2_Fp1_Fp2": {
+      "n_channels": 4,
+      "channels": [
+        "O1",
+        "O2",
+        "Fp1",
+        "Fp2"
+      ],
+      "eegnet_n_params": 1649,
+      "mean3": {
+        "pooled_auc": 0.6417,
+        "pooled_auc_per_seed": [
+          0.629,
+          0.6381,
+          0.6579
+        ],
+        "person_ba": 0.6605,
+        "person_ba_per_seed": [
+          0.6318,
+          0.6715,
+          0.6781
+        ],
+        "person_recall": 0.6225,
+        "person_recall_per_seed": [
+          0.5391,
+          0.6413,
+          0.6872
+        ],
+        "person_fpr": 0.3016,
+        "person_fpr_per_seed": [
+          0.2755,
+          0.2982,
+          0.3311
+        ],
+        "person_brier": 0.2366,
+        "person_brier_per_seed": [
+          0.2419,
+          0.2364,
+          0.2316
+        ],
+        "within_person_auc_mean": 0.7513,
+        "within_person_auc_mean_per_seed": [
+          0.7358,
+          0.7592,
+          0.7588
+        ]
+      },
+      "per_seed": {
+        "11": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.629,
+          "pooled_ba": 0.5778,
+          "pooled_brier": 0.2515,
+          "pooled_acc": 0.5955,
+          "person_ba": 0.6318,
+          "person_recall": 0.5391,
+          "person_fpr": 0.2755,
+          "person_brier": 0.2419,
+          "within_person_auc_mean": 0.7358,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "29": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.6381,
+          "pooled_ba": 0.6134,
+          "pooled_brier": 0.2484,
+          "pooled_acc": 0.6155,
+          "person_ba": 0.6715,
+          "person_recall": 0.6413,
+          "person_fpr": 0.2982,
+          "person_brier": 0.2364,
+          "within_person_auc_mean": 0.7592,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "47": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.6579,
+          "pooled_ba": 0.6397,
+          "pooled_brier": 0.2455,
+          "pooled_acc": 0.6358,
+          "person_ba": 0.6781,
+          "person_recall": 0.6872,
+          "person_fpr": 0.3311,
+          "person_brier": 0.2316,
+          "within_person_auc_mean": 0.7588,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        }
+      }
+    },
+    "5ch_drozy": {
+      "n_channels": 5,
+      "channels": [
+        "Fz",
+        "Cz",
+        "C3",
+        "C4",
+        "PZ"
+      ],
+      "eegnet_n_params": 1657,
+      "mean3": {
+        "pooled_auc": 0.7123,
+        "pooled_auc_per_seed": [
+          0.7234,
+          0.7011,
+          0.7123
+        ],
+        "person_ba": 0.6947,
+        "person_ba_per_seed": [
+          0.6957,
+          0.6971,
+          0.6913
+        ],
+        "person_recall": 0.7228,
+        "person_recall_per_seed": [
+          0.7,
+          0.7549,
+          0.7134
+        ],
+        "person_fpr": 0.3334,
+        "person_fpr_per_seed": [
+          0.3086,
+          0.3607,
+          0.3309
+        ],
+        "person_brier": 0.2239,
+        "person_brier_per_seed": [
+          0.217,
+          0.2299,
+          0.2249
+        ],
+        "within_person_auc_mean": 0.7941,
+        "within_person_auc_mean_per_seed": [
+          0.8012,
+          0.7853,
+          0.7957
+        ]
+      },
+      "per_seed": {
+        "11": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7234,
+          "pooled_ba": 0.6773,
+          "pooled_brier": 0.2242,
+          "pooled_acc": 0.6768,
+          "person_ba": 0.6957,
+          "person_recall": 0.7,
+          "person_fpr": 0.3086,
+          "person_brier": 0.217,
+          "within_person_auc_mean": 0.8012,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "29": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7011,
+          "pooled_ba": 0.6769,
+          "pooled_brier": 0.2356,
+          "pooled_acc": 0.6677,
+          "person_ba": 0.6971,
+          "person_recall": 0.7549,
+          "person_fpr": 0.3607,
+          "person_brier": 0.2299,
+          "within_person_auc_mean": 0.7853,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "47": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7123,
+          "pooled_ba": 0.6635,
+          "pooled_brier": 0.2332,
+          "pooled_acc": 0.6582,
+          "person_ba": 0.6913,
+          "person_recall": 0.7134,
+          "person_fpr": 0.3309,
+          "person_brier": 0.2249,
+          "within_person_auc_mean": 0.7957,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        }
+      }
+    },
+    "7ch_drozy_plus_O1_O2": {
+      "n_channels": 7,
+      "channels": [
+        "Fz",
+        "Cz",
+        "C3",
+        "C4",
+        "PZ",
+        "O1",
+        "O2"
+      ],
+      "eegnet_n_params": 1673,
+      "mean3": {
+        "pooled_auc": 0.7174,
+        "pooled_auc_per_seed": [
+          0.7159,
+          0.7166,
+          0.7197
+        ],
+        "person_ba": 0.7063,
+        "person_ba_per_seed": [
+          0.7182,
+          0.7059,
+          0.6947
+        ],
+        "person_recall": 0.7407,
+        "person_recall_per_seed": [
+          0.7435,
+          0.7591,
+          0.7194
+        ],
+        "person_fpr": 0.3281,
+        "person_fpr_per_seed": [
+          0.3071,
+          0.3472,
+          0.33
+        ],
+        "person_brier": 0.2222,
+        "person_brier_per_seed": [
+          0.2242,
+          0.2214,
+          0.2209
+        ],
+        "within_person_auc_mean": 0.8002,
+        "within_person_auc_mean_per_seed": [
+          0.8023,
+          0.7923,
+          0.8059
+        ]
+      },
+      "per_seed": {
+        "11": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7159,
+          "pooled_ba": 0.696,
+          "pooled_brier": 0.2305,
+          "pooled_acc": 0.6928,
+          "person_ba": 0.7182,
+          "person_recall": 0.7435,
+          "person_fpr": 0.3071,
+          "person_brier": 0.2242,
+          "within_person_auc_mean": 0.8023,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "29": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7166,
+          "pooled_ba": 0.6855,
+          "pooled_brier": 0.2238,
+          "pooled_acc": 0.6768,
+          "person_ba": 0.7059,
+          "person_recall": 0.7591,
+          "person_fpr": 0.3472,
+          "person_brier": 0.2214,
+          "within_person_auc_mean": 0.7923,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "47": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7197,
+          "pooled_ba": 0.6773,
+          "pooled_brier": 0.226,
+          "pooled_acc": 0.6751,
+          "person_ba": 0.6947,
+          "person_recall": 0.7194,
+          "person_fpr": 0.33,
+          "person_brier": 0.2209,
+          "within_person_auc_mean": 0.8059,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        }
+      }
+    },
+    "7ch_drozy_plus_F3_F4_ctrl": {
+      "n_channels": 7,
+      "channels": [
+        "Fz",
+        "Cz",
+        "C3",
+        "C4",
+        "PZ",
+        "F3",
+        "F4"
+      ],
+      "eegnet_n_params": 1673,
+      "mean3": {
+        "pooled_auc": 0.7022,
+        "pooled_auc_per_seed": [
+          0.7243,
+          0.6985,
+          0.6837
+        ],
+        "person_ba": 0.6857,
+        "person_ba_per_seed": [
+          0.6795,
+          0.7019,
+          0.6758
+        ],
+        "person_recall": 0.7052,
+        "person_recall_per_seed": [
+          0.7226,
+          0.7041,
+          0.6889
+        ],
+        "person_fpr": 0.3337,
+        "person_fpr_per_seed": [
+          0.3635,
+          0.3002,
+          0.3374
+        ],
+        "person_brier": 0.2278,
+        "person_brier_per_seed": [
+          0.2207,
+          0.2265,
+          0.2361
+        ],
+        "within_person_auc_mean": 0.7889,
+        "within_person_auc_mean_per_seed": [
+          0.7897,
+          0.7929,
+          0.7842
+        ]
+      },
+      "per_seed": {
+        "11": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.7243,
+          "pooled_ba": 0.6727,
+          "pooled_brier": 0.2227,
+          "pooled_acc": 0.6663,
+          "person_ba": 0.6795,
+          "person_recall": 0.7226,
+          "person_fpr": 0.3635,
+          "person_brier": 0.2207,
+          "within_person_auc_mean": 0.7897,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "29": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.6985,
+          "pooled_ba": 0.6687,
+          "pooled_brier": 0.2349,
+          "pooled_acc": 0.6667,
+          "person_ba": 0.7019,
+          "person_recall": 0.7041,
+          "person_fpr": 0.3002,
+          "person_brier": 0.2265,
+          "within_person_auc_mean": 0.7929,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        },
+        "47": {
+          "n": 2952,
+          "n_pos": 1221,
+          "pooled_auc": 0.6837,
+          "pooled_ba": 0.6634,
+          "pooled_brier": 0.2448,
+          "pooled_acc": 0.6609,
+          "person_ba": 0.6758,
+          "person_recall": 0.6889,
+          "person_fpr": 0.3374,
+          "person_brier": 0.2361,
+          "within_person_auc_mean": 0.7842,
+          "n_subjects_auc_defined": 11,
+          "n_subjects_total": 11
+        }
+      }
+    }
+  },
+  "controlled_comparisons_boot5000": {
+    "B1_30ch_vs_27ch_no_occipital": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0025,
+      "delta_auc_ci95": [
+        -0.0301,
+        0.021
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": 0.0123,
+      "delta_person_ba_ci95": [
+        0.001,
+        0.0241
+      ],
+      "delta_person_fpr_point": -0.0259,
+      "delta_person_fpr_ci95": [
+        -0.0677,
+        0.0114
+      ],
+      "delta_person_brier_point": 0.0011,
+      "delta_person_brier_ci95": [
+        -0.0137,
+        0.0194
+      ]
+    },
+    "EEGNet3s_30ch_vs_27ch_no_occipital": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0326,
+      "delta_auc_ci95": [
+        -0.0668,
+        0.0069
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0171,
+      "delta_person_ba_ci95": [
+        -0.0548,
+        0.0166
+      ],
+      "delta_person_fpr_point": -0.0068,
+      "delta_person_fpr_ci95": [
+        -0.0702,
+        0.0604
+      ],
+      "delta_person_brier_point": 0.0176,
+      "delta_person_brier_ci95": [
+        0.0015,
+        0.0372
+      ]
+    },
+    "B1_7ch_drozy_O1O2_vs_5ch_drozy": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": 0.0426,
+      "delta_auc_ci95": [
+        0.0075,
+        0.0685
+      ],
+      "delta_auc_ci_lower_gt_0": true,
+      "delta_person_ba_point": 0.0021,
+      "delta_person_ba_ci95": [
+        -0.0286,
+        0.0293
+      ],
+      "delta_person_fpr_point": -0.0163,
+      "delta_person_fpr_ci95": [
+        -0.0634,
+        0.0306
+      ],
+      "delta_person_brier_point": -0.0155,
+      "delta_person_brier_ci95": [
+        -0.0315,
+        0.0031
+      ]
+    },
+    "EEGNet3s_7ch_drozy_O1O2_vs_5ch_drozy": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": 0.0051,
+      "delta_auc_ci95": [
+        -0.0205,
+        0.0272
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": 0.0116,
+      "delta_person_ba_ci95": [
+        -0.0246,
+        0.0492
+      ],
+      "delta_person_fpr_point": -0.0053,
+      "delta_person_fpr_ci95": [
+        -0.1051,
+        0.0813
+      ],
+      "delta_person_brier_point": -0.0018,
+      "delta_person_brier_ci95": [
+        -0.0122,
+        0.0083
+      ]
+    },
+    "B1_7ch_drozy_O1O2_vs_7ch_drozy_F3F4_ctrl": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": 0.0734,
+      "delta_auc_ci95": [
+        0.0337,
+        0.1042
+      ],
+      "delta_auc_ci_lower_gt_0": true,
+      "delta_person_ba_point": 0.0291,
+      "delta_person_ba_ci95": [
+        -0.0141,
+        0.0675
+      ],
+      "delta_person_fpr_point": -0.0983,
+      "delta_person_fpr_ci95": [
+        -0.1905,
+        -0.012
+      ],
+      "delta_person_brier_point": -0.0302,
+      "delta_person_brier_ci95": [
+        -0.0481,
+        -0.0097
+      ]
+    },
+    "EEGNet3s_7ch_drozy_O1O2_vs_7ch_drozy_F3F4_ctrl": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": 0.0152,
+      "delta_auc_ci95": [
+        -0.0073,
+        0.0389
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": 0.0205,
+      "delta_person_ba_ci95": [
+        -0.0008,
+        0.0427
+      ],
+      "delta_person_fpr_point": -0.0056,
+      "delta_person_fpr_ci95": [
+        -0.0476,
+        0.0348
+      ],
+      "delta_person_brier_point": -0.0056,
+      "delta_person_brier_ci95": [
+        -0.0157,
+        0.0045
+      ]
+    },
+    "B1_4ch_O1O2Fp1Fp2_vs_5ch_drozy": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.068,
+      "delta_auc_ci95": [
+        -0.1432,
+        0.0195
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0385,
+      "delta_person_ba_ci95": [
+        -0.088,
+        0.0122
+      ],
+      "delta_person_fpr_point": 0.0075,
+      "delta_person_fpr_ci95": [
+        -0.085,
+        0.101
+      ],
+      "delta_person_brier_point": 0.0133,
+      "delta_person_brier_ci95": [
+        -0.0273,
+        0.0524
+      ]
+    },
+    "EEGNet3s_4ch_O1O2Fp1Fp2_vs_5ch_drozy": {
+      "n_boot_requested": 5000,
+      "n_boot_valid": 5000,
+      "dropped_boot_frac": 0.0,
+      "delta_auc_point": -0.0706,
+      "delta_auc_ci95": [
+        -0.1488,
+        0.0003
+      ],
+      "delta_auc_ci_lower_gt_0": false,
+      "delta_person_ba_point": -0.0342,
+      "delta_person_ba_ci95": [
+        -0.0802,
+        0.0138
+      ],
+      "delta_person_fpr_point": -0.0318,
+      "delta_person_fpr_ci95": [
+        -0.185,
+        0.1239
+      ],
+      "delta_person_brier_point": 0.0127,
+      "delta_person_brier_ci95": [
+        -0.0183,
+        0.0386
+      ]
+    }
+  },
+  "elapsed_s": 10591.33
+}

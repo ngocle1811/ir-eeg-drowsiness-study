@@ -1,0 +1,267 @@
+{
+  "schema_version": "2026-11-27-v2.1-person1-post-lock-check",
+  "evaluated_at_utc": "2026-11-27T04:53:53Z",
+  "history_disclosure": "Person 1 was strictly excluded from all v2.1 P0-P5 training, tuning, feature/model selection, and threshold locking (enforced by p0_data_guard.py until final_lock_v2.json existed). HOWEVER, Person 1 was previously evaluated in run01 (S6) and earlier KSS rounds. Therefore this is a ONE-TIME supplementary post-lock check, NOT a fully unseen independent final test set. Zero parameters or thresholds were modified after viewing these results.",
+  "locked_model_used": "A_net_FullfaceTCNGRU_24ch_Mode0_3seed_ensemble",
+  "locked_checkpoint_sha256": "60a7004bd8e1f0ce732977811347bfb868429245ccbaf40454cac59dc3cfb4ac",
+  "requires_eeg_eog_or_labels": false,
+  "M1a_assess_Mode0_person1": {
+    "n_eligible_minutes": 26,
+    "n_excluded_minutes": 1,
+    "excluded_minutes": [
+      {
+        "key": "1-3",
+        "minute": "[240,300)",
+        "n_strict": 11,
+        "cov_h1": 0.739,
+        "cov_h2": 0.993,
+        "reason": "cam_cov_lt_80pct"
+      }
+    ],
+    "n_boundary_dropped_stimuli": 0,
+    "n_boundary_label_flips_vs_stim_in_min": 0,
+    "ensemble_3seed": {
+      "n": 26,
+      "n0": 26,
+      "n1": 0,
+      "has_both_classes": false,
+      "threshold": 0.55,
+      "auc": null,
+      "ba": null,
+      "recall": null,
+      "fpr": 0.0769,
+      "brier": 0.0411,
+      "acc": 0.9231,
+      "mean_prob": 0.122,
+      "pred_pos_count": 2
+    },
+    "per_seed": {
+      "11": {
+        "n": 26,
+        "n0": 26,
+        "n1": 0,
+        "has_both_classes": false,
+        "threshold": 0.49,
+        "auc": null,
+        "ba": null,
+        "recall": null,
+        "fpr": 0.0,
+        "brier": 0.0213,
+        "acc": 1.0,
+        "mean_prob": 0.0883,
+        "pred_pos_count": 0
+      },
+      "29": {
+        "n": 26,
+        "n0": 26,
+        "n1": 0,
+        "has_both_classes": false,
+        "threshold": 0.39,
+        "auc": null,
+        "ba": null,
+        "recall": null,
+        "fpr": 0.0769,
+        "brier": 0.0603,
+        "acc": 0.9231,
+        "mean_prob": 0.1507,
+        "pred_pos_count": 2
+      },
+      "47": {
+        "n": 26,
+        "n0": 26,
+        "n1": 0,
+        "has_both_classes": false,
+        "threshold": 0.53,
+        "auc": null,
+        "ba": null,
+        "recall": null,
+        "fpr": 0.0769,
+        "brier": 0.0492,
+        "acc": 0.9231,
+        "mean_prob": 0.127,
+        "pred_pos_count": 2
+      }
+    },
+    "eyes_open_subset": {
+      "n": 9,
+      "n0": 9,
+      "n1": 0,
+      "has_both_classes": false,
+      "threshold": 0.55,
+      "auc": null,
+      "ba": null,
+      "recall": null,
+      "fpr": 0.0,
+      "brier": 0.0097,
+      "acc": 1.0,
+      "mean_prob": 0.0793,
+      "pred_pos_count": 0
+    },
+    "spearman_rho_prob_vs_mean_rt": 0.559,
+    "per_session": {
+      "1-1": {
+        "kss_raw": 3,
+        "mean_rt_ms": 263.2,
+        "max_rt_ms": 289.7,
+        "ensemble": {
+          "n": 9,
+          "n0": 9,
+          "n1": 0,
+          "has_both_classes": false,
+          "threshold": 0.55,
+          "auc": null,
+          "ba": null,
+          "recall": null,
+          "fpr": 0.0,
+          "brier": 0.0021,
+          "acc": 1.0,
+          "mean_prob": 0.046,
+          "pred_pos_count": 0
+        },
+        "per_seed_mean_prob": {
+          "11": 0.0335,
+          "29": 0.0586,
+          "47": 0.0459
+        }
+      },
+      "1-2": {
+        "kss_raw": 6,
+        "mean_rt_ms": 333.8,
+        "max_rt_ms": 371.2,
+        "ensemble": {
+          "n": 9,
+          "n0": 9,
+          "n1": 0,
+          "has_both_classes": false,
+          "threshold": 0.55,
+          "auc": null,
+          "ba": null,
+          "recall": null,
+          "fpr": 0.0,
+          "brier": 0.0184,
+          "acc": 1.0,
+          "mean_prob": 0.1225,
+          "pred_pos_count": 0
+        },
+        "per_seed_mean_prob": {
+          "11": 0.1039,
+          "29": 0.1443,
+          "47": 0.1194
+        }
+      },
+      "1-3": {
+        "kss_raw": 7,
+        "mean_rt_ms": 294.7,
+        "max_rt_ms": 379.7,
+        "ensemble": {
+          "n": 8,
+          "n0": 8,
+          "n1": 0,
+          "has_both_classes": false,
+          "threshold": 0.55,
+          "auc": null,
+          "ba": null,
+          "recall": null,
+          "fpr": 0.25,
+          "brier": 0.1105,
+          "acc": 0.75,
+          "mean_prob": 0.2068,
+          "pred_pos_count": 2
+        },
+        "per_seed_mean_prob": {
+          "11": 0.1322,
+          "29": 0.2614,
+          "47": 0.2269
+        }
+      }
+    }
+  },
+  "M1b_KSS_Mode0_separate_aux_model_person1": {
+    "warning": "After dropping KSS=6 (session 1-2), only 2 sessions remain (1-1 KSS=3 and 1-3 KSS=7). Do NOT generalize from 2 sessions.",
+    "per_session": {
+      "1-1": {
+        "kss_raw": 3,
+        "kss_binary_label_drop6": 0,
+        "n_valid_30s_segs": 18,
+        "prob_ens": 0.0219,
+        "per_seed_prob": [
+          0.0199,
+          0.0234,
+          0.0225
+        ],
+        "pred_at_locked_thr": 0,
+        "locked_threshold": 0.63
+      },
+      "1-2": {
+        "kss_raw": 6,
+        "kss_binary_label_drop6": null,
+        "n_valid_30s_segs": 18,
+        "prob_ens": 0.5351,
+        "per_seed_prob": [
+          0.5277,
+          0.5826,
+          0.495
+        ],
+        "pred_at_locked_thr": 0,
+        "locked_threshold": 0.63
+      },
+      "1-3": {
+        "kss_raw": 7,
+        "kss_binary_label_drop6": 1,
+        "n_valid_30s_segs": 17,
+        "prob_ens": 0.7162,
+        "per_seed_prob": [
+          0.6728,
+          0.7558,
+          0.72
+        ],
+        "pred_at_locked_thr": 1,
+        "locked_threshold": 0.63
+      }
+    },
+    "two_session_summary_drop6": {
+      "n": 2,
+      "n0": 1,
+      "n1": 1,
+      "has_both_classes": true,
+      "threshold": 0.63,
+      "auc": 1.0,
+      "ba": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "brier": 0.0405,
+      "acc": 1.0,
+      "mean_prob": 0.369,
+      "pred_pos_count": 1
+    }
+  },
+  "M2b_technical_alarms_person1": {
+    "human_evaluation_status": "NOT_EVALUATED_MISSING_HUMAN_LABELS",
+    "per_session": {
+      "1-1": {
+        "kss_raw": 3,
+        "duration_min": 10.0,
+        "n_long_eye_ge1p2s": 0,
+        "eye_alarms_per_hour": 0.0,
+        "n_head_nod_ge1p0s": 0,
+        "head_nod_alarms_per_hour": 0.0
+      },
+      "1-2": {
+        "kss_raw": 6,
+        "duration_min": 10.0,
+        "n_long_eye_ge1p2s": 1,
+        "eye_alarms_per_hour": 6.0,
+        "n_head_nod_ge1p0s": 1,
+        "head_nod_alarms_per_hour": 6.0
+      },
+      "1-3": {
+        "kss_raw": 7,
+        "duration_min": 10.0,
+        "n_long_eye_ge1p2s": 0,
+        "eye_alarms_per_hour": 0.0,
+        "n_head_nod_ge1p0s": 3,
+        "head_nod_alarms_per_hour": 18.0
+      }
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "schema_version": "2026-11-27-v2.1-final-lock",
+  "locked_at_utc": "2026-11-27T04:40:51Z",
+  "selection_basis": "Selected strictly on 13 DEV subjects (2..14) before touching Person 1. In P4, neither EEG-only nor EEG+EOG camera-only students passed the P4 benefit gate vs A_net on M1a-assess Mode 0 (C_aux_eeg dAUC=-0.0074, C_aux_psg dAUC=-0.0025). In P2, camera-only A_net (FullfaceTCNGRU 24 core channels, Mode 0) beat eye-only baseline A0_run01_eye by +0.0945 AUC (95% CI [+0.0220, +0.2117]) on paired 244 mins and was selected by A_best in 11/13 paired folds and 13/13 wide camera folds (AUC=0.8538 on 273 mins). Therefore pure camera A_net (Mode 0, 24 core channels) is locked.",
+  "primary_locked_model": {
+    "name": "A_net_FullfaceTCNGRU_24ch_Mode0_3seed_ensemble",
+    "local_checkpoint_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p6_final\\final_locked_camera_anet_m1a_v2.pt",
+    "checkpoint_sha256": "60a7004bd8e1f0ce732977811347bfb868429245ccbaf40454cac59dc3cfb4ac",
+    "input_spec": "Two 30s halves [b-60, b-30) and [b-30, b) -> 15 steps x 2s x 24 core full-face IR channels (eye+AVR, mouth, head/brow, coverage; NO pupil, NO EEG/EOG)",
+    "aggregation_rule": "Shared 30s encoder across both halves -> minute probability = 0.5*(p_h1 + p_h2); ensemble = mean of seeds [11, 29, 47]",
+    "calibration_mode": "Mode 0 (zero 60s personal calibration required; training-set standardization only)",
+    "coverage_and_fallback_policy": {
+      "normal_service": "both 30s halves camera eye coverage >= 0.80",
+      "degraded_service_with_warning": "min half coverage in [0.50, 0.80) (tested under 30% temporal dropout: AUC 0.8040)",
+      "refusal": "min half coverage < 0.50 -> output ABSTAIN"
+    },
+    "selected_cfg_name": "cfg1_d30_wd5e3",
+    "selected_cfg": {
+      "dropout": 0.3,
+      "wd": 0.005,
+      "lr": 0.001,
+      "batch_size": 32,
+      "lambda_reg": 0.25
+    },
+    "best_epochs_by_seed": {
+      "11": 8,
+      "29": 6,
+      "47": 8
+    },
+    "seed_thresholds": {
+      "11": 0.49,
+      "29": 0.39,
+      "47": 0.53
+    },
+    "ensemble_threshold": 0.55,
+    "dev_13subject_oof_audit": {
+      "cfg0_d15_wd1e3": {
+        "mean3_oof_auc": 0.8366,
+        "per_seed_oof_auc": [
+          0.8792,
+          0.8215,
+          0.8091
+        ],
+        "ensemble3_oof_auc": 0.8489,
+        "ensemble3_oof_metrics": {
+          "n": 273,
+          "n_pos": 64,
+          "pooled_auc": 0.8489,
+          "pooled_ba": 0.7875,
+          "pooled_brier": 0.1284,
+          "pooled_acc": 0.8571,
+          "person_ba": 0.7079,
+          "person_recall": 0.5261,
+          "person_fpr": 0.1104,
+          "person_brier": 0.122,
+          "within_person_auc_mean": 0.7453,
+          "n_subjects_auc_defined": 8,
+          "n_subjects_total": 13
+        },
+        "best_epochs_by_seed": {
+          "11": 5,
+          "29": 5,
+          "47": 5
+        },
+        "seed_thresholds": {
+          "11": 0.57,
+          "29": 0.47,
+          "47": 0.75
+        },
+        "ensemble_threshold": 0.65
+      },
+      "cfg1_d30_wd5e3": {
+        "mean3_oof_auc": 0.8424,
+        "per_seed_oof_auc": [
+          0.8754,
+          0.8286,
+          0.8231
+        ],
+        "ensemble3_oof_auc": 0.8559,
+        "ensemble3_oof_metrics": {
+          "n": 273,
+          "n_pos": 64,
+          "pooled_auc": 0.8559,
+          "pooled_ba": 0.82,
+          "pooled_brier": 0.1223,
+          "pooled_acc": 0.8571,
+          "person_ba": 0.7401,
+          "person_recall": 0.6196,
+          "person_fpr": 0.1394,
+          "person_brier": 0.1148,
+          "within_person_auc_mean": 0.7515,
+          "n_subjects_auc_defined": 8,
+          "n_subjects_total": 13
+        },
+        "best_epochs_by_seed": {
+          "11": 8,
+          "29": 6,
+          "47": 8
+        },
+        "seed_thresholds": {
+          "11": 0.49,
+          "29": 0.39,
+          "47": 0.53
+        },
+        "ensemble_threshold": 0.55
+      }
+    },
+    "tasks_supported": [
+      "M1a_assess_Mode0 (mean RT >= 450 ms, minute-level)"
+    ],
+    "tasks_NOT_supported_by_primary_head": [
+      "M1b_KSS (use separate locked KSS model)",
+      "M2b_eye_head_events (separate deterministic detector, NOT human-evaluated)",
+      "ESP32-P4 deployment (PC CPU float32 only)"
+    ]
+  },
+  "separate_auxiliary_kss_model": {
+    "name": "Aux_M1b_KSS_FullfaceTCNGRU_24ch_Mode0_3seed",
+    "local_checkpoint_path": "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p6_final\\final_locked_aux_kss_m1b_v2.pt",
+    "checkpoint_sha256": "d0db2236daed1c77670a9e67767dcc6ed11467710e50383456476684d0624494",
+    "selected_cfg_name": "cfg0_d15_wd1e3",
+    "best_epochs_by_seed": {
+      "11": 23,
+      "29": 21,
+      "47": 19
+    },
+    "ensemble_threshold": 0.63,
+    "dev_13subject_oof_audit": {
+      "cfg0_d15_wd1e3": {
+        "mean3_oof_auc": 0.8745,
+        "per_seed_oof_auc": [
+          0.8377,
+          0.8961,
+          0.8896
+        ],
+        "ensemble3_oof_auc": 0.8831,
+        "ensemble3_oof_metrics": {
+          "n": 25,
+          "n_pos": 11,
+          "pooled_auc": 0.8831,
+          "pooled_ba": 0.8377,
+          "pooled_brier": 0.1529,
+          "pooled_acc": 0.84,
+          "person_ba": 0.899,
+          "person_recall": 0.8889,
+          "person_fpr": 0.0909,
+          "person_brier": 0.1248,
+          "within_person_auc_mean": 1.0,
+          "n_subjects_auc_defined": 7,
+          "n_subjects_total": 13
+        },
+        "best_epochs_by_seed": {
+          "11": 23,
+          "29": 21,
+          "47": 19
+        },
+        "seed_thresholds": {
+          "11": 0.59,
+          "29": 0.69,
+          "47": 0.71
+        },
+        "ensemble_threshold": 0.63
+      },
+      "cfg1_d30_wd5e3": {
+        "mean3_oof_auc": 0.8723,
+        "per_seed_oof_auc": [
+          0.8312,
+          0.8961,
+          0.8896
+        ],
+        "ensemble3_oof_auc": 0.8701,
+        "ensemble3_oof_metrics": {
+          "n": 25,
+          "n_pos": 11,
+          "pooled_auc": 0.8701,
+          "pooled_ba": 0.8377,
+          "pooled_brier": 0.1502,
+          "pooled_acc": 0.84,
+          "person_ba": 0.899,
+          "person_recall": 0.8889,
+          "person_fpr": 0.0909,
+          "person_brier": 0.1239,
+          "within_person_auc_mean": 1.0,
+          "n_subjects_auc_defined": 7,
+          "n_subjects_total": 13
+        },
+        "best_epochs_by_seed": {
+          "11": 25,
+          "29": 25,
+          "47": 25
+        },
+        "seed_thresholds": {
+          "11": 0.59,
+          "29": 0.63,
+          "47": 0.63
+        },
+        "ensemble_threshold": 0.57
+      }
+    }
+  },
+  "locked_upstream_onnx_models": {
+    "face_detection_yunet_2026may.onnx": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\face_detection_yunet_2026may.onnx",
+      "size_bytes": 229738,
+      "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0",
+      "match": true
+    },
+    "pfld.onnx": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\pfld.onnx",
+      "size_bytes": 2913155,
+      "sha256": "1dced238bd58395ab37b0a500338a33938ff0ec4e424752d4d86987e3b87b339",
+      "match": true
+    },
+    "open_closed_eye_official.onnx": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\models_locked\\open_closed_eye_official.onnx",
+      "size_bytes": 46164,
+      "sha256": "4daa100034482525a26c9afb9297c16580a531189e66e3d2b2ac7d32becfd593",
+      "match": true
+    }
+  },
+  "libraries": {
+    "torch": "2.13.0+cpu",
+    "torch_cuda_available": false,
+    "torch_default_threads": 4,
+    "cv2": "5.0.0",
+    "sklearn": "1.9.0",
+    "scipy": "1.17.1",
+    "pyedflib": "0.1.42",
+    "onnxruntime": "1.20.1",
+    "av": "18.1.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.5"
+  },
+  "dev_reload_verification": {
+    "passed": true,
+    "verified_before_person1_unlock": true,
+    "requires_eeg_eog_or_labels": false,
+    "n_dev_samples_checked": 273,
+    "continuous_dev_session_checked": "10-1",
+    "n_minutes_in_session": 9,
+    "max_diff_5_ref_samples": 0.0,
+    "max_diff_continuous_session": 0.0,
+    "max_diff_all_dev": 0.0,
+    "max_diff_per_seed": 0.0,
+    "max_diff_single_vs_batch": 1.4901161193847656e-08,
+    "missing_frame_nan_finite_ok": true,
+    "cpu_inference_ms_per_minute_3seed_ensemble": 0.311
+  },
+  "person1_status_at_lock_time": "LOCKED_UNOPENED_IN_V2 (historically evaluated in run01 & legacy KSS rounds; authorized for ONE-TIME post-lock supplementary check after this file exists)",
+  "elapsed_s": 436.1
+}

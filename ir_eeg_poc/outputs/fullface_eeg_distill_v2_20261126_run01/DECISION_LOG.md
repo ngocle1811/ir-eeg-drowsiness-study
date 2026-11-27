@@ -92,3 +92,30 @@
 - **UTA-RLDD 5-fold đặc trưng chớp mắt ngoại tuyến (`8.661` chuỗi kiểm, 3 mức `0/5/10`):**
   - `blink_stats16_lr = 0,4812` → `BlinkGRU16 = 0,5183` (`+0,0371`, giảm bỏ sót 10→0 từ `22,53%` xuống `12,46%`), `BlinkTCNGRU32 = 0,5039` (`+0,0227`, bỏ sót 10→0 `12,55%`), đánh đổi tăng báo nhầm tỉnh 0 từ `20,02%` lên `23,9–26,9%`.
 - **Trạng thái P5B-1:** **HOÀN TẤT** — gắn tag `v2-p5b1-multidata`. Nhánh tùy chọn tải video ngoài **P5B-2** chưa tải, chờ xác nhận người dùng.
+
+---
+
+## Cập nhật P5A-1 — Khảo sát cấu hình điện cực EEG trên bộ Cui (đưa báo cáo từ `v2-p5a-cui-channels`)
+
+- **Nhánh:** `exp/v2-p5a-eeg-hardware-cui` (`db251ef`, tag `v2-p5a-cui-channels`), dữ liệu sẵn có trên đĩa (`2.952` đoạn 3 giây, 11 người LOPO, đã tẩy ICA ngoại tuyến).
+- **Kết quả có kiểm soát (6 cấu hình):**
+  - `B1` phổ 3 giây: `30ch = 0,7463`, `27ch_no_occ = 0,7487`, `4ch = 0,6089`, `5ch_drozy = 0,6770`, **`7ch_drozy_plus_O1_O2 = 0,7196`** (`ΔAUC vs 5ch = +0,0426`, CI `[+0,0075, +0,0685]`; so với đối chứng cùng số kênh `7ch_drozy_plus_F3_F4_ctrl = 0,6461`: **`ΔAUC = +0,0734`**, CI `[+0,0337, +0,1042]`).
+  - `EEGNet 3 giây` (mean 3 seed): `30ch = 0,7041 (1.857 tham số)`, `27ch = 0,7368 (1.833p)`, `4ch = 0,6417 (1.649p)`, `5ch = 0,7123 (1.657p)`, `7ch+O1/O2 = 0,7174 / pBA 0,7063 (1.673p)` vs `7ch+F3/F4 = 0,7022 / pBA 0,6857 (1.673p)`.
+- **Phạm vi:** Chỉ kết luận ảnh hưởng cấu hình điện cực trên bộ Cui với hai thuật toán 3 giây này; không gọi là trần phần cứng DROZY. Nhánh tùy chọn **P5A-2 (`SEED-VIG`)** chưa tải, chờ xác nhận người dùng.
+
+---
+
+## Cập nhật P6 — Khóa mô hình chỉ camera, kiểm tra nạp lại & kiểm bổ sung 1 lần Người 1 (`release/v2-p6-final-lock`)
+
+- **Nhánh nguồn:** `v2-p5b1-multidata` (`d43f6e8`), đồng bộ thêm báo cáo & mã P5A-1 từ `v2-p5a-cui-channels` (`db251ef`).
+- **Khóa mô hình trước khi chạm Người 1 (`p6_final/final_lock_v2.json`):**
+  - Chọn hoàn toàn từ 13 người phát triển (`2–14`, `273` phút camera sạch `M1a-assess` Mode 0): mô hình chính là **`A_net` (`FullfaceTCNGRU`, 24 kênh toàn khuôn mặt cốt lõi, Mode 0, không đồng tử, không EEG/EOG)**, cấu hình `cfg1_d30_wd5e3` (`dropout=0,30`, `wd=5e-3`, `lr=1e-3`, `epochs={11:8, 29:6, 47:8}`), tổ hợp trung bình xác suất 3 seed `[11, 29, 47]`, ngưỡng khóa `0,55` (13-DEV OOF tổ hợp `AUC = 0,8559`, `person_BA = 0,7401`, `person_Brier = 0,1148`).
+  - Checkpoint cục bộ (gitignored): `p6_final/final_locked_camera_anet_m1a_v2.pt` (`156,7 KB`, SHA-256 `60a7004bd8e1f0ce732977811347bfb868429245ccbaf40454cac59dc3cfb4ac`).
+  - Khóa riêng bộ đánh giá phụ `M1b-KSS` (`final_locked_aux_kss_m1b_v2.pt`, `156,3 KB`, SHA-256 `d0db2236daed1c77670a9e67767dcc6ed11467710e50383456476684d0624494`), tách biệt hoàn toàn với mô hình chính.
+- **Kiểm tra nạp lại độc lập chỉ camera trên tập phát triển (ĐẠT trước khi mở Người 1):** `max_diff = 0,0` trên 5 mẫu tham chiếu, 1 phiên liên tục (`10-1`, 9 phút) và toàn bộ 273 phút phát triển; bất biến 1 mẫu vs cả lô `1,49e-8`; chịu được khung thiếu `NaN`; suy luận CPU tổ hợp 3 seed `0,311 ms/phút`.
+- **Mở khóa & kiểm bổ sung ĐÚNG 1 LẦN trên Người 1 (không sửa bất kỳ tham số/ngưỡng nào sau khi xem):**
+  - Công bố lịch sử: Người 1 từng được đánh giá ở `run01` và các vòng KSS cũ → đây là kiểm bổ sung sau khóa, không phải tập kiểm độc lập hoàn toàn chưa từng thấy.
+  - `M1a-assess` Mode 0: `26` phút hợp lệ (1 phút `1-3 [240,300)` loại do độ phủ nửa đầu `73,9% < 80%`), **`0/26` phút dương** (ngay cả phiên `1-3` KSS=7 chỉ có `mean RT = 294,7 ms`, max `379,7 ms < 450 ms`) → `AUC` và `BA` là **không xác định** (không tự gán 0,5). Đo được: `FPR = 7,69%` (`2/26`, cả 2 nằm ở phiên `1-3` KSS=7), `Brier = 0,0411`, xác suất dự đoán trung bình tăng đơn điệu qua 3 phiên `1-1` (`0,046`) → `1-2` (`0,122`) → `1-3` (`0,207`) ở cả 3/3 seed, tương quan Spearman liên tục với `mean RT` phút là **`ρ = +0,5590`**.
+  - Bộ đánh giá phụ `M1b-KSS`: `1-1` (`KSS=3`, `p=0,022`), `1-2` (`KSS=6` bỏ khỏi nhị phân, `p=0,535`), `1-3` (`KSS=7`, `p=0,716`) — chỉ có 2 phiên nhị phân, **không suy rộng** từ kết quả 2 phiên.
+  - `M2b`: chưa đánh giá theo nhãn người (`NOT_HUMAN_EVALUATED`); đếm kỹ thuật cho `0` cảnh báo/giờ ở `1-1`, `6` mắt + `6` gật đầu/giờ ở `1-2`, và `18` gật đầu/giờ (`0` mắt ≥1,2s) ở `1-3`.
+- **Trạng thái nhánh `release/v2-p6-final-lock`:** Hoàn tất toàn bộ phần dữ liệu cục bộ P0–P6; **chưa gộp vào `main`** (chờ người dùng xem báo cáo cuối `FINAL_REPORT_V2.md` và xác nhận). Các hạng mục còn thiếu (nhãn người duyệt P1/M2b, đo thực tế ESP32-P4, tải dữ liệu ngoài P5A-2/P5B-2) được báo rõ trong báo cáo cuối.

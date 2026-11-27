@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "verified_before_person1_unlock": true,
+  "requires_eeg_eog_or_labels": false,
+  "n_dev_samples_checked": 273,
+  "continuous_dev_session_checked": "10-1",
+  "n_minutes_in_session": 9,
+  "max_diff_5_ref_samples": 0.0,
+  "max_diff_continuous_session": 0.0,
+  "max_diff_all_dev": 0.0,
+  "max_diff_per_seed": 0.0,
+  "max_diff_single_vs_batch": 1.4901161193847656e-08,
+  "missing_frame_nan_finite_ok": true,
+  "cpu_inference_ms_per_minute_3seed_ensemble": 0.311
+}
