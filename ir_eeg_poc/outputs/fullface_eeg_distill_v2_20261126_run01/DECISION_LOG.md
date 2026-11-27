@@ -79,3 +79,16 @@
   - Chế độ phụ Mode 1 (không đổi cổng chính): `m1_C_aux_eeg = 0,7314` (`+0,0253` vs `A_net` Mode 1 `0,7061`), `m1_C_aux_psg = 0,7415` (`+0,0354`), đều chưa đạt cổng P4 và thấp xa `A_net` Mode 0.
 - **Kiểm tra chạy độc lập chỉ camera:** ĐẠT (`head_aux` đã gỡ sạch, `max_diff = 0,0` trên 5 mẫu tham chiếu và 1 phiên liên tục 9 phút, không đọc EEG/EOG/nhãn).
 - **Quyết định:** Giữ kết quả âm trung thực của P4, hoãn căn chỉnh tầng ẩn, giữ ứng viên chỉ camera thuần **`A_net` (24 kênh, Mode 0)** cho khóa cuối P6. Gắn tag `v2-p4-distill-result`.
+
+---
+
+## Cập nhật P5B-1 — Kiểm định MRL Eye 64×64 & UTA-RLDD 5-fold (`exp/v2-p5b1-mrl-uta-camera`)
+
+- **Nhánh nguồn:** `v2-p4-distill-result` (`7dc98bc`). Không tải thêm dữ liệu ngoài.
+- **MRL Eye 64×64 (phép chia 26/6/5, công bố 5 người kiểm đã xem ngày 19/11/2026):**
+  - `MrlEyeCNN64` (chọn seed 29 trên 6 người chọn): `VAL macro-F1 = 0,9354` (vs `0,7837` của 32×16), `miss_closed = 6,85%` (giảm tương đối `24,6%`, chưa đạt ngưỡng cứng `≥ 30%` nên `VAL gate_pass = False`), `open_fpr` giảm mạnh từ `36,51%` xuống `4,42%`.
+  - Kiểm 1 lần trên 5 người `TEST`: `macro-F1 = 0,8999` (vs `0,7245`), `miss_closed = 20,63%` (giảm `40,6%` so với `34,71%`), `open_fpr = 2,22%` (vs `13,35%`).
+  - Không thay bộ đọc mắt khóa cho P6; giữ làm ứng viên mở rộng v3 nếu trích lại toàn bộ 33 phiên DROZY.
+- **UTA-RLDD 5-fold đặc trưng chớp mắt ngoại tuyến (`8.661` chuỗi kiểm, 3 mức `0/5/10`):**
+  - `blink_stats16_lr = 0,4812` → `BlinkGRU16 = 0,5183` (`+0,0371`, giảm bỏ sót 10→0 từ `22,53%` xuống `12,46%`), `BlinkTCNGRU32 = 0,5039` (`+0,0227`, bỏ sót 10→0 `12,55%`), đánh đổi tăng báo nhầm tỉnh 0 từ `20,02%` lên `23,9–26,9%`.
+- **Trạng thái P5B-1:** **HOÀN TẤT** — gắn tag `v2-p5b1-multidata`. Nhánh tùy chọn tải video ngoài **P5B-2** chưa tải, chờ xác nhận người dùng.
