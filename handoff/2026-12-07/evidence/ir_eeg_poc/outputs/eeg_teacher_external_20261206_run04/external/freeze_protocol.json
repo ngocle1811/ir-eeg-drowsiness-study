@@ -1,0 +1,31 @@
+{
+  "status": "locked_before_final_fits",
+  "created_utc": "2026-12-06T16:22:44.384535+00:00",
+  "final_fit": "Original fixed F_MEAN recipe; no architecture/parameter search.",
+  "packages": [
+    "H30_reference_full248",
+    "H30_paired219",
+    "H10_paired219"
+  ],
+  "threshold": "Select BA-person threshold once from each package existing development LOPO scores; fit components on all its development people. Threshold finalization is not a new unbiased validation score.",
+  "outer_training_dataset": "DROZY",
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "endpoint": "mean completed future PVT RT >=450ms in [target_start,target_start+30s)",
+  "early_rule": "For the same future interval, paired H30 OR paired H10; first warning never retimed.",
+  "new_people_status": "No compatible independent external samples currently available.",
+  "no_external_labels_used": true
+}

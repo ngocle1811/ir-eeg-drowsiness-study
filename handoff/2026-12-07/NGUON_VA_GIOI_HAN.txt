@@ -1,0 +1,42 @@
+ĐƯỜNG ĐỌC BẰNG CHỨNG
+Các đường dẫn dưới đây nằm trong evidence/ và tính từ gốc repo. MANIFEST.json là danh sách chính xác các tệp đã kèm. Một số báo cáo dẫn nguồn khác trong repo; nếu tệp đó không có trong gói thì phải đọc repo hoặc ghi thiếu, không tự suy ra nội dung.
+
+0. SƯỜN ASTRA TỪNG ĐỀ XUẤT
+SUON_BAO_CAO_ASTRA.txt ở gốc gói: phần A trích nguyên văn mục 10 của evidence/ir_eeg_poc/plans/20261206_recall_and_early_warning_review/PLAN_TONG_HOP.txt; phần B/C bổ sung triển khai 4 chương và 14 slides. Đây là mạch đã gợi ý, khác với các bản đề cương chính thức/tham chiếu dưới đây.
+
+1. SƯỜN VÀ BỐI CẢNH CŨ
+ir_eeg_poc/reports/07_de_cuong_chi_tiet.md; ba bản De_cuong_*.docx.
+Các báo cáo 03, 04, 05, 09, 10, 16, 19 được kèm để giải thích mô hình/ảnh mắt/chuỗi và mục tiêu phần cứng lịch sử. Chúng không tự là trạng thái mới nhất.
+
+2. BẢN ĐỒ LỊCH SỬ
+ir_eeg_poc/plans/20261206_recall_and_early_warning_review/{SOL1_CAMERA_HISTORY.txt,SOL2_TEACHER_HISTORY.txt,SOL3_RESEARCH.txt,DOC_TRUOC.txt,KE_HOACH_RUT_GON.txt}.
+Đây là chỉ mục/diễn giải, không thay bảng điểm gốc khi cần chốt một con số.
+
+3. PHONG VÀ CÁCH HỌC THẦY–TRÒ Ở CẤP PHIÊN
+ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/{TONG_HOP_ASTRA.txt,KET_QUA_CAU_NOI_PHONG.txt,BANG_KET_QUA.csv,route_a/metrics.json,route_b/metrics.json} cùng các tệp ghép cặp/quy tắc có trong manifest.
+Giữ riêng phép tái hiện Phong, phép so cùng cấu hình và phép chọn cấu hình tự do. Các bảng 84,375/86,875/89,375% có thể khác giao thức; không ghép thành một phép tăng duy nhất.
+
+4. UTA — BỘ DỮ LIỆU BÊN NGOÀI
+ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/KET_QUA_VA_BUOC_TIEP_THEO.txt và evaluation/{metrics.json,coverage.json,protocol_locked.json}.
+Ghi rõ độ phủ và dữ liệu lỗi/thiếu. Nhãn cả video UTA không chấm được độ sớm trước sự kiện; UTA đã dùng để chọn hướng thì không gọi lại là bộ cuối chưa từng xem.
+
+5. VÒNG 02 — GIẢM BỎ SÓT
+ir_eeg_poc/outputs/recall_ba_20261206_run02/{KET_QUA_VA_HUONG_TIEP.txt,all_results_summary.json,locked_protocol.json,followup_protocol.json,so_sanh_bo_sot_va_ba.png}.
+Đây là dữ liệu phát triển, phân biệt BA theo người với BA gộp đoạn.
+
+6. VÒNG 03 — CỬA SỔ DỰ BÁO
+ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/{BAO_CAO_CANH_BAO_SOM.txt,final_analysis.json,so_sanh_canh_bao.png}.
+248 đoạn và phép so thời điểm 219 đoạn là hai tập khác nhau. Dự báo phản ứng tương lai không thay cho nhãn khởi phát ngủ.
+
+7. VÒNG 04 — EEG VÀ EEG+PVT
+ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/{BAO_CAO_THAY_EEG_RUN04.txt,final_analysis.json,chenh_lech_EEG.png}.
+Thêm staged_protocol.json, nghiên cứu/nguồn và hồ sơ xuất mô hình camera được kèm trong manifest. Kết quả đối chứng, bất định và các nhánh không có lợi phải giữ lại trong diễn giải. Những mô hình camera F_MEAN xuất ra không phải toàn bộ các thầy đã được kiểm trên webcam.
+
+8. WEBCAM VÀ KẾ HOẠCH NGƯỜI MỚI
+ir_eeg_poc/outputs/webcam_review_20261207_run01/DOC_KET_QUA.txt; baseline/scores_*.json; mouth_v3/summary.json; sol_b_mouth/research_sources.json.
+Đã giữ nguyên ba mô hình camera trước phân tích miệng. Ba lượt P001 dùng để tìm lỗi, không chứng minh hiệu quả chung hay EEG. Không coi đoạn do thuật toán miệng gộp thành ngáp thật.
+ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/{ASTRA_PLAN.txt,DA_LAM_TRUOC_KHI_CO_NHAN.txt,sol_kss/KSS_REVIEW.txt,sol_kss/KSS_EVIDENCE.json,sol_camera/CAMERA_TRANSFER.txt,sol_camera/source_evidence.json}.
+Kế hoạch cũ nói chưa thu; báo cáo webcam mới cập nhật việc đã thu và chấm thử. Đọc cả hai để tránh lặp việc đã làm.
+
+HÌNH CÓ THỂ TÁI DÙNG
+Ba PNG kèm theo là biểu đồ kết quả, không phải ảnh mặt. Đọc nguồn và định nghĩa BA trước khi sử dụng. Không tự kéo ảnh cá nhân hay ảnh bộ dữ liệu từ các đường dẫn được báo cáo nhắc tới.

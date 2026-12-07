@@ -1,0 +1,24 @@
+[
+  {
+    "title": "YawDD: A Yawning Detection Dataset (Abtahi et al., 2014)",
+    "url": "https://doi.org/10.1145/2557642.2563678",
+    "dataset_url": "https://ieee-dataport.org/open-access/yawdd-yawning-detection-dataset",
+    "access": "Kiểm lại bằng HTTP trực tiếp. IEEE DataPort trả 200 và đã đọc phần mô tả trên trang bộ dữ liệu do tác giả đăng. DataCite (https://api.datacite.org/dois/10.21227/0z6q-gx44) trả 200 và có cùng mô tả. ACM (https://dl.acm.org/doi/10.1145/2557642.2563678) trả 403. Lần tra bằng web__run trả 404 route_not_found, nên chưa đọc toàn văn bài ACM.",
+    "finding": "Hồ sơ bộ dữ liệu gốc mô tả video trong xe có im lặng, nói, hát và ngáp. Nhóm nói hoặc hát được gộp trong một phần dữ liệu.",
+    "limit": "Không suy ra ngưỡng thời gian chung hoặc khả năng xác định hành vi chỉ từ MAR."
+  },
+  {
+    "title": "Facial Keypoint-Based Segment-Level Driver Yawning Detection by Graph-Temporal Convolutional Neural Network Modeling",
+    "url": "https://doi.org/10.36227/techrxiv.170327628.88800216/v1",
+    "access": "HTTP trực tiếp tới https://api.crossref.org/works/10.36227/techrxiv.170327628.88800216/v1 trả 200. Đã đọc tóm tắt do bên xuất bản cung cấp qua Crossref.",
+    "finding": "Công trình dùng chuỗi điểm mốc mặt theo đoạn. Sol B chỉ giữ ý tưởng xét diễn biến theo thời gian và dùng một tỷ lệ miệng.",
+    "limit": "Phương pháp và dữ liệu khác, không dùng để chọn hoặc chứng minh ngưỡng của Sol B."
+  },
+  {
+    "title": "Yawn duration predicts brain weight and cortical neuron number in mammals (Gallup et al., 2016)",
+    "url": "https://doi.org/10.1098/rsbl.2016.0545",
+    "access": "HTTP trực tiếp tới https://pmc.ncbi.nlm.nih.gov/articles/PMC5095190/?report=xml trả 200. Đã đọc phần mô tả phép đo ngáp trên video trong bài gốc lưu ở PubMed Central.",
+    "finding": "Nghiên cứu đo thời lượng ngáp trên video và khảo sát biến thiên thời lượng giữa các loài.",
+    "limit": "Không phải thử nghiệm phân biệt ngáp với nói hoặc hát ở người."
+  }
+]

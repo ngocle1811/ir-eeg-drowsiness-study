@@ -1,0 +1,35 @@
+EEG CÓ ÍCH Ở ĐÂU SAU RUN04?
+Phản biện kế hoạch · 06/12/2026
+
+Dừng dò mô hình cho đích PVT tương lai trên nhóm DROZY cũ. Ưu tiên kiểm EEG có bổ sung được thông tin khi chấm một sự kiện đang diễn ra. Với điểm tự báo buồn ngủ, dùng kết quả đã lưu để quyết định có đáng kiểm trên người mới. Hai hướng dưới đây là đề xuất, chưa thực hiện.
+
+Ba câu hỏi có ba loại bằng chứng
+
+1. Thầy EEG cho PVT tương lai còn yếu trong giao thức đã chạy. PVT là bài bấm nút khi thấy kích thích. Đích F_MEAN là phản ứng trung bình từ 450 mili giây trong [t+30,t+60). Sai số xác suất Brier của thầy PVT là 0,1794, thêm EEG thành 0,1990, trừ nền EEG theo phiên còn 0,1837. Brier thấp hơn là tốt hơn. Ở trò camera ghép với C_tree, EEG sau trừ nền đạt 69,43% độ chính xác cân bằng theo người, thấp hơn F_MEAN 70,05% và EEG xáo cùng cách học 71,41%. Với giám sát phụ bằng EEG tương lai đã trừ nền, mô hình nhỏ tăng từ 55,91% lên 60,37% so với chính nó khi học nhãn gốc, nhưng hụt tiêu chí tuyệt đối 65%. Sai số học đặc trưng EEG trên người giữ ngoài cũng cao hơn cách đoán bằng trung bình nhóm học (1,48 so với 1,13, trên thang đã chuẩn hóa). Các phép thử chưa ủng hộ lợi ích đủ dùng cho đích này. Tramonti Fantozzi và cộng sự thấy liên hệ giữa EEG ngay 1 giây trước kích thích và thay đổi hiệu suất sau thiếu ngủ. Kết quả đó không trực tiếp kiểm báo sớm 30 giây ở người mới. [1, R1]
+
+2. KSS hiện tại là tự báo buồn ngủ, trong DROZY được ghi trước mỗi lượt PVT. Kaida và cộng sự quan sát 16 người qua nhiều lần đo và thấy công suất EEG alpha/theta thay đổi cùng mức KSS. Đây là căn cứ đo tương hợp trạng thái. Trong dữ liệu repo, so công bằng trên 36 phiên, trò camera không thầy và trò có thầy thêm EEG đều đạt 86,875%. Phép chạy theo giao thức Phong giảm từ 89,375% còn 86,875% khi bỏ EEG, nhưng chỉ đổi một phiên 9-2 và khoảng bất định chứa 0. Hai kết quả cho phép xem EEG là ứng viên cho đích KSS. Lợi ích ổn định của thầy trên người mới và độ đúng của nhãn từng đoạn vẫn chưa xác định. [2–3, R2]
+
+3. EEG có thể cung cấp bằng chứng sinh lý quanh sự kiện. Poudel và cộng sự xác định sự kiện hành vi bằng mất đáp ứng điều khiển kèm nhắm mắt chậm, rồi phân tích EEG và ảnh não. Buckley và cộng sự cho thấy số lần phản ứng PVT chậm và số đợt ngủ thoáng qua thay đổi khác nhau theo nhiệm vụ. Trong thử nghiệm đồng thời của repo, camera mắt bỏ sót 0/55 đoạn O2 (biểu hiện mạnh do người chấm video) và báo nhầm 10/85 đoạn O0. Thêm EEG bỏ sót 14/55 và giảm báo nhầm còn 4/85. Bộ kiểm kê rộng hơn chỉ có O2 ở hai người, với 87/88 đoạn từ một người. Chưa có bằng chứng EEG giúp bộ phát hiện O2 ở mức bỏ sót chấp nhận được, hoặc O2 đánh dấu khởi phát ngủ sinh lý. [4–5, R3]
+
+Hai hướng ít tốn dữ liệu
+
+1. Ưu tiên kiểm nhãn sự kiện đồng thời, không học mô hình mới. Dùng bảng nhãn, đặc trưng mắt và EEG/EOG đã lưu. EOG là tín hiệu điện do mắt. Lấy một tập nhỏ định trước gồm các đợt O2 đủ phủ, đoạn O0/O1, cử động mắt hoặc đầu dễ gây nhầm và các ca mô hình cũ bất đồng. Hai người chấm video độc lập, không xem EEG, điểm máy hoặc PVT. Lưu kết quả chấm lại riêng và khóa nhãn hành vi cùng mốc trước khi đối chiếu EEG. Một lượt đọc EEG riêng có thể đánh dấu tín hiệu sinh lý hoặc nhiễu, giữ cả những ca hai bên bất đồng. So nền camera, EOG và EEG bỏ kênh trán Fz trên cùng đoạn. Khi so dấu vết EEG đúng thời điểm, dùng cả EEG xáo chéo người trong cùng thứ tự buổi để kiểm liệu ghép đúng thời điểm có giá trị ngoài khác biệt theo buổi. Báo độ đồng thuận, sai lệch mốc, số đợt và số người. Dừng ở mức kiểm giao thức nếu mốc chưa tin cậy, EEG không thêm thông tin qua đối chứng, hoặc tín hiệu chủ yếu từ một người. Muốn xác nhận hiệu năng sự kiện cần nhãn độc lập liên tục và giờ âm trên nhiều người mới.
+
+2. Kiểm lại KSS cấp phiên bằng điểm đã lưu. Dùng dự đoán ngoài lượt học trong bảng Phong và bản so công bằng. Khóa KSS ≤5 so với ≥6, cùng phiên, cùng người, cùng quy tắc ngưỡng. Kiểm từng người và xem kết luận còn đúng khi bỏ riêng người có phiên 9-2 hay không. Giữ camera không thầy, làm mềm nhãn, thầy chỉ camera và thầy camera+EEG. Nếu sau này cần làm một phép fit bổ sung, khóa trước một cấu hình, thêm EOG và EEG xáo phù hợp, chia theo người và chọn mọi phép xử lý, ngưỡng trong nhóm học. Đối chiếu mốc hỏi KSS với cửa sổ đặc trưng. Nếu đặc trưng đến sau mốc hỏi, gọi đây là đối chiếu hồi cứu theo phiên, chưa phải điểm tức thời tại mốc hỏi. Dừng nếu lợi ích chỉ ở một người hoặc không hơn đối chứng làm mềm/xáo tại mức báo nhầm đã khóa. Giữ KSS ở cấp phiên.
+
+Dữ liệu ngoài. DROZY có cache cho hai hướng nhưng mọi người đã từng được xem. UL-DD có camera đồng bộ và KSS tự báo mỗi 4 phút, cần duyệt truy cập và chỉ phù hợp nếu khóa riêng đích KSS theo mốc. EPOC có tệp mốc EEG/PVT mở. Mẫu kiểm tra còn thiếu ánh xạ tên kênh sang Cz/C3/C4/Pz và tham chiếu tương thích với A1, còn chênh thông số tần số lấy mẫu giữa đầu tệp và bảng mô tả, và cần xác nhận ranh giới tập thử với bài chính. Chưa đủ để chạy thầy EEG đã khóa. EPOC không có camera. Chưa có bộ ngoài vừa truy cập được vừa đủ video mặt và mốc PVT để xác nhận F_MEAN trên người mới. [3, 6–7, R4]
+
+Bài gốc và hồ sơ dữ liệu
+[1] Tramonti Fantozzi và cộng sự, 2022. https://doi.org/10.3390/brainsci12121690
+[2] Kaida và cộng sự, 2006. https://doi.org/10.1016/j.clinph.2006.03.011
+[3] Massoz và cộng sự, 2016, bài mô tả DROZY. https://orbi.uliege.be/handle/2268/191620
+[4] Poudel và cộng sự, 2014. https://doi.org/10.1002/hbm.22178
+[5] Buckley và cộng sự, 2016. https://doi.org/10.1016/j.concog.2016.09.002
+[6] Neumann và cộng sự, hồ sơ EPOC. https://nemar.org/dataset/on007605
+[7] Bodaghi và cộng sự, hồ sơ UL-DD. https://zenodo.org/records/17978727
+
+Kết quả nội bộ, đường dẫn tính từ ir_eeg_poc/outputs/
+[R1] eeg_teacher_external_20261206_run04/{past_distill/metrics.json,past_distill/supplemental_metrics.json,past_distill/anchor_followup/metrics.json,future_aux/anchor_followup/result.json}
+[R2] phong_fair_comparison_v3_20261205/TONG_HOP_ASTRA.txt
+[R3] teacher_student_current_O_20261118_run01/terra/b/{results.json,features.npz}, early_warning_01_20261111_run01/KET_QUA.md
+[R4] eeg_teacher_external_20261206_run04/external/{data_availability_and_contract_checks.json,epoc_metadata/feasibility_audit.json}

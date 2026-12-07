@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-06",
+  "author_role": "Sol B",
+  "scope": "Bài gốc, giao thức thời gian, kiểm truy cập bằng HTTP. Không huấn luyện, không tải trọn kho dữ liệu.",
+  "local_context": [
+    "ir_eeg_poc/plans/20261206_recall_and_early_warning_review/SOL2_TEACHER_HISTORY.txt",
+    "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/research/sources.json",
+    "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/KET_QUA_VA_HUONG_TIEP.txt",
+    "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/QUY_TAC_VONG_04.txt",
+    "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/eeg_audit/audit.json"
+  ],
+  "sources": [
+    {
+      "id": "M1",
+      "authors": "Lopez-Paz, Bottou, Schölkopf & Vapnik",
+      "year": 2016,
+      "title": "Unifying distillation and privileged information",
+      "url": "https://leon.bottou.org/publications/pdf/iclr-2016.pdf",
+      "verified": "Bản tác giả ICLR, mục 2. Thầy dùng biểu diễn đặc quyền trong lúc học. Trò tối ưu cả nhãn gốc và xác suất mềm của thầy.",
+      "limit": "Bằng chứng phương pháp. Không có thí nghiệm EEG–camera hay mốc PVT 30 giây."
+    },
+    {
+      "id": "M2",
+      "authors": "Gupta, Hoffman & Malik",
+      "year": 2016,
+      "title": "Cross Modal Distillation for Supervision Transfer",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2016/papers/Gupta_Cross_Modal_Distillation_CVPR_2016_paper.pdf",
+      "verified": "Bài CVPR, hình 1 và phương pháp. Dùng cặp cảm biến để khớp biểu diễn trung gian, thử ảnh màu sang độ sâu và luồng chuyển động.",
+      "limit": "Thầy của bài là mô hình ảnh đã huấn luyện với nhãn tốt. Bài cho phép cân nhắc khớp biểu diễn thay cho điểm phân loại, chưa chứng minh thầy EEG yếu giúp camera."
+    },
+    {
+      "id": "M3",
+      "authors": "Karlsson, Willbo, Hussain, Krishnan, Sontag & Johansson",
+      "year": 2022,
+      "title": "Using Time-Series Privileged Information for Provably Efficient Learning of Prediction Models",
+      "url": "https://proceedings.mlr.press/v151/k-a-karlsson22a.html",
+      "full_text": "https://proceedings.mlr.press/v151/k-a-karlsson22a/k-a-karlsson22a.pdf",
+      "verified": "Trang kỷ yếu và PDF mục 2–4, Thuật toán 1. Các quan sát giữa mốc dự báo và kết quả chỉ có lúc học. Khi dự báo chỉ dùng đầu vào tại mốc ban đầu.",
+      "limit": "Bảo đảm lý thuyết trong hệ động tuyến tính với nhiễu Gaussian theo giả định của bài. Phép học phụ EEG đề xuất là điều chỉnh cho nhiều cảm biến, không thừa hưởng bảo đảm đó."
+    },
+    {
+      "id": "M4",
+      "authors": "Wang, Hu, Lai, Zhang & Zheng",
+      "year": 2019,
+      "title": "Progressive Teacher–Student Learning for Early Action Prediction",
+      "url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Wang_Progressive_Teacher-Student_Learning_for_Early_Action_Prediction_CVPR_2019_paper.pdf",
+      "doi": "10.1109/CVPR.2019.00367",
+      "verified": "Bài CVPR, các trang 1–4 qua chỉ mục PDF. Biểu diễn từ toàn bộ chuỗi dùng hướng dẫn dự đoán hành động từ phần đầu.",
+      "limit": "Bằng chứng tương tự về thời điểm giám sát, khác bài toán và khác cảm biến. Run04 không dùng camera sau t."
+    },
+    {
+      "id": "P1",
+      "authors": "Tramonti Fantozzi et al.",
+      "year": 2022,
+      "title": "Sleep Deprivation-Induced Changes in Baseline Brain Activity and Vigilant Attention Performance",
+      "doi": "10.3390/brainsci12121690",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9775863/",
+      "verified": "Mục 2.2–2.8 và 3.3. Mười người, PVT 10 phút trước/sau một đêm thiếu ngủ. So thay đổi mức EEG trung bình trong 1 giây ngay trước kích thích với thay đổi hiệu suất PVT; vùng chẩm có liên hệ mạnh nhất.",
+      "limit": "Phân tích thay đổi trước–sau theo người, có cả phân tích tín hiệu sau kích thích riêng. Không có phép kiểm mô hình trên người giữ ngoài hay báo sớm 30 giây. Cụm kênh chẩm của bài không khớp DROZY."
+    },
+    {
+      "id": "P2",
+      "authors": "Doran, Van Dongen & Dinges",
+      "year": 2001,
+      "title": "Sustained attention performance during sleep deprivation: evidence of state instability",
+      "url": "https://architalbiol.org/index.php/aib/article/view/139253",
+      "full_text": "https://www.med.upenn.edu/uep/assets/user-content/documents/Doran_etal_ArchItalBiol_2001.pdf",
+      "verified": "PVT lặp lại dưới thiếu ngủ toàn phần hoặc có ngủ ngắn. Phản ứng trở nên dao động qua các lượt và trong cùng người khi thiếu ngủ.",
+      "limit": "Lý do thử lịch sử RT và độ dao động làm đối chứng mạnh, không suy ra lịch sử PVT chắc chắn có giá trị ở đúng cửa sổ run04."
+    },
+    {
+      "id": "P3",
+      "authors": "Andrillon et al.",
+      "year": 2021,
+      "title": "Predicting lapses of attention with sleep-like slow waves",
+      "doi": "10.1038/s41467-021-23890-7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8241869/",
+      "verified": "Bài gốc, Results và Methods. Liên hệ đặc tính sóng chậm với các kiểu xao nhãng và đáp ứng trong bài duy trì chú ý, có phân tích EEG trước lúc hỏi về trạng thái chú ý.",
+      "limit": "Không phải PVT của run04. Công suất các dải tần trong bộ nhớ đệm là đại diện kỹ thuật, không phải bộ dò sóng chậm hay nhãn ngủ của bài."
+    },
+    {
+      "id": "D1",
+      "authors": "Makowski, Prasse, Jäger & Scheffer",
+      "year": 2024,
+      "title": "Detection of Drowsiness and Impending Microsleep from Eye Movements — Potsdam Binge/PVT",
+      "url": "https://proceedings.mlr.press/v226/makowski24a.html",
+      "full_text": "https://proceedings.mlr.press/v226/makowski24a/makowski24a.pdf",
+      "data_url": "https://osf.io/hmyc4/",
+      "n_participants": 47,
+      "timing": "Mục 2, 4 và 5.1. Ba buổi/người, ba lượt PVT 10 phút/buổi. Có thu camera mặt hồng ngoại 30 hình/giây và thiết bị đo mắt. Bài dự báo dấu hiệu nhắm mắt từ 1.000 ms trong 10 giây tới, bước chấm 5 giây. Định nghĩa nhắm từ tín hiệu đo, không có xác nhận độc lập bằng EEG.",
+      "splits": "Bài chia năm lượt theo người, dùng phần học của lượt đầu để chọn tham số. Phép kiểm xác nhận của repo phải khóa trước, kiểm lịch sử theo ID người và giữ chung mọi buổi.",
+      "access": {
+        "status": "Tệp dẫn xuất tải trực tiếp, video mặt gốc và bảng kích thích/bấm nút từng lượt chưa thấy trong bộ phát hành công khai.",
+        "storage_root": "https://api.osf.io/v2/nodes/hmyc4/files/osfstorage/",
+        "data_folder": "https://api.osf.io/v2/nodes/hmyc4/files/osfstorage/65116b380fbdf73f79314115/",
+        "arrays_folder": "https://api.osf.io/v2/nodes/hmyc4/files/osfstorage/651164175a0a813ecf0448a1/",
+        "label_schema": "https://osf.io/download/e2mda/",
+        "feature_schema": "https://osf.io/download/ak5rt/",
+        "verified": "HTTP 200 cho danh mục và hai tệp mô tả. Có sub_id.npy, label.npy với block_id, timestamp, mean_rt_ms và nhãn nhắm theo cửa sổ. Mẫu kho mảng nhận HTTP 206, 100 byte đầu có đầu ZIP. Không có EEG trong bộ phát hành."
+      },
+      "fit": "Ưu tiên hỏi tác giả về 47 người, video gốc và các mốc kích thích–bấm cùng đồng hồ. Chưa coi là có quyền hay đủ điều kiện tái lập F_MEAN. Bản công khai dùng kiểm phương pháp trên tín hiệu mắt hoặc đích hành vi riêng."
+    },
+    {
+      "id": "D2",
+      "authors": "Neumann, Geritz, Keil, Maetzler & Welzel",
+      "year": 2026,
+      "title": "EPOC — ds007605 / on007605",
+      "url": "https://nemar.org/dataset/on007605",
+      "original_data": "https://doi.org/10.18112/openneuro.ds007605.v1.0.0",
+      "n_recorded_in_catalog": 97,
+      "timing": "Kiểm tệp mẫu có Trial start, BP, mốc giây và chỉ số mẫu EEG. Ví dụ 36,26015 → 36,57614 giây, chênh khoảng 316 ms. Xác minh cách ghép, lượt thiếu đáp ứng và số dương trước khi dùng nhãn 450 ms.",
+      "splits": "Tệp theo ID người. 98 người trong mô tả tuyển, trang kho ghi 97 bản ghi và báo thiếu dữ liệu một số phép đo. Tổng người có EEG–PVT đủ cặp chưa kiểm kê. Cần kiểm lịch sử nguồn phát triển và chia theo người.",
+      "access": {
+        "status": "Tải trực tiếp, CC0 theo kho.",
+        "manifest": "https://data.nemar.org/on007605/v1.0.0/manifest.json",
+        "events_file": "https://data.nemar.org/on007605/v1.0.0/sub-AB39AE/eeg/sub-AB39AE_task-pvt_events.tsv",
+        "events_schema": "https://data.nemar.org/on007605/v1.0.0/task-pvt_events.json",
+        "verified": "HTTP 200 cho danh mục 689 mục, README, tệp mốc và mô tả. Danh mục có EEG, tệp mốc và metadata, không có video."
+      },
+      "fit": "Ưu tiên mở cho kiểm riêng năng lực dự báo của thầy EEG/PVT. Nhóm nghiên cứu sau COVID-19 khác bối cảnh thiếu ngủ. Thiếu camera nên không xác nhận trò."
+    },
+    {
+      "id": "D3",
+      "authors": "Yang, Yang, Li & See",
+      "year": 2023,
+      "title": "FatigueView: A Multi-Camera Video Dataset for Vision-Based Drowsiness Detection",
+      "doi": "10.1109/TITS.2022.3216017",
+      "url": "https://pure.hw.ac.uk/ws/files/67344144/FatigueView_A_Multi_Camera_Video_Dataset_for_Vision_Based_Drowsiness_Detection.pdf",
+      "release_readme": "https://github.com/FatigueView/fatigueview/blob/main/dataset/README.md",
+      "timing": "Bài mô tả phần diễn lúc phát triển, phần thử mô phỏng có buồn ngủ thật và video đường thật, cùng nhãn dấu hiệu thị giác theo đoạn. Kho công khai kiểm được cặp khung đầu–cuối ngáp; chưa thấy tệp nhắm dài/mốc khởi phát ngủ đã phát hành.",
+      "splits": "Bài mô tả tuyển 60 người cho phát triển và 20 cho phần thử mô phỏng. Có phân thư mục Train/Test cho nhãn ngáp. Xác minh ánh xạ ID người–phiên–camera và lịch sử trước khi tách thêm.",
+      "access": {
+        "status": "Nhãn ngáp trực tiếp. Video gốc có đường Baidu do tác giả đăng và mã trích xuất, chưa xác nhận tải được tệp video.",
+        "example_label": "https://raw.githubusercontent.com/FatigueView/fatigueview/main/dataset/yawning/Test/fatigue_id_0075_yawning.json",
+        "verified": "HTTP 200 cho JSON và trang nhập mã trích xuất. Cây GitHub chỉ có README và JSON ngáp dưới dataset/."
+      },
+      "fit": "Ứng viên phát hiện dấu hiệu thị giác khi có video ghép đúng. Không có EEG hay thời gian PVT."
+    },
+    {
+      "id": "D4",
+      "authors": "Li et al.",
+      "year": 2026,
+      "title": "Multimodal Phenotyping Dataset of Driving Fatigue (MPD-DF)",
+      "doi": "10.1038/s41597-026-06634-4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929719/",
+      "data_url": "https://doi.org/10.6084/m9.figshare.28455737",
+      "timing": "50 người, mô phỏng 2 giờ. Dấu mốc nhãn bác sĩ căn với EEG; các tệp gốc có đoạn 30 giây và thông tin nhãn, bản xử lý trải nhãn theo giây. Nhãn có nguồn EEG, không độc lập với EEG.",
+      "access": "Mục Data Records nêu rõ video mặt đã thu nhưng không phát hành. Công bố tín hiệu sinh lý, nhãn và bảng hỏi. Không có đường tải video hoặc thủ tục xin video được xác minh."
+    },
+    {
+      "id": "D5",
+      "authors": "Bodaghi et al.",
+      "year": 2026,
+      "title": "A multimodal drowsiness dataset using video, biometric, and behavioral data (UL-DD)",
+      "doi": "10.1038/s41597-025-06540-1",
+      "url": "https://www.nature.com/articles/s41597-025-06540-1",
+      "data_url": "https://zenodo.org/records/17978727",
+      "timing": "19 người, camera và cảm biến trên trục giờ chung, tự báo buồn ngủ KSS cách 4 phút. Video gốc có giới hạn theo đồng ý của người tham gia.",
+      "access": "Zenodo ghi Restricted, cần tài khoản, email tổ chức, mục đích và điều khoản đồng ý. Chưa có phê duyệt. Không có EEG hoặc mốc PVT làm đích F_MEAN."
+    },
+    {
+      "id": "D6",
+      "authors": "Chai et al.",
+      "year": 2026,
+      "title": "EmoRoad: A Multimodal Dataset of Psychological, Physiological, and Behavioral Responses in Diverse Driving Scenarios",
+      "doi": "10.1038/s41597-026-07894-w",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13752293/",
+      "data_url": "https://zenodo.org/records/21001746",
+      "timing": "50 người, có thu EEG và video mặt đồng bộ trong mô phỏng lái. Nhãn cảm xúc theo mốc và theo nhiệm vụ.",
+      "access": "Tệp Restricted, cần yêu cầu và phê duyệt theo thỏa thuận. Có thể phù hợp bài kiểm ghép cảm biến nếu được cấp, không phù hợp để xác nhận PVT."
+    },
+    {
+      "id": "D7",
+      "authors": "Buckley, Helton, Innes, Dalrymple-Alford & Jones",
+      "year": 2016,
+      "title": "Attention lapses and behavioural microsleeps during tracking, psychomotor vigilance, and dual tasks",
+      "doi": "10.1016/j.concog.2016.09.002",
+      "url": "https://www.nzbri.org/resources/publications/391/Buckley_Consciousness-and-Cognition_2016.pdf",
+      "timing": "23 người, bài PVT và giữ hướng bằng cần điều khiển. Mục 2.3–2.5 mô tả ghép video với tín hiệu đáp ứng. Nhãn ngủ thoáng qua hành vi dùng đáp ứng điều khiển phẳng hoặc mất liên hệ và dấu hiệu mắt, khác lapse PVT.",
+      "access": "Đã mở bài đầy đủ. Chưa thấy đường tải công khai video hoặc bảng mốc gốc."
+    }
+  ],
+  "verified_matching_public_camera_cohort": false,
+  "interpretation": "Chọn đích và phép chấm từ trước. Kết quả từ người từng dùng trong repo là phát triển, kể cả khi được giữ ngoài một lượt. Không ghép các bộ ngoài khác người như dữ liệu đồng bộ."
+}

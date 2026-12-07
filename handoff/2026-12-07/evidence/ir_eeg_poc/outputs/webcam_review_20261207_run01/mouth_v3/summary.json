@@ -1,0 +1,69 @@
+{
+  "traces": [
+    {
+      "mode": "camera_check",
+      "reference_status": "ready",
+      "reference_available_s": 10.1148558,
+      "reference_confirmations": 3,
+      "opening_types": {
+        "unknown": 5,
+        "ambiguous": 3
+      },
+      "repeated_fast_groups": 0,
+      "pending": true,
+      "prefix_check": {
+        "passed": true,
+        "checked_prefixes": 48,
+        "source_samples": 1786,
+        "decision_times_checked": 12,
+        "all_decision_times_and_previous_samples": true,
+        "additional_probe_step_s": 5.0
+      }
+    },
+    {
+      "mode": "practice",
+      "reference_status": "ready",
+      "reference_available_s": 10.0600053,
+      "reference_confirmations": 0,
+      "opening_types": {},
+      "repeated_fast_groups": 0,
+      "pending": false,
+      "prefix_check": {
+        "passed": true,
+        "checked_prefixes": 16,
+        "source_samples": 892,
+        "decision_times_checked": 2,
+        "all_decision_times_and_previous_samples": true,
+        "additional_probe_step_s": 5.0
+      }
+    },
+    {
+      "mode": "pvt",
+      "reference_status": "ready",
+      "reference_available_s": 10.0714776,
+      "reference_confirmations": 28,
+      "opening_types": {
+        "ambiguous": 5,
+        "unknown": 12
+      },
+      "repeated_fast_groups": 0,
+      "pending": false,
+      "prefix_check": {
+        "passed": true,
+        "checked_prefixes": 213,
+        "source_samples": 8927,
+        "decision_times_checked": 48,
+        "all_decision_times_and_previous_samples": true,
+        "additional_probe_step_s": 5.0
+      }
+    }
+  ],
+  "development_exposed": true,
+  "original_predictions_unchanged": {
+    "predictions_H30_reference_full248.json": "f23adeab6efcdce9fc935279f6d644bbb74095a108399de7d4013db82f60f1ea",
+    "predictions_H30_paired219.json": "a7d688a78ecd1b28536d804a730cd38b1203cd3b23cf239bf1a1c166176ab3a4",
+    "predictions_H10_paired219.json": "898a0675a53f3faa9d718c626ece648ec34fe352f0fbadea0ba5a1e5c5cfbee8"
+  },
+  "behavior_accuracy_measured": false,
+  "note": "Motion proposals only; no yawn labels or suppression of eye alarms. No classifying no-motion as awake."
+}

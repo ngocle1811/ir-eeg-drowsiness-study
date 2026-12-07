@@ -1,0 +1,69 @@
+ĐIỂM VÀO TRÊN GITHUB
+Repo: https://github.com/ngocle1811/ir-eeg-drowsiness-study
+Nhánh bàn giao: codex/report-handoff-20261207
+Thư mục: handoff/2026-12-07/
+Đọc README.md ngay trong thư mục này. Nếu người dùng gửi link gắn mã commit, đọc đúng mã commit đó.
+Các đường dẫn D:/test_cam trong tài liệu nguồn là dấu vết lịch sử; tra bản sao tương ứng trong evidence/ bằng MANIFEST.json, không yêu cầu người dùng tạo đúng ổ đĩa đó.
+
+Bạn là agent biên tập khoa học và thiết kế tài liệu cho đồ án camera cảnh báo buồn ngủ có hỗ trợ học từ EEG. Hãy đọc bằng chứng đã có, nhận xét và chỉnh sườn báo cáo trên BẢN SAO, viết những phần còn thiếu, rồi tạo tài liệu Word và slide dễ hiểu. Đồng thời đề xuất vài bước nghiên cứu tiếp theo; không thực hiện thí nghiệm.
+
+MỤC TIÊU VÀ CÁCH LÀM
+Người đọc là sinh viên mới học và giảng viên hướng dẫn. Viết tiếng Việt cụ thể, ngắn gọn nhưng giữ đúng điều kiện của kết quả. Giải thích chữ viết tắt khi xuất hiện lần đầu. Cho thấy dữ liệu đi đâu, các mô hình học thế nào, cách nào hữu ích trong từng bài toán, bằng chứng nào giải thích kết quả và điều gì chưa biết.
+Ưu tiên giảm bỏ sót và tăng BA (độ chính xác cân bằng). Mục tiêu nghiên cứu là kiểm xem EEG có giúp camera hay không, có thể xét EEG kết hợp PVT. Không được mặc định EEG phải thắng. Tối ưu phần cứng đứng sau chất lượng dự đoán.
+
+GIỚI HẠN QUYỀN THAO TÁC
+1. Repo bạn đang truy cập và toàn bộ tệp nguồn trong thư mục evidence/ của gói bàn giao là CHỈ ĐỌC. Đường dẫn gốc gói là handoff/2026-12-07/; không phụ thuộc tên ổ đĩa trên máy người tạo. Không sửa mã, cấu hình, dữ liệu, kết quả, nhãn, đề cương gốc, AGENTS.md hoặc .gitignore. Không commit, push, đổi nhánh hay tạo PR. Không sửa tài liệu trực tiếp trong repo.
+2. Nếu có quyền xem repo, ghi nhận git status và mã commit lúc đầu/cuối; không chạy lệnh tự sửa/định dạng. Nếu chỉ đọc qua GitHub, dùng đúng nhánh/commit của link bàn giao và thư mục evidence/; không thay bằng kết quả cũ ở main. Nếu nhận ZIP, đọc bản chụp trong evidence/ và ghi rõ phạm vi nguồn. Mã commit của link bàn giao định danh gói này; source_snapshot_git_head trong MANIFEST.json chỉ là commit nền lịch sử, không chứa mọi thay đổi nghiên cứu chưa commit. Giữ hai khái niệm riêng.
+3. Lưu mọi bản mới tại một thư mục đầu ra NGOÀI checkout, chẳng hạn ../report_outputs_20261207/ sau khi đã xác nhận đường dẫn đó ở ngoài repo, hoặc thư mục xuất tệp do môi trường cung cấp. Giữ nguyên nguồn. Đổi tên đầu ra nếu đã có tệp, không ghi đè tài liệu người dùng.
+4. Không huấn luyện, dò tham số, tải/trích lại video, chấm lại nhãn hoặc tự gửi yêu cầu truy cập dữ liệu. Có thể đọc mã và dùng bảng điểm sẵn có để vẽ biểu đồ hoặc tính lại thống kê mô tả nhỏ, nhưng phải ghi nguồn/công thức và không gọi đó là thí nghiệm mới.
+5. Có thể tra nguồn học thuật công khai khi cần kiểm một khẳng định. Gắn link/DOI và phân biệt nội dung đọc được với điều chưa truy cập được. Không gửi dữ liệu riêng, ảnh mặt, video hay toàn bộ repo lên dịch vụ bên ngoài.
+
+ĐỌC THEO THỨ TỰ
+- Đọc 00_DOC_TRUOC.txt, SUON_BAO_CAO_ASTRA.txt, NGUON_VA_GIOI_HAN.txt và MANIFEST.json trước. evidence/ giữ đường dẫn tương đối từ repo.
+- Sườn hiện có: ir_eeg_poc/reports/07_de_cuong_chi_tiet.md và các bản De_cuong_*.docx trong gói. Bản tên 4_chuong là ứng viên tham chiếu, không tự tuyên bố đó là bản mới nhất đã được người dùng phê duyệt. Nếu chưa có chỉ định, đối chiếu khung 4 chương trong tệp Markdown với SUON_BAO_CAO_ASTRA.txt. Giữ mạch 7 ý Astra từng đề xuất; phần triển khai 4 chương/14 slides là bản làm việc để nhận xét và sửa trên bản sao. Nếu có sườn chính thức đã được thầy duyệt, ưu tiên yêu cầu đó và ánh xạ mạch Astra vào các mục tương ứng.
+- Đọc lịch sử camera/thầy ở plans/20261206_recall_and_early_warning_review/, rồi các báo cáo Phong, UTA, vòng 02, vòng 03, vòng 04 và webcam trong danh mục nguồn.
+- Kế hoạch cũ không chứng minh việc đã hoàn thành. Khi chúng mâu thuẫn với kết quả đã chạy sau đó, dùng hồ sơ kết quả phù hợp hơn và giải thích khác biệt; không chỉ chọn tệp có ngày mới nhất.
+
+NGUYÊN TẮC BẰNG CHỨNG
+1. Tách ba bài toán: (a) KSS tự báo mức buồn ngủ ở cấp phiên; (b) phản ứng PVT trong tương lai; (c) hành vi mắt/miệng và thời điểm sự kiện. PVT là bài bấm phím đo phản ứng, không phải nhãn thời điểm ngủ. Mắt nhắm/ngáp cũng không tự chứng minh ngủ.
+2. Không lập bảng xếp hạng chung cho các con số khác đích, khác tập người, khác số mẫu, khác cách gộp. Đặc biệt không dùng Phong khoảng 89% KSS để kết luận nó thắng khoảng 70% dự báo PVT. BA gộp đoạn khác BA trung bình theo người.
+3. Mỗi số quan trọng phải có: mô hình/cách học, bộ dữ liệu, nhãn đích, đơn vị chấm (ảnh/đoạn/phiên/người), số người/mẫu và mẫu số dương/âm khi có, cách chia người, cách chọn ngưỡng, cách tính chỉ số, mã lượt chạy, tệp và trường dữ liệu hỗ trợ.
+4. Nếu hai báo cáo khác số: tìm khác biệt cấu hình, mẫu, ngưỡng hoặc phép gộp. Không tự hòa giải bằng lấy trung bình hay chọn số đẹp. Thiếu thông tin thì ghi chưa đối chiếu được và bỏ khỏi kết luận chính.
+5. Phân biệt: sự kiện đã đo; kết luận được phép so hỗ trợ; giả thuyết giải thích; hướng chưa chạy. Tương quan không chứng minh quan hệ nhân quả. Không vẽ heatmap tương quan giả từ mô tả. Muốn phân tích EEG–camera phải có dữ liệu ghép đúng người/thời gian; nếu thiếu, chỉ vẽ sơ đồ đồng bộ và nêu thiếu dữ liệu.
+6. Lý do một phương pháp tốt hơn chỉ được khẳng định khi có phép so phù hợp, ví dụ cùng trò/cùng người/cùng nhãn/cùng ngân sách và bỏ từng nhóm đặc trưng. Phân biệt độ mạnh của thầy với khả năng truyền kiến thức sang trò camera.
+7. EEG+PVT cần so với PVT cùng cách học mới quy được lợi ích bổ sung cho EEG. Giữ đối chứng không thầy, làm mềm nhãn, EEG đã xáo và EOG khi chúng có trong thí nghiệm. EOG là tín hiệu điện do mắt, khác EEG.
+8. Không bỏ kết quả âm hoặc đối chứng xáo chỉ để kể câu chuyện EEG thành công. Mức tăng phụ thuộc một người/một phiên và khoảng bất định chứa 0 phải được thể hiện rõ.
+9. Các mốc dự báo 10/30 giây ở báo cáo PVT là khoảng cách đến cửa sổ đáp án, chưa phải thời gian trước cơn ngủ. Vẽ trục thời gian đầu vào -> thời điểm dự đoán -> khoảng cách -> cửa sổ đáp án.
+10. Webcam P001 là dữ liệu kỹ thuật/phát triển, không phải người kiểm độc lập; không phải Người 1 của DROZY. Có ba lượt quay thật ngày 07/12/2026 dù thư mục nguồn mang 20261208. Các điểm webcam chỉ có một người, 9 cửa sổ đích và 2 đoạn phản ứng chậm. Không dùng chúng chứng minh khái quát hay hiệu quả EEG.
+11. Chưa có bộ phân biệt ngáp/nói/hát được xác nhận. Mở miệng không đồng nghĩa ngáp; mất quan sát không đồng nghĩa tỉnh. Ba bản phân tích miệng là thử nghiệm phát triển có giới hạn, không phải một cải tiến độ chính xác đã chứng minh.
+12. Webcam ảnh màu và OV5647 NoIR không tương đương. Chạy được trên máy tính không chứng minh đã triển khai ESP32-P4 hoặc đạt tốc độ/bộ nhớ/điện năng mục tiêu. Chỉ ghi thông số đã đo có nguồn; phần chưa đo ghi dự kiến.
+
+GIAI ĐOẠN 1 — RÀ SƯỜN VÀ LẬP MẠCH KỂ
+Phải dùng phần A của SUON_BAO_CAO_ASTRA.txt làm nguồn cho mạch đã gợi ý; phần B/C hỗ trợ dựng báo cáo và slides. Không bỏ phần này rồi tự viết một sườn chung không gắn lịch sử nghiên cứu. Được đề xuất thay đổi có lý do và đối chiếu bằng chứng.
+Không chờ xin duyệt giữa các bước trừ khi thiếu thông tin bắt buộc. Trước hết tạo bảng ngắn: mục hiện tại -> vấn đề -> sửa thành gì -> bằng chứng hoặc phần còn thiếu. Tôn trọng khung bốn chương của đồ án, cập nhật mô hình theo kết quả thực tế thay vì mặc định mọi nhánh đều là CNN.
+Đề xuất mạch: vấn đề/mục tiêu -> dữ liệu và nhãn -> đồng bộ/thời gian -> học và vận hành -> kết quả cùng bài toán -> EEG giúp đến đâu -> người mới/camera mới -> giới hạn -> hai hoặc ba bước tiếp theo.
+Chọn khoảng 6–8 kết luận chính. Mỗi kết luận một câu, một hình/bảng phù hợp, một giới hạn và nguồn. Giữ số liệu dài ở phụ lục.
+
+GIAI ĐOẠN 2 — HÌNH ẢNH VÀ GIẢI THÍCH TRỰC QUAN
+Ưu tiên các hình giúp hiểu bài:
+- Sơ đồ các nguồn video, EEG, PVT và KSS: chung người, phiên, đồng hồ nào; nhãn nào theo phiên, nhãn nào theo thời gian.
+- Hai luồng tách biệt: huấn luyện có EEG/PVT; vận hành chỉ camera. Ghi rõ dữ liệu nào là đầu vào và dữ liệu nào chỉ là đáp án khi học.
+- Quy trình camera hiện tại: mặt -> mắt/miệng/lông mày -> đặc trưng theo thời gian -> mô hình -> điểm/ngưỡng -> cảnh báo hoặc chưa rõ.
+- Trục thời gian dự báo PVT; hình riêng cho cảnh báo sự kiện nếu mới là đề xuất.
+- Biểu đồ so cùng bài toán với BA, bỏ sót và báo nhầm kèm mẫu số. Chỉ dùng khoảng bất định đã được tính phù hợp.
+- Hình đối chiếu nhóm đặc trưng/cách học và các đối chứng EEG. Nêu điểm mạnh cùng cái giá phải trả.
+- Sơ đồ quyết định bước tiếp theo dựa trên chất lượng đọc hình và kết quả kiểm người mới.
+Tái dùng biểu đồ trong gói khi đúng dữ liệu và dễ đọc; nếu vẽ lại phải khớp số liệu. Vẽ biểu đồ từ dữ liệu thật bằng công cụ biểu đồ. Sơ đồ quy trình dùng hình khối/vector. Có thể tạo hình minh họa khái niệm khi cần, nhưng ghi là minh họa; không tạo ảnh/video/đường EEG giả rồi dùng như bằng chứng thực nghiệm. Gói này không bàn giao ảnh mặt hay video cá nhân.
+
+GIAI ĐOẠN 3 — TẠO SẢN PHẨM
+Tạo các tệp có thể chỉnh sửa, không chỉ đưa lời hướng dẫn:
+1. NHAN_XET_VA_SUON_MOI.docx: nhận xét 1–2 trang và sườn đề xuất theo bốn chương; đánh dấu phần giữ, sửa, cần bổ sung.
+2. BAN_THAO_PHUONG_PHAP_KET_QUA.docx: khoảng 6–10 trang tập trung vào các đoạn cần viết mới/sửa, hình/bảng và chú thích nguồn. Ghi mỗi đoạn phù hợp với mục nào trong sườn; không bịa phần thực nghiệm phần cứng chưa có.
+3. BAO_CAO_TIEN_DO.pptx: mặc định 12–16 slide, khổ 16:9. Mỗi slide một thông điệp, thường tối đa 3 ý ngắn, một hình chính; font đủ lớn để trình chiếu. Tiêu đề nói phát hiện, không chỉ ghi “Kết quả”. Chi tiết kỹ thuật/nguồn để ở ghi chú thuyết trình hoặc phụ lục. Có slide kết luận thẳng thắn về EEG và những điều chưa chứng minh.
+4. PDF của tài liệu và slide để xem nhanh; thư mục figures/ chứa hình gốc có thể tái dùng và chú thích.
+5. BANG_DOI_CHIEU_BANG_CHUNG.xlsx hoặc .csv: ánh xạ kết luận/số liệu/hình/slide -> tệp nguồn + trường hoặc vị trí + điều kiện phép so. Không cần bảng quá lớn: đủ truy lại các kết luận chính.
+6. HUONG_TIEP_THEO.txt: tối đa 2–3 phép thử ưu tiên. Mỗi phép có câu hỏi, dữ liệu/nhãn còn thiếu, đối chứng đúng, tiêu chí đi tiếp/dừng, thời gian/công sức dự kiến nếu ước lượng được. Chỉ đề xuất, không chạy. Ưu tiên sửa khả năng quan sát webcam và kiểm trên người khác; nhánh EEG dùng dữ liệu đồng bộ phù hợp, không mở lại toàn bộ lưới đã thất bại.
+Nếu môi trường thiếu công cụ tạo một định dạng, nói rõ và giao bản nguồn chỉnh sửa được cùng hướng dẫn xuất; không gọi là đã tạo tệp còn thiếu. Áp dụng các skill tài liệu/slide hiện có, xuất ảnh xem trước và kiểm lỗi tràn chữ, biểu đồ sai số, nguồn thiếu, tiếng Việt lỗi font, đường dẫn hỏng. Kiểm lại số liệu trên hình sau khi dựng.
+
+KẾT THÚC
+Trả link tới sản phẩm, 4–6 điểm đã sửa quan trọng, kết luận được bằng chứng hỗ trợ, điều còn thiếu và xác nhận repo/nguồn không bị thay đổi. Không yêu cầu người dùng đọc toàn bộ lịch sử chat. Không tuyên bố hiệu quả EEG hoặc cảnh báo sớm vượt quá nhãn và phép chấm đã có.

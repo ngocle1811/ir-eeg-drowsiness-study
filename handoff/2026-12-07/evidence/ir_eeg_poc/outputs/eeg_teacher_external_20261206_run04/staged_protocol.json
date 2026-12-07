@@ -1,0 +1,55 @@
+{
+  "status": "registered_before_new_candidate_fits",
+  "client_date": "2026-12-06",
+  "scope": "Two bounded developmental families; all 13 DROZY people have project exposure. No independent camera/PVT external cohort is available yet.",
+  "cohort": {"n": 248, "positive": 51, "negative": 197, "people": 13, "future_aux_available": 243},
+  "endpoint": "Mean completed valid PVT RT >=450ms in [t+30,t+60), >=3 responses; not sleep onset.",
+  "split": "Reuse run01/split.json: leave one person outside, 3 inner person-group folds. Fit preprocessing and thresholds only within each training scope. All final predictions use camera before t.",
+  "primary_policy": "Existing threshold_rules.choose_threshold(..., ba) using inner person-balanced BA; ties favour recall. No test threshold tuning.",
+  "secondary_policy": "Existing recall_near_ba policy, report all arms; not a new primary chosen after results.",
+  "family_A": {
+    "name": "Future auxiliary representation supervision",
+    "owner": "Heisenberg / Sol A",
+    "write_scope": "future_aux/",
+    "camera": "run02 Context40; no head-motion features",
+    "student": "Fixed MLP 40 ->16 ReLU ->8 ReLU ->1 logit; auxiliary linear head from 8 units. Core initialization identical across arms.",
+    "optimization": {"seed": 2026, "epochs": 400, "batch": "all training rows", "optimizer": "AdamW", "learning_rate": 0.003, "weight_decay": 0.01, "gradient_norm_clip": 5, "torch_threads": 1, "early_stopping": false},
+    "label_loss": "Person/class-balanced binary cross entropy; same weighting rule as run02. All248 rows retain the true label loss.",
+    "auxiliary_loss": "0.10 times mean squared error across standardized target features, averaged with per-person weights over available training rows. Target means/scales fit on available training rows only, without labels.",
+    "arms": ["A_HARD", "A_SMOOTH30", "A_FUTURE_EEG24", "A_FUTURE_EOG17", "A_FUTURE_EEG24_SHUFFLED"],
+    "smooth_control": "0.7*y + 0.3*0.5, no auxiliary supervision, same network and training budget",
+    "future_target": "[t+30,t+60) EEG24 from Cz,C3,C4,Pz band powers, excludes Fz; or EOG17. No future PVT responses, stimulus/button timing or derived PVT targets supplied to auxiliary head.",
+    "missing": "Skip auxiliary loss on five missing rows, keep their label loss and score all248.",
+    "shuffle": "Before each fit, permute complete target vectors only within its training rows, across different people where feasible, constrained to same session-order stratum. Save mapping and correlation. No own-person, validation, outer-test or label-based matching. Report any feasibility fallback before fit.",
+    "limits": "Post-t EEG is training-only privileged supervision. Non-frontal electrodes can still contain ocular and task-response activity; EOG comparison does not prove neural specificity."
+  },
+  "family_B": {
+    "name": "Past EEG contribution beyond a PVT teacher",
+    "owner": "Noether / Sol B",
+    "write_scope": "past_distill/",
+    "teacher_features": ["EEG24", "PVT4", "PVT4+EEG24", "PVT4+EOG17", "PVT4+EEG24_SHUFFLED"],
+    "timing": "EEG/EOG [t-30,t), PVT completed responses [t-60,t), from aligned_past.npz. Do not silently call EEG a60s feature.",
+    "teacher": "Fixed logistic C=0.3 with training-only median imputation, weighted scaling, person/class weights. No camera inputs in these teachers.",
+    "crossfit": "For every student training scope, generate each person's teacher targets using only the OTHER people in that scope. Inner-held-out and outer-held-out people never enter those teacher fits. Cache by exact allowed people and source; save provenance.",
+    "student": "run02 C_weighted logistic on original10 camera, C=.3; target .70*y + .30*p_teacher; same weights and scaler as hard-label baseline.",
+    "controls": ["reuse C_weighted and F_MEAN", "matched .70*y+.30*.5 smoothing", "PVT only", "EEG only", "PVT+EOG", "PVT+shuffled EEG"],
+    "primary_deployment_score": "Fixed 50/50 mean of each student and existing C_tree camera probabilities, including nested inner scores. Corresponding hard-label control is exactly existing F_MEAN.",
+    "secondary_score": "Student logistic alone, report all arms with its matched C_weighted comparator.",
+    "direct_teacher_audit": "Also generate teacher probabilities on held-out people under same outer/inner partitions. Report person-mean Brier, BA and missed positives, separate from camera-only student. Class weighting means probabilities need not be calibrated.",
+    "shuffle": "Same whole-vector cross-person training-only stratum-constrained permutation principle as family A; PVT and labels stay aligned."
+  },
+  "screen_before_results": {
+    "meaning": "Project screening thresholds for further independent evaluation, not literature standards or proof.",
+    "absolute": "Person BA >=.65; person false-positive rate <=.45; FN<=18/51 (at most three more than observed F_MEAN).",
+    "matched_improvement": "Versus same-family hard camera: person BA improves >=.02 without extra FN, OR at least3 fewer FN with nondecreasing person BA.",
+    "EEG_specificity_screen": "EEG candidate must not lose person BA or add FN versus corresponding smoothing and EEG-shuffled controls. Combined teacher must also be compared with PVT-only; EOG parity limits a brain-specific claim.",
+    "uncertainty": "Report fixed2000 whole-person paired bootstrap draws, seed2026, changes by participant and all arms. Intervals are conditional on adapted development data, not confirmatory.",
+    "if_promising": "One fixed sensitivity check using seeds2027 and2028 for A, or outer-heldout EEG channel/teacher-error audit for B; no new parameter grid. Freeze candidate before independent testing.",
+    "if_no_candidate_passes": "Do not force an EEG win. Diagnose direct-teacher quality versus transfer failure; choose only a reasoned follow-up or move to compatible new data/another separately registered endpoint."
+  },
+  "external": {
+    "camera_forecast": "Keep frozen exported models and runtime; no scoring on UTA/KSS as a substitute for timed PVT.",
+    "EEG_teacher_only": "EPOC is a candidate with public EEG/PVT and no camera. First inspect channel/reference/timing metadata and data availability. Any actual evaluation needs a locked compatible teacher mapping and a separate protocol; cannot validate camera distillation.",
+    "hardware": "Only after quality evidence; frozen tabular head CPU timing is not full video or embedded-board performance."
+  }
+}

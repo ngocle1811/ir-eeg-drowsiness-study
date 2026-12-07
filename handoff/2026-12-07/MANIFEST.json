@@ -1,0 +1,546 @@
+{
+  "schema_version": 3,
+  "package": "report-handoff-20261207",
+  "snapshot_date": "2026-12-07",
+  "branch": "codex/report-handoff-20261207",
+  "package_repo_path": "handoff/2026-12-07",
+  "source_snapshot_git_head": "36c08b13ea7cf1708413b591171f8db807a0d2b5",
+  "source_snapshot_manifest_sha256": "711943c131c7bfe16a5cf959dbc7f22a2c79e7b925846f29cb03a3d4a5a99677",
+  "source_archive_sha256": "51b12d06bb03021138d0ff02d08ec3048a6bcf0f6a5a921219a4b859ffd2baf5",
+  "scope": "Selected evidence for documentation; not a full code or data archive.",
+  "evidence_count": 61,
+  "research_results_changed": false,
+  "files": [
+    {
+      "path": "00_DOC_TRUOC.txt",
+      "bytes": 708,
+      "sha256": "39ad91730c8aecae5e51eddb941b97bfd50fc8934fdf51bb5c78ddbd84a858c9",
+      "origin": "Portable handoff entry point"
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/BAO_CAO_CANH_BAO_SOM.txt",
+      "bytes": 23220,
+      "sha256": "d72cee31128d025bd9d5bdb8b8bd1e1fd3537fa32d5364a70b7f22e1970498ad",
+      "source_repo_relative": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/BAO_CAO_CANH_BAO_SOM.txt",
+      "source_sha256": "d72cee31128d025bd9d5bdb8b8bd1e1fd3537fa32d5364a70b7f22e1970498ad",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/final_analysis.json",
+      "bytes": 603244,
+      "sha256": "de2ce251869b72e6e556582110a753326194668a7097192567a7f2ff03381ab6",
+      "source_repo_relative": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/final_analysis.json",
+      "source_sha256": "de2ce251869b72e6e556582110a753326194668a7097192567a7f2ff03381ab6",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/so_sanh_canh_bao.png",
+      "bytes": 77041,
+      "sha256": "a0d99d89072cf700efc5db114a7f4b5119b1da8c3a404bbeb77e9b8b95e4e693",
+      "source_repo_relative": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/so_sanh_canh_bao.png",
+      "source_sha256": "a0d99d89072cf700efc5db114a7f4b5119b1da8c3a404bbeb77e9b8b95e4e693",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/freeze_protocol.json",
+      "bytes": 980,
+      "sha256": "93770775b015458c7171237627089a6454c6bf6df5c410fa1dfb48baeece190c",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/freeze_protocol.json",
+      "source_sha256": "93770775b015458c7171237627089a6454c6bf6df5c410fa1dfb48baeece190c",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/H10_paired219.json",
+      "bytes": 542737,
+      "sha256": "e56ea95a70feb6d8cde4bd3edc3b634279f4195a29d6f80b4dc30895c2ec635e",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/H10_paired219.json",
+      "source_sha256": "e56ea95a70feb6d8cde4bd3edc3b634279f4195a29d6f80b4dc30895c2ec635e",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/H30_paired219.json",
+      "bytes": 542330,
+      "sha256": "e66d82fb0b025cf92cd9961b7c74167a06b2df530222ae9cf2e7182a4f1b7704",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/H30_paired219.json",
+      "source_sha256": "e66d82fb0b025cf92cd9961b7c74167a06b2df530222ae9cf2e7182a4f1b7704",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/H30_reference_full248.json",
+      "bytes": 595165,
+      "sha256": "642ce4068f580ad80c7a9567564e574f7b9278d3a206d7dbb2e34ec9643d5a79",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/H30_reference_full248.json",
+      "source_sha256": "642ce4068f580ad80c7a9567564e574f7b9278d3a206d7dbb2e34ec9643d5a79",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/BAO_CAO_THAY_EEG_RUN04.txt",
+      "bytes": 25757,
+      "sha256": "0a425dcbdfbc71e6bc340727730118f53cf879d3c752a7c95062d36a16d0df64",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/BAO_CAO_THAY_EEG_RUN04.txt",
+      "source_sha256": "0a425dcbdfbc71e6bc340727730118f53cf879d3c752a7c95062d36a16d0df64",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/chenh_lech_EEG.png",
+      "bytes": 47686,
+      "sha256": "682e5cddf73fcf594616c3b16bc8d4ab3e1bc8bd3629a10e73ec6cc9b0a0edd2",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/chenh_lech_EEG.png",
+      "source_sha256": "682e5cddf73fcf594616c3b16bc8d4ab3e1bc8bd3629a10e73ec6cc9b0a0edd2",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/final_analysis.json",
+      "bytes": 1292107,
+      "sha256": "9a0ab1e4d1786765ec6086908b7529fbcb56094e05cb6c721a99401d4e877053",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/final_analysis.json",
+      "source_sha256": "9a0ab1e4d1786765ec6086908b7529fbcb56094e05cb6c721a99401d4e877053",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/research/NEXT_STEP_REVIEW.txt",
+      "bytes": 7714,
+      "sha256": "9e8474b579e55a6fe67a0f3e40ec1863839d1a2e1519a0a6da9c774a82662973",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/research/NEXT_STEP_REVIEW.txt",
+      "source_sha256": "9e8474b579e55a6fe67a0f3e40ec1863839d1a2e1519a0a6da9c774a82662973",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/research/RESEARCH_AND_RECIPES.txt",
+      "bytes": 8791,
+      "sha256": "36ad87ef3b03cbf7d7bbb68e59f3339b3bc6d270bf9f2cea5ea758618cad7561",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/research/RESEARCH_AND_RECIPES.txt",
+      "source_sha256": "36ad87ef3b03cbf7d7bbb68e59f3339b3bc6d270bf9f2cea5ea758618cad7561",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/research/sources.json",
+      "bytes": 14752,
+      "sha256": "e7778289826a15eb1557835b3a94ef88667426f05929a4657ac9f8416ab32cd1",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/research/sources.json",
+      "source_sha256": "e7778289826a15eb1557835b3a94ef88667426f05929a4657ac9f8416ab32cd1",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/staged_protocol.json",
+      "bytes": 6479,
+      "sha256": "9204d39c7b537c44853735afda50ae30a52061fa5b8edf79d102d838f3331f47",
+      "source_repo_relative": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/staged_protocol.json",
+      "source_sha256": "9204d39c7b537c44853735afda50ae30a52061fa5b8edf79d102d838f3331f47",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/coverage.json",
+      "bytes": 444,
+      "sha256": "ac2ce53d3aa06f878dfa8c54bef8e2753cd9a8737e971a054917f8609c8ff867",
+      "source_repo_relative": "ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/coverage.json",
+      "source_sha256": "ac2ce53d3aa06f878dfa8c54bef8e2753cd9a8737e971a054917f8609c8ff867",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/metrics.json",
+      "bytes": 5466,
+      "sha256": "3cd4e04f23dc55f8109e2c85b990e599e6471e19f650958e264d01d5ebb71d62",
+      "source_repo_relative": "ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/metrics.json",
+      "source_sha256": "3cd4e04f23dc55f8109e2c85b990e599e6471e19f650958e264d01d5ebb71d62",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/protocol_locked.json",
+      "bytes": 1620,
+      "sha256": "a936bb89e36d26c3708777f4544a5c7c1a792d5c0d34cbe22791f3a670656b76",
+      "source_repo_relative": "ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/protocol_locked.json",
+      "source_sha256": "a936bb89e36d26c3708777f4544a5c7c1a792d5c0d34cbe22791f3a670656b76",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/KET_QUA_VA_BUOC_TIEP_THEO.txt",
+      "bytes": 9434,
+      "sha256": "45e7da63714eee851322b8ddf8100417e49963a9d337663ebd759f7e4ab2b80b",
+      "source_repo_relative": "ir_eeg_poc/outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/KET_QUA_VA_BUOC_TIEP_THEO.txt",
+      "source_sha256": "45e7da63714eee851322b8ddf8100417e49963a9d337663ebd759f7e4ab2b80b",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/BANG_KET_QUA.csv",
+      "bytes": 6542,
+      "sha256": "d2be886ba90767f7a1c147e60f9ac06a33d7ade734261b122ffa45de559face3",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/BANG_KET_QUA.csv",
+      "source_sha256": "d2be886ba90767f7a1c147e60f9ac06a33d7ade734261b122ffa45de559face3",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/KET_QUA_CAU_NOI_PHONG.txt",
+      "bytes": 3205,
+      "sha256": "15dbf4a5366503e76fca5b28cb5bb3e7f41fc48ff4a59601337d8d30ce999034",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/KET_QUA_CAU_NOI_PHONG.txt",
+      "source_sha256": "15dbf4a5366503e76fca5b28cb5bb3e7f41fc48ff4a59601337d8d30ce999034",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_a/comparisons.json",
+      "bytes": 51684,
+      "sha256": "7d5b763bb834757c8180d8b7a8c5dc21412ce62d2c591b9fd82823fb5f778f00",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_a/comparisons.json",
+      "source_sha256": "7d5b763bb834757c8180d8b7a8c5dc21412ce62d2c591b9fd82823fb5f778f00",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_a/metrics.json",
+      "bytes": 16021,
+      "sha256": "2594b35ef84a011048084c8012550d032ae3ac3e3282dc3114e3e632d6a06c00",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_a/metrics.json",
+      "source_sha256": "2594b35ef84a011048084c8012550d032ae3ac3e3282dc3114e3e632d6a06c00",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_a/run_identity.json",
+      "bytes": 5492,
+      "sha256": "66f3d44e274d6273cfeca99e97ce0a339d7252f511331bd2bc98168c2e61ba39",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_a/run_identity.json",
+      "source_sha256": "66f3d44e274d6273cfeca99e97ce0a339d7252f511331bd2bc98168c2e61ba39",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_b/comparisons.json",
+      "bytes": 44503,
+      "sha256": "ccb8f807931f36e8f650726d1e4312cc6699eab35fb9d9b9cc252b27f6444024",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_b/comparisons.json",
+      "source_sha256": "ccb8f807931f36e8f650726d1e4312cc6699eab35fb9d9b9cc252b27f6444024",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_b/metrics.json",
+      "bytes": 13219,
+      "sha256": "194ea0f79182fe10897675f4612e0af7ee1fe21218c887c15c44eb9e0614d247",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_b/metrics.json",
+      "source_sha256": "194ea0f79182fe10897675f4612e0af7ee1fe21218c887c15c44eb9e0614d247",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_b/run_identity.json",
+      "bytes": 8794,
+      "sha256": "5fb5a5cbef6fc6dc3e3ad19cffe365c01d9f91d1a7a56b98ce07bc6dbf495a06",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/route_b/run_identity.json",
+      "source_sha256": "5fb5a5cbef6fc6dc3e3ad19cffe365c01d9f91d1a7a56b98ce07bc6dbf495a06",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/TONG_HOP_ASTRA.txt",
+      "bytes": 11294,
+      "sha256": "0f689ed4321c5f38ece1ee0550bb9ba49547b9ef8d1443c430d0a60c6a89a7c5",
+      "source_repo_relative": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/TONG_HOP_ASTRA.txt",
+      "source_sha256": "0f689ed4321c5f38ece1ee0550bb9ba49547b9ef8d1443c430d0a60c6a89a7c5",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/recall_ba_20261206_run02/all_results_summary.json",
+      "bytes": 262085,
+      "sha256": "59e7585c67585e9805ead53994c34ac29fb1e2b5723c262dbf707f14103c1b37",
+      "source_repo_relative": "ir_eeg_poc/outputs/recall_ba_20261206_run02/all_results_summary.json",
+      "source_sha256": "59e7585c67585e9805ead53994c34ac29fb1e2b5723c262dbf707f14103c1b37",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/recall_ba_20261206_run02/followup_protocol.json",
+      "bytes": 764,
+      "sha256": "da7ee723347c8a2bdf25fe3205bf39308b9c6996c4e10878432bc5497af25494",
+      "source_repo_relative": "ir_eeg_poc/outputs/recall_ba_20261206_run02/followup_protocol.json",
+      "source_sha256": "da7ee723347c8a2bdf25fe3205bf39308b9c6996c4e10878432bc5497af25494",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/recall_ba_20261206_run02/KET_QUA_VA_HUONG_TIEP.txt",
+      "bytes": 20275,
+      "sha256": "1ebef852967b55fffedc91f65e505e731e86d55df5e02f7f42807bc3108d8c2c",
+      "source_repo_relative": "ir_eeg_poc/outputs/recall_ba_20261206_run02/KET_QUA_VA_HUONG_TIEP.txt",
+      "source_sha256": "1ebef852967b55fffedc91f65e505e731e86d55df5e02f7f42807bc3108d8c2c",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/recall_ba_20261206_run02/locked_protocol.json",
+      "bytes": 2867,
+      "sha256": "4bd721918c95d2a5e2c275550301c9e674f0ec2a8233a61cf5d4eb8423379368",
+      "source_repo_relative": "ir_eeg_poc/outputs/recall_ba_20261206_run02/locked_protocol.json",
+      "source_sha256": "4bd721918c95d2a5e2c275550301c9e674f0ec2a8233a61cf5d4eb8423379368",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/recall_ba_20261206_run02/so_sanh_bo_sot_va_ba.png",
+      "bytes": 97161,
+      "sha256": "c3872122c059b1dc6f7c56c34a4d9d87d77d3676d4a74565a4002e4db2c47e60",
+      "source_repo_relative": "ir_eeg_poc/outputs/recall_ba_20261206_run02/so_sanh_bo_sot_va_ba.png",
+      "source_sha256": "c3872122c059b1dc6f7c56c34a4d9d87d77d3676d4a74565a4002e4db2c47e60",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/webcam_review_20261207_run01/baseline/scores_H10_paired219.json",
+      "bytes": 1542,
+      "sha256": "560b512fc6e170cde6a0a8e4149120e0691649f2b78f146e645659c5d2bd7fa5",
+      "source_repo_relative": "ir_eeg_poc/outputs/webcam_review_20261207_run01/baseline/scores_H10_paired219.json",
+      "source_sha256": "560b512fc6e170cde6a0a8e4149120e0691649f2b78f146e645659c5d2bd7fa5",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/webcam_review_20261207_run01/baseline/scores_H30_paired219.json",
+      "bytes": 1539,
+      "sha256": "d618e8d88a22302d277d3910b69b1013bcc6c73607d51c3f651867d0e8d0f7c9",
+      "source_repo_relative": "ir_eeg_poc/outputs/webcam_review_20261207_run01/baseline/scores_H30_paired219.json",
+      "source_sha256": "d618e8d88a22302d277d3910b69b1013bcc6c73607d51c3f651867d0e8d0f7c9",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/webcam_review_20261207_run01/baseline/scores_H30_reference_full248.json",
+      "bytes": 1547,
+      "sha256": "63a42f580c073229d28ba9c85f23bdb61009249b0219d791732b998fc7432bcd",
+      "source_repo_relative": "ir_eeg_poc/outputs/webcam_review_20261207_run01/baseline/scores_H30_reference_full248.json",
+      "source_sha256": "63a42f580c073229d28ba9c85f23bdb61009249b0219d791732b998fc7432bcd",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/webcam_review_20261207_run01/DOC_KET_QUA.txt",
+      "bytes": 14467,
+      "sha256": "c0154f50814edbcbf6d3de917cd91a755320a52d5f44b3effd8a73e9dc48a4b9",
+      "source_repo_relative": "ir_eeg_poc/outputs/webcam_review_20261207_run01/DOC_KET_QUA.txt",
+      "source_sha256": "c0154f50814edbcbf6d3de917cd91a755320a52d5f44b3effd8a73e9dc48a4b9",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/webcam_review_20261207_run01/mouth_v3/summary.json",
+      "bytes": 2218,
+      "sha256": "7ebe5b063cccef7313b355437299c2a45b465597b822ab43a36c9f5e485c9c65",
+      "source_repo_relative": "ir_eeg_poc/outputs/webcam_review_20261207_run01/mouth_v3/summary.json",
+      "source_sha256": "7ebe5b063cccef7313b355437299c2a45b465597b822ab43a36c9f5e485c9c65",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/outputs/webcam_review_20261207_run01/sol_b_mouth/research_sources.json",
+      "bytes": 2269,
+      "sha256": "d96fd24c8b7c24f83c31017d73741b8beda2c8003bc47e3c79a909fe322f5601",
+      "source_repo_relative": "ir_eeg_poc/outputs/webcam_review_20261207_run01/sol_b_mouth/research_sources.json",
+      "source_sha256": "d96fd24c8b7c24f83c31017d73741b8beda2c8003bc47e3c79a909fe322f5601",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261206_recall_and_early_warning_review/DOC_TRUOC.txt",
+      "bytes": 2073,
+      "sha256": "0e7ccba14e86c65245f2040c39d3d1bfe779d19b4c7ff9e008ec6deee4ab716d",
+      "source_repo_relative": "ir_eeg_poc/plans/20261206_recall_and_early_warning_review/DOC_TRUOC.txt",
+      "source_sha256": "0e7ccba14e86c65245f2040c39d3d1bfe779d19b4c7ff9e008ec6deee4ab716d",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261206_recall_and_early_warning_review/KE_HOACH_RUT_GON.txt",
+      "bytes": 11799,
+      "sha256": "b5b80170c6c3c5eb78dde0db5b0bab92412c0d063bf20d89b2ae6f2328ee451c",
+      "source_repo_relative": "ir_eeg_poc/plans/20261206_recall_and_early_warning_review/KE_HOACH_RUT_GON.txt",
+      "source_sha256": "b5b80170c6c3c5eb78dde0db5b0bab92412c0d063bf20d89b2ae6f2328ee451c",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261206_recall_and_early_warning_review/PLAN_TONG_HOP.txt",
+      "bytes": 29734,
+      "sha256": "8fb8a658b95757331c67514125638e83cd53a71d0603a6fcf314b0725f0a476b",
+      "source_repo_relative": "ir_eeg_poc/plans/20261206_recall_and_early_warning_review/PLAN_TONG_HOP.txt",
+      "source_sha256": "8fb8a658b95757331c67514125638e83cd53a71d0603a6fcf314b0725f0a476b",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261206_recall_and_early_warning_review/SOL1_CAMERA_HISTORY.txt",
+      "bytes": 22283,
+      "sha256": "fab5eade4fb22b5534ab904066104528439fef9820ca6fa55f0f911aa86b1900",
+      "source_repo_relative": "ir_eeg_poc/plans/20261206_recall_and_early_warning_review/SOL1_CAMERA_HISTORY.txt",
+      "source_sha256": "fab5eade4fb22b5534ab904066104528439fef9820ca6fa55f0f911aa86b1900",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261206_recall_and_early_warning_review/SOL2_TEACHER_HISTORY.txt",
+      "bytes": 23306,
+      "sha256": "3c84bfb1970c8714b24ad13050aa78667bfa7d5ab022bcc1fd57136f14655449",
+      "source_repo_relative": "ir_eeg_poc/plans/20261206_recall_and_early_warning_review/SOL2_TEACHER_HISTORY.txt",
+      "source_sha256": "3c84bfb1970c8714b24ad13050aa78667bfa7d5ab022bcc1fd57136f14655449",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261206_recall_and_early_warning_review/SOL3_RESEARCH.txt",
+      "bytes": 21369,
+      "sha256": "b57b8578f79069b194445daed1e53c6ee4d4065a21a10bade53e36fe40fd26bd",
+      "source_repo_relative": "ir_eeg_poc/plans/20261206_recall_and_early_warning_review/SOL3_RESEARCH.txt",
+      "source_sha256": "b57b8578f79069b194445daed1e53c6ee4d4065a21a10bade53e36fe40fd26bd",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/ASTRA_PLAN.txt",
+      "bytes": 12023,
+      "sha256": "8b231f306da10cb1a8ae8a737d7568c795f7715c91feedd8d274c8b5e9fa8916",
+      "source_repo_relative": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/ASTRA_PLAN.txt",
+      "source_sha256": "8b231f306da10cb1a8ae8a737d7568c795f7715c91feedd8d274c8b5e9fa8916",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/DA_LAM_TRUOC_KHI_CO_NHAN.txt",
+      "bytes": 5841,
+      "sha256": "df030a17f3152ff95aa29e4fa52187fbdda0665225da9ac15d92258d0083446a",
+      "source_repo_relative": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/DA_LAM_TRUOC_KHI_CO_NHAN.txt",
+      "source_sha256": "df030a17f3152ff95aa29e4fa52187fbdda0665225da9ac15d92258d0083446a",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_camera/CAMERA_TRANSFER.txt",
+      "bytes": 16190,
+      "sha256": "5b4966ffbc3c625aea949815fd5198eece2ca4c199db22126f028be4c2495949",
+      "source_repo_relative": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_camera/CAMERA_TRANSFER.txt",
+      "source_sha256": "5b4966ffbc3c625aea949815fd5198eece2ca4c199db22126f028be4c2495949",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_camera/source_evidence.json",
+      "bytes": 8202,
+      "sha256": "6325b6f5a502b8b46d7c73d1067ec8eb4c767155dd74d3d67ff96213daef49e8",
+      "source_repo_relative": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_camera/source_evidence.json",
+      "source_sha256": "6325b6f5a502b8b46d7c73d1067ec8eb4c767155dd74d3d67ff96213daef49e8",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_kss/KSS_EVIDENCE.json",
+      "bytes": 239659,
+      "sha256": "22f31b137fac27056036afb87e0d91284fe332d81917e2eaa5bc5c9f782f18f0",
+      "source_repo_relative": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_kss/KSS_EVIDENCE.json",
+      "source_sha256": "22f31b137fac27056036afb87e0d91284fe332d81917e2eaa5bc5c9f782f18f0",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_kss/KSS_REVIEW.txt",
+      "bytes": 8756,
+      "sha256": "0153741d4201ec4dace26d1c49d840cd2061b4b99f83ce1facfb9d61e1860504",
+      "source_repo_relative": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_kss/KSS_REVIEW.txt",
+      "source_sha256": "0153741d4201ec4dace26d1c49d840cd2061b4b99f83ce1facfb9d61e1860504",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/03_mo_hinh.md",
+      "bytes": 3169,
+      "sha256": "e36f8905acdce8a14536c489535f97e4f199f754d16464100e9ed3242de2cd15",
+      "source_repo_relative": "ir_eeg_poc/reports/03_mo_hinh.md",
+      "source_sha256": "e36f8905acdce8a14536c489535f97e4f199f754d16464100e9ed3242de2cd15",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/04_danh_gia.md",
+      "bytes": 5036,
+      "sha256": "08edcd8b0cf062db520611a796eb535feff317d6a711ceb16f818c20b693da1b",
+      "source_repo_relative": "ir_eeg_poc/reports/04_danh_gia.md",
+      "source_sha256": "08edcd8b0cf062db520611a796eb535feff317d6a711ceb16f818c20b693da1b",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/05_trien_khai.md",
+      "bytes": 10051,
+      "sha256": "41ef9ee77af0943a08aca0d0d2512ec50ebcf26da44af010fae539cf6b5dd77d",
+      "source_repo_relative": "ir_eeg_poc/reports/05_trien_khai.md",
+      "source_sha256": "41ef9ee77af0943a08aca0d0d2512ec50ebcf26da44af010fae539cf6b5dd77d",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/07_de_cuong_chi_tiet.md",
+      "bytes": 8130,
+      "sha256": "15501f1e919df7070d81881369fca5e195a4e9a2cb20ff4e9f0b1150ffdd19e2",
+      "source_repo_relative": "ir_eeg_poc/reports/07_de_cuong_chi_tiet.md",
+      "source_sha256": "15501f1e919df7070d81881369fca5e195a4e9a2cb20ff4e9f0b1150ffdd19e2",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/09_thi_nghiem_chuoi_dac_trung.md",
+      "bytes": 50383,
+      "sha256": "9eb9e6befe9e1c621369e1cb26adbb972f5b8d12d8f56b53ed7903186444095f",
+      "source_repo_relative": "ir_eeg_poc/reports/09_thi_nghiem_chuoi_dac_trung.md",
+      "source_sha256": "9eb9e6befe9e1c621369e1cb26adbb972f5b8d12d8f56b53ed7903186444095f",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/10_giai_thich_pipeline_va_nut_that.md",
+      "bytes": 57047,
+      "sha256": "5187ae38f0119a17dba4e165b766895a0cc7fa339ad4ff0d11d4146bcd668c00",
+      "source_repo_relative": "ir_eeg_poc/reports/10_giai_thich_pipeline_va_nut_that.md",
+      "source_sha256": "5187ae38f0119a17dba4e165b766895a0cc7fa339ad4ff0d11d4146bcd668c00",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/16_ket_qua_E4A_anh_vung_mat_20261030.md",
+      "bytes": 33991,
+      "sha256": "700af77d61743c36f31f8cccc9f3daf500fe049b721660557ef3e189522c6754",
+      "source_repo_relative": "ir_eeg_poc/reports/16_ket_qua_E4A_anh_vung_mat_20261030.md",
+      "source_sha256": "700af77d61743c36f31f8cccc9f3daf500fe049b721660557ef3e189522c6754",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/19_tom_tat_ket_qua_va_huong_tiep_20261106.md",
+      "bytes": 8003,
+      "sha256": "2cebe671e8d3bf9d99b861d47df768a84f271df6d386fa298c76ac3bd0e3c922",
+      "source_repo_relative": "ir_eeg_poc/reports/19_tom_tat_ket_qua_va_huong_tiep_20261106.md",
+      "source_sha256": "2cebe671e8d3bf9d99b861d47df768a84f271df6d386fa298c76ac3bd0e3c922",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/De_cuong_IoT_camera_ho_tro_EEG.docx",
+      "bytes": 32959,
+      "sha256": "2358fd633a3b12dd858dcbad14461f86071fe0057e0858228473850cbc7d23f5",
+      "source_repo_relative": "ir_eeg_poc/reports/De_cuong_IoT_camera_ho_tro_EEG.docx",
+      "source_sha256": "2358fd633a3b12dd858dcbad14461f86071fe0057e0858228473850cbc7d23f5",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/De_cuong_IoT_camera_ho_tro_EEG_4_chuong.docx",
+      "bytes": 36644,
+      "sha256": "7fae8232b08af64c2467a3c0a026acf1687782c617e5dba0ba7d893f3700c139",
+      "source_repo_relative": "ir_eeg_poc/reports/De_cuong_IoT_camera_ho_tro_EEG_4_chuong.docx",
+      "source_sha256": "7fae8232b08af64c2467a3c0a026acf1687782c617e5dba0ba7d893f3700c139",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/ir_eeg_poc/reports/De_cuong_IR_EEG_ESP32_P4.docx",
+      "bytes": 36067,
+      "sha256": "59a0c25f0357fc44dd21b975ed2a9c484939659773290ba6a8c86dc72c604b59",
+      "source_repo_relative": "ir_eeg_poc/reports/De_cuong_IR_EEG_ESP32_P4.docx",
+      "source_sha256": "59a0c25f0357fc44dd21b975ed2a9c484939659773290ba6a8c86dc72c604b59",
+      "unchanged": true
+    },
+    {
+      "path": "NGUON_VA_GIOI_HAN.txt",
+      "bytes": 4488,
+      "sha256": "9681a592576b8e39537aea0d3c302c5bff513b2c3fdc64fea0e514ab8b2399d9",
+      "source_package_file": "NGUON_VA_GIOI_HAN.txt",
+      "source_sha256": "9681a592576b8e39537aea0d3c302c5bff513b2c3fdc64fea0e514ab8b2399d9",
+      "unchanged": true
+    },
+    {
+      "path": "PROMPT_AGENT_TAI_LIEU.txt",
+      "bytes": 14220,
+      "sha256": "3f1d91f3b1d8ccd19ff4f7c33b029fd2538d8f1cec876bac336af5f723ba9e76",
+      "source_package_file": "PROMPT_AGENT_TAI_LIEU.txt",
+      "source_sha256": "864eaf21d37a9ba594f749b745d08c0ecfb713c191329b2e1570883a7c93f9c1",
+      "unchanged": false,
+      "changes": "Portable GitHub paths and output directory; evidence and read-only constraints retained."
+    },
+    {
+      "path": "README.md",
+      "bytes": 5084,
+      "sha256": "0bf9a808ed2d1968cd38ac95bd64987b220e033541b0b7ae4e4009ebe964d10d",
+      "origin": "GitHub handoff navigation and scope"
+    },
+    {
+      "path": "SUON_BAO_CAO_ASTRA.txt",
+      "bytes": 11294,
+      "sha256": "dc899cedf1b896e017e56363188e8f4231c4d206c2cf6e7c0373c92454f351fe",
+      "source_package_file": "SUON_BAO_CAO_ASTRA.txt",
+      "source_sha256": "dc899cedf1b896e017e56363188e8f4231c4d206c2cf6e7c0373c92454f351fe",
+      "unchanged": true
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 71,
+      "sha256": "bf1be18582bfe938c9908469e7d85687b83507d6177d104681c5793071c96ef1",
+      "origin": "Preserve evidence bytes across Git checkouts; scoped to this handoff directory."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+KSS THEO PHIÊN — KIỂM LẠI ĐIỂM ĐÃ LƯU
+Sol B · 07/12/2026
+
+QUYẾT ĐỊNH
+Chưa mở lượt học EEG mới trên nhóm cũ. Đã tìm thấy và kiểm tra bốn mô hình KSS xuất sẵn M0–M3. Có thể chuẩn bị đối chiếu M1/M0 theo KSS đầu phiên sau khi khóa giao thức webcam và kiểm cách trích đặc trưng. Cặp này trả lời câu hỏi về thầy camera+PVT. Phép cô lập EEG vẫn thiếu mô hình và đối chứng cùng cấu hình. Lượt này chỉ đọc hồ sơ và dự đoán cũ, không chấm video webcam, học lại hay chọn tham số.
+
+KẾT QUẢ 36 PHIÊN CỦA 14 NGƯỜI
+KSS là thang tự báo mức buồn ngủ từ 1 đến 9. Chấm một nhãn mỗi phiên, thấp ≤5 (16 phiên), cao ≥6 (20 phiên). Đúng cân bằng là trung bình tỷ lệ nhận đúng của hai lớp, mỗi phiên có một dự đoán. Ngưỡng lưu chọn lớp có xác suất cao hơn, bằng nhau thì chọn lớp thấp. Hồi quy ở bảng so công bằng dùng cùng 10 đặc trưng camera, gom bốn cửa sổ mỗi nhóm (K=4) và nghe thầy 50% ở các nhánh có thầy.
+
+Cách học trò camera             Đúng cân bằng    Bỏ sót cao/20    Báo nhầm cao/16
+Nhãn gốc, không thầy               86,875%              4                  1
+Làm mềm nhãn, không thầy            86,875%              4                  1
+Thầy chỉ camera                     83,750%              4                  2
+Thầy camera + EEG                   86,875%              4                  1
+Thầy camera + PVT                   86,875%              4                  1
+Thầy camera + EEG + PVT             86,875%              4                  1
+
+EEG là điện não đồ. PVT là bài bấm nút khi thấy kích thích. So với không thầy, thêm thầy camera+EEG đổi xác suất cả 36 phiên và giữ nguyên cả 36 quyết định. So với thầy chỉ camera, cả ba nhánh thêm EEG/PVT đều sửa đúng cùng phiên thấp 6-1. Mốc không thầy đã đoán đúng phiên này. So với làm mềm nhãn, nhánh EEG sửa 14-2 và làm sai 11-3, đều là phiên cao. Hai thay đổi triệt tiêu nhau về số phiên bỏ sót. Khoảng 95% của chênh lệch EEG trừ làm mềm là −6,83 đến +7,14 điểm phần trăm, dùng lại phép lấy mẫu theo người từ đúng hai dãy dự đoán đã lưu.
+
+PHÉP BỎ EEG THEO QUY TRÌNH PHONG
+Đủ nguồn đạt 89,375%, bỏ sót 3/20, báo nhầm 1/16. Bỏ EEG, đặt cột EEG về 0 rồi chọn lại cấu hình trong nhóm học theo quy trình gốc, cho 86,875%, bỏ sót 4/20, báo nhầm 1/16. Chỉ phiên 9-2 (KSS=6) đổi quyết định, xác suất lớp cao giảm từ 71,97% xuống 44,53%. Bỏ PVT hoặc bỏ cả hai cũng làm sai đúng phiên đó. Hiệu số bỏ EEG trừ đủ nguồn là −2,50 điểm, khoảng 95% đã lưu từ −8,01 đến 0,00 điểm. Khoảng này mô tả độ nhạy trên các điểm đã có.
+
+Bỏ cả hai phiên 9-2 và 9-3 khỏi bảng chấm giữ lại 34 phiên thuộc 13 người, với 16 thấp và 18 cao. Hai nhánh Phong cùng đạt 88,542%, bỏ sót 3/18 và báo nhầm 1/16. Quyết định trùng toàn bộ, xác suất còn khác ở 12 phiên. Nhánh so công bằng camera+EEG và không thầy cũng cùng 88,542%. Đây là phép kiểm độ nhạy trên dự đoán sẵn có. Các mô hình giữ ngoài người khác có thể đã học từ người 9. Không chuyển khoảng bất định 36 phiên sang bảng 34 phiên.
+
+KHẢ NĂNG KHÓA VÀ XUẤT MÔ HÌNH
+Gói outputs/new_people_validation_20261205/models/ có M0–M3 dưới dạng JSON, gồm hệ số, số đổi thang, thứ tự đặc trưng và ngưỡng 0,5. Mã kiểm tra SHA-256 của registry khớp hồ sơ chạy. Cả bốn tệp khớp registry, giao thức UTA đã khóa và bản sao trong gói bàn giao. Lần xuất trước đã ghi khớp phép chạy trên 86 véc-tơ đầu vào mỗi mô hình. Lượt này chỉ kiểm tệp và nguồn ở chế độ đọc.
+
+• M0 học nhãn KSS gốc theo chế độ cả phiên. M1 dùng cùng 10 cột camera lúc dự đoán và cấu hình ['F_pvt','session',0,0.5,'dynamic',0.3']. prepare_models.py gọi mã gốc distill2.py. Thầy F_pvt có hai nhánh hồi quy logistic để lấy xác suất. Một nhánh nhận 13 đặc trưng mặt (miệng, đầu, lông mày). Nhánh kia nhận 3 đặc trưng PVT (thời gian phản ứng trung bình, trung bình nghịch đảo thời gian phản ứng và số lần phản ứng vượt 500 mili giây). Thầy lấy trung bình hai xác suất. Khi học M1, nhãn gốc và điểm thầy mỗi phần 50%. Thầy này dùng camera và PVT, không dùng EEG hoặc điện nhãn đồ (EOG).
+• M2 và M3 đều học nhãn gốc với K=4. M2 nhận 10 cột camera, M3 nhận 4 cột miệng và lông mày. Chúng hỗ trợ phép so rút gọn đặc trưng. M2 có thể dùng làm mốc K4 nếu xác minh khớp quy trình đã chọn. M1 học cả phiên nên không thay được thầy camera+PVT trong phép so K4 cùng cấu hình. Đã từng chạy các mô hình trên 19 người, 57 video UTA với nhãn nhóm 0/5/10 và quy tắc nền khác. Chấm đó không phải đối chiếu với KSS tự báo.
+• Để cô lập EEG cần thêm bản xuất trọng số và bộ đổi thang của trò camera K4, nghe thầy 50%, với hai nhánh thầy là camera và camera+EEG. Cần bản xuất đồng cấu hình cho camera học nhãn gốc, làm mềm nhãn, thầy chỉ camera và thầy dùng EEG xáo. Nếu kết hợp PVT, cần thêm đối chứng camera+PVT cùng K4. EOG cùng mốc giúp kiểm ảnh hưởng tín hiệu mắt. Chỉ coi M2 là đối chứng khớp sau khi kiểm đúng công thức học, lấy nền, gộp phiên và cách khóa cấu hình. Điểm theo người đã lưu và tên cấu hình không thay cho hệ số cuối. Các mô hình KSS ngày 02/12 thuộc phép thử 25 phiên với quy trình khác. F_MEAN dùng đích PVT tương lai.
+
+TỐI THIỂU CHO WEBCAM KSS
+• Buổi quay thử ngày 08/12 dự kiến ghi KSS trước và sau bài chính. Hiện chưa có dữ liệu thật của buổi quay thử. Khi đối chiếu Phong, dùng KSS trước bài chính làm nhãn chính, giữ điểm 1–9 và ngưỡng thấp ≤5/cao ≥6. Dùng một điểm mô hình từ camera của phiên sau lúc hỏi, tương tự đối chiếu hồi cứu trong DROZY. Báo KSS cuối phiên và mức thay đổi như thông tin phụ. Một bài toán dự đoán KSS cuối phiên phải có giao thức riêng và chọn mốc trước khi xem điểm. Các cửa sổ camera dùng để mô tả phiên, mỗi phiên chỉ có một đáp án chính.
+• Webcam màu khác camera cận hồng ngoại của DROZY. Kiểm chất lượng mặt, thời gian khung hình và độ khớp của các đặc trưng trước khi chạy cặp M1/M0. Hồ sơ xuất yêu cầu quy tắc nền Phong, lấy trung vị ba cửa sổ đầu của phiên sớm nhất của cùng người, trừ nền rồi lấy trung bình theo phiên. Chốt quy tắc nền và chất lượng, ngưỡng 0,5, phiên thiếu dữ liệu và mức báo nhầm trước khi mở điểm. Cặp M1/M0 chỉ dùng camera đã trích đặc trưng ở bước dự đoán.
+• Báo số người, số phiên hai lớp và chênh lệch theo cặp. Một người quay thử chỉ kiểm kỹ thuật. Cần người chưa dùng phát triển và đủ phiên hai lớp để chấm xác nhận. M1/M0 có thể dùng khi khớp giao thức webcam, còn phép quy lợi ích cho EEG chờ đủ các bản xuất đối chứng nêu trên.
+
+HỒ SƠ
+KSS_EVIDENCE.json có điểm theo phiên, theo người, các phiên đổi quyết định, phép bỏ người 9 và mã kiểm nguồn, registry và từng mô hình. Đã đối chiếu 14 lượt giữ người ngoài, 42 lượt chia trong của bảng fair, 216 xác suất với bảng fair độc lập (sai khác 0), 144 dự đoán Phong với tệp từng lượt và 17 khoảng đã lưu đúng cặp. Phần ghi lại của Phong kiểm được người giữ ngoài. Tệp hiện có thiếu danh sách chia trong để đối chiếu lại cách chọn tham số. Mọi người DROZY ở đây đều đã được dùng trong lịch sử.
+
+Chạy lại từ thư mục D:/test_cam bằng PowerShell
+& 'D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe' -X utf8 -B 'ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_kss/audit_cached_kss.py'

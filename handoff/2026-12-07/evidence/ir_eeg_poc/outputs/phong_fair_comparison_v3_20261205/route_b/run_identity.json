@@ -1,0 +1,393 @@
+{
+  "signature": "50de98e8bc02f046678044ddb76dbf3d04525a6e8673b16ad5226618ec632683",
+  "identity": {
+    "route_b_sha256": "0571f9a0b633ca892a157c870a8d50b691f0ba712179c28fb37a2c7aad18774e",
+    "route_a_dependency_sha256": "68d21c30f4c4f1b3e50da48ae7ba8ff5f41bdf8f252aab524cb27bbf5e7a0c60",
+    "source_manifest_sha256": "fa25d42c5f780adeec52a02c6342d9774cfe29349a97001d234420dc4529444e",
+    "provenance_sha256": "f717f3598b924f10d1b98ea6b07d76893d6ea259fb3f33ac64752769e796a372",
+    "provenance": {
+      "schema_version": 1,
+      "bags_sha256": "7c44d5f258567335406725e8884e3351ff09898224e7b7eff53d05d64559136a",
+      "source_manifest_sha256": "fa25d42c5f780adeec52a02c6342d9774cfe29349a97001d234420dc4529444e",
+      "feature_names": [
+        "mar_p95",
+        "yawn_frac",
+        "pitch_mean",
+        "pitch_std",
+        "nod_rate",
+        "yaw_mean",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std",
+        "brow_mean",
+        "brow_std",
+        "brow_p95",
+        "perclos",
+        "p_mean",
+        "blink_rate",
+        "blink_dur_mean",
+        "blink_dur_p90",
+        "long_closure",
+        "eog_blink_rate",
+        "eog_blink_dur_mean",
+        "eog_blink_dur_p90",
+        "eog_blink_amp",
+        "eog_long_blink",
+        "eog_sem",
+        "eeg_theta",
+        "eeg_alpha",
+        "eeg_beta",
+        "eeg_log_ab",
+        "eeg_log_tab",
+        "pvt_rt_mean",
+        "pvt_speed",
+        "pvt_lapses"
+      ],
+      "loader": "distill.load(2)",
+      "normalization": "enroll",
+      "trusted_local": true,
+      "synthetic": false,
+      "provenance_note": "Downloaded through authenticated Kaggle UI, user-owned notebook, saved Version3 scriptVersionId377941390; source manifest matches unchanged local V2. No re-extraction or label edits. Attestation is not independent extraction validation.",
+      "source_url": "https://www.kaggle.com/code/b22dcvt377lminhngc/notebook37e9f1f912/output?scriptVersionId=377941390",
+      "download_bytes": 207359,
+      "subjects": 14,
+      "sessions": 36,
+      "classes": [
+        16,
+        20
+      ],
+      "evaluation_signature_matches": true,
+      "evaluation_signature_sha256": "84c6ec97d06a2f0577491341eb3fbe1eb9fdf0dc446b066ed80b4ee2d7483341"
+    },
+    "runtime": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "sklearn": "1.5.2",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.8.0",
+      "numeric_libraries": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "version": "0.3.23.dev",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "vcomp",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "version": "0.3.27",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ]
+    },
+    "profile": "full",
+    "branches": {
+      "dynamic__none": [
+        "dynamic",
+        "none"
+      ],
+      "dynamic__smooth": [
+        "dynamic",
+        "smooth"
+      ],
+      "dynamic__camera": [
+        "dynamic",
+        "camera"
+      ],
+      "dynamic__pvt": [
+        "dynamic",
+        "pvt"
+      ],
+      "dynamic__eeg": [
+        "dynamic",
+        "eeg"
+      ],
+      "dynamic__both": [
+        "dynamic",
+        "both"
+      ],
+      "nn4__none": [
+        "nn4",
+        "none"
+      ],
+      "nn4__smooth": [
+        "nn4",
+        "smooth"
+      ],
+      "nn4__camera": [
+        "nn4",
+        "camera"
+      ],
+      "nn4__pvt": [
+        "nn4",
+        "pvt"
+      ],
+      "nn4__eeg": [
+        "nn4",
+        "eeg"
+      ],
+      "nn4__both": [
+        "nn4",
+        "both"
+      ],
+      "nn16__none": [
+        "nn16",
+        "none"
+      ],
+      "nn16__smooth": [
+        "nn16",
+        "smooth"
+      ],
+      "nn16__camera": [
+        "nn16",
+        "camera"
+      ],
+      "nn16__pvt": [
+        "nn16",
+        "pvt"
+      ],
+      "nn16__eeg": [
+        "nn16",
+        "eeg"
+      ],
+      "nn16__both": [
+        "nn16",
+        "both"
+      ],
+      "no_head__none": [
+        "no_head",
+        "none"
+      ],
+      "no_head__eeg": [
+        "no_head",
+        "eeg"
+      ],
+      "no_head__both": [
+        "no_head",
+        "both"
+      ],
+      "no_mouth__none": [
+        "no_mouth",
+        "none"
+      ],
+      "no_mouth__eeg": [
+        "no_mouth",
+        "eeg"
+      ],
+      "no_mouth__both": [
+        "no_mouth",
+        "both"
+      ],
+      "no_brow__none": [
+        "no_brow",
+        "none"
+      ],
+      "no_brow__eeg": [
+        "no_brow",
+        "eeg"
+      ],
+      "no_brow__both": [
+        "no_brow",
+        "both"
+      ],
+      "all__none": [
+        "all",
+        "none"
+      ],
+      "all__eeg": [
+        "all",
+        "eeg"
+      ],
+      "all__both": [
+        "all",
+        "both"
+      ],
+      "with_eye__none": [
+        "with_eye",
+        "none"
+      ],
+      "with_eye__eeg": [
+        "with_eye",
+        "eeg"
+      ],
+      "with_eye__both": [
+        "with_eye",
+        "both"
+      ]
+    },
+    "subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "feature_sets": {
+      "dynamic": [
+        "mar_p95",
+        "yawn_frac",
+        "pitch_std",
+        "nod_rate",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std",
+        "brow_std",
+        "brow_p95"
+      ],
+      "nn4": [
+        "mar_p95",
+        "yawn_frac",
+        "pitch_std",
+        "nod_rate",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std",
+        "brow_std",
+        "brow_p95"
+      ],
+      "nn16": [
+        "mar_p95",
+        "yawn_frac",
+        "pitch_std",
+        "nod_rate",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std",
+        "brow_std",
+        "brow_p95"
+      ],
+      "no_head": [
+        "mar_p95",
+        "yawn_frac",
+        "brow_std",
+        "brow_p95"
+      ],
+      "no_mouth": [
+        "pitch_std",
+        "nod_rate",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std",
+        "brow_std",
+        "brow_p95"
+      ],
+      "no_brow": [
+        "mar_p95",
+        "yawn_frac",
+        "pitch_std",
+        "nod_rate",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std"
+      ],
+      "all": [
+        "mar_p95",
+        "yawn_frac",
+        "pitch_mean",
+        "pitch_std",
+        "nod_rate",
+        "yaw_mean",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std",
+        "brow_mean",
+        "brow_std",
+        "brow_p95"
+      ],
+      "with_eye": [
+        "mar_p95",
+        "yawn_frac",
+        "pitch_mean",
+        "pitch_std",
+        "nod_rate",
+        "yaw_mean",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std",
+        "brow_mean",
+        "brow_std",
+        "brow_p95",
+        "perclos",
+        "p_mean",
+        "blink_rate",
+        "blink_dur_mean",
+        "blink_dur_p90",
+        "long_closure"
+      ]
+    },
+    "signals": {
+      "camera": [
+        "face",
+        "face"
+      ],
+      "pvt": [
+        "pvt+face",
+        "face"
+      ],
+      "eeg": [
+        "face",
+        "eeg+face"
+      ],
+      "both": [
+        "pvt+face",
+        "eeg+face"
+      ]
+    },
+    "K": 4,
+    "beta": 0.5,
+    "C_grid": [
+      0.1,
+      0.3,
+      1.0
+    ],
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "budgets": [
+      500,
+      2000,
+      8000
+    ],
+    "nn_options": {
+      "ftol": 1e-09,
+      "gtol": 1e-06
+    },
+    "calibration": "Input already normalize(enroll): subtract median of first three windows of the earliest available session of the SAME person. Applies to held-out people too; requires personal calibration, not uncalibrated or causal early-warning evaluation.",
+    "selection": "GroupKFold(3); pooled session balanced accuracy; smaller C wins ties",
+    "threshold": "argmax; exactly .5 chooses low"
+  }
+}

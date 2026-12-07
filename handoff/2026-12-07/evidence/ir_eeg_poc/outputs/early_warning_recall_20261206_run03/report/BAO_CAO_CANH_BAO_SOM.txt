@@ -1,0 +1,276 @@
+Kết luậnCách hoạt độngMô hìnhThời điểmLý doBước tiếpNguồnPhụ lục
+DROZY · TỔNG HỢP HOÀN TẤT NGÀY 06/12/2026
+Giảm bỏ sót và cảnh báo sớm:
+kết quả nào nên giữ?
+
+Báo cáo cho người mới học. Số liệu được kiểm lại từ dự đoán đã lưu; không huấn luyện thêm trong bước tổng hợp.
+
+Kết luận: giữ F_MEAN, ghép hai mô hình camera không thầy, làm mốc chính. Nếu ưu tiên bắt thêm ca khó, mang quy tắc cảnh báo ở 30 giây, kiểm tra bổ sung ở 10 giây sang bước kiểm độc lập. Hiện chưa chứng minh được báo trước thời điểm ngủ gật thật.
+SO MÔ HÌNH · 248 ĐOẠN
+70,05%
+
+Độ chính xác cân bằng theo người cao nhất quan sát được: F_MEAN.
+
+Bỏ sót 15/51 đoạn phản ứng chậm.
+Báo nhầm 57/197 đoạn còn lại.
+
+SO THỜI ĐIỂM · 219 ĐOẠN KHÁC
+14 → 7
+
+Số bỏ sót trên 43 đoạn phản ứng chậm, khi thêm lần kiểm tra ở mốc 10 giây.
+
+BA theo người: 59,18% → 60,25%.
+Báo nhầm: 51 → 74 trên 176.
+
+Hai ô thuộc hai phép so có số đoạn và quá trình học khác nhau. Không lấy 70,05% trừ 60,25% để đánh giá tác dụng của cảnh báo hai mốc.
+
+Trả lời những điều bạn quan tâm
+Có cách mới thắng đồng thời cả bỏ sót và BA không? Chưa. Các kiểu học mới chưa thay được mốc F_MEAN theo BA tính công bằng giữa người.
+Có tiến bộ về bắt thêm không? Có trên nhóm đủ dữ liệu: cách hai mốc bắt 36/43 đoạn dương, tức 83,72%; 29 đoạn được báo ở mốc 30 giây và 7 đoạn chỉ bắt thêm ở mốc 10 giây.
+Có cần thầy ngay không? Chưa có bằng chứng lợi ích ổn định. Đối chứng đúng cặp của vòng trước cho thấy thầy PVT còn làm tăng bỏ sót.
+Mắt, miệng, lông mày có được dùng không? Có cả ba. Không dùng chuyển động đầu trong các ứng viên hiện tại; chưa chứng minh đầu luôn có hại.
+Đã đạt mục tiêu cảnh báo sớm chưa? Mới dự báo phản ứng chậm trong một khoảng tương lai. Muốn nói “báo trước ngủ gật”, cần mốc bắt đầu sự kiện được chấm độc lập.
+Tất cả kết quả mới vẫn thuộc nhóm phát triển đã được dùng để thử nhiều hướng. Đây là căn cứ chọn bước tiếp theo, chưa là kết quả cuối trên người mới.
+
+Đọc nhanh: trang 1 và 6. Cách hoạt động: trang 2. Bảng đầy đủ của lượt mới: trang 3-4. Giải thích và độ chắc chắn: trang 5.
+
+CÁCH HOẠT ĐỘNG VÀ CÁCH CHẤM
+Camera đi đến cảnh báo như thế nào?
+
+Pipeline nghĩa là chuỗi bước xử lý. Cấu hình F_MEAN đang được giữ có chuỗi sau:
+
+1. Camera quá khứ
+60 giây vừa qua
++ phút đầu đã quan sát
+→
+2. Mắt · miệng · mày
+10 số đo gốc
+và 40 số có ngữ cảnh
+→
+3. Hai mô hình
+Mô hình cộng trọng số
++ nhiều cây quyết định
+→
+4. Điểm cảnh báo
+Trung bình 50/50
+rồi so với ngưỡng
+Nhánh 1: C_weighted
+
+Hồi quy logistic: cộng các số đo theo trọng số đã học để tạo điểm nguy cơ. Nhận 10 số gốc: 2 về lông mày, 2 về miệng, 6 về mắt.
+
+Nhánh 2: C_tree
+
+ExtraTrees: nhiều cây quyết định kết hợp các điều kiện. Nhận 40 số: 10 gốc; 10 độ lệch so với phút đầu; 10 của 10 giây gần nhất; 10 độ thay đổi so với 50 giây trước đó.
+
+Bộ đọc ảnh mắt ResNet18 IR96 được giữ nguyên từ lần học trước. Phút đầu chỉ là mốc tham chiếu, không mặc định là tỉnh. Chỉ số miệng mở theo mã chưa tự động là “ngáp thật”.
+
+50/50 ở đây là ghép hai điểm camera. Cả hai mô hình đều học từ đáp án thật. Nó khác việc cho trò “nghe thầy 50%”. Chưa xuất một mô hình duy nhất để chạy ngoài thực tế.
+Đáp án hiện tại đo điều gì?
+
+PVT (Psychomotor Vigilance Test) là bài bấm nút phản ứng với kích thích. RT là thời gian phản ứng; ms là mili giây, 1.000 ms = 1 giây. Một đoạn được đánh dấu dương khi RT trung bình trong đoạn đích 30 giây đạt ít nhất 450 ms. Đây là quy ước của dự án, không phải nhãn bắt đầu ngủ.
+
+Ví dụ: dự đoán ở giây 120, xem camera giây 60 đến trước 120, chấm đáp án PVT giây 150 đến trước 180. Khoảng trống là 30 giây. Camera sau 120 không được vào dự đoán này.
+
+Học và chọn ngưỡng sao cho không xem trước đáp án
+
+Mỗi lượt giữ trọn một người để chấm; 12 người còn lại chia ba nhóm bên trong để chọn ngưỡng. Chuẩn hóa số đo chỉ học từ người đang dùng để học. Lặp đủ 13 người. Trọng số được cân bằng để người nhiều đoạn không lấn át người ít đoạn trong cùng lớp.
+
+Ngưỡng là mức điểm từ đó phát cảnh báo. Ví dụ điểm 0,40 sẽ được báo nếu ngưỡng 0,35, nhưng không nếu ngưỡng 0,50. Đây chỉ là ví dụ. Ngưỡng thực tế khác nhau giữa các lượt và được chọn bằng nhóm bên trong.
+
+Vì sao hai cột BA khác nhau?
+
+BA (balanced accuracy, độ chính xác cân bằng) = trung bình của tỷ lệ bắt đúng dương và nhận đúng âm. Với F_MEAN, BA gộp đoạn = (36/51 + 140/197)/2 = 70,83%.
+
+BA theo người tính tỷ lệ riêng cho từng người rồi lấy trung bình để mỗi người có sức nặng ngang nhau trong từng lớp: (68,45% + 71,66%)/2 = 70,05%. Bộ 248 đoạn có 11 người góp phần dương và 13 người góp phần âm; bộ 219 đoạn tương ứng là 9 và 13.
+
+“Bắt đúng 83,72% đoạn dương” không đồng nghĩa “BA 83,72%”. “74/176 đoạn âm bị báo nhầm” cũng không phải 74 lượt báo mỗi giờ.
+
+PHÉP SO A · CÙNG 248 ĐOẠN, 29 PHIÊN, 13 NGƯỜI
+Những cách học mới đã thử
+
+Giữ nguyên 51 đoạn dương, 197 đoạn âm, camera, phép chia người và đáp án trung bình RT ≥450 ms. Chỉ thay cách học hoặc ghép điểm như từng chặng đã ghi trước khi chạy.
+
+Cách làm	Bỏ sót
+/51	Báo nhầm
+/197	BA
+theo người	BA
+gộp đoạn
+Mốc giữ lại: ghép hai mô hình camera (F_MEAN)	15	57	70,05%	70,83%
+Học mức phản ứng liên tục	15	75	47,57%	66,26%
+Nhánh trên, chọn ngưỡng ưu tiên bắt thêm	7	120	50,39%	62,68%
+Cây sửa lỗi nối tiếp (C_boost)	23	45	59,83%	66,03%
+C_boost, ưu tiên bắt thêm	20	59	59,14%	65,42%
+Ghép cây sửa lỗi với mô hình đơn giản	19	46	63,39%	69,70%
+Nhánh ghép trên, ưu tiên bắt thêm	18	77	62,02%	62,81%
+Học tỷ lệ phản ứng ≥500 ms	14	52	59,97%	73,08%
+Nhánh tỷ lệ trên, ưu tiên bắt thêm	14	82	54,30%	65,46%
+Ghép F_MEAN với nhánh tỷ lệ bằng thứ hạng	16	55	62,29%	70,35%
+Ghép thứ hạng, ưu tiên bắt thêm	13	74	64,68%	68,47%
+
+Mặc định chọn ngưỡng có BA theo người cao nhất ở nhóm trong. “Ưu tiên bắt thêm” chọn mức bắt đúng cao nhất trong vùng BA cách mức tốt nhất không quá 2 điểm phần trăm ở nhóm trong; không bảo đảm chỉ mất 2 điểm ở người giữ ngoài.
+
+Không có ứng viên mới nào đồng thời bỏ sót ít hơn 15 đoạn và đạt BA theo người ít nhất 70,05%. Học mức phản ứng liên tục có thể hạ bỏ sót xuống 7/51, nhưng báo nhầm tới 120/197 và BA chỉ 50,39%; không phù hợp yêu cầu tăng cả BA.
+
+“Học mức phản ứng liên tục” dùng 1.000 chia cho RT trung bình tương lai. “Học tỷ lệ” dùng phần phản ứng ≥500 ms để học, nhưng vẫn chấm bằng nhãn 450 ms ban đầu. “Cây sửa lỗi nối tiếp” (boosting) thêm cây để sửa lỗi của cây trước. “Ghép thứ hạng” đổi mỗi điểm thành vị trí tương đối trong điểm nhóm trong rồi lấy trung bình, tránh cộng hai đơn vị khác nhau.
+
+Vì sao nhánh tỷ lệ có BA gộp cao hơn nhưng BA theo người thấp hơn?
+
+Nó sửa 4 bỏ sót ở Người 4, 5, 14 nhưng tạo 3 bỏ sót mới ở Người 2, 10, 11. Người 2 và 10 chỉ có một đoạn dương, nên mỗi lỗi mới làm tỷ lệ bắt đúng của người đó giảm mạnh. Kết quả tổng đoạn tốt hơn không đồng nghĩa phân bố tốt hơn giữa người. Vì đã chọn BA theo người làm chỉ số chính, không đổi sang BA gộp để tuyên bố nhánh này thắng.
+
+Thầy có giúp không? Đối chứng đúng cặp của vòng trước
+Cách làm	Bỏ sót
+/51	Báo nhầm
+/197	BA
+theo người	BA
+gộp đoạn
+Không thầy, chọn trò ở nhóm trong	20	58	64,82%	65,67%
+Làm mềm nhãn, không dùng thầy	20	57	64,93%	65,93%
+Thầy PVT, giữ nguyên nhãn dương	24	51	62,00%	63,53%
+
+Ba dòng dùng cùng quy trình chọn trò ở nhóm trong. “Làm mềm nhãn” dùng mức trung bình thay điểm riêng từng đoạn của thầy. Các dòng này không phải cùng cấu hình cố định với F_MEAN. Kết quả chỉ cho thấy cách truyền kiến thức đã thử chưa giúp; không chứng minh mọi loại thầy đều vô ích.
+
+PHÉP SO B · CÙNG 219 ĐOẠN, 43 DƯƠNG, 176 ÂM
+Báo sớm rồi kiểm tra lại có giúp không?
+
+Giữ cùng đoạn đáp án, chỉ dịch mốc cắt camera. Ví dụ đoạn PVT giây 150-180: dự đoán ở giây 120 là mốc 30 giây; ở giây 140 là mốc 10 giây.
+
+Camera 60-120
+Camera 80-140
+Đáp án PVT
+150-180
+30 giây
+10 giây
+Phút đầu đã quan sát được dùng thêm làm mốc tham chiếu. Thời gian xử lý chưa được đo.
+Cách làm	Bỏ sót
+/43	Báo nhầm
+/176	BA
+theo người	BA
+gộp đoạn
+Chỉ mốc 30 giây, chọn theo BA	14	51	59,18%	69,23%
+Chỉ mốc 30 giây, ưu tiên bắt thêm	11	69	55,93%	67,61%
+Chỉ mốc 10 giây, chọn theo BA	11	60	61,70%	70,16%
+Chỉ mốc 10 giây, ưu tiên bắt thêm	11	67	60,19%	68,18%
+Mốc 0 giây, chọn theo BA	16	51	60,35%	66,91%
+Mốc 0 giây, ưu tiên bắt thêm	11	70	58,54%	67,32%
+Chọn chung hai ngưỡng, theo BA	17	53	57,38%	65,18%
+Chọn chung hai ngưỡng, ưu tiên bắt thêm	8	78	58,63%	68,54%
+Giữ hai ngưỡng riêng: 30 rồi 10 giây	7	74	60,25%	70,84%
+
+Quy tắc giữ lại để kiểm tiếp: nếu mốc 30 đã báo thì giữ cảnh báo đó. Nếu chưa báo, đến mốc 10 kiểm lại bằng ngưỡng riêng của mốc 10; một trong hai báo thì đoạn đó được tính là có cảnh báo. Đây là phép OR, nghĩa là “hoặc”.
+
+43 đoạn dương
+29 báo lần đầu ở mốc 30.
+7 chỉ bắt thêm ở mốc 10.
+7 vẫn bị bỏ sót.
+176 đoạn âm
+51 báo nhầm ở mốc 30.
+23 báo nhầm thêm ở mốc 10.
+Tổng 74/176, tức 42,05%.
+
+Nhóm mới chuyển chậm: theo phút PVT trước mốc 30, có 16 đoạn trước chưa chậm nhưng tương lai chậm. Chỉ mốc 30 bỏ sót 12/16; mốc 10 và quy tắc hai mốc đều bỏ sót 6/16. Nhóm 27 đoạn đã chậm từ trước: hai mốc bỏ sót 1/27. Đây là chuyển trạng thái trung bình PVT, chưa phải khởi phát ngủ.
+
+Chỉ 219/248 đoạn có đủ camera ở cả ba mốc 0, 10, 30. Mô hình mốc 30 phải học lại trên cùng 219 đoạn để so công bằng. 29 đoạn bị loại có 8 đoạn dương, đều được F_MEAN gốc bắt đúng. Kết quả 70,05% và 59,18% vì vậy khác cả nhóm chấm và nhóm học. Bộ chung còn được lọc hồi cứu theo độ phủ ở các mốc muộn; khi chạy thật, mốc 30 chưa biết sau đó có đủ tín hiệu hay không.
+
+DIỄN GIẢI BẰNG CHỨNG VÀ GIỚI HẠN
+Điều gì đã giúp, điều gì chưa chắc?
+Cách làm	Bỏ sót
+/51	Báo nhầm
+/197	BA
+theo người	BA
+gộp đoạn
+Mốc thầy PVT cũ, hạn chế báo nhầm	27	36	57,35%	64,39%
+10 số đo, cách học cũ	16	91	58,93%	61,22%
+10 số đo, cân bằng người và lớp	19	63	68,23%	65,38%
+Cây với 10 số đo	24	46	56,99%	64,80%
+Cây với 40 số đo	16	55	64,45%	70,35%
+Ghép 10 số đo + cây 40 số đo	15	57	70,05%	70,83%
+
+Bằng chứng trực tiếp: với cùng mô hình cây, thêm thông tin về thay đổi theo thời gian và so với phút đầu giúp bỏ sót 24 → 16, BA 56,99% → 64,45%. Ghép với mô hình 10 số đo đưa BA lên 70,05%. Vì chưa bỏ riêng từng nhóm để so, không quy toàn bộ lợi ích cho lông mày, miệng, mắt hay phút tham chiếu.
+
+Hạ ngưỡng không đủ: nó có thể bắt thêm nhưng đồng thời tăng báo nhầm rất nhiều. Học đích liên tục cũng chưa đủ: số đo camera hiện có và khác biệt giữa người có thể hạn chế việc học mức phản ứng; đây là giả thuyết, không phải nguyên nhân đã chứng minh.
+
+Hai mốc có lỗi khác nhau: thông tin gần đoạn đích sửa một số bỏ sót của mốc xa, nên phép “hoặc” bắt thêm. Bảy đoạn được cứu tập trung ở 3 người: Người 4 (1), 6 (3), 9 (3). Không coi lợi ích này đã đồng đều trên mọi người.
+
+Độ chắc chắn của mức tăng BA
+
+Lấy mẫu lại 2.000 lần theo trọn người (bootstrap): mỗi lần chọn lại 13 người, có thể chọn lặp; mọi đoạn của người được chọn đi cùng nhau. Đây là cách xem kết quả nhạy thế nào với nhóm người, thay vì coi các đoạn cùng người là độc lập.
+
+So sánh BA theo người	Chênh lệch quan sát
+(điểm phần trăm)	Khoảng 95% có điều kiện
+(điểm phần trăm)
+Hai mốc so với chỉ 30 giây	+1,07	-5,06 đến +10,49
+Hai mốc so với chỉ 10 giây	-1,44	-3,58 đến +0,75
+
+Khoảng có cả số âm và dương: chưa chứng minh hai mốc làm tăng BA ổn định. So chỉ 10 giây, hai mốc ít bỏ sót hơn nhưng BA quan sát còn thấp hơn. Tùy ưu tiên, không có một dòng thắng mọi mặt.
+
+Các khoảng chỉ xét dự đoán đã cố định; chưa tính hết việc học lại, chọn ngưỡng, lọc dữ liệu và thử nhiều hướng trên cùng nhóm. Vòng đánh giá tách người giúp tránh dùng đáp án của người đó để chọn ngưỡng trong lượt, nhưng không biến toàn bộ quá trình thăm dò thành kiểm chứng độc lập.
+
+CĂN CỨ HỌC THUẬT VÀ QUYẾT ĐỊNH TIẾP THEO
+Cảnh báo sớm nên được đặt mục tiêu thế nào?
+
+Không có mốc “báo trước an toàn” chung được thiết lập bởi các nguồn đã xem. Mốc 30 giây của dự án là khoảng trước đầu đoạn phản ứng cần dự báo; không phải thời gian xử lý an toàn được nghiên cứu xác nhận.
+
+Điều nghiên cứu có hỗ trợ
+
+Basner và Dinges ưu tiên chỉ số phản ứng chậm kiểu lapse và tốc độ phản ứng trong đánh giá ảnh hưởng thiếu ngủ. Bài không xác nhận đoạn 30 giây hay ngưỡng trung bình 450 ms của dự án. [S2]
+
+Anderson và cộng sự thấy phản ứng chậm có thể xảy ra khi mắt mở, mắt nhắm hoặc nhìn đi chỗ khác. Vì vậy không đồng nhất PVT chậm với ngủ gật. [S3]
+
+Căn cứ cho nhánh dự báo sự kiện
+
+Makowski và cộng sự dùng 60 giây tín hiệu mắt để dự báo nhắm liên tục ít nhất 1 giây trong 10 giây tới, và chấm riêng ca chưa có sự kiện trước đó. “Trong 10 giây” không bảo đảm “sớm đủ 10 giây”. [S5]
+
+Đó là nhãn hành vi dựa trên mắt; muốn khẳng định giấc ngủ sinh lý cần bằng chứng phù hợp khác. Các nguồn đã chọn chưa cho mốc dự báo cố định riêng cho lông mày hoặc miệng.
+
+Hướng nên làm tiếp, theo thứ tự
+Khóa cách đang có để kiểm ở người mới. Giữ F_MEAN và cách báo 30 rồi 10 giây; giữ chỉ 30 và chỉ 10 làm đối chứng. Định trước cách xử lý mất camera và ghi thời điểm phát cảnh báo thật. Không chọn ngưỡng bằng đáp án người mới.
+Giữ hai câu hỏi nghiên cứu riêng. Câu hỏi A: dự báo phản ứng PVT tương lai, cần camera và PVT đồng bộ. Câu hỏi B: dự báo sự kiện nhắm mắt kéo dài sắp bắt đầu, cần mốc sự kiện do người chấm độc lập. Nhãn KSS (điểm tự báo buồn ngủ) của cả phiên hoặc nhãn UTA của video không thay thế các mốc này.
+Với câu hỏi B, bắt đầu ở phạm vi 10 giây. Lấy cảm hứng từ S5, chấm sự kiện nhắm dài mới bắt đầu trong 10 giây sau cảnh báo. Báo riêng tỷ lệ được bắt trước ít nhất 5 giây. Mức 5 giây là tiêu chí thăm dò của dự án, chưa là thời gian an toàn được xác nhận.
+Tái dùng đặc trưng để thử đích học phù hợp. Khi đã có nhãn sự kiện, thử một đầu ra riêng cho nguy cơ sự kiện mới; dùng cùng đặc trưng và mô hình đơn giản trước. Đáp án mới làm thay đổi câu hỏi học, nên phải có đối chứng cùng nhãn. Đây là đề xuất, chưa chạy và chưa có số điểm.
+Chỉ quay lại thầy sau khi có đối chứng camera tốt. Nếu thầy có thông tin hữu ích cho cùng đích và đúng thời điểm, so trò không thầy, làm mềm nhãn và trò có thầy bằng cùng người/cách chấm. Chưa có lý do mở lại lưới mọi loại thầy hoặc học lại mạng mắt ngay.
+Điều kiện để nói “đúng lúc, đúng chỗ”: báo số sự kiện mới bị bỏ sót; độ sớm thực sau thời gian xử lý; lượt báo nhầm trên mỗi giờ có dữ liệu chấm; tỷ lệ thời gian hệ thống không nhìn rõ. Một sự kiện chỉ tính một lần bắt đúng, cảnh báo sau khởi phát tính là muộn.
+
+Nếu chưa đạt: xem chính những sự kiện bị bỏ sót trên nhóm phát triển để chọn một thay đổi có lý do; giữ nhóm kiểm cuối chưa sử dụng. Nếu dữ liệu không có mốc sự kiện, tiếp tục gọi kết quả là dự báo suy giảm phản ứng, chưa công bố đã giải quyết báo trước ngủ gật.
+
+Hướng trên là bước nghiên cứu tiếp theo được đề xuất. Không có thử nghiệm người mới, nhãn sự kiện mới, mô hình triển khai hay tối ưu phần cứng nào được thực hiện trong báo cáo này.
+
+TRA CỨU VÀ HỒ SƠ KIỂM CHỨNG
+Thuật ngữ và nguồn để viết báo cáo
+Từ gặp trong báo cáo	Hiểu đơn giản
+Dương / âm	Có / không đạt điều kiện RT trung bình ≥450 ms; không có nghĩa đã xác nhận ngủ / tỉnh.
+Bỏ sót (FN) / báo nhầm (FP)	Đoạn dương không báo / đoạn âm lại báo.
+Recall / FPR	Tỷ lệ bắt đúng trong các đoạn dương / tỷ lệ báo nhầm trong các đoạn âm.
+Đặc trưng (feature)	Một số đo rút từ camera, ví dụ tỷ lệ nhắm mắt; không phải nhãn đáp án.
+Lapse	Một phản ứng chậm; lượt thử tỷ lệ dùng RT ≥500 ms. Khác với trung bình cả đoạn ≥450 ms.
+Thầy / trò	Mô hình thầy tạo thông tin hướng dẫn khi học; trò là mô hình dự kiến dùng camera để dự đoán.
+Người giữ ngoài / nhóm trong	Người dành riêng để chấm lượt đó / người dùng học và chọn ngưỡng của lượt đó.
+Kiểm độc lập / tập phát triển	Dữ liệu chưa dùng chọn hướng / dữ liệu được dùng thử và điều chỉnh thiết kế.
+Nguồn học thuật gốc
+S1. Van Dongen HPA; Maislin G; Mullington JM; Dinges DF (2003). The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation.
+S2. Basner M; Dinges DF (2011). Maximizing sensitivity of the psychomotor vigilance test (PVT) to sleep loss.
+S3. Anderson C; Wales AWJ; Horne JA (2010). PVT lapses differ according to eyes open, closed, or looking away.
+S4. Guggisberg AG; Mathis J; Herrmann US; Hess CW (2007). The functional relationship between yawning and vigilance.
+S5. Makowski S; Prasse P; Jäger LA; Scheffer T (2024). Detection of drowsiness and impending microsleep from eye movements.
+S6. Golz M; Sommer D; Krajewski J (2016). Prediction of immediately occurring microsleep events from brain electric signals.
+S7. Subramaniyan M; Vital-Lopez FG; Doty TJ; Anlap I; Killgore WDS; Reifman J (2025). Personalized alertness prediction using video-based ocular and facial features.
+S8. Massoz Q; Langohr T; François C; Verly JG (2016). The ULg multimodality drowsiness database (called DROZY) and examples of use.
+Những gì đã được đối chiếu
+
+Hai agent Sol đã hoàn tất kiểm điểm cảnh báo, phép chia người, ngưỡng, khớp mã đoạn và đích phản ứng. Bước tổng hợp kiểm lại 26 ngưỡng ghép thứ hạng, 10 dòng mô hình mới, 18 dòng mô hình theo thời điểm, quy tắc hai mốc và cách lấy mẫu lại giữ trọn người. Không học lại mô hình trong bước kiểm cuối.
+
+Bản HTML có phụ lục toàn bộ 46 điểm vận hành trên 248 đoạn và các điểm trên 219 đoạn. Các tệp gốc giữ nguyên. Số liệu và mã tổng hợp nằm trong thư mục cùng bản HTML:
+
+final_analysis.json: số liệu, thay đổi theo người, khoảng 95% và mã kiểm toàn vẹn tệp.
+consolidate_results.py: mã tính lại, không huấn luyện.
+Bản đối chiếu nghiên cứu và sổ nguồn: phần đã đọc và giới hạn từng nguồn.
+
+Mạch viết báo cáo: giới hạn của nhãn và cảnh báo cũ → cân bằng cách học theo người → khai thác diễn biến camera → ghép mô hình bù lỗi → kiểm vai trò thầy bằng đối chứng → so cùng đích ở các mốc thời gian → kiểm người mới và sự kiện có mốc bắt đầu.
+
+Phụ lục tra cứu trên HTML
+
+Mã nhánh được giữ để đối chiếu tệp kết quả. Ba mươi sáu dòng cũ cộng mười dòng mới; các cấu hình kém cũng được lưu.
+
+Mở toàn bộ 46 điểm vận hành trên 248 đoạn
+Mở toàn bộ 21 điểm vận hành trên 219 đoạn
+
+Tải số liệu có khoảng bất định và phân bố theo người

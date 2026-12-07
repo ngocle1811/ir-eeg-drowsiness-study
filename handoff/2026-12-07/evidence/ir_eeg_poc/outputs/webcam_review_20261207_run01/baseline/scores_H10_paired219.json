@@ -1,0 +1,48 @@
+{
+  "status": "external_labels_joined_once",
+  "model": "H10_paired219",
+  "dataset_id": "P001_webcam_technical_20261207",
+  "participant_exposure_audit": "P001 volunteered technical/development recordings; self-reports and task answers were inspected before this integration. No fitting or selection on these answers. Not a pristine independent evaluation.",
+  "n_requested": 9,
+  "n_eligible": 9,
+  "n_excluded": 0,
+  "excluded_positive": 0,
+  "metrics": {
+    "pooled": {
+      "tp": 0,
+      "fn": 2,
+      "tn": 5,
+      "fp": 2,
+      "n": 9,
+      "n_pos": 2,
+      "n_neg": 7,
+      "recall": 0.0,
+      "fpr": 0.2857142857142857,
+      "ba": 0.35714285714285715
+    },
+    "per_person": [
+      {
+        "subject": "P001",
+        "tp": 0,
+        "fn": 2,
+        "tn": 5,
+        "fp": 2,
+        "n": 9,
+        "n_pos": 2,
+        "n_neg": 7,
+        "recall": 0.0,
+        "fpr": 0.2857142857142857,
+        "ba": 0.35714285714285715
+      }
+    ],
+    "person_recall": 0.0,
+    "person_fpr": 0.2857142857142857,
+    "person_ba": 0.35714285714285715,
+    "recall_people": 1,
+    "fpr_people": 1,
+    "reason": null
+  },
+  "predictions_sha256": "898a0675a53f3faa9d718c626ece648ec34fe352f0fbadea0ba5a1e5c5cfbee8",
+  "labels_sha256": "b54bbb15156c58e8e45ce15dbf2440f1dd27090963e66a347e77fba880e754ac",
+  "caution": "Inference and selection were frozen on DROZY. Independence still depends on the documented participant history. This is PVT forecasting, not sleep-onset evaluation."
+}

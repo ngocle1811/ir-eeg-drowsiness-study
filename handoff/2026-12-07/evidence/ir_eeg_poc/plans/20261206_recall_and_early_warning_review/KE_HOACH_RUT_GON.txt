@@ -1,0 +1,64 @@
+KẾ HOẠCH RÚT GỌN — GIẢM BỎ SÓT VÀ TĂNG BA
+Cập nhật theo ưu tiên mới của người dùng, 06/12/2026: giảm bỏ sót và tăng BA (độ chính xác cân bằng); chấp nhận thêm báo nhầm khi có ích. Ưu tiên này thay yêu cầu giảm báo nhầm trước đó. Giữ lông mày, miệng và mắt.
+
+TRẠNG THÁI THỰC HIỆN 06/12/2026
+Vòng 01 đã hoàn tất R0/R1 → R2 → hai thầy cùng trò đối chứng. Trần báo nhầm 20% ở nhóm chọn ngưỡng là quy tắc lịch sử của vòng đó; kết quả cũ được giữ nguyên.
+Vòng 02 đã hoàn tất đổi ngưỡng từ điểm cũ, cân bằng trọng số theo người–lớp, thông tin thời gian/cá nhân, mô hình cây, đối chứng thầy giữ nhãn dương và phép ghép hai mô hình cố định. Đã đối chiếu độc lập điểm lưu, ngưỡng, mã mẫu và số lỗi. Cùng 248 đoạn của 13 người; 51 dương, 197 âm. Mô hình ghép F_MEAN có BA theo người cao nhất quan sát được: 70,05%, bỏ sót 15/51, báo nhầm 57/197; BA gộp đoạn 70,83%. Mốc R3 cũ là 57,35%, 27/51, 36/197. Thầy mới chưa hơn đối chứng đúng cặp.
+Đây là dự báo phản ứng PVT 30–60 giây tới, chưa phải khởi phát buồn ngủ. Kết quả thuộc tập phát triển đã sử dụng trước, không phải kiểm độc lập trên người mới. Ghép hai mô hình tốt nhất về BA trong các nhánh đã xem, không ít bỏ sót nhất tuyệt đối.
+Kết quả chính và lý do: D:/test_cam/ir_eeg_poc/outputs/recall_ba_20261206_run02/KET_QUA_VA_HUONG_TIEP.txt
+Trạng thái và số liệu: cùng thư mục, execution_status.json và all_results_summary.json.
+Vòng 02 đã dừng theo followup_protocol.json; không mở thêm biến thể trong vòng này.
+VÒNG 03 ĐÃ HOÀN TẤT NGÀY 06/12/2026
+Đề xuất hồi quy ở trên đã được thực hiện, không còn chờ chạy. Vòng 03 đã thử cây học mức phản ứng liên tục, cây sửa lỗi nối tiếp, học tỷ lệ phản ứng >=500ms và phép ghép điểm cố định. Không nhánh mới nào đồng thời giảm bỏ sót dưới 15/51 và đạt BA theo người >=70,05% trên 248 đoạn. Giữ F_MEAN làm mốc. Nhánh tỷ lệ cải thiện số lỗi gộp (14 bỏ sót, 52 báo nhầm; BA gộp 73,08%) nhưng BA theo người còn 59,97%, nên không thay chỉ số chính để chọn nhánh đó.
+
+Đã so mốc 0/10/30 giây với cùng đoạn PVT đích trên 219 đoạn đủ camera (43 dương, 176 âm, 13 người). Đối chứng mốc 30 được học trên cùng 219 đoạn, không dùng mô hình học 248 đoạn làm đối chứng khớp giả. Chỉ mốc 30: bỏ sót 14/43, báo nhầm 51/176, BA theo người 59,18%. Chỉ mốc 10: 11/43, 60/176, 61,70%. Quy tắc giữ ngưỡng riêng và báo nếu mốc 30 hoặc mốc 10 báo: 7/43, 74/176, 60,25%; 29 đoạn báo đúng đầu tiên ở 30 giây, 7 bắt thêm chỉ ở 10 giây.
+
+Kiểm độc lập cảnh báo, đích tỷ lệ, hồi quy và chuyển trạng thái đều qua. Bước tổng hợp đối chiếu thêm ghép thứ hạng, 26 ngưỡng, 10 dòng mô hình mới, 18 dòng mô hình theo thời điểm. Lấy mẫu lại 2.000 lần theo trọn người: chênh lệch BA của hai mốc so chỉ 30 là +1,07 điểm phần trăm, khoảng 95% có điều kiện -5,06 đến +10,49; chưa chứng minh tăng BA ổn định. Bảy đoạn bắt thêm tập trung ở ba người. Với nhóm 16 đoạn mới chuyển chậm (nhóm cố định theo PVT quá khứ tại mốc 30), số bỏ sót giảm 12 xuống 6; vẫn không phải khởi phát ngủ.
+
+Báo cáo dễ đọc có sơ đồ, bảng, thuật ngữ và nguồn:
+D:/test_cam/ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/BAO_CAO_CANH_BAO_SOM.html
+D:/test_cam/ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/output/pdf/BAO_CAO_CANH_BAO_SOM_20261206.pdf
+Số liệu toàn bộ và khoảng bất định: cùng thư mục report, final_analysis.json.
+Trạng thái vòng: outputs/early_warning_recall_20261206_run03/execution_status.json.
+
+QUYẾT ĐỊNH TIẾP THEO (ĐỀ XUẤT, CHƯA THỰC HIỆN)
+Khóa F_MEAN và quy tắc hai mốc để kiểm ở người mới có camera/PVT đồng bộ; giữ chỉ 30 và chỉ 10 làm đối chứng. Khả năng dự báo khởi phát cần nhãn thời điểm sự kiện độc lập; có thể thử nhắm liên tục >=1 giây trong 10 giây tới, báo riêng độ sớm >=5 giây như tiêu chí thăm dò của dự án, không gọi là mốc an toàn đã được xác nhận. Tái dùng đặc trưng và mô hình đơn giản trước, không mở thêm lưới thầy/mắt/phần cứng. Nếu chỉ có KSS hay nhãn UTA cả video thì chưa chấm được đích phản ứng tương lai hoặc độ sớm trước sự kiện. Vòng 03 dừng mở biến thể sau phép ghép thứ hạng theo fusion_protocol.json; báo cáo và kiểm chứng đã hoàn tất.
+
+CHỐT HƯỚNG
+Đưa lông mày thành nhóm chính cùng miệng; thêm mắt bằng bộ đọc đã có. Tạm bỏ đầu/chuyển động khỏi các ứng viên chính của lượt mới. Giữ kết quả có đầu đã chạy làm tham khảo; không kết luận đầu luôn có hại.
+
+CĂN CỨ ĐÃ CÓ, KHÔNG CẦN CHẠY LẠI
+- DROZY, cùng cách học không thầy: đủ 10 biến đạt độ đúng cân bằng 86,875%; chỉ miệng+lông mày đạt 89,375%, bỏ sót 3/20 phiên cao thay vì 4/20, cùng báo nhầm 1/16. Bỏ lông mày làm điểm còn 73,125% và bỏ sót 7/20. Đây là căn cứ ưu tiên lông mày.
+- UTA mới, cùng học theo đoạn: có đầu bắt 20/38 video nhóm giảm tỉnh táo+buồn ngủ; bỏ đầu còn 18/38, cùng báo nhầm 4/19 video tỉnh. Vì vậy bằng chứng về đầu trái chiều giữa hai bộ; tạm bỏ để tập trung thử, không tuyên bố đã chứng minh đầu vô ích.
+- ResNet18 IR96 đã có trọng số và kết quả ảnh mắt tốt hơn CNN64; dùng lại làm bộ đọc mắt. Không tìm hoặc huấn luyện bộ đọc ảnh mới trong lượt đầu.
+- Chuỗi ảnh UTA đã thử nhưng không thắng ổn định; không lặp cả lưới kiến trúc. Tái dùng mã mạng chuỗi đã có khi cần thử thời gian.
+- Thầy không có lợi ổn định trong các bảng trước; chỉ thử trên cấu hình camera triển vọng nhất, không nhân mọi loại thầy với mọi mô hình.
+
+LƯỢT THỬ ĐẦU ĐÃ HOÀN TẤT: GIỮ DƯỚI ĐÂY ĐỂ TRA LỊCH SỬ
+R0. Lông mày + miệng, mô hình đơn giản không thầy. Tận dụng bốn biến brow_std, brow_p95, mar_p95, yawn_frac và kết quả cũ ở đúng bài cũ.
+R1. R0 + thông tin mắt từ bộ đọc đã có; cùng mô hình đơn giản, cùng người và cách chấm. Đây là phép thử chính để biết mắt giúp thêm bao nhiêu.
+R2. Cùng nhóm tín hiệu R1 nhưng giữ diễn tiến thời gian, dùng một mạng chuỗi đã có. Không thử đồng thời nhiều mạng mới.
+R3–R4. Chọn một ứng viên camera bằng nhóm phát triển, so với chính nó khi có thầy camera+PVT và camera+EEG, nghe thầy cố định 50%. Giữ nguyên trò, mẫu, nhãn và cách chấm. Không ghép cả ba nguồn hoặc dò nhiều mức nghe ngay. Nếu thầy không có đầu ra hợp lệ cho đúng đích thì báo nhánh thiếu, không lấy điểm thầy của bài hiện tại thế cho bài tương lai.
+Đi theo thứ tự R0/R1 → R2 → tối đa hai thầy; xem kết quả sau mỗi chặng. Nếu R1 không có tín hiệu hữu ích ở mắt thì phân tích lỗi cụ thể trước khi mặc định chạy mạng chuỗi lớn hơn. Chưa thêm nhánh chỉ lông mày hay bỏ riêng miệng trong lượt này vì sẽ tăng số phép thử mà chưa giải quyết nút thắt chính.
+
+TẬN DỤNG DỮ LIỆU ĐỂ TIẾT KIỆM THỜI GIAN
+Ưu tiên tệp đặc trưng, nhãn, phép chia người, dự đoán và trọng số đã lưu. Không tải lại/trích lại toàn bộ video. Nếu thiếu mắt, chỉ trích mắt cho đúng phần video cần dùng; không tính lại miệng/lông mày đã có và còn tương thích.
+Trước học chỉ kiểm ba điều cần thiết: cột/mã người/thời gian khớp; không lẫn người học và người chấm; đầu vào dự báo không chứa tương lai. Không mở một đợt kiểm nhãn thủ công rộng hoặc điều tra sinh lý trước khi có kết quả vòng nhỏ. Dữ liệu không hợp lệ phải sửa phần gây lỗi trước phép học phụ thuộc vào nó.
+Không dùng hai cột p_closed bằng 0 trong output UTA như mắt được đo: chúng là cột giữ chỗ. Không dùng nhãn KSS/UTA cả phiên để tạo khởi phát giả.
+
+GIỮ MỤC TIÊU DỰ BÁO SỚM
+Tận dụng bảng PVT tương lai v3.2 đã kiểm kê (60 giây trước t → phản ứng trong [t+30,t+60)) làm phép thử dự báo trước mắt khi đặc trưng khớp thời gian. PVT là bài đo thời gian phản ứng. Học lại phần mô hình đích từ đặc trưng đã có; không áp nguyên trọng số phân loại KSS cả phiên rồi gọi là dự báo.
+Mỗi bộ so R0–R4 phải cùng một đích, cùng mẫu. Bảng trạng thái hiện tại và bảng dự báo tách riêng. R0 cũ chỉ được tái sử dụng điểm khi hợp đồng chấm giữ nguyên; đổi đầu vào/đích thì chỉ tái dùng mã và dữ liệu tương thích, phải học/chấm phiên bản mới.
+Báo trước khởi phát O2 vẫn cần nhãn quanh sự kiện. Phần đó giữ riêng, không bắt toàn bộ lượt thử này chờ chấm tay xong và không tuyên bố PVT là khởi phát buồn ngủ.
+
+CHỌN VÀ SUY LUẬN SAU KẾT QUẢ
+Vòng 01 đã chọn trên nhóm phát triển với trần báo nhầm cũ. Từ vòng 02 bỏ trần 20% theo yêu cầu mới; dùng hai quy tắc chọn ngưỡng ở nhóm trong: BA theo người cao nhất, hoặc tỷ lệ bắt đúng cao nhất trong vùng BA cách mức tốt nhất không quá 2 điểm phần trăm. Báo đồng thời bỏ sót, BA theo người, BA gộp đoạn và báo nhầm cùng mẫu số. Không đổi ngưỡng bằng nhãn người giữ ngoài. Bộ đã dùng để chọn hướng là phát triển, không gọi lại là bộ mới độc lập.
+Sau mỗi chặng chỉ xem các trường hợp ứng viên sửa đúng hoặc làm sai thêm, rồi quyết định một thay đổi tiếp theo. Nếu mắt giúp thì giữ mắt; nếu chuỗi không giúp thì giữ mô hình đơn giản; nếu thầy không giúp thì giữ không thầy. Phân tích chi tiết nguyên nhân sau khi đã có chênh lệch cụ thể, không dựng trước một danh sách nghiên cứu dài.
+Chỉ trở lại nhóm đầu nếu các lỗi còn lại hoặc phép so mới cho lý do rõ; khi đó thêm đúng một đối chứng có đầu, không mở lại toàn bộ lưới.
+Chưa tối ưu phần cứng trong lượt này. Không bảo đảm cấu hình thắng trước khi chạy.
+
+NGUỒN
+outputs/phong_fair_comparison_v3_20261205/route_b/metrics.json và TONG_HOP_ASTRA.txt
+outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/metrics.json
+SOL1_CAMERA_HISTORY.txt, SOL2_TEACHER_HISTORY.txt và SOL3_RESEARCH.txt cùng thư mục.
+Đường dẫn outputs tính từ D:/test_cam/ir_eeg_poc/.

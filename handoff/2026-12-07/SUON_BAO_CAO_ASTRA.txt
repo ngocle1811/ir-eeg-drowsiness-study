@@ -1,0 +1,83 @@
+SƯỜN BÁO CÁO ASTRA ĐÃ GỢI Ý — BỔ SUNG VÀO GÓI V2
+
+Đọc tệp này trước khi agent nhận xét sườn hoặc tạo Word/PowerPoint. Phần A giữ nguyên mạch 7 mục từng được đề xuất trong kế hoạch ngày 06/12/2026. Phần B và C là cách triển khai bổ sung ngày 07/12/2026, dựa trên mạch đó và khung 4 chương đang có. Đây là đề xuất làm việc, chưa được coi là đề cương chính thức đã được thầy duyệt.
+
+Nguồn nguyên bản: evidence/ir_eeg_poc/plans/20261206_recall_and_early_warning_review/PLAN_TONG_HOP.txt, mục 10. Toàn bộ tệp nguồn cũng đã được kèm vào gói.
+Kế hoạch nguyên bản có các đoạn nói thí nghiệm chưa chạy; trạng thái hiện tại phải tra các báo cáo vòng 02–04 và webcam được liệt kê trong NGUON_VA_GIOI_HAN.txt. Không dùng trạng thái cũ thay cho kết quả đã có.
+
+A. MẠCH ĐÃ GỢI Ý — TRÍCH NGUYÊN VĂN
+
+10. MẠCH BÁO CÁO ĐỀ XUẤT
+1) Mục tiêu và ba loại bài toán, nhãn nào trả lời câu hỏi nào.
+2) Lịch sử thí nghiệm: đã học được gì từ mắt, mạng chuỗi, hai tầng, thầy trò và Phong; giới hạn của mỗi phép chấm.
+3) Nút thắt mới: chuyển sang UTA bỏ sót nhiều; điểm cân bằng cao nhất chưa có nghĩa bắt tốt nhất; chưa có bằng chứng hoàn tất dự báo khởi phát.
+4) Giả thuyết: chất lượng mắt, diễn tiến thời gian và thông tin bổ sung từ thầy có thể giảm bỏ sót. Mỗi giả thuyết gắn một cặp đối chứng.
+5) Phương pháp và quy tắc chống dùng tương lai/người kiểm tra để lựa chọn; chỉ tiêu recall, báo nhầm, độ phủ, độ sớm.
+6) Kết quả theo từng câu hỏi, cả thắng và thua, bất định và lỗi theo người. Không chọn một con số đẹp từ bảng khác làm kết luận chung.
+7) Giới hạn và bước tiếp: dữ liệu/nhãn còn thiếu, kiểm người mới, rồi mới phần cứng.
+
+B. TRIỂN KHAI THÀNH BÁO CÁO 4 CHƯƠNG — ĐỀ XUẤT BỔ SUNG
+
+Chương 1. Tổng quan và cơ sở lý thuyết
+- Nêu mục tiêu: phát hiện/dự báo để hạn chế bỏ sót, kiểm khả năng EEG hỗ trợ camera; khi vận hành dùng camera.
+- Giải thích ba câu hỏi khác nhau: trạng thái cả phiên, phản ứng PVT tương lai và hành vi/sự kiện theo thời gian. KSS là mức buồn ngủ tự báo; PVT là bài đo thời gian phản ứng; EEG là điện não đồ.
+- Tóm tắt các hướng đã thử và nghiên cứu liên quan theo vấn đề chúng giải quyết, không liệt kê dài tên mô hình. Tách điều nghiên cứu khác chứng minh với điều dự án đã đo.
+Hình cần có: ba bài toán và ba loại đáp án; sơ đồ thầy dùng khi học, trò camera dùng khi vận hành.
+Liên hệ mạch gốc: mục 1, phần nền của mục 2 và giả thuyết ở mục 4.
+
+Chương 2. Thiết kế hệ thống và quy trình đánh giá
+- Trình bày video, EEG, PVT và KSS liên kết qua người/phiên/thời gian như thế nào; dữ liệu nào thực sự đồng bộ, nhãn nào chỉ có ở cấp phiên.
+- Thiết kế luồng thu ảnh -> đọc mắt/miệng/lông mày -> tổng hợp quá khứ -> dự đoán -> cảnh báo hoặc chưa rõ. Phân biệt khâu đã có với khâu đang đề xuất.
+- Quy tắc giữ người kiểm riêng và không dùng tương lai để dự đoán. Giải thích chọn tham số/ngưỡng bằng dữ liệu học, sau đó giữ nguyên khi chấm.
+- Chỉ tiêu: BA là độ chính xác cân bằng, tỷ lệ bắt được, số bỏ sót, báo nhầm và phần thời gian nhìn được. Chỉ đo độ sớm trước sự kiện khi có nhãn thời điểm phù hợp.
+- Giữ sơ đồ phần cứng/IoT trong phạm vi đồ án; ghi đúng trạng thái hiện có. Webcam RGB và OV5647 NoIR cần phép kiểm chuyển camera, không mặc định tương đương.
+Hình cần có: sơ đồ đồng bộ; trục thời gian lịch sử -> lúc dự đoán -> khoảng cách -> đáp án; sơ đồ phần cứng có chú thích đã làm/dự kiến.
+Liên hệ mạch gốc: mục 4 và 5.
+
+Chương 3. Xây dựng mô hình và hệ thống
+- Mô tả xử lý ảnh và nhóm tín hiệu. Giải thích vì sao xem xét mắt, miệng, lông mày và tạm bỏ chuyển động đầu trong nhánh hiện tại; giữ bằng chứng trái chiều ở nguồn khác.
+- Phân biệt mô hình đọc ảnh mắt, mô hình dùng đặc trưng và mô hình học chuỗi thời gian. Không gọi tất cả là CNN (mạng nơ-ron tích chập).
+- Trình bày học không thầy, làm mềm nhãn, học từ thầy camera/EEG/PVT và học thêm nhiệm vụ phụ. Mỗi cách có một hình nhỏ chỉ rõ đầu vào, đáp án và điều giữ lại khi triển khai.
+- Mô tả mô hình camera đang giữ làm mốc và lý do lựa chọn theo ưu tiên bỏ sót, không gọi là tốt nhất cho mọi bài toán.
+- Ghi rõ phần tích hợp/phần cứng đã thực hiện, chưa thực hiện và thông số chưa đo. Không chuyển kế hoạch lượng tử hóa/ESP32 thành thành tích đã hoàn tất.
+Hình cần có: các cách học đặt cạnh nhau; quy trình mô hình hiện tại. Chi tiết lưới tham số để phụ lục.
+Liên hệ mạch gốc: mục 2, 4 và phần phương pháp của mục 5.
+
+Chương 4. Thực nghiệm, phân tích và hướng tiếp theo
+- 4.1. Dữ liệu, nhóm người, nhãn, đơn vị chấm và giao thức của từng phép so.
+- 4.2. KSS/Phong: tái hiện, so cùng cách học và kiểm đóng góp từng nhóm tín hiệu. Giải thích vì sao có các bảng điểm khác nhau.
+- 4.3. UTA: chuyển sang nguồn/người khác đã bộc lộ điều gì; báo độ phủ và các trường hợp không xử lý được.
+- 4.4. Dự báo PVT: các vòng cải thiện camera và phép so mốc 30/10 giây. Tách tập 248 đoạn với tập ghép cặp 219 đoạn; phân biệt BA theo người với BA gộp đoạn.
+- 4.5. EEG có ích đến đâu: so đúng trò không thầy, làm mềm, EEG, PVT, EEG+PVT và đối chứng xáo/EOG khi có. Trình bày cả cải thiện, đánh đổi và kết quả chưa xác nhận.
+- 4.6. Webcam P001: chất lượng thu, kết quả dự đoán đã khóa, lỗi miệng/tay che/phản xạ kính. Đây là phát triển kỹ thuật, chưa phải xác nhận độc lập hay chứng minh EEG.
+- 4.7. Giới hạn và 2–3 phép thử tiếp có tiêu chí đi tiếp/dừng. Kiểm trên người mới và nhãn đúng thời gian trước khi tuyên bố cảnh báo khởi phát; phần cứng theo sau chất lượng.
+Hình cần có: biểu đồ cùng mẫu/cùng bài toán, bỏ sót và báo nhầm có mẫu số, đối chứng EEG, sơ đồ quyết định hướng tiếp. Không ghép tất cả độ chính xác thành một bảng xếp hạng.
+Liên hệ mạch gốc: mục 3, 6 và 7.
+
+Phần kết luận và phụ lục
+Kết luận ngắn: đã làm gì, bằng chứng hỗ trợ đến đâu, chưa hoàn thành điều gì và bước kế tiếp. Phụ lục chứa bảng điểm đầy đủ, thuật ngữ, quy tắc thời gian, nguồn và phiên bản. Không biến kết luận thành lời hứa EEG chắc chắn có lợi.
+
+C. TRIỂN KHAI THÀNH 14 SLIDES — ĐỀ XUẤT BỔ SUNG
+
+01. Mục tiêu và phạm vi: giảm bỏ sót, kiểm vai trò EEG, vận hành bằng camera. Hình: mục tiêu -> hệ thống.
+02. Ba câu hỏi, ba loại đáp án: KSS, PVT tương lai, hành vi/sự kiện. Hình: ba cột với ví dụ ngắn.
+03. Dữ liệu liên kết ra sao: người, phiên, mốc thời gian và những nguồn chưa đồng bộ. Hình: các luồng trên cùng trục thời gian.
+04. Đã học được gì từ các hướng cũ: ảnh mắt, chuỗi, hai tầng, Phong. Hình: bảng câu hỏi -> phát hiện -> giới hạn; chọn vài phát hiện có nguồn.
+05. Quy trình camera hiện tại: đọc hình -> đặc trưng quá khứ -> ghép mô hình -> ngưỡng. Hình: sơ đồ luồng.
+06. Thầy hướng dẫn trò thế nào: không thầy, nhãn mềm và học phụ; dữ liệu chỉ có lúc học. Hình: huấn luyện và vận hành đặt cạnh nhau.
+07. So sánh thế nào cho công bằng: giữ người kiểm riêng, cùng nhãn/mẫu và ngưỡng chọn trong phần học. Hình: nhóm người học/chọn/chấm.
+08. Kết quả KSS/Phong: chỉ so các nhánh cùng giao thức; một câu giải thích bằng chứng mạnh nhất và giới hạn. Hình: biểu đồ hoặc bảng gọn.
+09. Sang UTA gặp khó gì: số bỏ sót/báo nhầm và độ phủ; không dùng nhãn cả video để chấm cảnh báo sớm. Hình: số đếm và mẫu số.
+10. Dự báo PVT đã đạt đến đâu: 30/10 giây nghĩa là gì, đánh đổi khi bắt thêm đoạn chậm. Hình: trục thời gian và biểu đồ cùng tập đích.
+11. EEG đóng góp đến mức nào: so đúng cặp và giữ đối chứng xáo/làm mềm. Hình: chênh lệch BA cùng số bỏ sót; không mặc định hiệu quả đã được xác nhận.
+12. Ba lượt webcam cho biết gì: thu được, mô hình còn hạn chế, miệng mở/tay che dễ gây diễn giải sai. Hình: sơ đồ lỗi hoặc bảng nhỏ; không tự dùng ảnh mặt cá nhân.
+13. Kết luận hiện tại và cách đang giữ: tách đã chứng minh, dấu hiệu thăm dò, chưa biết. Hình: ba nhóm kết luận, mỗi nhóm 1–2 câu.
+14. Hướng tiếp theo: kiểm khả năng quan sát, dữ liệu/nhãn phù hợp và phép so EEG có đối chứng. Hình: nếu đạt -> bước sau; chưa đạt -> sửa khâu nào.
+
+Mỗi slide một thông điệp chính, thường tối đa 3 ý ngắn. Đặt nguồn và giải thích dài trong ghi chú thuyết trình. Phụ lục có thể giữ bảng đầy đủ. Nếu cần 12 hoặc 16 slide, được gộp/tách khi vẫn giữ mạch 7 ý ở phần A.
+
+D. CÁCH AGENT SỬ DỤNG SƯỜN NÀY
+
+Sườn hiện có trong reports/ là nguồn đối chiếu bố cục đồ án; sườn Astra là mạch lập luận cần triển khai. Nếu có đề cương chính thức người dùng/thầy đã duyệt, ưu tiên yêu cầu đó và trình bày cách đưa mạch Astra vào các mục tương ứng.
+Agent được nhận xét, sửa trên bản sao và giải thích thay đổi; không tự thay sườn gốc, mã nguồn hoặc kết quả. Các tiêu đề slide ở trên là chủ đề, agent cần viết lại thành phát hiện cụ thể sau khi kiểm số liệu.
+Mỗi kết luận cần nối tới bảng/nguồn tương ứng trong NGUON_VA_GIOI_HAN.txt và MANIFEST.json. Phân biệt bằng chứng đo được với giả thuyết nguyên nhân. Chưa có số liệu tương quan ghép đúng thời gian thì không tự vẽ biểu đồ tương quan như đã đo.

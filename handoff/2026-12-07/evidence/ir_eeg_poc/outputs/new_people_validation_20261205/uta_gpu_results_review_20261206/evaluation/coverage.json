@@ -1,0 +1,18 @@
+{
+  "expected_people": 20,
+  "expected_sessions": 60,
+  "eligible_people": 19,
+  "eligible_sessions": 57,
+  "excluded_people": [
+    {
+      "subject": 11,
+      "error": "Extraction or cache verification failed; exclude entire person"
+    }
+  ],
+  "extraction_failures": [
+    {
+      "video": "/kaggle/input/datasets/thuannn18022005/uta-rldd-full/Fold1_part2/Fold1_part2/11/0.mp4",
+      "error": "Missing/nonmonotone decoded PTS"
+    }
+  ]
+}

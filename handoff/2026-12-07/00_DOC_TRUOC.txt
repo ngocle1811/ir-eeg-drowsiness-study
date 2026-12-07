@@ -1,0 +1,7 @@
+GÓI BÀN GIAO TRÊN GITHUB — 07/12/2026
+
+Đọc README.md trong cùng thư mục, rồi SUON_BAO_CAO_ASTRA.txt, PROMPT_AGENT_TAI_LIEU.txt và NGUON_VA_GIOI_HAN.txt.
+Gốc gói: handoff/2026-12-07/ trên nhánh codex/report-handoff-20261207 hoặc mã commit trong link người dùng gửi.
+evidence/ giữ bản sao 61 tệp nguồn đã chọn. Agent chỉ đọc và tạo tài liệu ở ngoài repo. Không sửa mã, dữ liệu hoặc kết quả.
+Đường dẫn máy cũ trong bằng chứng chỉ dùng truy nguồn; tra tệp tương ứng trong evidence/ thay vì yêu cầu có ổ D:.
+Đây là gói phục vụ tài liệu, không phải bản lưu toàn bộ thay đổi mã chưa commit.

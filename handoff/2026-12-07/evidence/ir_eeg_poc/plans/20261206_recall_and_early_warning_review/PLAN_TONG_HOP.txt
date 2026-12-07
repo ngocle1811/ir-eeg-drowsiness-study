@@ -1,0 +1,136 @@
+KẾ HOẠCH GIẢM BỎ SÓT VÀ QUAY LẠI MỤC TIÊU DỰ BÁO SỚM
+CẬP NHẬT ƯU TIÊN: thực hiện KE_HOACH_RUT_GON.txt cùng thư mục theo chỉ đạo mới của người dùng. Ưu tiên lông mày+miệng, thêm mắt, tạm bỏ đầu khỏi ứng viên chính; tối đa ba cấu hình camera và hai cấu hình thầy trên một trò. Nội dung rộng bên dưới giữ làm căn cứ và các lựa chọn dự phòng, không phải danh sách bắt buộc chạy hết. Phân tích nguyên nhân chi tiết sau lượt thử nhỏ; chỉ kiểm dữ liệu/thời gian/chia người cần thiết trước học.
+Ngày 06/12/2026 — Tổng hợp của agent chính, có ba agent Sol rà soát độc lập.
+Trạng thái: đã nhận ba báo cáo Sol và hoàn tất duyệt/tổng hợp. Đây là thiết kế thí nghiệm mới, chưa huấn luyện hay chạy đánh giá mới.
+
+VIỆC LÀM TRƯỚC MẮT
+Ưu tiên đo đúng và bắt được nhiều trường hợp cần cảnh báo, đồng thời kiểm soát báo nhầm. Giữ mô hình Phong làm mốc; khôi phục các hướng ảnh mắt, chuỗi theo thời gian và hai tầng đã có. Thử cả không thầy và có thầy trên cùng đầu vào/cách chấm. Chưa tối ưu bo mạch hoặc nén mô hình ở giai đoạn này.
+Không có bằng chứng hiện tại cho phép hứa một kiến trúc sẽ đồng thời đạt độ đúng cao và gần như không bỏ sót. Chọn bằng thí nghiệm có đối chứng, không chọn từ tên phương pháp.
+
+1. BA CÂU HỎI PHẢI ĐƯỢC CHẤM RIÊNG
+A. Phát hiện biểu hiện đang xảy ra: mắt nhắm kéo dài, chuyển động gật đầu đã xác nhận. Đây là cảnh báo hiện tại; báo sau khi nhắm đủ thời lượng không phải dự báo trước nhắm mắt.
+B. Nhận biết trạng thái giảm tỉnh táo hiện tại: chấm theo nhãn gốc của từng nguồn, chẳng hạn mức UTA, KSS tự báo, hoặc phản ứng chậm trong PVT. Không nhập các nhãn khác nhau thành một đáp án duy nhất.
+C. Dự báo tương lai: chỉ xem camera đến thời điểm t và dự đoán một đích sau t. Hai đích độc lập:
+  C1. Phản ứng PVT chậm ở khoảng [t+30,t+60): tận dụng nhãn có thời điểm; đây là dự báo hiệu suất phản ứng, không mặc nhiên là khởi phát buồn ngủ.
+  C2. Khởi đầu một đợt O2 được người quan sát xác nhận trong 30 giây tiếp theo. O2 là mức biểu hiện quan sát theo hướng dẫn chấm, không phải KSS hoặc chẩn đoán giấc ngủ. Cần đủ nhãn trước/sau đợt và đủ người có sự kiện.
+Khoảng dự báo 30 giây không có nghĩa mọi cảnh báo sớm đúng 30 giây. Phải đo thời gian từ cảnh báo tới sự kiện thực tế; báo ngay lúc sự kiện bắt đầu có độ sớm bằng 0.
+
+2. NHỮNG ĐIỀU CHẮC CHẮN TỪ LẦN UTA MỚI
+Đã chấm 19 người, 57 video. Nhóm cần phát hiện gồm 19 video giảm tỉnh táo và 19 video buồn ngủ; nhóm tỉnh táo có 19 video.
+M0 không thầy: bắt 18/38, bỏ 20/38, báo nhầm 2/19, độ đúng cân bằng 68,42%.
+M1 thầy camera+PVT: bắt 17/38, bỏ 21/38, báo nhầm 1/19, độ đúng cân bằng 69,74%.
+M2 không thầy học theo bốn đoạn: bắt 20/38, bỏ 18/38, báo nhầm 4/19, độ đúng cân bằng 65,79%.
+M3 bỏ nhóm đầu/chuyển động: bắt 18/38, bỏ 20/38, báo nhầm 4/19, độ đúng cân bằng 63,16%.
+M1 không bắt được nhiều ca nhất dù điểm cân bằng cao nhất. Chênh lệch M1–M0 có khoảng 95% từ −5,26 đến +9,21 điểm phần trăm, chưa xác nhận lợi ích ổn định của thầy.
+Dynamic 10 gồm miệng, đầu/chuyển động và lông mày; không có đặc trưng mắt trực tiếp. Vì vậy bảng này không loại được khả năng ảnh mắt hoặc chuỗi mắt sẽ tốt hơn. Tuy nhiên, nó cũng chưa chứng minh thêm mắt sẽ cải thiện.
+Lưu ý tái sử dụng đầu ra GPU: uta_video_features.py tạo p_closed_l/p_closed_r bằng số 0 làm chỗ giữ cột, có ghi rõ không đo mắt và không xuất chúng vào dynamic 10. Không được dùng hai cột đó như xác suất mắt mở thật để dựng nhánh mới. Muốn thêm mắt phải đọc ảnh/video bằng bộ nhận mắt hợp lệ, hoặc dùng nguồn đặc trưng mắt khác đã kiểm nguồn và thời gian.
+Mã nguồn cũ chủ động tách mắt ra vì có cảnh báo nhắm riêng và muốn dự báo trước nhắm mắt. Lý do thiết kế đó không phải bằng chứng dự báo sớm: bỏ mắt không tạo ra nhãn tương lai. Lịch sử chớp mắt trước thời điểm dự đoán vẫn có thể là tín hiệu hợp lệ; điều phải ngăn là nhìn thấy chính sự kiện tương lai.
+GPU đã qua đối chiếu CPU trên ba đoạn kỹ thuật; không có bằng chứng lỗi số học GPU giải thích điểm thấp.
+Người 11: sửa lỗi thời gian là việc bảo toàn dữ liệu/độ phủ, chạy song song nếu thuận tiện. Không đặt việc sửa người 11 làm điều kiện phải xong trước nghiên cứu mới. Nếu bổ sung, dùng cùng mô hình cũ để cập nhật đúng phép thử cũ và giữ bảng 19 người.
+
+2B. LỊCH SỬ ĐƯỢC GIỮ ĐỂ QUYẾT ĐỊNH HƯỚNG TIẾP
+Đây là các bài khác nhau, không phải bảng xếp hạng chung. SOL1_CAMERA_HISTORY.txt có 13 nhóm thí nghiệm, dữ liệu/mẫu số và nguồn; SOL2_TEACHER_HISTORY.txt đối chiếu các nhánh thầy.
+- Chuỗi KSS cũ: camera và camera học EEG chỉ bắt khoảng 12–13% đoạn cao trong phép thử 486 đoạn; không có bằng chứng cứ thêm mạng chuỗi là tốt hơn.
+- Đổi ngưỡng ưu tiên bắt đủ ngày 01/11: E30 ảnh mắt tăng bắt cao 76,4% lên 84,6% nhưng báo nhầm tăng 67,4% lên 79,9%. Mốc logistic bắt 89,5% nhưng báo nhầm 63,0%. Đây là bài học đã có: chỉ hạ ngưỡng không giải quyết sự phân biệt kém.
+- O hiện tại ngày 17/11: raw16 nhị phân giảm báo nhầm O0 từ 29 xuống 25/100, giữ 0/82 O2 bị bỏ sót và 26/65 O1 bị bỏ sót. 76/82 O2 ở một người, toàn bộ 26 O1 của người 6 vẫn trượt. Không gọi đây là 100% phát hiện buồn ngủ trên người mới, cũng không phải dự báo.
+- Tăng nhịp lấy mẫu/thêm thống kê thời gian ngày 18/11: chưa cải thiện ổn định bài O. Nhịp cao có thể cần để đo chớp ngắn, nhưng phải kiểm lợi ích ở đích cuối, không suy từ việc bắt được nhiều dao động hơn.
+- Bộ đọc mắt: ResNet18 đã có tín hiệu tốt hơn mốc nhỏ. Lượt MRL IR96 trên cùng 19.875 ảnh chọn mô hình, ngưỡng 0,5: bỏ sót nhắm 243/12.906 so với CNN64 640/12.906; báo nhầm 182/6.969 so với 194/6.969. Một lần khởi tạo, tập chọn, nhãn ảnh; chưa chứng minh cảnh báo sự kiện liên tục. Ưu tiên kiểm lại ứng viên này thay vì mặc định phát triển mạng ảnh từ đầu.
+- Chuỗi ảnh UTA ngày 20/11: đã học tám lượt trên 24 người, 16/4/4 người cho học/chọn/kiểm; chỉ 12 video của bốn người ở bảng cuối. Chuỗi ảnh/sự kiện chưa thắng ổn định qua hai khởi tạo. Không coi việc khôi phục hướng này là đã biết sẽ thắng.
+- Toàn mặt v2.1: trên bài phản ứng hiện tại, khả năng xếp hạng AUC tăng từ 0,7242 ở chỉ mắt lên 0,8186 ở toàn mặt; nhưng ngưỡng đã dùng không cho recall cao hơn. AUC là khả năng xếp điểm dương cao hơn âm, không phải tỷ lệ bắt được ở một ngưỡng. Bài tương lai đã chạy dùng 30 giây trước t để dự đoán RT ở [t,t+60), 251 phút đồng bộ: camera toàn mặt bắt 52,0%, báo nhầm 26,4% trung bình theo người, so mốc chỉ mắt 32,4% và 13,8%. AUC 0,7898 so 0,6732, khoảng chênh còn chứa 0. Có tín hiệu đáng tiếp tục, chưa đạt mục tiêu ít bỏ sót.
+- EEG hiện tại và tương lai khác nhau: B1 đạt AUC khoảng 0,7549 ở bài hiện tại, 0,4847 ở bài tương lai v2.1. Cách căn chỉnh/đích khác nhau nên không quy giảm điểm riêng cho một nguyên nhân. EEG hiện tại còn có AUC trong từng người thấp hơn AUC gộp; cần kiểm thầy theo dõi biến đổi trong người hay chỉ khác biệt giữa người.
+- V3.2 đã học bài hiện tại với tám nhánh. Mốc camera A_reg có nhiệm vụ dự đoán RT liên tục đạt AUC 0,8079; nghe thầy đồng đều 0,7478; học phụ EEG 0,8108 với khoảng chênh chứa 0. Bài tương lai cách t 30 giây mới có kiểm kê 261 cửa sổ/56 dương, chưa có kết quả học theo khoảng đó.
+- Phong ngày 05/12, cùng K=4 và mức nghe thầy 50%: không thầy, làm mềm và các thầy thêm PVT/EEG đều bắt 16/20 phiên KSS cao. Nhánh thầy camera tăng báo nhầm thấp 1/16 lên 2/16. Bảng ngày 04/12 có nhánh EEG bắt 17/20; chạy lại cùng tham số tái tạo được, nhưng chọn lại tham số tạo bảng khác. Không gộp hai bảng thành một kết luận rằng EEG chắc tăng 2,5 điểm. Quy trình gốc và phép cầu nối là bảng khác, lợi ích quan sát chỉ đổi một phiên.
+- Nhãn dự báo O2: bản kiểm kê 11/11 có 10 đợt đủ cơ hội sơ bộ và 22 mốc báo trước danh nghĩa, chủ yếu ở người 4. Các nhãn O2 bổ sung ở người 7/9 có ích nhưng còn thiếu vùng trước/sau; cần ghép và khử trùng với nhãn đã duyệt trước khi yêu cầu chấm thêm. Bảng chấm đôi Gói C hiện chưa có clip hoàn tất. Chưa tìm thấy kết quả mô hình dự báo khởi phát O2 trong hồ sơ đã rà.
+
+QUYẾT ĐỊNH SAU DUYỆT BA SOL
+Chấp nhận ưu tiên bộ đọc mắt tốt hơn + đánh giá liên tục, cùng chuỗi toàn mặt A_reg/A_net làm đối chứng. Không chọn mạng chuỗi ảnh là người thắng sẵn vì UTA cũ đã không ổn định. Không chờ một thầy mạnh hơn mới sửa phép đo camera.
+Giữ C1 với khoảng [t+30,t+60) làm đề tài dự báo chính để kế thừa giao thức v3.2. Đề xuất Sol 2 dự báo một kích thích trước 5 giây được giữ là nhánh phụ sau đó, chưa mở đồng thời để tránh đổi quá nhiều định nghĩa đích. Đánh giá t−5 phải đếm lại dữ liệu đủ điều kiện; lịch kích thích tương lai chỉ để chấm ngoại tuyến, không vào mô hình.
+Giữ C2 là mục tiêu khởi phát thực sự, phụ thuộc nhãn; không thay tên C1 thành C2 để coi đã đạt mục tiêu. Vòng thầy đầu tiên giữ cùng trò và nghe thầy cố định 50% để đo nguồn, sau đó mới chọn mức nghe trên nhóm trong cho tối đa hai loại thầy có triển vọng. Báo hai bảng cố định và chọn tham số riêng, tránh lặp lại nhầm lẫn bảng cũ.
+
+3. TIÊU CHÍ CHỌN MỚI: ƯU TIÊN ÍT BỎ SÓT, KHÔNG CHỌN BÁO ĐỘNG LIÊN TỤC
+Recall = tỷ lệ bắt được trong số trường hợp thật cần cảnh báo. Ví dụ 90/100 là recall 90%, còn bỏ sót 10 trường hợp. Độ đúng cân bằng cho hai nhóm trọng số ngang nhau; không thay cho recall hoặc số lần báo nhầm.
+Với dữ liệu liên tục có nhãn sự kiện, đề xuất khảo sát recall 90% và 95%, đồng thời các mức báo nhầm 0,5; 1; 2 lần/giờ. Đây là mức khảo sát nghiên cứu, chưa phải tiêu chuẩn an toàn hoặc kết quả đã đạt. Mốc chính đề xuất là tối đa 1 báo nhầm/giờ: trong các cấu hình thỏa mốc trên nhóm phát triển, chọn cấu hình bắt được nhiều sự kiện nhất. Nếu không có cấu hình hữu ích, báo thất bại và phân tích nguyên nhân; không nới mốc sau khi mở tập kiểm tra cuối.
+Với nhãn cả video/phiên, không tính báo nhầm/giờ từ một dự đoán mỗi video. So đường đánh đổi recall–tỷ lệ báo nhầm, báo mốc cùng 10% báo nhầm trên phiên tỉnh táo, và mốc cố gắng đạt recall 90%/95%. Ngưỡng chọn bằng người phát triển, không chọn bằng người chấm cuối. Nhãn UTA 5 và 10 luôn có bảng riêng.
+Với bài phản ứng PVT theo cửa sổ/kích thích, dùng trần báo nhầm theo người 20% làm mốc nghiên cứu đối chiếu run01, báo thêm đường đánh đổi. Đây là thước đo khác tỷ lệ báo nhầm video UTA 10% và số lượt báo nhầm/giờ; không chuyển đổi trực tiếp giữa ba đơn vị. Những mốc đề xuất phải ghi trong hợp đồng mới trước khi chạy.
+Với mọi mô hình, báo thêm: số đúng/sai và mẫu số; độ đúng cân bằng; độ phủ; kết quả từng người/điều kiện; độ không chắc chắn lấy mẫu lại theo người. Điểm xác suất cần được kiểm/hiệu chỉnh bằng dữ liệu phát triển nếu dùng để đặt ngưỡng; 0,5 không mặc nhiên tối ưu.
+Với cảnh báo liên tục, báo thêm: số đợt thật bắt được/bỏ sót, báo nhầm/giờ, phần trăm thời gian đang báo, số báo lặp, độ trễ và thời gian báo trước. Cùng một đợt không được tính đúng nhiều lần. Nhãn thiếu là chưa biết; vùng không có ảnh là không quan sát được, không phải tỉnh táo. Báo cả hiệu năng trên phần chấm được và số sự kiện/thời lượng hệ thống không phục vụ.
+Đối chứng luôn báo động bắt buộc để phát hiện cách đạt recall cao vô nghĩa. Với dự báo, cần đối chứng “tương lai giống hiện tại” và mô hình chỉ đọc trạng thái hiện tại.
+
+4. KIẾN TRÚC ĐƯỢC ƯU TIÊN ĐỂ THỬ, CHƯA ĐƯỢC CHỌN LÀ NGƯỜI THẮNG
+Nhánh nhanh: bộ nhận mắt từ ảnh và chất lượng vùng mắt → thời lượng đóng mắt/sự kiện đầu → cảnh báo biểu hiện hiện tại. Cần ảnh theo thời gian đủ dày; mất mắt không được điền thành mắt mở. Giữ riêng độ trễ tính từ lúc bắt đầu nhắm và từ lúc đã nhắm đủ ngưỡng định nghĩa.
+Nhánh theo diễn biến: ảnh mắt hoặc đặc trưng mắt + miệng + đầu + chất lượng → mô hình chuỗi chỉ đọc quá khứ → điểm trạng thái hiện tại và điểm nguy cơ tương lai, mỗi đầu ra có nhãn riêng.
+Hai nhánh chạy song song. Không bắt nhánh nhanh chờ nhánh chậm đồng ý mới báo, vì có thể tăng bỏ sót. Tuy nhiên, phép kết hợp OR cũng có thể tăng báo nhầm: phải chấm toàn bộ hệ sau kết hợp, bao gồm khoảng nghỉ giữa cảnh báo và phần thời gian đang báo.
+Thử đầu tiên với thành phần đã có; không mặc định thay bằng Transformer lớn hoặc thêm mọi cảm biến. Ảnh mắt có thể học trước nhận mắt mở/đóng từ nguồn có nhãn phù hợp, sau đó học bài buồn ngủ bằng nhãn đích. Nhãn mở/đóng không tự trở thành nhãn buồn ngủ.
+
+5. CÁCH SO CÁC MÔ HÌNH, TRÁNH CHẠY MỌI TỔ HỢP
+Vòng A — làm rõ giá trị mắt và thời gian, không thầy:
+A0. Giữ nguyên bốn mô hình UTA đã khóa làm mốc lịch sử; không huấn luyện lại rồi ghi đè điểm cũ.
+A1. Thống kê mắt đáng tin cậy: tỷ lệ thời gian khép mắt, thời lượng/phân bố chớp, lần nhắm dài; bộ phân loại đơn giản.
+A2. Dynamic 10 không mắt và A1+dynamic 10 với cùng phép chia người/cách học mới. Phép này đo thông tin thêm từ mắt.
+A3. Cùng đầu vào số của A2 nhưng giữ diễn tiến thời gian, thử TCN hoặc GRU đã có trong dự án. TCN dùng phép tích chập trên dãy thời gian; GRU là mạng có trạng thái nhớ. Mạng chỉ được đọc dữ liệu đã đến.
+A4. Ảnh mắt qua CNN (mạng học đặc trưng từ ảnh) rồi mạng chuỗi, so có/không thêm miệng–đầu. Giữ mạng toàn mặt 24 kênh TCN–GRU v2 làm đối chứng lịch sử và tái chạy dưới cùng hợp đồng nếu tương thích.
+Chỉ mở một họ mô hình lớn hơn khi kiểm lỗi cho thấy bản hiện tại thiếu thông tin/khả năng học và dữ liệu đủ. Không quyết định bằng điểm người cuối.
+
+Vòng B — kiểm đóng góp thầy trên cùng trò:
+B0. Không thầy.
+B1. Làm mềm nhãn nhưng không thầy: giảm độ chắc của đáp án lúc học, để kiểm lợi ích có phải chỉ do tránh học quá cứng.
+B2. Thầy camera.
+B3. Thầy EEG (điện não) và thầy camera+EEG là hai lựa chọn tách riêng.
+B4. Thầy camera+PVT (bài đo thời gian phản ứng).
+B5. Thầy camera+EEG+PVT; thêm PVT riêng nếu cần tách đóng góp và dữ liệu cho phép.
+Thầy hỗ trợ lúc học; trò lúc chạy chỉ dùng camera. So trên cùng người, cùng đoạn, cùng nhãn, cùng cách chuẩn hóa và ngân sách chọn cấu hình. Dữ liệu thêm hoặc kiến trúc trò thay đổi phải được ghi là một yếu tố khác, không quy hết cho thầy.
+Chọn tối đa hai họ trò từ vòng A trên dữ liệu phát triển để sàng lọc B; chưa nhân mọi thầy với mọi mạng. Gọi beta là phần nghe thầy: y_học=(1−beta)y_thật+beta·điểm_thầy. Mã Phong gốc dùng alpha cho phần giữ nhãn thật, nên alpha_gốc=1−beta; phải lưu ánh xạ để không hiểu ngược. Sau bảng 50% cố định, chọn beta trong vòng phát triển từ lưới nhỏ định trước 0; 0,25; 0,5; 0,75, gồm beta=0 là đối chứng. Không mặc định 50% là tối ưu.
+Thầy phải tạo điểm cho người mà nó chưa dùng để học trong lượt đó. Mọi chuẩn hóa/chọn tham số của thầy cũng phải loại người đang chấm. Vòng kiểm tra ngoài giữ nguyên người chưa tham gia chọn beta hay loại thầy.
+Quy tắc này phải được làm lại bên trong từng lượt chọn mô hình trò: không dùng chung bảng điểm thầy đã tạo trên toàn bộ nhóm phát triển nếu bảng đó từng học từ người đang giữ để chọn trò. Lưu danh sách người thầy đã học cho từng dự đoán. Nếu muốn dùng thầy nhìn sinh lý tương lai trong lúc học, đó là nhánh đặc quyền ngoại tuyến riêng; không dùng điểm của thầy đó để khẳng định dự báo trực tuyến. Chưa đưa nhánh này vào vòng chính.
+Đánh giá thầy trên chính đích đang dạy: thầy tốt ở trạng thái hiện tại chưa chắc tốt ở dự báo tương lai. Ưu tiên thầy có lỗi bổ sung cho camera trên người giữ ngoài; cần kiểm cả chất lượng tín hiệu và độ tin cậy của điểm, không chỉ xem điểm xác suất lớn.
+Chỉ sau khi thấy cơ sở mới thử “nghe thầy có điều kiện”: giảm/không nghe ở đoạn điện não nhiễu hoặc thầy không đáng tin, và dạy thêm một nhiệm vụ liên quan. Phải giữ đối chứng alpha cố định và không thầy, vì thêm cơ chế chưa chắc có lợi.
+
+6. ĐIỀU KIỆN ĐỂ GỌI LÀ DỰ BÁO SỚM
+Đầu vào kết thúc trước lúc đưa dự đoán. Toàn bộ chuẩn hóa, hiệu chỉnh người, làm mượt, nội suy và đặc trưng phải chỉ dùng quá khứ. Đặt phép kiểm: cắt hoặc thay toàn bộ dữ liệu sau t thì dự đoán tại t không đổi. Cắt mốc thời gian thật, không mặc định số khung chia tốc độ danh nghĩa là đúng.
+Không đưa trực tiếp mô hình trung bình phiên sang chạy trực tuyến rồi giữ nguyên tuyên bố đã kiểm chứng. Bộ trích UTA hiện lấy nền miệng từ 720 mẫu hợp lệ đầu: nếu có mất mẫu, chúng có thể kéo dài quá phút đầu. Nhánh trực tuyến phải kiểm mỗi mẫu nền đã thực sự có trước t, ghi giai đoạn khởi động và khóa cách cập nhật nền. Thay quy tắc đầu vào cần học/chấm lại theo phiên bản mới; không làm thay đổi hồi tố bảng UTA đã khóa.
+Không lấy trung bình cả phiên rồi báo đó là dự đoán từ đầu phiên. Không lấy nhãn cả video UTA hoặc KSS của phiên làm thời điểm khởi phát. Không dùng PVT cùng khoảng dùng làm đáp án rồi gọi nó là một thầy dự báo công bằng; thông tin PVT đầu vào phải có sẵn trước t và tách khỏi khoảng đáp án.
+Nhánh chính ban đầu cho C1: 60 giây camera trước t, dự đoán phản ứng trong [t+30,t+60), giữ quy tắc RT/ngưỡng/số phản ứng hợp lệ của hợp đồng được chọn trước khi chạy. RT là thời gian từ kích thích đến phản ứng. Phân tích độ nhạy ngưỡng nhãn chỉ trên phát triển và trình bày riêng.
+Nhánh C2: cần xác nhận trạng thái trước sự kiện chưa là O2, khoảng tương lai được chấm đủ, báo rõ bất định do nhãn 5 giây. Một O2 đơn lẻ vẫn là mục tiêu; không bỏ sự kiện khó vì quá ngắn. Nhãn tương lai chỉ dùng tạo đáp án học/chấm, không đi vào đầu vào mô hình đang dự báo.
+Giữ người cùng nguồn và mọi bản cắt/biến thể của họ cùng phía. Tách người trước cắt cửa sổ; nếu chia theo thời gian trong một phiên cho phân tích phụ, bỏ vùng giáp ranh đủ cả lịch sử và tương lai. Hàng nghìn cửa sổ không biến thành hàng nghìn người độc lập.
+
+7. DỮ LIỆU VÀ CỬA QUYẾT ĐỊNH
+P0 — Kiểm kê lịch sử: lập danh mục mỗi lần chạy gồm mục tiêu, người, nhãn, phép chia, mô hình, ngưỡng, nguồn dự đoán và giới hạn. Các báo cáo của Sol là đầu vào, agent chính kiểm các kết luận quyết định. Không trộn điểm giữa các phép chấm.
+P1 — Phân tích lỗi và dữ liệu: chọn mẫu bỏ sót, báo nhầm, đúng và mất quan sát; chia theo người, kính, góc, độ sáng, nhãn gốc. Rà chất lượng mắt/đầu, thời gian và nhãn; lấy cả mẫu không báo để tránh chỉ kiểm các sự kiện máy đã tìm được. Bàn giao bảng lỗi và các đoạn cần người chấm; máy không tự đặt nhãn người.
+P2 — Cùng tiêu chí, cùng dữ liệu: chạy mốc đơn giản và các ứng viên camera vòng A, sau đó vòng B cho tối đa hai họ trò. Lưu mọi cấu hình định trước, số lần khởi tạo ngẫu nhiên và điểm từng lượt; không chỉ giữ lượt thắng. Dùng ba lần khởi tạo cho mạng cần học, ghép cùng mã khởi tạo giữa các đối chứng.
+P3 — Dự báo: C1 có thể làm khi thời gian camera–PVT–EEG và đủ người/nhãn được xác minh. C2 chỉ đi tiếp khi đủ người có O2 và nhãn trước/sau; thiếu thì ưu tiên bổ sung nhãn, không ép chia khung hình để tạo điểm đẹp. Không phải chờ C2 mới kiểm camera/C1.
+P4 — Kiểm người mới: giữ tối đa hai ứng viên cùng mốc không thầy, khóa quy trình/đầu vào/nhãn/ngưỡng trước mở đáp án. Nhóm UTA đã xem kết quả nếu dùng chỉnh thì trở thành phát triển. Người UTA còn lại chưa chắc là chưa từng dùng: phải rà lịch sử ảnh/đặc trưng/mô hình trước. Nếu không chứng minh được, gọi kiểm chuyển nguồn thăm dò và bố trí nhóm mới riêng.
+P5 — Chỉ sau khi có lợi ích đủ rõ: tối ưu kích thước mô hình, tốc độ, chuyển phần cứng và chấm lại xem mất bao nhiêu recall/báo nhầm tăng bao nhiêu. Người dùng đã ưu tiên chất lượng trước phần cứng; không loại ứng viên chỉ vì khó chạy trên bo hiện tại.
+
+8. KHI KẾT QUẢ KHÔNG ĐẠT
+Nếu hạ ngưỡng chỉ làm hệ báo gần liên tục: không coi là cải thiện; xem lại đầu vào và nhãn, rồi mới thêm năng lực mô hình.
+Nếu mắt sai nhiều: sửa vùng cắt/bộ nhận mắt và thiếu dữ liệu trước khi tăng độ phức tạp mạng chuỗi.
+Nếu mắt đo tốt nhưng thêm mắt không giúp: kiểm đích nhãn, sự lệch điều kiện và giá trị thời gian; giữ kết quả âm, không bỏ đối chứng cho đẹp báo cáo.
+Nếu thầy thua hoặc làm tăng bỏ sót ở cùng mức báo nhầm: giữ trò không thầy làm lựa chọn chính. Tìm nguyên nhân bằng nhóm tín hiệu/đích/nhiễu và đối chứng, không ép mọi thầy phải thắng.
+Nếu dự báo C1 được nhưng C2 chưa đủ dữ liệu: báo đúng “dự báo phản ứng chậm”, không ghi hoàn thành “dự báo khởi phát buồn ngủ”.
+Nếu các ứng viên chưa ổn định trên người mới: thêm dữ liệu/nhãn đúng mục tiêu; không tiếp tục chỉnh trên cùng bộ kiểm tra rồi gọi độc lập.
+
+9. NGHIÊN CỨU ĐƯỢC CHỌN ĐỂ DỰA VÀO, KHÔNG SAO CHÉP ĐIỂM SỐ
+Ghoddoosian và cộng sự, 2019, UTA-RLDD: mô hình dùng chuỗi đặc trưng chớp mắt; phù hợp làm mốc cho vòng A. Bộ nhãn video không tự cung cấp thời điểm bắt đầu buồn ngủ. Nguồn: https://arxiv.org/abs/1904.07312
+Makowski và cộng sự, 2024: nghiên cứu mô hình chuỗi từ chuyển động/nhắm mắt, tách KSS, phản ứng và sự kiện nhắm kéo dài sắp xảy ra. Học cách định nghĩa trước/sau và nhóm ca chưa có sự kiện trong lịch sử; không lấy hiệu năng thiết bị theo dõi mắt của họ làm hiệu năng camera dự án. Nguồn: https://proceedings.mlr.press/v226/makowski24a.html
+Lopez-Paz và cộng sự, 2016: khung học thầy trò với thông tin chỉ có lúc huấn luyện, làm căn cứ cho camera học từ EEG/PVT. Đây là cơ sở phương pháp, không chứng minh thầy nào trong dự án sẽ thắng. Nguồn: https://arxiv.org/abs/1511.03643
+Hinton và cộng sự, 2015: học từ đầu ra mềm của mô hình khác; dùng làm mốc chưng cất thông thường và đối chiếu làm mềm nhãn. Nguồn: https://arxiv.org/abs/1503.02531
+SOL3_RESEARCH.txt có chín nguồn chính và giới hạn dữ liệu, gồm PERCLOS, DROZY, dự báo trước sự kiện bằng EEG, thầy không hoàn hảo và UL-DD. Agent chính đã mở kiểm lại ba nguồn quyết định UTA, Makowski và Lopez-Paz cùng nguồn nền Hinton. Các cơ chế giảm nghe thầy khi nhiễu/không đáng tin là ứng viên cần thí nghiệm tại dự án, chưa phải kết quả của mình.
+
+10. MẠCH BÁO CÁO ĐỀ XUẤT
+1) Mục tiêu và ba loại bài toán, nhãn nào trả lời câu hỏi nào.
+2) Lịch sử thí nghiệm: đã học được gì từ mắt, mạng chuỗi, hai tầng, thầy trò và Phong; giới hạn của mỗi phép chấm.
+3) Nút thắt mới: chuyển sang UTA bỏ sót nhiều; điểm cân bằng cao nhất chưa có nghĩa bắt tốt nhất; chưa có bằng chứng hoàn tất dự báo khởi phát.
+4) Giả thuyết: chất lượng mắt, diễn tiến thời gian và thông tin bổ sung từ thầy có thể giảm bỏ sót. Mỗi giả thuyết gắn một cặp đối chứng.
+5) Phương pháp và quy tắc chống dùng tương lai/người kiểm tra để lựa chọn; chỉ tiêu recall, báo nhầm, độ phủ, độ sớm.
+6) Kết quả theo từng câu hỏi, cả thắng và thua, bất định và lỗi theo người. Không chọn một con số đẹp từ bảng khác làm kết luận chung.
+7) Giới hạn và bước tiếp: dữ liệu/nhãn còn thiếu, kiểm người mới, rồi mới phần cứng.
+
+NGUỒN NỘI BỘ CHÍNH ĐÃ ĐỐI CHIẾU
+- outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/metrics.json
+- outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/evaluation/protocol_locked.json
+- outputs/new_people_validation_20261205/models/M0.json
+- plans/20261203_phong_kaggle_full_v2/original/features.py
+- plans/20261110_canh_bao_som/11_HOP_DONG_NHAN_VA_DANH_GIA.md
+- outputs/early_warning_01_20261111_run01/{summary.json,target_contract.json,subject_split.json}
+- plans/20261127_v3_two_tier_dms_eeg_kaggle/PLAN_V3_TWO_TIER_DMS_EEG_KAGGLE.md
+Các đường dẫn tương đối tính từ D:/test_cam/ir_eeg_poc. Ba báo cáo Sol ở cùng thư mục kế hoạch; đã đọc đầy đủ trước tổng hợp. Agent chính kiểm lại các số quyết định trong mrl_audit_results.json, astra_audit.json, bản chụp FINAL_REPORT_V2.md, MAIN_C_VERIFIED.json, summary/target_contract O2 và báo cáo GPU UTA. Không tuyên bố đã tính lại toàn bộ mọi thí nghiệm lịch sử trong lượt này.

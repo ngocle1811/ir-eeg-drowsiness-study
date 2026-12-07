@@ -1,0 +1,111 @@
+KẾT QUẢ BA LƯỢT WEBCAM CỦA P001 — NGÀY 07/12/2026
+
+VIỆC CẦN LÀM TRƯỚC MẮT
+Bạn đã ghi xong cả ba lượt. Giữ lại để kiểm cách ghi, chạy thử và tìm lỗi; không cần quay lại vì lần bấm nhầm ở lượt tập.
+Đã kiểm tệp, chạy ba mô hình camera giữ nguyên và thử ba phiên bản phân tích miệng. Chưa có bản phân biệt ngáp với nói/hát đủ tin cậy.
+Lượt này có ích vì bộc lộ lỗi thật: tay che vẫn qua kiểm hình học; mức mở miệng đơn lẻ dễ bị diễn giải sai.
+Bạn có thể giữ kính. Lần tới giữ khoảng cách như đầu bài chính, điều chỉnh ánh sáng để giảm phản xạ trên kính.
+Để đo phản ứng trong điều kiện chỉ tập trung làm bài, thu thêm một lượt chính 10 phút, hạn chế nói/hát và ghi lại gián đoạn.
+Không trộn lượt này với các đoạn cố ý nói/hát hoặc các bài kiểm tra gây nhiễu. Không cần cố tạo buồn ngủ.
+P001 là mã người của buổi quay thử này, không phải người số 1 trong DROZY. Dữ liệu này đã dùng để phát triển, không còn là bộ chấm hoàn toàn độc lập.
+
+1. BA LƯỢT ĐÃ GHI ỔN CHƯA?
+Kiểm tra camera: khoảng 2 phút, 3.573 khung. Tập: khoảng 1 phút, 1.785 khung. Bài chính: khoảng 10 phút, 17.855 khung.
+Cả ba video 1280 x 720, khoảng 29,7–29,8 khung/giây theo đồng hồ máy. Đã giải mã toàn bộ và khớp số khung với nhật ký.
+Mốc thời gian lấy từ thời điểm máy nhận từng khung so với lúc bắt đầu bài, không lấy số khung chia tốc độ danh định. Độ trễ cảm biến, màn hình và bàn phím chưa đo chuẩn.
+Lượt tập có một khoảng cách giữa hai khung 123,5 ms; không có khoảng nào trên 200 ms.
+Đã xem 20 ảnh đại diện mỗi phiên và 103 khung liên tiếp trong 5 đoạn. Đây không phải xem thủ công mọi khung.
+Mặt, lông mày và miệng nhìn được trong các mẫu. Mặt nhỏ hơn ở phần lớn bài chính; viền mí qua kính khó đọc hơn.
+Khoảng 164,65–165,35 giây: tay che miệng rồi che một phần vùng mắt. Đây là phạm vi đã xem, chưa phải toàn bộ sự kiện.
+Mốc 314,67–315,36 giây có khe mắt hẹp rồi mở lại; 344,65–345,36 giây có môi tách và đổi hình.
+Ảnh minh họa và danh sách khung: sol_a_audit/visual/.
+
+2. LẦN BẤM ĐẦU VÀ BÀI PHẢN ỨNG
+PVT là bài bấm phím khi tín hiệu xuất hiện, dùng để đo thời gian phản ứng.
+Lần tập đầu ghi SPACE sau 2.961,923 ms (khoảng 2,96 giây). Nhấp chuột trước đó là thông tin bạn kể; ứng dụng không ghi lần nhấp này.
+Lượt tập luôn tách khỏi bài chính. Giữ đủ 8 lượt tập trong thống kê; nếu mô tả riêng 7 lượt sau thì ghi rõ đã bỏ lượt nào.
+Bài chính có 94 phản hồi, trung bình 404,17 ms, trung vị 373,81 ms; không bỏ lỡ tín hiệu. Có một lần bấm khi chưa có tín hiệu.
+KSS (thang tự báo mức buồn ngủ Karolinska) là 3 trước và 3 sau. Hai điểm này không cho biết trạng thái từng giây.
+Nói/hát có thể chia sự chú ý. Phản ứng chậm không đồng nghĩa đã ngủ; chưa biết chính xác lượt nào bị ảnh hưởng.
+
+3. KẾT QUẢ MÔ HÌNH CAMERA ĐÃ KHÓA
+Đã giữ nguyên trọng số, ngưỡng quyết định và cách tính đặc trưng. Mô hình gốc dùng mắt, miệng, lông mày; không dùng diễn biến đầu.
+H30: nhìn 60 giây đã qua, bỏ cách 30 giây, rồi dự báo phản ứng trong 30 giây tiếp theo. H10 bỏ cách 10 giây.
+Ví dụ H30 dùng giây [0,60) để dự báo giây [90,120). H10 dùng [20,80) để dự báo cùng [90,120).
+Đáp án chậm: trung bình phản ứng trong cửa sổ từ 450 ms trở lên, ít nhất 3 phản hồi hợp lệ. Đây là dự báo phản ứng, không phải dự báo bắt đầu ngủ.
+Có 9 cửa sổ đích: 2 chậm và 7 chưa đạt ngưỡng chậm. BA là độ chính xác cân bằng: trung bình tỷ lệ bắt được đoạn chậm và tỷ lệ nhận đúng đoạn còn lại.
+
+Mô hình | Đoạn dùng được | Bắt được chậm | Bỏ sót | Báo chậm nhầm | BA
+H30_reference_full248 | 9/9 | 1/2 | 1 | 4/7 | 46.43%
+H30_paired219 | 9/9 | 1/2 | 1 | 2/7 | 60.71%
+H10_paired219 | 9/9 | 0/2 | 2 | 2/7 | 35.71%
+
+Ba mô hình này là các bản F_MEAN camera đã xuất trước đó, không phải phép so toàn bộ các loại thầy EEG.
+Chỉ một người và hai đoạn chậm: thêm hoặc bớt một lần bắt đúng làm độ nhạy đổi 50 điểm phần trăm. Không xếp hạng chung các phương pháp từ bảng này.
+Đích [90,120) có trung bình 451,869 ms, sát ngưỡng 450 ms; độ trễ màn hình/bàn phím chưa đối chuẩn. Giữ nguyên đáp án theo quy tắc, ghi nhận giới hạn này.
+Webcam ánh sáng thường khác ảnh hồng ngoại dùng khi học; phiên có nói/hát. Đây là dữ liệu phát triển, chưa phải kiểm định độc lập hoặc kết quả trên OV5647 NoIR.
+Kiểm các đặc trưng không thấy lệch thang số rõ so với khoảng 1%–99% dữ liệu phát triển; điều đó vẫn không chứng minh hai loại camera tương đương.
+Ở đoạn tay che quanh giây 165, cả 10 mẫu mặt đã lấy vẫn qua cờ hình học. Cờ hợp lệ hình học chưa phải kiểm khả năng nhìn rõ.
+
+4. MỞ MIỆNG, NÓI/HÁT VÀ NGÁP
+Đúng: cơ chế hiện tại chưa phân biệt đáng tin cậy nói/hát với ngáp. Đặc trưng gốc yawn_fraction chỉ là tỷ lệ mẫu có khe trong môi vượt trung vị phút đầu cộng 0,15.
+Tên yawn_fraction trong mã không có nghĩa đã nhận diện ngáp thật. Một mẫu mở miệng cũng không chứng minh buồn ngủ.
+Sol B đã viết bản thử xét diễn biến mở–giữ–khép: nhịp nhanh lặp lại; một lần mở chậm giữ lâu; hoặc chưa rõ. Astra kiểm lại và sửa bước lấy mức miệng tham chiếu.
+Hát giữ nốt có thể giống ngáp. Bản này không ghi âm và không tạo nhãn ngáp chắc chắn. Không dùng lời bạn kể để chỉnh ngưỡng.
+Bản 1 dùng viền ngoài môi. Nó gần như luôn thấy miệng mở ở hai lượt đầu vì đo cả hình dạng môi; không tách được các lần mở/khép như cần thiết.
+Bản 2 đổi sang khe trong môi so với mức ban đầu nhưng lại đòi hỏi có chuyển động đủ lớn ngay lúc lấy tham chiếu. Vì thế cả ba lượt chưa chuyển sang phân tích hữu ích.
+Bản 3 chỉ cần đủ mẫu quan sát ban đầu để lấy mức tham chiếu; không ép bạn phải mở miệng trong lúc đó. Cả ba lượt lấy được mức này sau khoảng 10 giây.
+
+BẢN 3: KẾT QUẢ PHÂN ĐOẠN CỦA MÁY, KHÔNG PHẢI SỐ NGÁP
+Phiên | Đoạn hình dạng chưa rõ | Đoạn thiếu mốc/quan sát | Nhịp nhanh lặp lại | Đoạn đang dở cuối video
+Kiểm tra camera | 3 | 5 | 0 | 1
+Lượt tập | 0 | 0 | 0 | 0
+Bài chính | 5 | 12 | 0 | 0
+
+Bài chính có một đoạn bị gộp từ 400.97 đến 571.44 giây, dài 170.47 giây. Không được diễn giải thành một lần há miệng hay một cơn ngáp dài như vậy.
+Điều này cho thấy sửa cách lấy tham chiếu mới giúp thuật toán chạy; ngưỡng và cách tách đoạn hiện tại vẫn chưa đủ tốt trên webcam. Không tiếp tục chỉnh ngưỡng chỉ để khớp ba lượt này.
+Không có nhóm nhịp nhanh được máy nhận ra không có nghĩa bạn không nói/hát. Không sinh nhãn ngáp cũng không có nghĩa đã loại đúng tất cả ngáp giả.
+Ba bản đã có 8, 12 và 4 kiểm thử trên tín hiệu giả lập vượt qua. Kiểm thử bảo vệ quy tắc xử lý, không chứng minh nhận biết hành vi ngoài đời.
+Bản 3 còn được phát lại với dữ liệu chỉ tính đến từng mốc: 48, 16 và 213 mốc kiểm tra tương ứng ba lượt đều đạt. Máy không dùng khung tương lai để công bố các quyết định đã kiểm.
+Cảnh báo mắt và ba tệp dự đoán gốc không bị sửa. Bản miệng mới chưa được đưa vào mô hình chấm phản ứng.
+Chưa đo khả năng bắt đúng ngáp thật hoặc giảm báo nhầm: cần các đoạn ngáp và không ngáp có nhãn phù hợp.
+mouth_ok hiện chỉ kiểm tọa độ miệng, không phát hiện chắc tay che. Đoạn bị che vẫn có thể qua kiểm hình học; chưa được coi là đã giải quyết.
+
+5. CÓ NÊN XÓA HOẶC SỬA NHỮNG ĐOẠN BẠN KỂ?
+Giữ nguyên bản ghi để xem mô hình gặp tình huống thật ra sao. Tuy nhiên, lời bạn giải thích nên được ghi ngay, không chờ máy sai rồi mới quyết định đâu là đáp án.
+Bạn xác nhận các lần mở miệng là nói/hát/cảm thán, không phải ngáp; một số lần dụi/nheo liên quan chói hoặc khó chịu màn hình. Hiện chưa có mốc cho từng hành động.
+Giữ riêng ba thứ: hình nhìn thấy gì; bạn kể nguyên nhân gì; mô hình dự đoán gì. Không sửa nhãn để khớp dự đoán.
+Ví dụ mắt thực sự nhắm do chói: bộ đo nhắm mắt có thể đúng, nhưng chỉ từ đó kết luận buồn ngủ thì chưa đủ.
+Nếu tay che mắt, trạng thái quan sát phải là chưa rõ. Không tự gán là mắt mở, cũng không tự bỏ cảnh báo chỉ vì bạn nói do chói.
+Đã lưu dự đoán gốc trước khi chạy phân tích chuyển động mới. Vì phiên này dùng để tìm và sửa lỗi, cải tiến cần kiểm lại ở phiên/người khác.
+Lời kể giúp giải thích bối cảnh; muốn tính đúng/sai từng sự kiện vẫn cần mốc cụ thể và xem lại hình ảnh. Chưa coi lời kể là nhãn độc lập từng khung.
+
+6. HƯỚNG TIẾP THEO, THEO THỨ TỰ
+A. Ưu tiên khả năng quan sát trước: xác định mắt/miệng có bị tay, gọng hoặc phản xạ che không. Giữ trạng thái chưa rõ khi thiếu hình; không coi mất quan sát là tỉnh.
+B. Miệng: tỷ lệ mở đơn lẻ đã lộ giới hạn. Hướng tiếp là dùng chuỗi hình dạng môi hoặc ảnh vùng miệng, học phân biệt im lặng, nói/hát và ngáp trên dữ liệu có các nhóm đó.
+   YawDD có cả nói/hát và ngáp theo mô tả của tác giả. Cần kiểm quyền tải và độ chi tiết nhãn trước khi dùng; tách người dùng để học/chọn tham số khỏi người chấm cuối.
+   Trước hết so phương pháp đơn giản với một mô hình chuỗi nhỏ trên cùng người chấm, cùng dữ liệu. Giữ lớp chưa rõ cho hát kéo dài hoặc bị che; chưa thêm âm thanh cho lô đã ghi.
+   Không đổi yawn_fraction trong mô hình đã học rồi gọi đó là cùng mô hình; thay đặc trưng cần học lại trên tập phát triển và so công bằng.
+C. Kiểm cải tiến bằng số ngáp thật bỏ sót, số đoạn nói/hát bị nhận nhầm và tỷ lệ thời gian chưa rõ. Giảm báo nhầm bằng cách từ chối mọi đoạn không phải là cải thiện.
+   Với cảnh báo buồn ngủ, tiếp tục ưu tiên giảm bỏ sót và BA; đo riêng báo nhầm trên các đoạn nói/hát/nheo/dụi mắt đã được duyệt. Chưa gán cơn buồn ngủ chỉ từ một hành động.
+D. Thu một phiên PVT im lặng để đo phản ứng, cùng các clip nói/hát hoặc đổi ánh sáng riêng để kiểm báo nhầm. Cải tiến ở đây cần xác nhận trên phiên/người khác.
+   Bạn vẫn đeo kính và giữ ánh sáng thoải mái; không cần cố gây chói, dụi mắt hoặc thiếu ngủ. Một phiên mới của bạn vẫn chưa thay thế được kiểm tra trên nhiều người.
+E. Thầy EEG (điện não đồ) tiếp tục là hướng song song trên dữ liệu có EEG đồng bộ. Ba mô hình camera đang chấm ở đây chưa chứng minh lợi ích của thầy EEG hay EEG kết hợp PVT.
+
+QUY TRÌNH DỰ KIẾN SAU KHI SỬA, CHƯA PHẢI TOÀN BỘ ĐÃ HOẠT ĐỘNG
+Video -> kiểm mắt/miệng có nhìn rõ -> đo chuyển động theo thời gian -> phân biệt hành vi hoặc chưa rõ -> kết hợp bằng chứng để cảnh báo.
+Nhánh đo phản ứng: video quá khứ -> dự đoán -> đối chiếu phản ứng tương lai. Giữ riêng với nhận diện ngáp/nhắm mắt và thời điểm bắt đầu ngủ.
+Nếu chỉ giảm lỗi trên P001: đó là kết quả phát triển, cần kiểm lại trên người khác. Nếu giảm báo nhầm nhưng bỏ sót ngáp nhiều hơn hoặc từ chối quá nhiều: chưa đưa vào nhánh chính.
+
+NGUỒN VÀ TỆP ĐỐI CHIẾU
+YawDD, mô tả của tác giả: https://ieee-dataport.org/open-access/yawdd-yawning-detection-dataset
+Diễn biến điểm mốc mặt (đã kiểm tóm tắt): https://doi.org/10.36227/techrxiv.170327628.88800216/v1
+Các nguồn gợi ý dùng diễn biến theo thời gian; không chứng minh các ngưỡng kỹ thuật của bản thử này.
+sol_a_audit/BAO_CAO.txt: nhật ký, thời gian và lời kể.
+participant_notes.json: lời bạn xác nhận, giữ riêng với nhãn theo thời gian và dự đoán.
+baseline/: nguồn trích đặc trưng, kiểm khớp dữ liệu cũ, đặc trưng, dự đoán bất biến và bảng điểm.
+signal_review/: đề xuất miệng/mắt, mốc thời gian và kiểm dùng quá khứ.
+sol_b_mouth/: bản 1, 8 kiểm thử và nguồn nghiên cứu. sol_b_mouth_v2/: bản 2 và 12 kiểm thử.
+mouth_v3/: bản 3, 4 kiểm thử, khóa trước chạy, kết quả ba lượt và kiểm dùng quá khứ.
+final_integrity.json: đối chiếu cả 24 tệp gốc không đổi.
+Thư mục nguồn có chữ 20261208, nhưng phiên trong nhật ký thực hiện ngày 07/12/2026.

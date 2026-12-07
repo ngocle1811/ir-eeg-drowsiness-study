@@ -1,0 +1,19 @@
+ĐỌC TRƯỚC — CẬP NHẬT 06/12/2026
+
+Vòng 01, 02 và 03 đã hoàn tất. Xem KE_HOACH_RUT_GON.txt để đọc trạng thái mới nhất; không chạy lại các bước lịch sử chỉ vì chúng còn được ghi trong kế hoạch.
+
+Hướng chính: lông mày + miệng; thêm mắt bằng ResNet18 đã có. Tạm bỏ đầu/chuyển động khỏi ứng viên mới. Kết quả về đầu trái chiều giữa DROZY và UTA nên chưa kết luận đầu luôn có hại.
+
+Kết quả: F_MEAN không thầy giữ BA theo người cao nhất quan sát trên 248 đoạn, 70,05%, bỏ sót 15/51. Trên phép so thời điểm riêng gồm 219 đoạn, báo 30 rồi 10 giây giảm bỏ sót từ 14 xuống 7/43, báo nhầm tăng 51 lên 74/176, BA theo người 59,18% lên 60,25%. Mức tăng BA chưa chắc chắn; vẫn là dữ liệu phát triển đã dùng trước.
+
+Tận dụng đặc trưng, trọng số, nhãn, phép chia và kết quả đã có. Trước học chỉ kiểm tính tương thích, chia người và không dùng tương lai. Có kết quả vòng nhỏ rồi mới phân tích ca sửa đúng/sai thêm và chọn bước tiếp.
+
+Giữ bảng dự báo phản ứng PVT tương lai riêng với bảng trạng thái hiện tại. Dự báo khởi phát buồn ngủ cần nhãn sự kiện riêng; không dùng nhãn cả phiên để thay thế.
+
+Tệp chi tiết: KE_HOACH_RUT_GON.txt.
+Bằng chứng lịch sử và phương án dự phòng: PLAN_TONG_HOP.txt, SOL1_CAMERA_HISTORY.txt, SOL2_TEACHER_HISTORY.txt, SOL3_RESEARCH.txt.
+
+Báo cáo dễ đọc kèm sơ đồ:
+D:/test_cam/ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/BAO_CAO_CANH_BAO_SOM.html
+Bản PDF 7 trang: cùng thư mục report/output/pdf/BAO_CAO_CANH_BAO_SOM_20261206.pdf.
+Đã kiểm độc lập số liệu, bổ sung khoảng bất định và hoàn tất báo cáo. Dừng mở biến thể trong vòng 03; bước sau được đề xuất là kiểm người mới và nhãn sự kiện phù hợp, chưa thực hiện.

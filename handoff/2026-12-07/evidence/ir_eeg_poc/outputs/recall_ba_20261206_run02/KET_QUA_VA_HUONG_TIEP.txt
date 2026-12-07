@@ -1,0 +1,117 @@
+KẾT QUẢ GIẢM BỎ SÓT VÀ TĂNG BA — 06/12/2026
+
+Đã hoàn tất lượt thử và đối chiếu độc lập các dự đoán đã lưu. Ứng viên có BA cao nhất quan sát được là F_MEAN: lấy trung bình 50/50 điểm của hai mô hình chỉ dùng camera. Bỏ sót 15/51 đoạn có phản ứng chậm, báo nhầm 57/197 đoạn không đạt ngưỡng chậm. BA cân bằng theo người đạt 70,05%; BA gộp mọi đoạn đạt 70,83%. Giữ ứng viên này làm mốc cho lượt tiếp theo. Đây là kết quả phát triển trên người đã dùng trước, chưa phải xác nhận trên người mới độc lập hoặc mô hình đã triển khai.
+
+So với mốc vòng trước R3, số bỏ sót giảm từ 27 xuống 15, tức giảm 44,4% số đoạn bị bỏ sót. BA theo người tăng 12,71 điểm phần trăm; báo nhầm tăng từ 36 lên 57. Mốc cũ chọn ngưỡng với trần báo nhầm 20% ở nhóm trong; vòng này bỏ trần đó theo ưu tiên mới của người dùng. Vì cả cách chọn ngưỡng lẫn cách học thay đổi, không quy toàn bộ mức tăng cho kiến trúc mới.
+
+1. CÁC CON SỐ ĐANG ĐO GÌ?
+
+Tất cả phép so trong vòng này dùng cùng 248 đoạn từ 29 phiên của 13 người DROZY, mã 2–14. Có 51 đoạn dương và 197 đoạn âm. Một đoạn dương nghĩa là thời gian phản ứng trung bình trong khoảng [t+30,t+60) đạt ít nhất 450 mili giây. PVT là bài bấm nút phản ứng với kích thích; thời gian phản ứng đo từ kích thích đến lúc trả lời. Đầu vào camera chính là 60 giây trước t. Nhánh có thông tin cá nhân dùng thêm mốc 60 giây đầu phiên, luôn đã có trước khi xuất điểm.
+
+Ví dụ xuất dự đoán ở giây 120: mô hình xem camera từ giây 60 đến trước 120, có thể tham chiếu phút đầu đã kết thúc; đáp án lấy phản ứng trong giây 150 đến trước 180. Đây là dự báo phản ứng chậm ở một khoảng tương lai có khoảng cách 30 giây. Chưa có nhãn để gọi 51 đoạn này là 51 lần khởi phát buồn ngủ. Các đoạn cùng người cũng không phải 248 quan sát độc lập.
+
+BA (balanced accuracy, độ chính xác cân bằng) cho hai lớp trọng lượng bằng nhau. Báo cả hai cách tính để tránh nhầm bảng:
+- BA gộp đoạn = một nửa của tỷ lệ bắt đúng đoạn dương cộng tỷ lệ nhận đúng đoạn âm. F_MEAN: (36/51 + 140/197)/2 = 70,83%.
+- BA theo người = một nửa của tỷ lệ bắt đúng trung bình theo người cộng tỷ lệ nhận đúng âm trung bình theo người. Phần dương lấy trung bình trên 11 người có đoạn dương; phần âm trên 13 người có đoạn âm. Hai người không có đoạn dương không bị gán tỷ lệ bắt đúng giả. F_MEAN: (68,45% + 71,66%)/2 = 70,05%. Đây là chỉ số chính đã dùng chọn ngưỡng.
+
+57/197 là tỷ lệ đoạn âm bị báo nhầm 28,93%, không phải số lượt báo nhầm mỗi giờ. 36/51 là tỷ lệ bắt được đoạn dương 70,59%, không phải BA.
+
+2. BẢNG SO CÙNG MẪU
+
+Nhánh và cách chọn ngưỡng                     Bỏ sót/51   Báo nhầm/197   BA theo người   BA gộp đoạn
+R3 cũ, trần báo nhầm 20% ở nhóm trong          27          36             57,35%          64,39%
+R3 cũ, đổi sang chọn ngưỡng theo BA            15         105             58,04%          58,64%
+R1 cũ, chọn ngưỡng theo BA                     16          91             58,93%          61,22%
+R1 cũ, ưu tiên bắt thêm gần BA tốt nhất        12         121             61,22%          57,52%
+R2 chuỗi cũ, ưu tiên bắt thêm                  11         100             47,70%          63,83%
+C_weighted: 10 số đo, cân bằng người–lớp       19          63             68,23%          65,38%
+C_context: 40 số đo, mô hình tuyến tính        29          35             50,96%          62,69%
+C_tree_base: cây, 10 số đo                     24          46             56,99%          64,80%
+C_tree: cây, 40 số đo                          16          55             64,45%          70,35%
+F_MEAN: ghép C_weighted + C_tree, ngưỡng BA     15          57             70,05%          70,83%
+F_MEAN: ưu tiên bắt thêm gần BA tốt nhất       15          62             68,65%          69,56%
+
+Ngưỡng là mức điểm từ đó mô hình phát cảnh báo. Ví dụ một điểm 0,40 sẽ không báo nếu ngưỡng 0,50, nhưng sẽ báo nếu ngưỡng 0,35. Đây là ví dụ minh họa, không phải các ngưỡng thực tế đã khóa. Quy tắc 'ưu tiên bắt thêm' chọn tỷ lệ bắt đúng cao nhất trong các ngưỡng có BA không thấp hơn mức tốt nhất quá 2 điểm phần trăm ở nhóm trong. Điều kiện này không bảo đảm BA ở người giữ ngoài cũng chỉ giảm tối đa 2 điểm.
+
+F_MEAN có BA cao nhất trong những cấu hình đã xem, không có số bỏ sót thấp nhất tuyệt đối. Ví dụ R1 đổi ngưỡng bỏ sót ít hơn ba đoạn, nhưng BA thấp hơn 8,83 điểm và báo nhầm thêm 64 đoạn. R2 bắt nhiều đoạn dương hơn nhưng kết quả phân bố kém giữa người, nên BA theo người chỉ 47,70%. Vì người dùng muốn cả giảm bỏ sót lẫn tăng BA, giữ F_MEAN là lựa chọn làm mốc hợp lý hiện tại.
+
+Toàn bộ 36 điểm vận hành, kể cả các nhánh thầy và quy tắc ngưỡng chưa liệt kê ở bảng này, nằm trong all_results_summary.json. Không bỏ các cấu hình kém khỏi hồ sơ.
+
+3. QUY TRÌNH CỦA ỨNG VIÊN ĐƯỢC GIỮ
+
+Camera → số đo lông mày, miệng và mắt đã lưu → hai mô hình học độc lập → trung bình hai điểm → so với ngưỡng chọn từ nhóm người bên trong → cảnh báo.
+
+Mười số đo gốc gồm hai số về lông mày, hai số về miệng và sáu số về mắt. Tên chính xác: brow_std, brow_p95_minus_median, mar_p95, yawn_fraction, closed_fraction, p_closed_mean, closure_episodes_per_minute, closure_duration_mean, closure_duration_p90, long_closure_fraction. Bộ đọc ảnh mắt ResNet18 IR96 đã có được giữ nguyên. 'yawn_fraction' là tỷ lệ miệng mở theo quy tắc trong mã, không tự là nhãn ngáp do người xác nhận. Nhánh này không dùng chuyển động đầu.
+
+Mô hình thứ nhất C_weighted là hồi quy logistic: cộng các số đo theo trọng số rồi đổi ra điểm cảnh báo. Nó nhận 10 số đo gốc. Mô hình thứ hai C_tree là ExtraTrees: nhiều cây quyết định nhỏ kết hợp các điều kiện của số đo. Nó nhận 40 số: 10 gốc; 10 độ lệch so với phút đầu phiên; 10 số của 10 giây gần nhất; và 10 độ thay đổi giữa 10 giây gần nhất với 50 giây đứng trước. Phút đầu chỉ là mốc tham chiếu, không được mặc định là tỉnh. Vì vậy vẫn giữ số đo tuyệt đối.
+
+Hai mô hình được học với tổng trọng số bằng nhau giữa người trong từng lớp. Hiểu đơn giản: ở lớp phản ứng chậm, người có nhiều đoạn không được lấn át người chỉ có ít đoạn. Phần chuẩn hóa số đo cũng dùng trọng số này, chỉ tính từ người đang học.
+
+Điểm cuối = 0,5 × điểm C_weighted + 0,5 × điểm C_tree. Tỷ lệ này cố định, không dò theo kết quả của người giữ ngoài. Đây là ghép hai mô hình camera cùng học từ nhãn thật; không phải 'nghe thầy 50%'.
+
+Mỗi lượt giữ trọn một người để chấm. Những người còn lại chia thành ba nhóm bên trong để chọn ngưỡng; không dùng nhãn người giữ ngoài để chọn ngưỡng của lượt đó. Lặp đủ 13 người. Việc quyết định thử cấu hình nào tiếp theo vẫn dựa trên kết quả của tập phát triển này, nên cả vòng là thăm dò thích nghi, không phải kiểm chứng độc lập mới. Chưa xuất một mô hình duy nhất đã sẵn sàng chạy thật.
+
+4. NGUYÊN NHÂN: PHẦN NÀO CÓ BẰNG CHỨNG?
+
+A. Quy tắc cũ hạn chế khả năng bắt thêm.
+Cùng điểm R3 đã lưu, chỉ đổi cách chọn ngưỡng làm bỏ sót 27 → 15 nhưng báo nhầm 36 → 105 và BA theo người chỉ 57,35% → 58,04%. Vì vậy nới ngưỡng là cần xem xét theo ưu tiên mới, nhưng một mình nó chưa tạo ra bộ dự báo tốt. Các phép đổi ngưỡng dùng điểm cũ, không huấn luyện lại mô hình cũ.
+
+B. Cách cân bằng khi học chưa khớp cách chấm theo người.
+Quy tắc trước chia trọng số theo tổng số đoạn của mỗi người rồi cân hai lớp; nó chưa làm mỗi người có cùng sức nặng trong từng lớp. Minh họa trên toàn bộ dữ liệu: tổng trọng số dương của Người 2 là 1,80 còn Người 4 là 25,45; quy tắc mới cho cả hai 11,27. Đây là số minh họa trên toàn tập, không phải trọng số của một lượt học cụ thể.
+So C_weighted với R1, cùng ngưỡng chọn theo BA, BA tăng 58,93% → 68,23% và báo nhầm giảm 91 → 63, nhưng bỏ sót tăng 16 → 19. Điều này ủng hộ sửa cách học theo người; không chứng minh riêng thay đổi trọng số đã giảm mọi kiểu bỏ sót. Khoảng bất định theo người của mức tăng BA vẫn chứa 0.
+
+C. Thông tin thời gian có ích khi mô hình sử dụng được tổ hợp của nó.
+Thêm 30 số cho mô hình tuyến tính làm kết quả kém: 29 bỏ sót, BA 50,96%. Với cùng cấu hình cây, 10 → 40 số lại giảm bỏ sót 24 → 16, BA 56,99% → 64,45%. Cây 40 số sửa tám đoạn bị bỏ sót của cây 10 số, không tạo thêm đoạn bỏ sót, nhưng tăng ròng chín báo nhầm. Đây là bằng chứng cho gói thông tin cá nhân và thời gian khi đi cùng mô hình cây. Chưa tách riêng đóng góp của phút nền, 10 giây gần nhất, lông mày hay miệng nên không quy hết công cho một nhóm.
+
+D. Hai mô hình bù được một phần lỗi của nhau.
+F_MEAN so C_weighted sửa năm bỏ sót và tạo một bỏ sót mới, giảm ròng bốn; đồng thời giảm ròng sáu báo nhầm. So C_tree, nó sửa hai bỏ sót và tạo một mới, giảm ròng một; báo nhầm tăng ròng hai. So mốc R3 cũ, nó sửa 12 bỏ sót trên chín người và không tạo bỏ sót mới. Lợi ích không chỉ đến từ một người, nhưng cũng không phải ai cũng tốt hơn từng mô hình thành phần.
+
+E. Thầy PVT chưa giúp mục tiêu này trong phép thử mới.
+Đã thử giữ nguyên nhãn dương bằng 1, chỉ cho thầy sửa mức đích của các đoạn âm. Đối chứng làm mềm thay điểm thầy từng đoạn bằng một mức trung bình có cùng trọng số, nhằm tách thông tin riêng của thầy khỏi việc đơn thuần làm mềm nhãn.
+
+Nhánh ghép đúng cặp                           Bỏ sót/51   Báo nhầm/197   BA theo người
+Không thầy, chọn trò từ nhóm trong            20          58             64,82%
+Làm mềm nhãn tương ứng, không dùng thầy        20          57             64,93%
+Thầy PVT, giữ nguyên nhãn dương                24          51             62,00%
+
+Trò được chọn là C_weighted ở 12 lượt và C_context ở lượt giữ ngoài Người 10. Vì có lựa chọn bên trong, dòng đối chứng 64,82% không phải cùng một cấu hình cố định với C_weighted 68,23% ở bảng chính. Cũng không so nhánh thầy logistic này trực tiếp với F_MEAN rồi kết luận nguyên nhân là có thầy.
+
+Bảo vệ nhãn dương vẫn chưa giúp; chưa có bằng chứng để mở tiếp một lượt dò mức nghe thầy hoặc nhiều nguồn thầy. Có thể điểm thầy chưa phân biệt đúng các đoạn khó, hoặc cách truyền điểm chưa hợp với trò; đó còn là giả thuyết. Nghiên cứu về chưng cất cho thấy độ tin cậy của điểm xác suất thầy có liên quan đến hiệu quả truyền kiến thức; không chứng minh nguyên nhân trên dữ liệu này hay công thức thử ở đây: [Fan và cộng sự, ICML 2024](https://proceedings.mlr.press/v235/fan24d.html).
+
+5. CÒN BỎ SÓT GÌ, VÀ NÊN THỬ GÌ TIẾP?
+
+Trong 15 đoạn bị F_MEAN bỏ sót, chín đoạn có phản ứng trung bình từ 450 đến dưới 500 mili giây. Tính đúng mẫu số: nhóm này bỏ sót 9/22 đoạn dương (40,91%); nhóm từ 500 mili giây trở lên bỏ sót 6/29 (20,69%). Đây là dấu hiệu mô hình khó với nhóm gần ranh giới, chưa chứng minh ngưỡng nhãn là nguyên nhân duy nhất. Một đoạn bị bỏ sót ở phiên 9-3, mốc 60 giây, có phản ứng trung bình 967,4 mili giây, nên còn cả lỗi rõ rệt.
+
+Sáu bỏ sót nằm ở ba phút đầu. Trong vùng này có 11 đoạn dương, tức bỏ sót 6/11; sau đó là 9/40. Khác biệt có thể liên quan đến mốc đầu phiên và cách phân bố người/nhãn; chưa chứng minh nguyên nhân là nền cá nhân hoặc thiếu lịch sử. Không bỏ các đoạn đầu, không đổi nhãn 450 mili giây, không loại người khó để làm điểm đẹp.
+
+Hướng tiếp theo được đề xuất, CHƯA CHẠY: thử một mô hình cây học mức phản ứng tương lai liên tục, giữ nguyên camera và cách chấm. Hồi quy nghĩa là học một con số, thay vì chỉ một nhãn có/không. Hiện 451 và 967 mili giây đều chỉ thành nhãn 1; đích liên tục giữ được mức khác nhau này. Đó là lý do thử, không phải bảo đảm sẽ giảm bỏ sót.
+
+Tận dụng ý tưởng đã có trong v3.2: đích liên tục là 1000 chia cho thời gian phản ứng trung bình tính bằng mili giây, đơn vị giây⁻¹. Ví dụ 300, 450 và 900 mili giây tương ứng 3,33; 2,22 và 1,11 giây⁻¹. Trị số thấp hơn nghĩa là chậm hơn. Không thay thành trung bình của 1000/RT từng phản ứng vì hai phép tính khác nhau. Dùng đích tương lai trong [t+30,t+60); phản ứng tương lai chỉ là đáp án học, không đi vào đầu vào camera.
+
+Lịch sử không bị bỏ quên: bản v3.2 đã chạy A_reg trên bài đánh giá hiện tại, 244 phút, và cho tín hiệu đáng xem xét; v2 còn có bài dự báo [t,t+60) với lịch sử 30 giây và cách tạo đích khác. Chúng không phải phép thử cây 40 số dự báo [t+30,t+60) trên đúng 248 đoạn này. Hồi quy KSS của Phong lại học điểm tự báo cả phiên. Vì khác đích, không lấy trọng số hoặc kết quả đó thay cho lượt mới. Nguồn kiểm: outputs/v3_2_pc_first_20261128/REPORT_V32_EXECUTION.md và SOL2_TEACHER_HISTORY.txt trong thư mục kế hoạch ngày 06/12.
+
+Lượt tiếp theo chỉ cần một cấu hình học mới:
+- Cây hồi quy ExtraTreesRegressor dùng cùng 40 số, cùng trọng số người–lớp theo nhãn 450 mili giây, cùng 256 cây, độ sâu 4, ít nhất 6 mẫu mỗi lá, cùng phép chia người và cách chuẩn hóa. Không dò thêm độ sâu, số cây hay bộ ảnh mắt.
+- Dùng điểm âm của số dự báo làm điểm nguy cơ: tốc độ phản ứng dự báo càng thấp thì nguy cơ càng cao. Hai quy tắc chọn ngưỡng đã có tiếp tục dùng nhãn nhị phân gốc và điểm nhóm trong. Không lấy trực tiếp ngưỡng 450 của đáp án làm ngưỡng tối ưu cho dự đoán, không cộng số đơn vị giây⁻¹ thẳng với xác suất của F_MEAN.
+- So với dự đoán C_tree đã lưu để xem thay đích học có giúp không; đồng thời so với F_MEAN đã lưu để biết có đáng thay mốc chính. Không huấn luyện lại các đối chứng này.
+- Mục tiêu tiến lên: ít hơn 15 bỏ sót và BA theo người ít nhất bằng 70,05%, với lợi ích không chỉ do một người. Nếu chỉ cải thiện một phía, trình bày rõ đánh đổi; không tự đổi nhãn hoặc chọn ngưỡng bằng người giữ ngoài để đạt mục tiêu. Khoảng bất định vẫn phải được báo.
+- Nếu không cải thiện, giữ F_MEAN và dừng mở rộng tham số trên cùng nhóm. Nếu có triển vọng, khóa lựa chọn và kiểm ở nhóm người mới có camera và PVT đồng bộ đúng thời gian. UTA chỉ có nhãn video và KSS tự báo không thay thế phép kiểm đích phản ứng tương lai này.
+
+Phạm vi vòng hiện tại đã dừng theo followup_protocol.json. Không thực hiện thêm phép học, trích video, học lại bộ mắt, quét thầy, triển khai phần cứng hoặc thao tác tắt máy trong lúc tổng hợp.
+
+6. ĐỘ CHẮC CHẮN VÀ HỒ SƠ KIỂM
+
+Đã lấy mẫu lại 2.000 lần theo trọn người, giữ các đoạn của cùng người đi cùng nhau, so cặp trên các dự đoán cố định. Khoảng 95% của mức tăng BA theo người giữa F_MEAN và R3 cũ là +4,06 đến +22,52 điểm phần trăm. Với C_weighted, chênh lệch quan sát chỉ +1,82 điểm; khoảng là −2,31 đến +6,04. Do khoảng thứ hai có cả âm lẫn dương, chưa xác nhận ghép hai mô hình chắc chắn hơn mô hình đơn giản trên người mới. Các khoảng này không tính hết ảnh hưởng của việc đã thử và chọn nhiều hướng trên cùng 13 người.
+
+Ba agent Sol đã phụ trách những phần độc lập: tái dùng dự đoán và thầy; tạo thông tin camera bổ sung; đối chiếu các quyết định và phép ghép. Hồ sơ xác nhận đúng 248 mã mẫu, tách người, ngưỡng chỉ tính từ điểm bên trong, trung bình 50/50 khớp từng phần tử, và các số bỏ sót/báo nhầm/BA được tái tính. Kiểm cắt dữ liệu ở mốc xuất điểm cũng đã qua. Đây là kiểm lại điểm lưu và mã đường học; không huấn luyện độc lập lại mọi mô hình. Các trạng thái mô hình của mọi lượt trong không được lưu đầy đủ, nên không khẳng định đã tái chạy độc lập toàn bộ quá trình học.
+
+Tệp cần xem, nằm cùng thư mục báo cáo:
+- all_results_summary.json: toàn bộ điểm số, thay đổi theo mẫu/người và khoảng bất định.
+- so_sanh_bo_sot_va_ba.png: hình so sánh các hướng chính.
+- remaining_miss_review.json: mẫu số của nhóm gần ngưỡng và đầu phiên.
+- verification_new_camera.json, verification_protected_teacher.json, verification_followup.json: đối chiếu độc lập.
+- locked_protocol.json, teacher_stage_protocol.json, followup_protocol.json: các quy tắc đã khóa theo từng chặng; chặng thầy dùng trung bình có trọng số như teacher_stage_protocol.json.
+- execution_status.json: trạng thái hoàn tất vòng này và đề xuất chưa chạy.
+- code/: mã tạo thông tin bổ sung, chọn ngưỡng, học và tổng hợp; các tệp *_scores.npz lưu điểm để lần sau tái sử dụng.
+
+Mạch báo cáo có thể viết từ chứng cứ này: quy tắc hạn chế báo nhầm làm bỏ sót nhiều → sửa cách học cho phù hợp việc chấm theo người → thông tin thời gian cần mô hình xử lý tổ hợp → ghép hai mô hình bù lỗi → thầy chưa thêm lợi ích trong đối chứng đúng cặp → thử giữ mức độ phản ứng tương lai thay vì chỉ nhãn nhị phân. Kết quả tốt hơn ở tập phát triển là cơ sở chọn phép thử tiếp, chưa hoàn thành mục tiêu báo trước khởi phát buồn ngủ ngoài thực tế.
