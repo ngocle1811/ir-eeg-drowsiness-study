@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phiếu chấm riêng các biểu hiện nhìn thấy",
+  "description": "Ghi hai biên quan sát được bằng giây trình phát. Điều phối tính sự kiện sau khi đổi sang giây nguồn và kiểm tra phần nhìn thấy liên tục. Không lọc bỏ các lần nhắm theo độ dài trên trình phát.",
+  "x-quy_tac_su_kien": {
+    "loai_dich": "nham_mat_hai_ben",
+    "nguong_lien_tuc_chinh_s": 1.0,
+    "nguong_lien_tuc_do_nhay_s": 1.2,
+    "khoang_bao_truoc_s": 10.0,
+    "gap_nguon_toi_da_s": 0.2,
+    "dong_ho_thoi_luong": "giây nguồn sau khi ghép theo khung",
+    "khong_du_bien_hoac_khoang_khong_ro": "unknown",
+    "khong_chon_nguong_sau_khi_xem_ket_qua": true
+  },
+  "type": "object",
+  "required": ["phien_ban", "nguoi_cham", "luot", "doan"],
+  "additionalProperties": false,
+  "properties": {
+    "phien_ban": {"const": 1},
+    "nguoi_cham": {"type": "string", "description": "Mã do điều phối cấp. Để trống ở phiếu mẫu."},
+    "luot": {"enum": ["A", "B"]},
+    "doan": {"type": "array", "items": {"$ref": "#/$defs/doan"}}
+  },
+  "$defs": {
+    "moc": {"type": ["number", "null"], "minimum": 0},
+    "bien": {
+      "enum": ["thay_ro", "vuot_mep_doan", "unknown"],
+      "description": "Chỉ ghi số cho biên thấy rõ. Dùng null ở biên bị cắt hoặc không nhìn được. Không nối qua chỗ mất khung để suy ra nhắm liên tục."
+    },
+    "su_kien": {
+      "type": "object",
+      "required": ["loai", "dau_s", "het_s", "bien_dau", "bien_het"],
+      "additionalProperties": false,
+      "properties": {
+        "loai": {
+          "enum": ["nham_mat_hai_ben", "chop_mat", "nheo_hoac_nhin_xuong", "gat_dau_co_hoi",
+                   "cui_chinh_tu_the", "ngap", "noi", "khong_phan_biet"]
+        },
+        "dau_s": {"$ref": "#/$defs/moc"},
+        "het_s": {"$ref": "#/$defs/moc"},
+        "bien_dau": {"$ref": "#/$defs/bien"},
+        "bien_het": {"$ref": "#/$defs/bien"},
+        "ghi_chu": {"type": "string"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"bien_dau": {"const": "thay_ro"}}},
+          "then": {"properties": {"dau_s": {"type": "number"}}},
+          "else": {"properties": {"dau_s": {"type": "null"}}}
+        },
+        {
+          "if": {"properties": {"bien_het": {"const": "thay_ro"}}},
+          "then": {"properties": {"het_s": {"type": "number"}}},
+          "else": {"properties": {"het_s": {"type": "null"}}}
+        }
+      ]
+    },
+    "khoang_loai": {
+      "type": "object",
+      "required": ["dau_s", "het_s", "muc", "bo_phan", "ly_do"],
+      "additionalProperties": false,
+      "properties": {
+        "dau_s": {"type": "number", "minimum": 0},
+        "het_s": {"type": "number", "minimum": 0},
+        "muc": {"enum": ["unknown", "exclude"]},
+        "bo_phan": {"enum": ["mat", "dau", "mieng", "tat_ca"]},
+        "ly_do": {"enum": ["che_mat", "mo", "lech_khung", "thieu_khung", "hong_video", "khac"]},
+        "ghi_chu": {"type": "string"}
+      }
+    },
+    "doan": {
+      "type": "object",
+      "required": ["ma_doan", "trang_thai", "su_kien", "khoang_loai"],
+      "additionalProperties": false,
+      "properties": {
+        "ma_doan": {"type": "string", "pattern": "^EV[0-9]{3}$"},
+        "trang_thai": {
+          "enum": ["pending", "done", "unknown", "exclude"],
+          "description": "done nghĩa là đã xem đủ trong giới hạn. Danh sách rỗng sau khi xem đủ có nghĩa không ghi nhận sự kiện. unknown và exclude không được tính giờ âm."
+        },
+        "su_kien": {"type": "array", "items": {"$ref": "#/$defs/su_kien"}},
+        "khoang_loai": {"type": "array", "items": {"$ref": "#/$defs/khoang_loai"}},
+        "ghi_chu": {"type": "string"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"trang_thai": {"enum": ["unknown", "exclude"]}}},
+          "then": {"required": ["ghi_chu"], "properties": {"ghi_chu": {"minLength": 1}, "su_kien": {"maxItems": 0}}}
+        }
+      ]
+    }
+  }
+}

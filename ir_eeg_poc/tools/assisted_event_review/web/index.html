@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duyệt nhanh hành vi mắt</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="shell header">
+    <div><p id="round" class="eyebrow">Phiếu duyệt</p><h1>Duyệt nhanh hành vi mắt</h1></div>
+    <button id="export" disabled>Xuất kết quả JSON</button>
+  </div></header>
+  <div class="shell">
+    <div class="toolbar">
+      <label>Mã người duyệt <input id="reviewer" placeholder="Ví dụ NGOC_A" maxlength="80" autocomplete="off" disabled></label>
+      <label>Video <select id="clipSelect" disabled></select></label>
+      <p id="progress"></p>
+    </div>
+    <div class="status-bar">
+      <p id="status" role="status">Đang mở phiếu…</p>
+      <button id="retrySave" hidden>Thử lưu lại</button>
+      <button id="undoDelete" hidden>Hoàn tác xóa khoảng</button>
+      <button id="reloadState" hidden>Tải lại dữ liệu đã lưu</button>
+      <button id="downloadDraft" hidden>Tải bản nháp</button>
+      <button id="discardDraft" hidden>Dùng bản đã lưu</button>
+    </div>
+    <main id="workspace" hidden>
+      <section class="panel player" aria-labelledby="clipTitle">
+        <div class="panel-head"><h2 id="clipTitle"></h2><span id="playMode" class="badge"></span></div>
+        <video id="video" preload="metadata" playsinline aria-label="Video để duyệt"></video>
+        <p id="mediaStatus" role="status"></p>
+        <div class="timeline"><div id="candidateBand" aria-hidden="true" hidden></div>
+          <input id="seek" type="range" step="any" aria-label="Vị trí phát, tính bằng giây" disabled>
+        </div>
+        <div class="times"><span id="clipStart"></span><strong id="clock">—</strong><span id="clipEnd"></span></div>
+        <p class="muted">Dùng số giây dưới trình phát để ghi mốc; bỏ qua chữ thời gian in trong video.</p>
+        <p id="candidateTimes" class="candidate-key" hidden></p>
+        <div class="actions">
+          <button id="playContext" class="primary">Phát quanh gợi ý</button>
+          <button id="playFull">Xem toàn đoạn</button>
+          <button id="togglePlayback" disabled>Phát</button>
+          <label class="inline">Tốc độ <select id="speed"><option value="0.5">0,5×</option><option value="1">1×</option><option value="0.25">0,25×</option></select></label>
+        </div>
+        <p id="sourceGaps" class="notice" hidden></p>
+        <details id="warningDetails" hidden><summary>Thông tin chất lượng video</summary><ul id="warnings" class="events"></ul></details>
+      </section>
+      <div class="review-stack">
+        <section class="panel" aria-labelledby="proposalTitle">
+          <div class="panel-head"><h2 id="proposalTitle">Gợi ý của máy</h2><span id="proposalCount" class="badge"></span></div>
+          <div id="proposalPanel">
+            <p id="proposalReason"></p><p id="proposalWarning" class="notice" hidden></p><p id="savedDecision" class="muted"></p>
+            <div class="decisions" aria-label="Quyết định cho gợi ý">
+              <button id="decisionYes" data-choice="yes">Đúng <small>Hai mắt khép · 1</small></button>
+              <button id="decisionNo" data-choice="no">Sai <small>Phím 2</small></button>
+              <button id="decisionUncertain" data-choice="uncertain">Không rõ <small>Phím 3</small></button>
+            </div>
+            <p class="muted">Mốc của máy là thời gian ước lượng. Chọn Đúng chỉ xác nhận bạn thấy hai mắt khép.</p>
+            <details id="adjustBoundary"><summary>Chỉnh mốc hoặc thêm ghi chú</summary><div id="proposalEditor"></div></details>
+          </div>
+          <p id="noProposals" class="muted" hidden>Video này chưa có gợi ý. Bạn có thể xem toàn đoạn và thêm khoảng tìm được.</p>
+          <div class="actions navigation"><button id="prevProposal">← Gợi ý trước</button><button id="nextProposal">Gợi ý sau →</button></div>
+        </section>
+        <section class="panel" aria-labelledby="coverageTitle">
+          <div class="panel-head"><h2 id="coverageTitle">Rà phần còn lại</h2><span id="savedCoverage" class="badge"></span></div>
+          <p class="muted">Xem toàn đoạn để tìm biểu hiện máy bỏ sót. Chỉ thêm những khoảng bạn thấy hoặc cần đánh dấu không rõ.</p>
+          <details id="manualEvent">
+            <summary>Thêm khoảng máy bỏ sót</summary><div id="manualEditor"></div>
+            <label>Quan sát <select id="addedChoice"><option value="">Chọn mức quan sát</option><option value="yes">Hai mắt khép</option><option value="uncertain">Không rõ</option></select></label>
+            <button id="addEvent">Thêm và lưu khoảng</button>
+          </details>
+          <ul id="addedEvents" class="events" hidden></ul>
+          <label class="check"><input id="watchedFull" type="checkbox"> Tôi đã xem toàn đoạn và đã xử lý các khoảng không rõ.</label>
+          <label>Mức đã rà <select id="coverage"><option value="pending">Chưa rà xong</option><option value="full">Đã rà toàn đoạn</option><option value="unclear">Có phần không rõ</option></select></label>
+          <p id="coverageHint" class="muted"></p>
+          <label>Ghi chú phạm vi <textarea id="coverageNote" rows="2" maxlength="2000" placeholder="Cần điền nếu có phần không rõ"></textarea></label>
+          <button id="saveCoverage" class="primary">Lưu phạm vi đã rà</button>
+        </section>
+      </div>
+    </main>
+  </div>
+  <template id="boundaryTemplate">
+    <div class="boundary">
+      <div class="actions"><button data-field="prevFrame">← Khung trước</button><button data-field="nextFrame">Khung sau →</button></div>
+      <p data-field="frameInfo" class="muted"></p>
+      <div class="bounds">
+        <label>Bắt đầu (giây) <input data-field="start" type="number" step="any"><button data-field="takeStart">Lấy mốc đang xem</button></label>
+        <label>Kết thúc (giây) <input data-field="end" type="number" step="any"><button data-field="takeEnd">Lấy mốc đang xem</button></label>
+      </div>
+      <label class="check"><input data-field="confirmed" type="checkbox"> Tôi đã kiểm tra và xác nhận hai mốc.</label>
+      <label>Ghi chú <textarea data-field="note" rows="2" maxlength="2000"></textarea></label>
+    </div>
+  </template>
+</body>
+</html>

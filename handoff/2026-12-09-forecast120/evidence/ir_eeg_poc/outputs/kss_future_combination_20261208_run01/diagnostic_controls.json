@@ -1,0 +1,43 @@
+{
+  "purpose": "post-result diagnostic only; no new fit, no changed model selection",
+  "state_protocol_index_ge2": {
+    "n": 36,
+    "positive": 20,
+    "negative": 16,
+    "tp": 19,
+    "fn": 1,
+    "fp": 5,
+    "tn": 11,
+    "person_recall": 0.9166666666666666,
+    "person_fpr": 0.24358974358974358,
+    "person_ba": 0.8365384615384615,
+    "pooled_ba": 0.81875
+  },
+  "future_protocol_index_ge2": {
+    "n": 235,
+    "positive": 51,
+    "negative": 184,
+    "tp": 48,
+    "fn": 3,
+    "fp": 99,
+    "tn": 85,
+    "person_recall": 0.9363636363636364,
+    "person_fpr": 0.49196257051362297,
+    "person_ba": 0.7222005329250067,
+    "pooled_ba": 0.7015664961636828
+  },
+  "future_true_recorded_KSS": {
+    "n": 235,
+    "positive": 51,
+    "negative": 184,
+    "tp": 42,
+    "fn": 9,
+    "fp": 74,
+    "tn": 110,
+    "person_recall": 0.7415584415584415,
+    "person_fpr": 0.3564026094569081,
+    "person_ba": 0.6925779160507667,
+    "pooled_ba": 0.7106777493606138
+  },
+  "limit": "Session order reflects imposed sleep-deprivation schedule; not a deployable camera model. TrueKSS is self-report, not camera inference."
+}

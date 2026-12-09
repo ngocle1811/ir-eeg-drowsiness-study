@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "files": 254,
+  "copied_files": 252,
+  "bytes": 4788806,
+  "python_syntax_files": 176,
+  "roles": {
+    "support_code": 6,
+    "new_handoff": 8,
+    "research_code": 178,
+    "historical_evidence": 57,
+    "historical_plan": 3,
+    "generated_index": 2
+  },
+  "all_copied_hashes_match": true,
+  "raw_media_or_private_review_store_exported": false,
+  "new_model_training": false,
+  "historical_unit_tests_passed": 56,
+  "snapshot_complete_synthetic_suites_passed": {
+    "machine_event_forecast": 8,
+    "machine_event_forecast_followup": 10,
+    "event_label_audit": 26
+  },
+  "snapshot_kss_combination": {
+    "passed": 5,
+    "unavailable_without_local_dataset": 1
+  },
+  "note": "Syntax/hash verification of explicit snapshot plus tests documented in VALIDATION.md; not a clean-machine full experiment reproduction."
+}

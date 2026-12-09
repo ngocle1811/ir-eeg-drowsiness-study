@@ -1,0 +1,5945 @@
+{
+  "status": "verified_complete",
+  "cohort": {
+    "n": 235,
+    "positive": 51,
+    "negative": 184,
+    "people": 13
+  },
+  "main": {
+    "K9_state": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 38,
+        "fn": 13,
+        "fp": 70,
+        "tn": 114,
+        "person_recall": 0.6607503607503608,
+        "person_fpr": 0.32054248541805097,
+        "person_ba": 0.670103937666155,
+        "pooled_ba": 0.6823316283034953
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 10,
+          "fn": 10,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.4666666666666666,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 28,
+          "fn": 3,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.9259259259259259,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 7,
+          "tn": 5,
+          "person_recall": null,
+          "person_fpr": 0.4880952380952381,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 63,
+          "tn": 109,
+          "person_recall": null,
+          "person_fpr": 0.29035094125449495,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 1,
+          "fn": 0,
+          "fp": 17,
+          "tn": 5,
+          "person_recall": 1.0,
+          "person_fpr": 0.7727272727272727,
+          "person_ba": 0.6136363636363636,
+          "pooled_ba": 0.6136363636363636
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 23,
+          "person_recall": 0.0,
+          "person_fpr": 0.0,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 8,
+          "fn": 2,
+          "fp": 0,
+          "tn": 6,
+          "person_recall": 0.8,
+          "person_fpr": 0.0,
+          "person_ba": 0.9,
+          "pooled_ba": 0.9
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 5,
+          "fn": 1,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": 0.8333333333333334,
+          "person_fpr": 0.0,
+          "person_ba": 0.9166666666666667,
+          "pooled_ba": 0.9166666666666667
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 0,
+          "fn": 4,
+          "fp": 4,
+          "tn": 9,
+          "person_recall": 0.0,
+          "person_fpr": 0.3076923076923077,
+          "person_ba": 0.34615384615384615,
+          "pooled_ba": 0.34615384615384615
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 6,
+          "fn": 1,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.8571428571428571,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.8452380952380952,
+          "pooled_ba": 0.8452380952380952
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 10,
+          "tn": 3,
+          "person_recall": 1.0,
+          "person_fpr": 0.7692307692307693,
+          "person_ba": 0.6153846153846154,
+          "pooled_ba": 0.6153846153846154
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 7,
+          "fn": 2,
+          "fp": 2,
+          "tn": 6,
+          "person_recall": 0.7777777777777778,
+          "person_fpr": 0.25,
+          "person_ba": 0.7638888888888888,
+          "pooled_ba": 0.7638888888888888
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 1,
+          "fn": 0,
+          "fp": 7,
+          "tn": 9,
+          "person_recall": 1.0,
+          "person_fpr": 0.4375,
+          "person_ba": 0.78125,
+          "pooled_ba": 0.78125
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 0,
+          "fn": 2,
+          "fp": 9,
+          "tn": 15,
+          "person_recall": 0.0,
+          "person_fpr": 0.375,
+          "person_ba": 0.3125,
+          "pooled_ba": 0.3125
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 10,
+          "tn": 7,
+          "person_recall": null,
+          "person_fpr": 0.5882352941176471,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 6,
+          "fn": 0,
+          "fp": 10,
+          "tn": 10,
+          "person_recall": 1.0,
+          "person_fpr": 0.5,
+          "person_ba": 0.75,
+          "pooled_ba": 0.75
+        }
+      ]
+    },
+    "F_future_ba": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 35,
+        "fn": 16,
+        "fp": 64,
+        "tn": 120,
+        "person_recall": 0.6753968253968254,
+        "person_fpr": 0.3320326748469577,
+        "person_ba": 0.6716820752749338,
+        "pooled_ba": 0.6692242114236999
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 12,
+          "fn": 8,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.5249999999999999,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 23,
+          "fn": 8,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.7777777777777778,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 6,
+          "tn": 6,
+          "person_recall": null,
+          "person_fpr": 0.4642857142857143,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 58,
+          "tn": 114,
+          "person_recall": null,
+          "person_fpr": 0.296078444446327,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 1,
+          "fn": 0,
+          "fp": 12,
+          "tn": 10,
+          "person_recall": 1.0,
+          "person_fpr": 0.5454545454545454,
+          "person_ba": 0.7272727272727273,
+          "pooled_ba": 0.7272727272727273
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 3,
+          "tn": 20,
+          "person_recall": 0.0,
+          "person_fpr": 0.13043478260869565,
+          "person_ba": 0.43478260869565216,
+          "pooled_ba": 0.43478260869565216
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 6,
+          "fn": 4,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.6,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.7166666666666667,
+          "pooled_ba": 0.7166666666666667
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 2,
+          "fn": 4,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": 0.3333333333333333,
+          "person_fpr": 0.0,
+          "person_ba": 0.6666666666666666,
+          "pooled_ba": 0.6666666666666666
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 3,
+          "fn": 1,
+          "fp": 2,
+          "tn": 11,
+          "person_recall": 0.75,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.7980769230769231,
+          "pooled_ba": 0.7980769230769231
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 6,
+          "fn": 1,
+          "fp": 2,
+          "tn": 4,
+          "person_recall": 0.8571428571428571,
+          "person_fpr": 0.3333333333333333,
+          "person_ba": 0.761904761904762,
+          "pooled_ba": 0.7619047619047619
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 2,
+          "tn": 11,
+          "person_recall": 1.0,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.9230769230769231,
+          "pooled_ba": 0.9230769230769231
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 8,
+          "fn": 1,
+          "fp": 6,
+          "tn": 2,
+          "person_recall": 0.8888888888888888,
+          "person_fpr": 0.75,
+          "person_ba": 0.5694444444444444,
+          "pooled_ba": 0.5694444444444444
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 1,
+          "fn": 0,
+          "fp": 14,
+          "tn": 2,
+          "person_recall": 1.0,
+          "person_fpr": 0.875,
+          "person_ba": 0.5625,
+          "pooled_ba": 0.5625
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 1,
+          "fn": 1,
+          "fp": 4,
+          "tn": 20,
+          "person_recall": 0.5,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.6666666666666666,
+          "pooled_ba": 0.6666666666666667
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 16,
+          "tn": 1,
+          "person_recall": null,
+          "person_fpr": 0.9411764705882353,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 3,
+          "fn": 3,
+          "fp": 2,
+          "tn": 18,
+          "person_recall": 0.5,
+          "person_fpr": 0.1,
+          "person_ba": 0.7,
+          "pooled_ba": 0.7
+        }
+      ]
+    },
+    "OR9_own": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 44,
+        "fn": 7,
+        "fp": 96,
+        "tn": 88,
+        "person_recall": 0.7945887445887446,
+        "person_fpr": 0.47101420613618133,
+        "person_ba": 0.6617872692262816,
+        "pooled_ba": 0.6705029838022165
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 15,
+          "fn": 5,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.625,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 29,
+          "fn": 2,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.9537037037037037,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 9,
+          "tn": 3,
+          "person_recall": null,
+          "person_fpr": 0.6785714285714286,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 87,
+          "tn": 85,
+          "person_recall": null,
+          "person_fpr": 0.4391697162561344,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 1,
+          "fn": 0,
+          "fp": 17,
+          "tn": 5,
+          "person_recall": 1.0,
+          "person_fpr": 0.7727272727272727,
+          "person_ba": 0.6136363636363636,
+          "pooled_ba": 0.6136363636363636
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 3,
+          "tn": 20,
+          "person_recall": 0.0,
+          "person_fpr": 0.13043478260869565,
+          "person_ba": 0.43478260869565216,
+          "pooled_ba": 0.43478260869565216
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 8,
+          "fn": 2,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.8,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.8166666666666667,
+          "pooled_ba": 0.8166666666666667
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 5,
+          "fn": 1,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": 0.8333333333333334,
+          "person_fpr": 0.0,
+          "person_ba": 0.9166666666666667,
+          "pooled_ba": 0.9166666666666667
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 3,
+          "fn": 1,
+          "fp": 5,
+          "tn": 8,
+          "person_recall": 0.75,
+          "person_fpr": 0.38461538461538464,
+          "person_ba": 0.6826923076923077,
+          "pooled_ba": 0.6826923076923077
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 6,
+          "fn": 1,
+          "fp": 2,
+          "tn": 4,
+          "person_recall": 0.8571428571428571,
+          "person_fpr": 0.3333333333333333,
+          "person_ba": 0.761904761904762,
+          "pooled_ba": 0.7619047619047619
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 10,
+          "tn": 3,
+          "person_recall": 1.0,
+          "person_fpr": 0.7692307692307693,
+          "person_ba": 0.6153846153846154,
+          "pooled_ba": 0.6153846153846154
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 9,
+          "fn": 0,
+          "fp": 6,
+          "tn": 2,
+          "person_recall": 1.0,
+          "person_fpr": 0.75,
+          "person_ba": 0.625,
+          "pooled_ba": 0.625
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 1,
+          "fn": 0,
+          "fp": 14,
+          "tn": 2,
+          "person_recall": 1.0,
+          "person_fpr": 0.875,
+          "person_ba": 0.5625,
+          "pooled_ba": 0.5625
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 1,
+          "fn": 1,
+          "fp": 12,
+          "tn": 12,
+          "person_recall": 0.5,
+          "person_fpr": 0.5,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 16,
+          "tn": 1,
+          "person_recall": null,
+          "person_fpr": 0.9411764705882353,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 6,
+          "fn": 0,
+          "fp": 10,
+          "tn": 10,
+          "person_recall": 1.0,
+          "person_fpr": 0.5,
+          "person_ba": 0.75,
+          "pooled_ba": 0.75
+        }
+      ]
+    },
+    "OR9_matched": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 32,
+        "fn": 19,
+        "fp": 69,
+        "tn": 115,
+        "person_recall": 0.5011544011544011,
+        "person_fpr": 0.34790025208577247,
+        "person_ba": 0.5766270745343143,
+        "pooled_ba": 0.6262254901960784
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 9,
+          "fn": 11,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.36666666666666664,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 23,
+          "fn": 8,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.7777777777777778,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 7,
+          "tn": 5,
+          "person_recall": null,
+          "person_fpr": 0.6071428571428571,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 62,
+          "tn": 110,
+          "person_recall": null,
+          "person_fpr": 0.3094550373423708,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 0,
+          "fn": 1,
+          "fp": 9,
+          "tn": 13,
+          "person_recall": 0.0,
+          "person_fpr": 0.4090909090909091,
+          "person_ba": 0.2954545454545454,
+          "pooled_ba": 0.29545454545454547
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 23,
+          "person_recall": 0.0,
+          "person_fpr": 0.0,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 6,
+          "fn": 4,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.6,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.7166666666666667,
+          "pooled_ba": 0.7166666666666667
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 2,
+          "fn": 4,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": 0.3333333333333333,
+          "person_fpr": 0.0,
+          "person_ba": 0.6666666666666666,
+          "pooled_ba": 0.6666666666666666
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 0,
+          "fn": 4,
+          "fp": 1,
+          "tn": 12,
+          "person_recall": 0.0,
+          "person_fpr": 0.07692307692307693,
+          "person_ba": 0.46153846153846156,
+          "pooled_ba": 0.46153846153846156
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 6,
+          "fn": 1,
+          "fp": 2,
+          "tn": 4,
+          "person_recall": 0.8571428571428571,
+          "person_fpr": 0.3333333333333333,
+          "person_ba": 0.761904761904762,
+          "pooled_ba": 0.7619047619047619
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 2,
+          "tn": 11,
+          "person_recall": 1.0,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.9230769230769231,
+          "pooled_ba": 0.9230769230769231
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 8,
+          "fn": 1,
+          "fp": 6,
+          "tn": 2,
+          "person_recall": 0.8888888888888888,
+          "person_fpr": 0.75,
+          "person_ba": 0.5694444444444444,
+          "pooled_ba": 0.5694444444444444
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 1,
+          "fn": 0,
+          "fp": 14,
+          "tn": 2,
+          "person_recall": 1.0,
+          "person_fpr": 0.875,
+          "person_ba": 0.5625,
+          "pooled_ba": 0.5625
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 0,
+          "fn": 2,
+          "fp": 10,
+          "tn": 14,
+          "person_recall": 0.0,
+          "person_fpr": 0.4166666666666667,
+          "person_ba": 0.29166666666666663,
+          "pooled_ba": 0.2916666666666667
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 16,
+          "tn": 1,
+          "person_recall": null,
+          "person_fpr": 0.9411764705882353,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 5,
+          "fn": 1,
+          "fp": 8,
+          "tn": 12,
+          "person_recall": 0.8333333333333334,
+          "person_fpr": 0.4,
+          "person_ba": 0.7166666666666668,
+          "pooled_ba": 0.7166666666666667
+        }
+      ]
+    },
+    "Stack_ba": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 35,
+        "fn": 16,
+        "fp": 65,
+        "tn": 119,
+        "person_recall": 0.6163059163059162,
+        "person_fpr": 0.31801977614489907,
+        "person_ba": 0.6491430700805085,
+        "pooled_ba": 0.666506820119352
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 9,
+          "fn": 11,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.4333333333333333,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 26,
+          "fn": 5,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.8796296296296297,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 8,
+          "tn": 4,
+          "person_recall": null,
+          "person_fpr": 0.6428571428571429,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 57,
+          "tn": 115,
+          "person_recall": null,
+          "person_fpr": 0.27073507996916263,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 1,
+          "fn": 0,
+          "fp": 12,
+          "tn": 10,
+          "person_recall": 1.0,
+          "person_fpr": 0.5454545454545454,
+          "person_ba": 0.7272727272727273,
+          "pooled_ba": 0.7272727272727273
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 1,
+          "tn": 22,
+          "person_recall": 0.0,
+          "person_fpr": 0.043478260869565216,
+          "person_ba": 0.4782608695652174,
+          "pooled_ba": 0.4782608695652174
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 7,
+          "fn": 3,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.7,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.7666666666666666,
+          "pooled_ba": 0.7666666666666666
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 3,
+          "fn": 3,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": 0.5,
+          "person_fpr": 0.0,
+          "person_ba": 0.75,
+          "pooled_ba": 0.75
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 0,
+          "fn": 4,
+          "fp": 2,
+          "tn": 11,
+          "person_recall": 0.0,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.4230769230769231,
+          "pooled_ba": 0.4230769230769231
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 6,
+          "fn": 1,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.8571428571428571,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.8452380952380952,
+          "pooled_ba": 0.8452380952380952
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 5,
+          "tn": 8,
+          "person_recall": 1.0,
+          "person_fpr": 0.38461538461538464,
+          "person_ba": 0.8076923076923077,
+          "pooled_ba": 0.8076923076923077
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 8,
+          "fn": 1,
+          "fp": 5,
+          "tn": 3,
+          "person_recall": 0.8888888888888888,
+          "person_fpr": 0.625,
+          "person_ba": 0.6319444444444444,
+          "pooled_ba": 0.6319444444444444
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 1,
+          "fn": 0,
+          "fp": 8,
+          "tn": 8,
+          "person_recall": 1.0,
+          "person_fpr": 0.5,
+          "person_ba": 0.75,
+          "pooled_ba": 0.75
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 0,
+          "fn": 2,
+          "fp": 9,
+          "tn": 15,
+          "person_recall": 0.0,
+          "person_fpr": 0.375,
+          "person_ba": 0.3125,
+          "pooled_ba": 0.3125
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 14,
+          "tn": 3,
+          "person_recall": null,
+          "person_fpr": 0.8235294117647058,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 5,
+          "fn": 1,
+          "fp": 7,
+          "tn": 13,
+          "person_recall": 0.8333333333333334,
+          "person_fpr": 0.35,
+          "person_ba": 0.7416666666666667,
+          "pooled_ba": 0.7416666666666667
+        }
+      ]
+    },
+    "Stack_recall_near_ba": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 36,
+        "fn": 15,
+        "fp": 73,
+        "tn": 111,
+        "person_recall": 0.6314574314574314,
+        "person_fpr": 0.36996895818457887,
+        "person_ba": 0.6307442366364262,
+        "pooled_ba": 0.654571611253197
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 9,
+          "fn": 11,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.4333333333333333,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 27,
+          "fn": 4,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.9074074074074074,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 8,
+          "tn": 4,
+          "person_recall": null,
+          "person_fpr": 0.6428571428571429,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 65,
+          "tn": 107,
+          "person_recall": null,
+          "person_fpr": 0.3246566485966136,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 1,
+          "fn": 0,
+          "fp": 12,
+          "tn": 10,
+          "person_recall": 1.0,
+          "person_fpr": 0.5454545454545454,
+          "person_ba": 0.7272727272727273,
+          "pooled_ba": 0.7272727272727273
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 1,
+          "tn": 22,
+          "person_recall": 0.0,
+          "person_fpr": 0.043478260869565216,
+          "person_ba": 0.4782608695652174,
+          "pooled_ba": 0.4782608695652174
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 7,
+          "fn": 3,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.7,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.7666666666666666,
+          "pooled_ba": 0.7666666666666666
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 4,
+          "fn": 2,
+          "fp": 2,
+          "tn": 6,
+          "person_recall": 0.6666666666666666,
+          "person_fpr": 0.25,
+          "person_ba": 0.7083333333333333,
+          "pooled_ba": 0.7083333333333333
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 0,
+          "fn": 4,
+          "fp": 6,
+          "tn": 7,
+          "person_recall": 0.0,
+          "person_fpr": 0.46153846153846156,
+          "person_ba": 0.2692307692307692,
+          "pooled_ba": 0.2692307692307692
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 6,
+          "fn": 1,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.8571428571428571,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.8452380952380952,
+          "pooled_ba": 0.8452380952380952
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 5,
+          "tn": 8,
+          "person_recall": 1.0,
+          "person_fpr": 0.38461538461538464,
+          "person_ba": 0.8076923076923077,
+          "pooled_ba": 0.8076923076923077
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 8,
+          "fn": 1,
+          "fp": 5,
+          "tn": 3,
+          "person_recall": 0.8888888888888888,
+          "person_fpr": 0.625,
+          "person_ba": 0.6319444444444444,
+          "pooled_ba": 0.6319444444444444
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 1,
+          "fn": 0,
+          "fp": 8,
+          "tn": 8,
+          "person_recall": 1.0,
+          "person_fpr": 0.5,
+          "person_ba": 0.75,
+          "pooled_ba": 0.75
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 0,
+          "fn": 2,
+          "fp": 9,
+          "tn": 15,
+          "person_recall": 0.0,
+          "person_fpr": 0.375,
+          "person_ba": 0.3125,
+          "pooled_ba": 0.3125
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 16,
+          "tn": 1,
+          "person_recall": null,
+          "person_fpr": 0.9411764705882353,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 5,
+          "fn": 1,
+          "fp": 7,
+          "tn": 13,
+          "person_recall": 0.8333333333333334,
+          "person_fpr": 0.35,
+          "person_ba": 0.7416666666666667,
+          "pooled_ba": 0.7416666666666667
+        }
+      ]
+    },
+    "Stack_matched": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 32,
+        "fn": 19,
+        "fp": 68,
+        "tn": 116,
+        "person_recall": 0.5809523809523809,
+        "person_fpr": 0.32897509730088914,
+        "person_ba": 0.6259886418257459,
+        "pooled_ba": 0.6289428815004263
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 8,
+          "fn": 12,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.39999999999999997,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 24,
+          "fn": 7,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.8240740740740741,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 7,
+          "tn": 5,
+          "person_recall": null,
+          "person_fpr": 0.6071428571428571,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 61,
+          "tn": 111,
+          "person_recall": null,
+          "person_fpr": 0.2733735043467175,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 1,
+          "fn": 0,
+          "fp": 12,
+          "tn": 10,
+          "person_recall": 1.0,
+          "person_fpr": 0.5454545454545454,
+          "person_ba": 0.7272727272727273,
+          "pooled_ba": 0.7272727272727273
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 23,
+          "person_recall": 0.0,
+          "person_fpr": 0.0,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 7,
+          "fn": 3,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.7,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.7666666666666666,
+          "pooled_ba": 0.7666666666666666
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 2,
+          "fn": 4,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": 0.3333333333333333,
+          "person_fpr": 0.0,
+          "person_ba": 0.6666666666666666,
+          "pooled_ba": 0.6666666666666666
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 0,
+          "fn": 4,
+          "fp": 2,
+          "tn": 11,
+          "person_recall": 0.0,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.4230769230769231,
+          "pooled_ba": 0.4230769230769231
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 6,
+          "fn": 1,
+          "fp": 2,
+          "tn": 4,
+          "person_recall": 0.8571428571428571,
+          "person_fpr": 0.3333333333333333,
+          "person_ba": 0.761904761904762,
+          "pooled_ba": 0.7619047619047619
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 2,
+          "tn": 11,
+          "person_recall": 1.0,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.9230769230769231,
+          "pooled_ba": 0.9230769230769231
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 6,
+          "fn": 3,
+          "fp": 3,
+          "tn": 5,
+          "person_recall": 0.6666666666666666,
+          "person_fpr": 0.375,
+          "person_ba": 0.6458333333333333,
+          "pooled_ba": 0.6458333333333333
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 1,
+          "fn": 0,
+          "fp": 16,
+          "tn": 0,
+          "person_recall": 1.0,
+          "person_fpr": 1.0,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 0,
+          "fn": 2,
+          "fp": 9,
+          "tn": 15,
+          "person_recall": 0.0,
+          "person_fpr": 0.375,
+          "person_ba": 0.3125,
+          "pooled_ba": 0.3125
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 14,
+          "tn": 3,
+          "person_recall": null,
+          "person_fpr": 0.8235294117647058,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 5,
+          "fn": 1,
+          "fp": 7,
+          "tn": 13,
+          "person_recall": 0.8333333333333334,
+          "person_fpr": 0.35,
+          "person_ba": 0.7416666666666667,
+          "pooled_ba": 0.7416666666666667
+        }
+      ]
+    },
+    "Current_state": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 33,
+        "fn": 18,
+        "fp": 73,
+        "tn": 111,
+        "person_recall": 0.6424242424242425,
+        "person_fpr": 0.3867745884517476,
+        "person_ba": 0.6278248269862474,
+        "pooled_ba": 0.6251598465473146
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 12,
+          "fn": 8,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.5666666666666667,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 21,
+          "fn": 10,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.7407407407407408,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 6,
+          "tn": 6,
+          "person_recall": null,
+          "person_fpr": 0.5595238095238095,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 67,
+          "tn": 105,
+          "person_recall": null,
+          "person_fpr": 0.34769583290582085,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 1,
+          "fn": 0,
+          "fp": 14,
+          "tn": 8,
+          "person_recall": 1.0,
+          "person_fpr": 0.6363636363636364,
+          "person_ba": 0.6818181818181819,
+          "pooled_ba": 0.6818181818181819
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 1,
+          "tn": 22,
+          "person_recall": 0.0,
+          "person_fpr": 0.043478260869565216,
+          "person_ba": 0.4782608695652174,
+          "pooled_ba": 0.4782608695652174
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 4,
+          "fn": 6,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.4,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.6166666666666666,
+          "pooled_ba": 0.6166666666666667
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 3,
+          "fn": 3,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": 0.5,
+          "person_fpr": 0.0,
+          "person_ba": 0.75,
+          "pooled_ba": 0.75
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 7,
+          "tn": 6,
+          "person_recall": 1.0,
+          "person_fpr": 0.5384615384615384,
+          "person_ba": 0.7307692307692308,
+          "pooled_ba": 0.7307692307692308
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 7,
+          "fn": 0,
+          "fp": 6,
+          "tn": 0,
+          "person_recall": 1.0,
+          "person_fpr": 1.0,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 4,
+          "fn": 0,
+          "fp": 1,
+          "tn": 12,
+          "person_recall": 1.0,
+          "person_fpr": 0.07692307692307693,
+          "person_ba": 0.9615384615384616,
+          "pooled_ba": 0.9615384615384616
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 6,
+          "fn": 3,
+          "fp": 2,
+          "tn": 6,
+          "person_recall": 0.6666666666666666,
+          "person_fpr": 0.25,
+          "person_ba": 0.7083333333333333,
+          "pooled_ba": 0.7083333333333333
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 1,
+          "fn": 0,
+          "fp": 14,
+          "tn": 2,
+          "person_recall": 1.0,
+          "person_fpr": 0.875,
+          "person_ba": 0.5625,
+          "pooled_ba": 0.5625
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 0,
+          "fn": 2,
+          "fp": 6,
+          "tn": 18,
+          "person_recall": 0.0,
+          "person_fpr": 0.25,
+          "person_ba": 0.375,
+          "pooled_ba": 0.375
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 16,
+          "tn": 1,
+          "person_recall": null,
+          "person_fpr": 0.9411764705882353,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 3,
+          "fn": 3,
+          "fp": 5,
+          "tn": 15,
+          "person_recall": 0.5,
+          "person_fpr": 0.25,
+          "person_ba": 0.625,
+          "pooled_ba": 0.625
+        }
+      ]
+    },
+    "PVT_persistence": {
+      "metrics": {
+        "n": 235,
+        "positive": 51,
+        "negative": 184,
+        "tp": 31,
+        "fn": 20,
+        "fp": 12,
+        "tn": 172,
+        "person_recall": 0.37943722943722946,
+        "person_fpr": 0.0911242603550296,
+        "person_ba": 0.6441564845411,
+        "pooled_ba": 0.7713128729752771
+      },
+      "groups": {
+        "newly_slow": {
+          "n": 20,
+          "positive": 20,
+          "negative": 0,
+          "tp": 0,
+          "fn": 20,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 0.0,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "persistent_slow": {
+          "n": 31,
+          "positive": 31,
+          "negative": 0,
+          "tp": 31,
+          "fn": 0,
+          "fp": 0,
+          "tn": 0,
+          "person_recall": 1.0,
+          "person_fpr": null,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "recoveries": {
+          "n": 12,
+          "positive": 0,
+          "negative": 12,
+          "tp": 0,
+          "fn": 0,
+          "fp": 12,
+          "tn": 0,
+          "person_recall": null,
+          "person_fpr": 1.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        "stable_negatives": {
+          "n": 172,
+          "positive": 0,
+          "negative": 172,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 172,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        }
+      },
+      "per_person": [
+        {
+          "person": 2,
+          "n": 23,
+          "positive": 1,
+          "negative": 22,
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 22,
+          "person_recall": 0.0,
+          "person_fpr": 0.0,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 3,
+          "n": 24,
+          "positive": 1,
+          "negative": 23,
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 23,
+          "person_recall": 0.0,
+          "person_fpr": 0.0,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 4,
+          "n": 16,
+          "positive": 10,
+          "negative": 6,
+          "tp": 9,
+          "fn": 1,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.9,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.8666666666666666,
+          "pooled_ba": 0.8666666666666667
+        },
+        {
+          "person": 5,
+          "n": 14,
+          "positive": 6,
+          "negative": 8,
+          "tp": 6,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": 1.0,
+          "person_fpr": 0.0,
+          "person_ba": 1.0,
+          "pooled_ba": 1.0
+        },
+        {
+          "person": 6,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 0,
+          "fn": 4,
+          "fp": 1,
+          "tn": 12,
+          "person_recall": 0.0,
+          "person_fpr": 0.07692307692307693,
+          "person_ba": 0.46153846153846156,
+          "pooled_ba": 0.46153846153846156
+        },
+        {
+          "person": 7,
+          "n": 13,
+          "positive": 7,
+          "negative": 6,
+          "tp": 6,
+          "fn": 1,
+          "fp": 1,
+          "tn": 5,
+          "person_recall": 0.8571428571428571,
+          "person_fpr": 0.16666666666666666,
+          "person_ba": 0.8452380952380952,
+          "pooled_ba": 0.8452380952380952
+        },
+        {
+          "person": 8,
+          "n": 17,
+          "positive": 4,
+          "negative": 13,
+          "tp": 1,
+          "fn": 3,
+          "fp": 4,
+          "tn": 9,
+          "person_recall": 0.25,
+          "person_fpr": 0.3076923076923077,
+          "person_ba": 0.47115384615384615,
+          "pooled_ba": 0.47115384615384615
+        },
+        {
+          "person": 9,
+          "n": 17,
+          "positive": 9,
+          "negative": 8,
+          "tp": 6,
+          "fn": 3,
+          "fp": 3,
+          "tn": 5,
+          "person_recall": 0.6666666666666666,
+          "person_fpr": 0.375,
+          "person_ba": 0.6458333333333333,
+          "pooled_ba": 0.6458333333333333
+        },
+        {
+          "person": 10,
+          "n": 17,
+          "positive": 1,
+          "negative": 16,
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 16,
+          "person_recall": 0.0,
+          "person_fpr": 0.0,
+          "person_ba": 0.5,
+          "pooled_ba": 0.5
+        },
+        {
+          "person": 11,
+          "n": 26,
+          "positive": 2,
+          "negative": 24,
+          "tp": 0,
+          "fn": 2,
+          "fp": 1,
+          "tn": 23,
+          "person_recall": 0.0,
+          "person_fpr": 0.041666666666666664,
+          "person_ba": 0.4791666666666667,
+          "pooled_ba": 0.4791666666666667
+        },
+        {
+          "person": 12,
+          "n": 8,
+          "positive": 0,
+          "negative": 8,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 8,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 13,
+          "n": 17,
+          "positive": 0,
+          "negative": 17,
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 17,
+          "person_recall": null,
+          "person_fpr": 0.0,
+          "person_ba": null,
+          "pooled_ba": null
+        },
+        {
+          "person": 14,
+          "n": 26,
+          "positive": 6,
+          "negative": 20,
+          "tp": 3,
+          "fn": 3,
+          "fp": 1,
+          "tn": 19,
+          "person_recall": 0.5,
+          "person_fpr": 0.05,
+          "person_ba": 0.725,
+          "pooled_ba": 0.725
+        }
+      ]
+    }
+  },
+  "paired_bootstrap": {
+    "K9_state": {
+      "person_recall": {
+        "estimate": -0.014646464646464635,
+        "ci95": [
+          -0.23247863247863249,
+          0.18888888888888888
+        ]
+      },
+      "person_fpr": {
+        "estimate": -0.011490189428906707,
+        "ci95": [
+          -0.17661152591342685,
+          0.16485069696190094
+        ]
+      },
+      "person_ba": {
+        "estimate": -0.0015781376087789642,
+        "ci95": [
+          -0.14142576621154107,
+          0.12402083033818105
+        ]
+      }
+    },
+    "OR9_own": {
+      "person_recall": {
+        "estimate": 0.11919191919191921,
+        "ci95": [
+          0.018510101010101022,
+          0.24444444444444446
+        ]
+      },
+      "person_fpr": {
+        "estimate": 0.13898153128922358,
+        "ci95": [
+          0.04339250493096647,
+          0.25574995517303206
+        ]
+      },
+      "person_ba": {
+        "estimate": -0.009894806048652185,
+        "ci95": [
+          -0.08918854222700377,
+          0.06949276106728026
+        ]
+      }
+    },
+    "OR9_matched": {
+      "person_recall": {
+        "estimate": -0.17424242424242423,
+        "ci95": [
+          -0.4090909090909091,
+          0.03333333333333334
+        ]
+      },
+      "person_fpr": {
+        "estimate": 0.01586757723881471,
+        "ci95": [
+          -0.04284678532170169,
+          0.08716935238674371
+        ]
+      },
+      "person_ba": {
+        "estimate": -0.09505500074061947,
+        "ci95": [
+          -0.2034659090909091,
+          0.00863560352690779
+        ]
+      }
+    },
+    "Stack_ba": {
+      "person_recall": {
+        "estimate": -0.05909090909090909,
+        "ci95": [
+          -0.24318749999999995,
+          0.09333333333333335
+        ]
+      },
+      "person_fpr": {
+        "estimate": -0.014012898702058645,
+        "ci95": [
+          -0.10548949931143026,
+          0.07773523610627683
+        ]
+      },
+      "person_ba": {
+        "estimate": -0.022539005194425223,
+        "ci95": [
+          -0.12832938050302303,
+          0.064862755530914
+        ]
+      }
+    },
+    "Stack_recall_near_ba": {
+      "person_recall": {
+        "estimate": -0.04393939393939394,
+        "ci95": [
+          -0.23614583333333333,
+          0.12002083333333305
+        ]
+      },
+      "person_fpr": {
+        "estimate": 0.037936283337621134,
+        "ci95": [
+          -0.06983749249635537,
+          0.14195528899751297
+        ]
+      },
+      "person_ba": {
+        "estimate": -0.040937838638507536,
+        "ci95": [
+          -0.16510954590281512,
+          0.057454361761426945
+        ]
+      }
+    },
+    "Stack_matched": {
+      "person_recall": {
+        "estimate": -0.09444444444444443,
+        "ci95": [
+          -0.2727272727272727,
+          0.06252083333333304
+        ]
+      },
+      "person_fpr": {
+        "estimate": -0.003057577546068598,
+        "ci95": [
+          -0.08903411699127814,
+          0.07484917043740573
+        ]
+      },
+      "person_ba": {
+        "estimate": -0.045693433449187915,
+        "ci95": [
+          -0.14062820438299978,
+          0.031786132150742115
+        ]
+      }
+    },
+    "Current_state": {
+      "person_recall": {
+        "estimate": -0.03297258297258296,
+        "ci95": [
+          -0.15802469135802466,
+          0.08088789682539681
+        ]
+      },
+      "person_fpr": {
+        "estimate": 0.05474191360478987,
+        "ci95": [
+          -0.08284315043930428,
+          0.19654944414559788
+        ]
+      },
+      "person_ba": {
+        "estimate": -0.04385724828868641,
+        "ci95": [
+          -0.11275518200058333,
+          0.019349182883881877
+        ]
+      }
+    },
+    "PVT_persistence": {
+      "person_recall": {
+        "estimate": -0.295959595959596,
+        "ci95": [
+          -0.6080246913580247,
+          0.02409722222222191
+        ]
+      },
+      "person_fpr": {
+        "estimate": -0.24090841449192815,
+        "ci95": [
+          -0.4278440891114263,
+          -0.07115342052694519
+        ]
+      },
+      "person_ba": {
+        "estimate": -0.027525590733833913,
+        "ci95": [
+          -0.17314425758365729,
+          0.11842192015657786
+        ]
+      }
+    }
+  },
+  "changed_rows": {
+    "OR9_own": [
+      {
+        "sample_id": "F30_2-1_t420",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_2-1_t480",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_2-1_t540",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_2-2_t060",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_2-3_t060",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_4-3_t060",
+        "person": 4,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_4-3_t540",
+        "person": 4,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_5-2_t060",
+        "person": 5,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_5-2_t180",
+        "person": 5,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_5-2_t240",
+        "person": 5,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t360",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t480",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t540",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-1_t240",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-1_t300",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-1_t360",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-1_t420",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-1_t480",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-3_t240",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-3_t300",
+        "person": 8,
+        "y": 0,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-3_t420",
+        "person": 8,
+        "y": 0,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_9-3_t060",
+        "person": 9,
+        "y": 1,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t120",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t180",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t240",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t300",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t360",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t420",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t480",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t540",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t060",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t120",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t180",
+        "person": 14,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t240",
+        "person": 14,
+        "y": 0,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t300",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t360",
+        "person": 14,
+        "y": 1,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t480",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t540",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-3_t180",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-3_t300",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-3_t360",
+        "person": 14,
+        "y": 1,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      }
+    ],
+    "Stack_ba": [
+      {
+        "sample_id": "F30_2-2_t060",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_2-3_t240",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-1_t240",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-2_t240",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-2_t360",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-3_t540",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_4-3_t540",
+        "person": 4,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_5-2_t240",
+        "person": 5,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t480",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-2_t120",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t180",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t240",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t540",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_7-3_t060",
+        "person": 7,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_8-1_t240",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-3_t240",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-3_t300",
+        "person": 8,
+        "y": 0,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_9-2_t300",
+        "person": 9,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t120",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t180",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t240",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t300",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t360",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t420",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t480",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-3_t120",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-1_t120",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-1_t360",
+        "person": 11,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-1_t480",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-2_t120",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t180",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t240",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t300",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t360",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t420",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t480",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t540",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-3_t420",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_13-1_t180",
+        "person": 13,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_13-1_t240",
+        "person": 13,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_14-2_t060",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t180",
+        "person": 14,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t240",
+        "person": 14,
+        "y": 0,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t300",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t360",
+        "person": 14,
+        "y": 1,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t480",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t540",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      }
+    ],
+    "Stack_recall_near_ba": [
+      {
+        "sample_id": "F30_2-2_t060",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_2-3_t240",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-1_t240",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-2_t240",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-2_t360",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-3_t540",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_4-3_t540",
+        "person": 4,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_5-1_t480",
+        "person": 5,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_5-1_t540",
+        "person": 5,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_5-2_t060",
+        "person": 5,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_5-2_t240",
+        "person": 5,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t300",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t360",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t420",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t480",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t540",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-2_t120",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t180",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t240",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t540",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_7-3_t060",
+        "person": 7,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_8-1_t240",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-3_t240",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_8-3_t300",
+        "person": 8,
+        "y": 0,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_9-2_t300",
+        "person": 9,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t120",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t180",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t240",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t300",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t360",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t420",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t480",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-3_t120",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-1_t120",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-1_t360",
+        "person": 11,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-1_t480",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-2_t120",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t180",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t240",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t300",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t360",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t420",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t480",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t540",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-3_t420",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_14-2_t060",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t180",
+        "person": 14,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t240",
+        "person": 14,
+        "y": 0,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t300",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t360",
+        "person": 14,
+        "y": 1,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t480",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t540",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      }
+    ],
+    "Stack_matched": [
+      {
+        "sample_id": "F30_2-2_t060",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_2-3_t240",
+        "person": 2,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-1_t240",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-2_t240",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_3-2_t360",
+        "person": 3,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_4-3_t540",
+        "person": 4,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-1_t480",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_6-2_t120",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t180",
+        "person": 6,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t240",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_6-2_t540",
+        "person": 6,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_8-1_t180",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_8-3_t240",
+        "person": 8,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_9-2_t240",
+        "person": 9,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_9-2_t300",
+        "person": 9,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_9-2_t360",
+        "person": 9,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_9-2_t420",
+        "person": 9,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_9-2_t480",
+        "person": 9,
+        "y": 1,
+        "current": 1,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_10-1_t540",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_10-3_t120",
+        "person": 10,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-1_t120",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-1_t360",
+        "person": 11,
+        "y": 1,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-1_t480",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_11-2_t120",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t180",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t240",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t300",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t360",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t420",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t480",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-2_t540",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_11-3_t420",
+        "person": 11,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_13-1_t180",
+        "person": 13,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_13-1_t240",
+        "person": 13,
+        "y": 0,
+        "current": 0,
+        "base": 1,
+        "candidate": 0
+      },
+      {
+        "sample_id": "F30_14-2_t060",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t180",
+        "person": 14,
+        "y": 1,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t240",
+        "person": 14,
+        "y": 0,
+        "current": 1,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t300",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t360",
+        "person": 14,
+        "y": 1,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t480",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      },
+      {
+        "sample_id": "F30_14-2_t540",
+        "person": 14,
+        "y": 0,
+        "current": 0,
+        "base": 0,
+        "candidate": 1
+      }
+    ]
+  },
+  "state_checkpoint_results": {
+    "120": {
+      "K9": {
+        "n": 36,
+        "positive": 20,
+        "negative": 16,
+        "optimized": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 12,
+          "fn": 8,
+          "fp": 2,
+          "tn": 14,
+          "person_recall": 0.5833333333333334,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.7147435897435899,
+          "pooled_ba": 0.7375
+        },
+        "fixed_05": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 12,
+          "fn": 8,
+          "fp": 2,
+          "tn": 14,
+          "person_recall": 0.5833333333333334,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.7147435897435899,
+          "pooled_ba": 0.7375
+        },
+        "sessions": [
+          {
+            "key": "1-1",
+            "label": 0,
+            "score": 0.3346184710496125,
+            "threshold": 0.485759820102481
+          },
+          {
+            "key": "1-2",
+            "label": 1,
+            "score": 0.6722843627423377,
+            "threshold": 0.485759820102481
+          },
+          {
+            "key": "1-3",
+            "label": 1,
+            "score": 0.48492298704353615,
+            "threshold": 0.485759820102481
+          },
+          {
+            "key": "2-1",
+            "label": 0,
+            "score": 0.38553802622179595,
+            "threshold": 0.48830323911437884
+          },
+          {
+            "key": "2-2",
+            "label": 1,
+            "score": 0.8242388071014942,
+            "threshold": 0.48830323911437884
+          },
+          {
+            "key": "2-3",
+            "label": 1,
+            "score": 0.42961793538310705,
+            "threshold": 0.48830323911437884
+          },
+          {
+            "key": "3-1",
+            "label": 0,
+            "score": 0.31627479450575935,
+            "threshold": 0.4305774099247425
+          },
+          {
+            "key": "3-2",
+            "label": 0,
+            "score": 0.04689571401152451,
+            "threshold": 0.4305774099247425
+          },
+          {
+            "key": "3-3",
+            "label": 0,
+            "score": 0.25182436447604795,
+            "threshold": 0.4305774099247425
+          },
+          {
+            "key": "4-1",
+            "label": 0,
+            "score": 0.18551180808943016,
+            "threshold": 0.4543520347467442
+          },
+          {
+            "key": "4-2",
+            "label": 1,
+            "score": 0.9837677894271321,
+            "threshold": 0.4543520347467442
+          },
+          {
+            "key": "4-3",
+            "label": 1,
+            "score": 0.5863474657627653,
+            "threshold": 0.4543520347467442
+          },
+          {
+            "key": "5-1",
+            "label": 0,
+            "score": 0.35919030128697166,
+            "threshold": 0.4931039472160176
+          },
+          {
+            "key": "5-2",
+            "label": 1,
+            "score": 0.3494706140578841,
+            "threshold": 0.4931039472160176
+          },
+          {
+            "key": "5-3",
+            "label": 1,
+            "score": 0.854050557733533,
+            "threshold": 0.4931039472160176
+          },
+          {
+            "key": "6-1",
+            "label": 0,
+            "score": 0.24542133119835305,
+            "threshold": 0.5147409437009596
+          },
+          {
+            "key": "6-2",
+            "label": 0,
+            "score": 0.03412347211368494,
+            "threshold": 0.5147409437009596
+          },
+          {
+            "key": "6-3",
+            "label": 1,
+            "score": 0.06387727172395001,
+            "threshold": 0.5147409437009596
+          },
+          {
+            "key": "7-2",
+            "label": 0,
+            "score": 0.37320984589293027,
+            "threshold": 0.4599256492609291
+          },
+          {
+            "key": "7-3",
+            "label": 1,
+            "score": 0.6671015828973426,
+            "threshold": 0.4599256492609291
+          },
+          {
+            "key": "8-1",
+            "label": 0,
+            "score": 0.5058214977999075,
+            "threshold": 0.47388160047326466
+          },
+          {
+            "key": "8-2",
+            "label": 1,
+            "score": 0.8446390754395807,
+            "threshold": 0.47388160047326466
+          },
+          {
+            "key": "8-3",
+            "label": 1,
+            "score": 0.9225326065765137,
+            "threshold": 0.47388160047326466
+          },
+          {
+            "key": "9-2",
+            "label": 1,
+            "score": 0.18039579129317423,
+            "threshold": 0.4599256492609291
+          },
+          {
+            "key": "9-3",
+            "label": 1,
+            "score": 0.4408170035935008,
+            "threshold": 0.4599256492609291
+          },
+          {
+            "key": "10-1",
+            "label": 0,
+            "score": 0.42625887359506903,
+            "threshold": 0.44869292595762383
+          },
+          {
+            "key": "10-3",
+            "label": 1,
+            "score": 0.6513326076418315,
+            "threshold": 0.44869292595762383
+          },
+          {
+            "key": "11-1",
+            "label": 0,
+            "score": 0.3933804814191313,
+            "threshold": 0.45984527634547206
+          },
+          {
+            "key": "11-2",
+            "label": 1,
+            "score": 0.9138599177265813,
+            "threshold": 0.45984527634547206
+          },
+          {
+            "key": "11-3",
+            "label": 1,
+            "score": 0.19442008450404574,
+            "threshold": 0.45984527634547206
+          },
+          {
+            "key": "12-1",
+            "label": 0,
+            "score": 0.3497423727621587,
+            "threshold": 0.4273788144622427
+          },
+          {
+            "key": "13-1",
+            "label": 1,
+            "score": 0.3552750044184015,
+            "threshold": 0.4726116653445876
+          },
+          {
+            "key": "13-2",
+            "label": 0,
+            "score": 0.8440429079004553,
+            "threshold": 0.4726116653445876
+          },
+          {
+            "key": "14-1",
+            "label": 0,
+            "score": 0.3609927857139894,
+            "threshold": 0.48611934698735093
+          },
+          {
+            "key": "14-2",
+            "label": 1,
+            "score": 0.7441579028990983,
+            "threshold": 0.48611934698735093
+          },
+          {
+            "key": "14-3",
+            "label": 1,
+            "score": 0.5035034789482274,
+            "threshold": 0.48611934698735093
+          }
+        ]
+      },
+      "K4": {
+        "n": 36,
+        "positive": 20,
+        "negative": 16,
+        "optimized": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 10,
+          "fn": 10,
+          "fp": 8,
+          "tn": 8,
+          "person_recall": 0.5416666666666666,
+          "person_fpr": 0.48717948717948717,
+          "person_ba": 0.5272435897435896,
+          "pooled_ba": 0.5
+        },
+        "fixed_05": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 13,
+          "fn": 7,
+          "fp": 8,
+          "tn": 8,
+          "person_recall": 0.7083333333333334,
+          "person_fpr": 0.48717948717948717,
+          "person_ba": 0.6105769230769231,
+          "pooled_ba": 0.575
+        },
+        "sessions": [
+          {
+            "key": "1-1",
+            "label": 0,
+            "score": 0.4051876833336226,
+            "threshold": 0.5439081158590068
+          },
+          {
+            "key": "1-2",
+            "label": 1,
+            "score": 0.3122164040751319,
+            "threshold": 0.5439081158590068
+          },
+          {
+            "key": "1-3",
+            "label": 1,
+            "score": 0.4794244301480357,
+            "threshold": 0.5439081158590068
+          },
+          {
+            "key": "2-1",
+            "label": 0,
+            "score": 0.40652357614383866,
+            "threshold": 0.5760907734727698
+          },
+          {
+            "key": "2-2",
+            "label": 1,
+            "score": 0.543507346162702,
+            "threshold": 0.5760907734727698
+          },
+          {
+            "key": "2-3",
+            "label": 1,
+            "score": 0.5417985810063917,
+            "threshold": 0.5760907734727698
+          },
+          {
+            "key": "3-1",
+            "label": 0,
+            "score": 0.47675245585399967,
+            "threshold": 0.49761183829356537
+          },
+          {
+            "key": "3-2",
+            "label": 0,
+            "score": 0.3741221862360257,
+            "threshold": 0.49761183829356537
+          },
+          {
+            "key": "3-3",
+            "label": 0,
+            "score": 0.5353938937849432,
+            "threshold": 0.49761183829356537
+          },
+          {
+            "key": "4-1",
+            "label": 0,
+            "score": 0.6362256818024484,
+            "threshold": 0.39103756504108
+          },
+          {
+            "key": "4-2",
+            "label": 1,
+            "score": 0.6319244398278219,
+            "threshold": 0.39103756504108
+          },
+          {
+            "key": "4-3",
+            "label": 1,
+            "score": 0.6063991600392051,
+            "threshold": 0.39103756504108
+          },
+          {
+            "key": "5-1",
+            "label": 0,
+            "score": 0.22520054422242827,
+            "threshold": 0.5226667144501136
+          },
+          {
+            "key": "5-2",
+            "label": 1,
+            "score": 0.322639641472065,
+            "threshold": 0.5226667144501136
+          },
+          {
+            "key": "5-3",
+            "label": 1,
+            "score": 0.11629252965462135,
+            "threshold": 0.5226667144501136
+          },
+          {
+            "key": "6-1",
+            "label": 0,
+            "score": 0.6264484473445777,
+            "threshold": 0.49256332251913304
+          },
+          {
+            "key": "6-2",
+            "label": 0,
+            "score": 0.6180900006557619,
+            "threshold": 0.49256332251913304
+          },
+          {
+            "key": "6-3",
+            "label": 1,
+            "score": 0.6152344098048123,
+            "threshold": 0.49256332251913304
+          },
+          {
+            "key": "7-2",
+            "label": 0,
+            "score": 0.5840454777158393,
+            "threshold": 0.5072594491138386
+          },
+          {
+            "key": "7-3",
+            "label": 1,
+            "score": 0.5519014433501815,
+            "threshold": 0.5072594491138386
+          },
+          {
+            "key": "8-1",
+            "label": 0,
+            "score": 0.6193103112129547,
+            "threshold": 0.491250043758659
+          },
+          {
+            "key": "8-2",
+            "label": 1,
+            "score": 0.5737329210795983,
+            "threshold": 0.491250043758659
+          },
+          {
+            "key": "8-3",
+            "label": 1,
+            "score": 0.6781805093397598,
+            "threshold": 0.491250043758659
+          },
+          {
+            "key": "9-2",
+            "label": 1,
+            "score": 0.5217625566785747,
+            "threshold": 0.5046549947416711
+          },
+          {
+            "key": "9-3",
+            "label": 1,
+            "score": 0.7793897351952533,
+            "threshold": 0.5046549947416711
+          },
+          {
+            "key": "10-1",
+            "label": 0,
+            "score": 0.437495732239576,
+            "threshold": 0.5172031593391839
+          },
+          {
+            "key": "10-3",
+            "label": 1,
+            "score": 0.501979061945627,
+            "threshold": 0.5172031593391839
+          },
+          {
+            "key": "11-1",
+            "label": 0,
+            "score": 0.4914168363533065,
+            "threshold": 0.5268128522763691
+          },
+          {
+            "key": "11-2",
+            "label": 1,
+            "score": 0.6082333937255617,
+            "threshold": 0.5268128522763691
+          },
+          {
+            "key": "11-3",
+            "label": 1,
+            "score": 0.4389386322832491,
+            "threshold": 0.5268128522763691
+          },
+          {
+            "key": "12-1",
+            "label": 0,
+            "score": 0.5162970159415673,
+            "threshold": 0.5104091483011968
+          },
+          {
+            "key": "13-1",
+            "label": 1,
+            "score": 0.6805199786465626,
+            "threshold": 0.5239693303000056
+          },
+          {
+            "key": "13-2",
+            "label": 0,
+            "score": 0.7640786678716869,
+            "threshold": 0.5239693303000056
+          },
+          {
+            "key": "14-1",
+            "label": 0,
+            "score": 0.4313926503447834,
+            "threshold": 0.5235422558921438
+          },
+          {
+            "key": "14-2",
+            "label": 1,
+            "score": 0.4612129300370892,
+            "threshold": 0.5235422558921438
+          },
+          {
+            "key": "14-3",
+            "label": 1,
+            "score": 0.2676533390278907,
+            "threshold": 0.5235422558921438
+          }
+        ]
+      }
+    },
+    "180": {
+      "K9": {
+        "n": 36,
+        "positive": 20,
+        "negative": 16,
+        "optimized": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 13,
+          "fn": 7,
+          "fp": 2,
+          "tn": 14,
+          "person_recall": 0.6666666666666666,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.7564102564102564,
+          "pooled_ba": 0.7625
+        },
+        "fixed_05": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 11,
+          "fn": 9,
+          "fp": 2,
+          "tn": 14,
+          "person_recall": 0.5416666666666666,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.6939102564102564,
+          "pooled_ba": 0.7125
+        },
+        "sessions": [
+          {
+            "key": "1-1",
+            "label": 0,
+            "score": 0.3105063567444563,
+            "threshold": 0.46108643873880684
+          },
+          {
+            "key": "1-2",
+            "label": 1,
+            "score": 0.5563319848617699,
+            "threshold": 0.46108643873880684
+          },
+          {
+            "key": "1-3",
+            "label": 1,
+            "score": 0.46560114718988826,
+            "threshold": 0.46108643873880684
+          },
+          {
+            "key": "2-1",
+            "label": 0,
+            "score": 0.39711326305463496,
+            "threshold": 0.5345621079277418
+          },
+          {
+            "key": "2-2",
+            "label": 1,
+            "score": 0.727480829466088,
+            "threshold": 0.5345621079277418
+          },
+          {
+            "key": "2-3",
+            "label": 1,
+            "score": 0.47111385525684796,
+            "threshold": 0.5345621079277418
+          },
+          {
+            "key": "3-1",
+            "label": 0,
+            "score": 0.250654385818562,
+            "threshold": 0.5345621079277418
+          },
+          {
+            "key": "3-2",
+            "label": 0,
+            "score": 0.09912308608141761,
+            "threshold": 0.5345621079277418
+          },
+          {
+            "key": "3-3",
+            "label": 0,
+            "score": 0.34674838600651103,
+            "threshold": 0.5345621079277418
+          },
+          {
+            "key": "4-1",
+            "label": 0,
+            "score": 0.2291778479842391,
+            "threshold": 0.4441778191996048
+          },
+          {
+            "key": "4-2",
+            "label": 1,
+            "score": 0.9513370629611239,
+            "threshold": 0.4441778191996048
+          },
+          {
+            "key": "4-3",
+            "label": 1,
+            "score": 0.6271679141131102,
+            "threshold": 0.4441778191996048
+          },
+          {
+            "key": "5-1",
+            "label": 0,
+            "score": 0.33005703893492067,
+            "threshold": 0.42320443857446766
+          },
+          {
+            "key": "5-2",
+            "label": 1,
+            "score": 0.3848734365708647,
+            "threshold": 0.42320443857446766
+          },
+          {
+            "key": "5-3",
+            "label": 1,
+            "score": 0.8039795189583752,
+            "threshold": 0.42320443857446766
+          },
+          {
+            "key": "6-1",
+            "label": 0,
+            "score": 0.400765008386338,
+            "threshold": 0.446332435942633
+          },
+          {
+            "key": "6-2",
+            "label": 0,
+            "score": 0.023856331799778488,
+            "threshold": 0.446332435942633
+          },
+          {
+            "key": "6-3",
+            "label": 1,
+            "score": 0.007520683825677103,
+            "threshold": 0.446332435942633
+          },
+          {
+            "key": "7-2",
+            "label": 0,
+            "score": 0.31533761786937387,
+            "threshold": 0.44934406632293356
+          },
+          {
+            "key": "7-3",
+            "label": 1,
+            "score": 0.7163553860722465,
+            "threshold": 0.44934406632293356
+          },
+          {
+            "key": "8-1",
+            "label": 0,
+            "score": 0.5936367545792782,
+            "threshold": 0.5558254214717732
+          },
+          {
+            "key": "8-2",
+            "label": 1,
+            "score": 0.4163859208728822,
+            "threshold": 0.5558254214717732
+          },
+          {
+            "key": "8-3",
+            "label": 1,
+            "score": 0.7948260333637575,
+            "threshold": 0.5558254214717732
+          },
+          {
+            "key": "9-2",
+            "label": 1,
+            "score": 0.15611223519946635,
+            "threshold": 0.5671437549031778
+          },
+          {
+            "key": "9-3",
+            "label": 1,
+            "score": 0.4787205763801964,
+            "threshold": 0.5671437549031778
+          },
+          {
+            "key": "10-1",
+            "label": 0,
+            "score": 0.3856539295190187,
+            "threshold": 0.5228937376968339
+          },
+          {
+            "key": "10-3",
+            "label": 1,
+            "score": 0.6727924212013201,
+            "threshold": 0.5228937376968339
+          },
+          {
+            "key": "11-1",
+            "label": 0,
+            "score": 0.39318039101662755,
+            "threshold": 0.5558254214717732
+          },
+          {
+            "key": "11-2",
+            "label": 1,
+            "score": 0.8082476516578806,
+            "threshold": 0.5558254214717732
+          },
+          {
+            "key": "11-3",
+            "label": 1,
+            "score": 0.1356874835146059,
+            "threshold": 0.5558254214717732
+          },
+          {
+            "key": "12-1",
+            "label": 0,
+            "score": 0.3191925426121869,
+            "threshold": 0.4408669249864128
+          },
+          {
+            "key": "13-1",
+            "label": 1,
+            "score": 0.4250810282731807,
+            "threshold": 0.40170391310858805
+          },
+          {
+            "key": "13-2",
+            "label": 0,
+            "score": 0.8381275389233939,
+            "threshold": 0.40170391310858805
+          },
+          {
+            "key": "14-1",
+            "label": 0,
+            "score": 0.41039016381822624,
+            "threshold": 0.4453716394710489
+          },
+          {
+            "key": "14-2",
+            "label": 1,
+            "score": 0.6173076116370623,
+            "threshold": 0.4453716394710489
+          },
+          {
+            "key": "14-3",
+            "label": 1,
+            "score": 0.5068812886051004,
+            "threshold": 0.4453716394710489
+          }
+        ]
+      },
+      "K4": {
+        "n": 36,
+        "positive": 20,
+        "negative": 16,
+        "optimized": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 13,
+          "fn": 7,
+          "fp": 6,
+          "tn": 10,
+          "person_recall": 0.7083333333333334,
+          "person_fpr": 0.33333333333333337,
+          "person_ba": 0.6875,
+          "pooled_ba": 0.6375
+        },
+        "fixed_05": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 9,
+          "fn": 11,
+          "fp": 6,
+          "tn": 10,
+          "person_recall": 0.5,
+          "person_fpr": 0.38461538461538464,
+          "person_ba": 0.5576923076923077,
+          "pooled_ba": 0.5375
+        },
+        "sessions": [
+          {
+            "key": "1-1",
+            "label": 0,
+            "score": 0.3589602570434632,
+            "threshold": 0.47543853329770164
+          },
+          {
+            "key": "1-2",
+            "label": 1,
+            "score": 0.40832275501653564,
+            "threshold": 0.47543853329770164
+          },
+          {
+            "key": "1-3",
+            "label": 1,
+            "score": 0.4409429864132986,
+            "threshold": 0.47543853329770164
+          },
+          {
+            "key": "2-1",
+            "label": 0,
+            "score": 0.32765268732449365,
+            "threshold": 0.44867002066044265
+          },
+          {
+            "key": "2-2",
+            "label": 1,
+            "score": 0.4833236011036987,
+            "threshold": 0.44867002066044265
+          },
+          {
+            "key": "2-3",
+            "label": 1,
+            "score": 0.4832240894791775,
+            "threshold": 0.44867002066044265
+          },
+          {
+            "key": "3-1",
+            "label": 0,
+            "score": 0.4012074619265361,
+            "threshold": 0.4384297569162373
+          },
+          {
+            "key": "3-2",
+            "label": 0,
+            "score": 0.32106136947795444,
+            "threshold": 0.4384297569162373
+          },
+          {
+            "key": "3-3",
+            "label": 0,
+            "score": 0.48887252149684524,
+            "threshold": 0.4384297569162373
+          },
+          {
+            "key": "4-1",
+            "label": 0,
+            "score": 0.6215451268005038,
+            "threshold": 0.6661465157209618
+          },
+          {
+            "key": "4-2",
+            "label": 1,
+            "score": 0.8047595642931246,
+            "threshold": 0.6661465157209618
+          },
+          {
+            "key": "4-3",
+            "label": 1,
+            "score": 0.9003452973217867,
+            "threshold": 0.6661465157209618
+          },
+          {
+            "key": "5-1",
+            "label": 0,
+            "score": 0.18030824720669397,
+            "threshold": 0.7147066885475395
+          },
+          {
+            "key": "5-2",
+            "label": 1,
+            "score": 0.27224709690733784,
+            "threshold": 0.7147066885475395
+          },
+          {
+            "key": "5-3",
+            "label": 1,
+            "score": 0.2769449500129206,
+            "threshold": 0.7147066885475395
+          },
+          {
+            "key": "6-1",
+            "label": 0,
+            "score": 0.7227988321675516,
+            "threshold": 0.4530606690269191
+          },
+          {
+            "key": "6-2",
+            "label": 0,
+            "score": 0.7364314800951615,
+            "threshold": 0.4530606690269191
+          },
+          {
+            "key": "6-3",
+            "label": 1,
+            "score": 0.5838314891495273,
+            "threshold": 0.4530606690269191
+          },
+          {
+            "key": "7-2",
+            "label": 0,
+            "score": 0.6309683699100389,
+            "threshold": 0.4727880990344277
+          },
+          {
+            "key": "7-3",
+            "label": 1,
+            "score": 0.5984808423867212,
+            "threshold": 0.4727880990344277
+          },
+          {
+            "key": "8-1",
+            "label": 0,
+            "score": 0.668278752234074,
+            "threshold": 0.4608927281491245
+          },
+          {
+            "key": "8-2",
+            "label": 1,
+            "score": 0.5311896163655786,
+            "threshold": 0.4608927281491245
+          },
+          {
+            "key": "8-3",
+            "label": 1,
+            "score": 0.6822808246012922,
+            "threshold": 0.4608927281491245
+          },
+          {
+            "key": "9-2",
+            "label": 1,
+            "score": 0.46937767326500035,
+            "threshold": 0.44522984374525454
+          },
+          {
+            "key": "9-3",
+            "label": 1,
+            "score": 0.7695564456445726,
+            "threshold": 0.44522984374525454
+          },
+          {
+            "key": "10-1",
+            "label": 0,
+            "score": 0.3934258371295766,
+            "threshold": 0.4494360989912283
+          },
+          {
+            "key": "10-3",
+            "label": 1,
+            "score": 0.48661017397783285,
+            "threshold": 0.4494360989912283
+          },
+          {
+            "key": "11-1",
+            "label": 0,
+            "score": 0.4076320237169291,
+            "threshold": 0.4533746742573889
+          },
+          {
+            "key": "11-2",
+            "label": 1,
+            "score": 0.6266095009390112,
+            "threshold": 0.4533746742573889
+          },
+          {
+            "key": "11-3",
+            "label": 1,
+            "score": 0.3679922257421182,
+            "threshold": 0.4533746742573889
+          },
+          {
+            "key": "12-1",
+            "label": 0,
+            "score": 0.4431309731782941,
+            "threshold": 0.4794084226894088
+          },
+          {
+            "key": "13-1",
+            "label": 1,
+            "score": 0.6532822006883457,
+            "threshold": 0.4550140610101073
+          },
+          {
+            "key": "13-2",
+            "label": 0,
+            "score": 0.6884167824645592,
+            "threshold": 0.4550140610101073
+          },
+          {
+            "key": "14-1",
+            "label": 0,
+            "score": 0.3958341604526375,
+            "threshold": 0.4458357379947453
+          },
+          {
+            "key": "14-2",
+            "label": 1,
+            "score": 0.44088056936284387,
+            "threshold": 0.4458357379947453
+          },
+          {
+            "key": "14-3",
+            "label": 1,
+            "score": 0.2740610264352689,
+            "threshold": 0.4458357379947453
+          }
+        ]
+      }
+    },
+    "300": {
+      "K9": {
+        "n": 36,
+        "positive": 20,
+        "negative": 16,
+        "optimized": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 17,
+          "fn": 3,
+          "fp": 3,
+          "tn": 13,
+          "person_recall": 0.8333333333333334,
+          "person_fpr": 0.17948717948717946,
+          "person_ba": 0.826923076923077,
+          "pooled_ba": 0.83125
+        },
+        "fixed_05": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 13,
+          "fn": 7,
+          "fp": 2,
+          "tn": 14,
+          "person_recall": 0.625,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.7355769230769231,
+          "pooled_ba": 0.7625
+        },
+        "sessions": [
+          {
+            "key": "1-1",
+            "label": 0,
+            "score": 0.2344069726563219,
+            "threshold": 0.4051663097919945
+          },
+          {
+            "key": "1-2",
+            "label": 1,
+            "score": 0.6134831718614903,
+            "threshold": 0.4051663097919945
+          },
+          {
+            "key": "1-3",
+            "label": 1,
+            "score": 0.5816574283107128,
+            "threshold": 0.4051663097919945
+          },
+          {
+            "key": "2-1",
+            "label": 0,
+            "score": 0.34338087225080455,
+            "threshold": 0.45319283138549293
+          },
+          {
+            "key": "2-2",
+            "label": 1,
+            "score": 0.7443382369962325,
+            "threshold": 0.45319283138549293
+          },
+          {
+            "key": "2-3",
+            "label": 1,
+            "score": 0.45347639115647337,
+            "threshold": 0.45319283138549293
+          },
+          {
+            "key": "3-1",
+            "label": 0,
+            "score": 0.18071124939083316,
+            "threshold": 0.38670152129298424
+          },
+          {
+            "key": "3-2",
+            "label": 0,
+            "score": 0.11909151048415824,
+            "threshold": 0.38670152129298424
+          },
+          {
+            "key": "3-3",
+            "label": 0,
+            "score": 0.4201448820385629,
+            "threshold": 0.38670152129298424
+          },
+          {
+            "key": "4-1",
+            "label": 0,
+            "score": 0.1703232388253049,
+            "threshold": 0.42233187513954
+          },
+          {
+            "key": "4-2",
+            "label": 1,
+            "score": 0.9942213262004915,
+            "threshold": 0.42233187513954
+          },
+          {
+            "key": "4-3",
+            "label": 1,
+            "score": 0.9774877585330096,
+            "threshold": 0.42233187513954
+          },
+          {
+            "key": "5-1",
+            "label": 0,
+            "score": 0.3450871282241373,
+            "threshold": 0.38292528497840356
+          },
+          {
+            "key": "5-2",
+            "label": 1,
+            "score": 0.7107732106823377,
+            "threshold": 0.38292528497840356
+          },
+          {
+            "key": "5-3",
+            "label": 1,
+            "score": 0.8375726209776261,
+            "threshold": 0.38292528497840356
+          },
+          {
+            "key": "6-1",
+            "label": 0,
+            "score": 0.21319083595214458,
+            "threshold": 0.38292528497840356
+          },
+          {
+            "key": "6-2",
+            "label": 0,
+            "score": 0.04297966089032345,
+            "threshold": 0.38292528497840356
+          },
+          {
+            "key": "6-3",
+            "label": 1,
+            "score": 0.007932546935297085,
+            "threshold": 0.38292528497840356
+          },
+          {
+            "key": "7-2",
+            "label": 0,
+            "score": 0.23097336308602834,
+            "threshold": 0.4348576858751309
+          },
+          {
+            "key": "7-3",
+            "label": 1,
+            "score": 0.7203006693268023,
+            "threshold": 0.4348576858751309
+          },
+          {
+            "key": "8-1",
+            "label": 0,
+            "score": 0.5145003729856559,
+            "threshold": 0.4234523878648715
+          },
+          {
+            "key": "8-2",
+            "label": 1,
+            "score": 0.586213045511245,
+            "threshold": 0.4234523878648715
+          },
+          {
+            "key": "8-3",
+            "label": 1,
+            "score": 0.7069798603203146,
+            "threshold": 0.4234523878648715
+          },
+          {
+            "key": "9-2",
+            "label": 1,
+            "score": 0.1535427045226434,
+            "threshold": 0.3673705256907093
+          },
+          {
+            "key": "9-3",
+            "label": 1,
+            "score": 0.4954666624066198,
+            "threshold": 0.3673705256907093
+          },
+          {
+            "key": "10-1",
+            "label": 0,
+            "score": 0.32646297380543354,
+            "threshold": 0.3673705256907093
+          },
+          {
+            "key": "10-3",
+            "label": 1,
+            "score": 0.7139680444268516,
+            "threshold": 0.3673705256907093
+          },
+          {
+            "key": "11-1",
+            "label": 0,
+            "score": 0.26450275582103516,
+            "threshold": 0.4082513424114729
+          },
+          {
+            "key": "11-2",
+            "label": 1,
+            "score": 0.8136113189011159,
+            "threshold": 0.4082513424114729
+          },
+          {
+            "key": "11-3",
+            "label": 1,
+            "score": 0.2624407444286663,
+            "threshold": 0.4082513424114729
+          },
+          {
+            "key": "12-1",
+            "label": 0,
+            "score": 0.300497111920192,
+            "threshold": 0.44771456820554806
+          },
+          {
+            "key": "13-1",
+            "label": 1,
+            "score": 0.48542616492741597,
+            "threshold": 0.40021499525805476
+          },
+          {
+            "key": "13-2",
+            "label": 0,
+            "score": 0.8064381112770284,
+            "threshold": 0.40021499525805476
+          },
+          {
+            "key": "14-1",
+            "label": 0,
+            "score": 0.3451297028909533,
+            "threshold": 0.38927312937498093
+          },
+          {
+            "key": "14-2",
+            "label": 1,
+            "score": 0.6411078607582377,
+            "threshold": 0.38927312937498093
+          },
+          {
+            "key": "14-3",
+            "label": 1,
+            "score": 0.48294932129687285,
+            "threshold": 0.38927312937498093
+          }
+        ]
+      },
+      "K4": {
+        "n": 36,
+        "positive": 20,
+        "negative": 16,
+        "optimized": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 18,
+          "fn": 2,
+          "fp": 8,
+          "tn": 8,
+          "person_recall": 0.9166666666666666,
+          "person_fpr": 0.48717948717948717,
+          "person_ba": 0.7147435897435896,
+          "pooled_ba": 0.7
+        },
+        "fixed_05": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 11,
+          "fn": 9,
+          "fp": 5,
+          "tn": 11,
+          "person_recall": 0.5833333333333334,
+          "person_fpr": 0.3076923076923077,
+          "person_ba": 0.6378205128205129,
+          "pooled_ba": 0.61875
+        },
+        "sessions": [
+          {
+            "key": "1-1",
+            "label": 0,
+            "score": 0.2928311734246092,
+            "threshold": 0.33937091065204944
+          },
+          {
+            "key": "1-2",
+            "label": 1,
+            "score": 0.42707884661178525,
+            "threshold": 0.33937091065204944
+          },
+          {
+            "key": "1-3",
+            "label": 1,
+            "score": 0.5824811430283591,
+            "threshold": 0.33937091065204944
+          },
+          {
+            "key": "2-1",
+            "label": 0,
+            "score": 0.2565558641541237,
+            "threshold": 0.33937091065204944
+          },
+          {
+            "key": "2-2",
+            "label": 1,
+            "score": 0.42430114217497256,
+            "threshold": 0.33937091065204944
+          },
+          {
+            "key": "2-3",
+            "label": 1,
+            "score": 0.42500981416355593,
+            "threshold": 0.33937091065204944
+          },
+          {
+            "key": "3-1",
+            "label": 0,
+            "score": 0.32378222532328094,
+            "threshold": 0.3793893253141968
+          },
+          {
+            "key": "3-2",
+            "label": 0,
+            "score": 0.2875556242762544,
+            "threshold": 0.3793893253141968
+          },
+          {
+            "key": "3-3",
+            "label": 0,
+            "score": 0.47083755853833487,
+            "threshold": 0.3793893253141968
+          },
+          {
+            "key": "4-1",
+            "label": 0,
+            "score": 0.4748137318754068,
+            "threshold": 0.4265760221077793
+          },
+          {
+            "key": "4-2",
+            "label": 1,
+            "score": 0.9376999219228785,
+            "threshold": 0.4265760221077793
+          },
+          {
+            "key": "4-3",
+            "label": 1,
+            "score": 0.975032392662156,
+            "threshold": 0.4265760221077793
+          },
+          {
+            "key": "5-1",
+            "label": 0,
+            "score": 0.16683418276548,
+            "threshold": 0.37024486466979
+          },
+          {
+            "key": "5-2",
+            "label": 1,
+            "score": 0.38124859161235625,
+            "threshold": 0.37024486466979
+          },
+          {
+            "key": "5-3",
+            "label": 1,
+            "score": 0.5488402698179339,
+            "threshold": 0.37024486466979
+          },
+          {
+            "key": "6-1",
+            "label": 0,
+            "score": 0.6820295672365536,
+            "threshold": 0.3669517726647214
+          },
+          {
+            "key": "6-2",
+            "label": 0,
+            "score": 0.7475249424135552,
+            "threshold": 0.3669517726647214
+          },
+          {
+            "key": "6-3",
+            "label": 1,
+            "score": 0.6031679998802945,
+            "threshold": 0.3669517726647214
+          },
+          {
+            "key": "7-2",
+            "label": 0,
+            "score": 0.5816010148009926,
+            "threshold": 0.35956826525299157
+          },
+          {
+            "key": "7-3",
+            "label": 1,
+            "score": 0.6107545637556258,
+            "threshold": 0.35956826525299157
+          },
+          {
+            "key": "8-1",
+            "label": 0,
+            "score": 0.7069218893307925,
+            "threshold": 0.3726597290070336
+          },
+          {
+            "key": "8-2",
+            "label": 1,
+            "score": 0.7487756076726682,
+            "threshold": 0.3726597290070336
+          },
+          {
+            "key": "8-3",
+            "label": 1,
+            "score": 0.6804272126062837,
+            "threshold": 0.3726597290070336
+          },
+          {
+            "key": "9-2",
+            "label": 1,
+            "score": 0.46838442563718213,
+            "threshold": 0.35231732212116745
+          },
+          {
+            "key": "9-3",
+            "label": 1,
+            "score": 0.785204516616079,
+            "threshold": 0.35231732212116745
+          },
+          {
+            "key": "10-1",
+            "label": 0,
+            "score": 0.32550250024615923,
+            "threshold": 0.35231732212116745
+          },
+          {
+            "key": "10-3",
+            "label": 1,
+            "score": 0.48150703173780796,
+            "threshold": 0.35231732212116745
+          },
+          {
+            "key": "11-1",
+            "label": 0,
+            "score": 0.312320394136496,
+            "threshold": 0.3555170530859082
+          },
+          {
+            "key": "11-2",
+            "label": 1,
+            "score": 0.6718388641688477,
+            "threshold": 0.3555170530859082
+          },
+          {
+            "key": "11-3",
+            "label": 1,
+            "score": 0.3169637739374622,
+            "threshold": 0.3555170530859082
+          },
+          {
+            "key": "12-1",
+            "label": 0,
+            "score": 0.38220481707205983,
+            "threshold": 0.3629385662399242
+          },
+          {
+            "key": "13-1",
+            "label": 1,
+            "score": 0.6596842757762079,
+            "threshold": 0.3256671082111024
+          },
+          {
+            "key": "13-2",
+            "label": 0,
+            "score": 0.6741579527075464,
+            "threshold": 0.3256671082111024
+          },
+          {
+            "key": "14-1",
+            "label": 0,
+            "score": 0.30136034743548656,
+            "threshold": 0.37112314280234654
+          },
+          {
+            "key": "14-2",
+            "label": 1,
+            "score": 0.40381834790858473,
+            "threshold": 0.37112314280234654
+          },
+          {
+            "key": "14-3",
+            "label": 1,
+            "score": 0.24284246222922493,
+            "threshold": 0.37112314280234654
+          }
+        ]
+      }
+    },
+    "600": {
+      "K9": {
+        "n": 36,
+        "positive": 20,
+        "negative": 16,
+        "optimized": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 15,
+          "fn": 5,
+          "fp": 2,
+          "tn": 14,
+          "person_recall": 0.75,
+          "person_fpr": 0.15384615384615385,
+          "person_ba": 0.7980769230769231,
+          "pooled_ba": 0.8125
+        },
+        "fixed_05": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 15,
+          "fn": 5,
+          "fp": 1,
+          "tn": 15,
+          "person_recall": 0.75,
+          "person_fpr": 0.07692307692307693,
+          "person_ba": 0.8365384615384616,
+          "pooled_ba": 0.84375
+        },
+        "sessions": [
+          {
+            "key": "1-1",
+            "label": 0,
+            "score": 0.2650540242046555,
+            "threshold": 0.5074417827216325
+          },
+          {
+            "key": "1-2",
+            "label": 1,
+            "score": 0.663080836703487,
+            "threshold": 0.5074417827216325
+          },
+          {
+            "key": "1-3",
+            "label": 1,
+            "score": 0.7923361250444966,
+            "threshold": 0.5074417827216325
+          },
+          {
+            "key": "2-1",
+            "label": 0,
+            "score": 0.3401868395966703,
+            "threshold": 0.576539367598347
+          },
+          {
+            "key": "2-2",
+            "label": 1,
+            "score": 0.6306126126911753,
+            "threshold": 0.576539367598347
+          },
+          {
+            "key": "2-3",
+            "label": 1,
+            "score": 0.27266916256548684,
+            "threshold": 0.576539367598347
+          },
+          {
+            "key": "3-1",
+            "label": 0,
+            "score": 0.09156001390036972,
+            "threshold": 0.5256069167164713
+          },
+          {
+            "key": "3-2",
+            "label": 0,
+            "score": 0.17754478496890877,
+            "threshold": 0.5256069167164713
+          },
+          {
+            "key": "3-3",
+            "label": 0,
+            "score": 0.42277975563183207,
+            "threshold": 0.5256069167164713
+          },
+          {
+            "key": "4-1",
+            "label": 0,
+            "score": 0.22027398857596933,
+            "threshold": 0.47012025229239696
+          },
+          {
+            "key": "4-2",
+            "label": 1,
+            "score": 0.995472444713704,
+            "threshold": 0.47012025229239696
+          },
+          {
+            "key": "4-3",
+            "label": 1,
+            "score": 0.9895982924501622,
+            "threshold": 0.47012025229239696
+          },
+          {
+            "key": "5-1",
+            "label": 0,
+            "score": 0.3639869074088655,
+            "threshold": 0.47012025229239696
+          },
+          {
+            "key": "5-2",
+            "label": 1,
+            "score": 0.7524502963487009,
+            "threshold": 0.47012025229239696
+          },
+          {
+            "key": "5-3",
+            "label": 1,
+            "score": 0.8288910327307831,
+            "threshold": 0.47012025229239696
+          },
+          {
+            "key": "6-1",
+            "label": 0,
+            "score": 0.11019601123338071,
+            "threshold": 0.4725074947074266
+          },
+          {
+            "key": "6-2",
+            "label": 0,
+            "score": 0.0002976686456284039,
+            "threshold": 0.4725074947074266
+          },
+          {
+            "key": "6-3",
+            "label": 1,
+            "score": 0.000191209775482812,
+            "threshold": 0.4725074947074266
+          },
+          {
+            "key": "7-2",
+            "label": 0,
+            "score": 0.22958779014654704,
+            "threshold": 0.4115740661406132
+          },
+          {
+            "key": "7-3",
+            "label": 1,
+            "score": 0.7124276289854268,
+            "threshold": 0.4115740661406132
+          },
+          {
+            "key": "8-1",
+            "label": 0,
+            "score": 0.30650850865818596,
+            "threshold": 0.38248117483760957
+          },
+          {
+            "key": "8-2",
+            "label": 1,
+            "score": 0.8356652200800329,
+            "threshold": 0.38248117483760957
+          },
+          {
+            "key": "8-3",
+            "label": 1,
+            "score": 0.6888545928464527,
+            "threshold": 0.38248117483760957
+          },
+          {
+            "key": "9-2",
+            "label": 1,
+            "score": 0.1103099749177925,
+            "threshold": 0.5032925399754513
+          },
+          {
+            "key": "9-3",
+            "label": 1,
+            "score": 0.36501663722044836,
+            "threshold": 0.5032925399754513
+          },
+          {
+            "key": "10-1",
+            "label": 0,
+            "score": 0.28767457542157315,
+            "threshold": 0.3894729646871768
+          },
+          {
+            "key": "10-3",
+            "label": 1,
+            "score": 0.5764632371218373,
+            "threshold": 0.3894729646871768
+          },
+          {
+            "key": "11-1",
+            "label": 0,
+            "score": 0.33414496358168255,
+            "threshold": 0.5096711526876135
+          },
+          {
+            "key": "11-2",
+            "label": 1,
+            "score": 0.9367986676605713,
+            "threshold": 0.5096711526876135
+          },
+          {
+            "key": "11-3",
+            "label": 1,
+            "score": 0.365282177055753,
+            "threshold": 0.5096711526876135
+          },
+          {
+            "key": "12-1",
+            "label": 0,
+            "score": 0.44004664377967584,
+            "threshold": 0.4091613303250105
+          },
+          {
+            "key": "13-1",
+            "label": 1,
+            "score": 0.5972094821764942,
+            "threshold": 0.4488686369618776
+          },
+          {
+            "key": "13-2",
+            "label": 0,
+            "score": 0.8402096926013477,
+            "threshold": 0.4488686369618776
+          },
+          {
+            "key": "14-1",
+            "label": 0,
+            "score": 0.33861878722208316,
+            "threshold": 0.47941535516748346
+          },
+          {
+            "key": "14-2",
+            "label": 1,
+            "score": 0.6345947267903985,
+            "threshold": 0.47941535516748346
+          },
+          {
+            "key": "14-3",
+            "label": 1,
+            "score": 0.5603396228227484,
+            "threshold": 0.47941535516748346
+          }
+        ]
+      },
+      "K4": {
+        "n": 36,
+        "positive": 20,
+        "negative": 16,
+        "optimized": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 17,
+          "fn": 3,
+          "fp": 9,
+          "tn": 7,
+          "person_recall": 0.875,
+          "person_fpr": 0.5641025641025641,
+          "person_ba": 0.655448717948718,
+          "pooled_ba": 0.64375
+        },
+        "fixed_05": {
+          "n": 36,
+          "positive": 20,
+          "negative": 16,
+          "tp": 11,
+          "fn": 9,
+          "fp": 5,
+          "tn": 11,
+          "person_recall": 0.5833333333333334,
+          "person_fpr": 0.3076923076923077,
+          "person_ba": 0.6378205128205129,
+          "pooled_ba": 0.61875
+        },
+        "sessions": [
+          {
+            "key": "1-1",
+            "label": 0,
+            "score": 0.27358847141793796,
+            "threshold": 0.347494821477391
+          },
+          {
+            "key": "1-2",
+            "label": 1,
+            "score": 0.454171473768777,
+            "threshold": 0.347494821477391
+          },
+          {
+            "key": "1-3",
+            "label": 1,
+            "score": 0.5783450997996897,
+            "threshold": 0.347494821477391
+          },
+          {
+            "key": "2-1",
+            "label": 0,
+            "score": 0.23137673540918693,
+            "threshold": 0.3517079522576388
+          },
+          {
+            "key": "2-2",
+            "label": 1,
+            "score": 0.3691422001390491,
+            "threshold": 0.3517079522576388
+          },
+          {
+            "key": "2-3",
+            "label": 1,
+            "score": 0.3439511377545981,
+            "threshold": 0.3517079522576388
+          },
+          {
+            "key": "3-1",
+            "label": 0,
+            "score": 0.2807588803066257,
+            "threshold": 0.370871104429903
+          },
+          {
+            "key": "3-2",
+            "label": 0,
+            "score": 0.28736944620071414,
+            "threshold": 0.370871104429903
+          },
+          {
+            "key": "3-3",
+            "label": 0,
+            "score": 0.49481512087514484,
+            "threshold": 0.370871104429903
+          },
+          {
+            "key": "4-1",
+            "label": 0,
+            "score": 0.43357859840834817,
+            "threshold": 0.36027077137533087
+          },
+          {
+            "key": "4-2",
+            "label": 1,
+            "score": 0.9843748053180944,
+            "threshold": 0.36027077137533087
+          },
+          {
+            "key": "4-3",
+            "label": 1,
+            "score": 0.9651510902401803,
+            "threshold": 0.36027077137533087
+          },
+          {
+            "key": "5-1",
+            "label": 0,
+            "score": 0.19692877833971079,
+            "threshold": 0.6674110337185835
+          },
+          {
+            "key": "5-2",
+            "label": 1,
+            "score": 0.3678927144387025,
+            "threshold": 0.6674110337185835
+          },
+          {
+            "key": "5-3",
+            "label": 1,
+            "score": 0.7732024395139678,
+            "threshold": 0.6674110337185835
+          },
+          {
+            "key": "6-1",
+            "label": 0,
+            "score": 0.6262709193979963,
+            "threshold": 0.36109843042736106
+          },
+          {
+            "key": "6-2",
+            "label": 0,
+            "score": 0.643631061913346,
+            "threshold": 0.36109843042736106
+          },
+          {
+            "key": "6-3",
+            "label": 1,
+            "score": 0.575302932567193,
+            "threshold": 0.36109843042736106
+          },
+          {
+            "key": "7-2",
+            "label": 0,
+            "score": 0.5968206020961713,
+            "threshold": 0.34096981664663256
+          },
+          {
+            "key": "7-3",
+            "label": 1,
+            "score": 0.6871505502614491,
+            "threshold": 0.34096981664663256
+          },
+          {
+            "key": "8-1",
+            "label": 0,
+            "score": 0.6278830662208302,
+            "threshold": 0.3722592683624489
+          },
+          {
+            "key": "8-2",
+            "label": 1,
+            "score": 0.9845773530907519,
+            "threshold": 0.3722592683624489
+          },
+          {
+            "key": "8-3",
+            "label": 1,
+            "score": 0.647215279902551,
+            "threshold": 0.3722592683624489
+          },
+          {
+            "key": "9-2",
+            "label": 1,
+            "score": 0.4500320296480562,
+            "threshold": 0.31850405881882426
+          },
+          {
+            "key": "9-3",
+            "label": 1,
+            "score": 0.7484216389637304,
+            "threshold": 0.31850405881882426
+          },
+          {
+            "key": "10-1",
+            "label": 0,
+            "score": 0.3068981867663609,
+            "threshold": 0.3058775061609818
+          },
+          {
+            "key": "10-3",
+            "label": 1,
+            "score": 0.39107332708209264,
+            "threshold": 0.3058775061609818
+          },
+          {
+            "key": "11-1",
+            "label": 0,
+            "score": 0.294039873240293,
+            "threshold": 0.6245609948839689
+          },
+          {
+            "key": "11-2",
+            "label": 1,
+            "score": 0.6940669928300177,
+            "threshold": 0.6245609948839689
+          },
+          {
+            "key": "11-3",
+            "label": 1,
+            "score": 0.386361852251871,
+            "threshold": 0.6245609948839689
+          },
+          {
+            "key": "12-1",
+            "label": 0,
+            "score": 0.3719834821747779,
+            "threshold": 0.31662009604304486
+          },
+          {
+            "key": "13-1",
+            "label": 1,
+            "score": 0.740577945988369,
+            "threshold": 0.34696913273415825
+          },
+          {
+            "key": "13-2",
+            "label": 0,
+            "score": 0.7542200396033386,
+            "threshold": 0.34696913273415825
+          },
+          {
+            "key": "14-1",
+            "label": 0,
+            "score": 0.26853079236821803,
+            "threshold": 0.3222173445157653
+          },
+          {
+            "key": "14-2",
+            "label": 1,
+            "score": 0.37613051748868054,
+            "threshold": 0.3222173445157653
+          },
+          {
+            "key": "14-3",
+            "label": 1,
+            "score": 0.3910003183743906,
+            "threshold": 0.3222173445157653
+          }
+        ]
+      }
+    }
+  },
+  "base_model_fits": 1059,
+  "meta_model_fits": 52,
+  "limits": [
+    "Historical development people only",
+    "K9 causal audit at saved-window level; raw trace replay only forK4",
+    "KSS pre-session binary label; no exact continuous KSS",
+    "Window classification not continuous alarm episodes",
+    "Adaptive comparisons; bootstrap conditional on saved fitted predictions and not multiplicity-adjusted",
+    "No independent agents or new participant validation",
+    "No deployed model promoted"
+  ]
+}

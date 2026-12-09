@@ -10,6 +10,9 @@ ir_eeg_poc/.venv*/
 .codex-attachments/
 tmp_flow_review/
 tmp_plan_transfer_*/
+kaggle.json
+.kaggle/
+kaggle_staging/
 
 # Raw datasets & licensed data (NEVER push DROZY/Cui/MRL/UTA/SEED-VIG to GitHub!)
 ir_eeg_poc/data/

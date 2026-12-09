@@ -1,0 +1,11 @@
+ĐÃ CHẠY NHÁNH DỰ BÁO SỚM VỚI NHÃN MÁY — 07/12/2026
+
+Theo yêu cầu mới của người dùng, không chờ duyệt thêm; chạy một phép thử riêng với giả định sự kiện do máy tạo là đúng. Không biến giả định này thành phiếu người chấm và không đánh dấu hoàn tất bước xác nhận độc lập trong kế hoạch gốc.
+
+Kết quả: chưa đạt cảnh báo sớm ổn định. Ở mức thử nới hơn, camera bắt 5/70 đợt máy đủ điều kiện, tất cả thuộc người 14; thời gian báo trước trung vị 3,722 giây. Bỏ người 14 khỏi bảng chấm còn 0/41. Thêm EEG/điện nhãn đồ chưa giúp trong công thức đã thử.
+
+Đọc báo cáo:
+D:/test_cam/ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/KET_QUA_VA_HUONG_TIEP.txt
+D:/test_cam/ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/BAO_CAO.html
+
+Mã chạy lại: tools/machine_event_forecast/. Ngưỡng, phép chia người, số liệu, đối chứng xáo, kiểm không dùng dữ liệu tương lai và kiểm nguồn đều được lưu trong thư mục kết quả. Mô hình và dự báo cũ, phiếu duyệt A/B giữ nguyên.

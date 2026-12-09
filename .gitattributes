@@ -1,0 +1,31 @@
+
+# Forecast120 handoff: preserve copied research bytes
+.gitattributes -text
+README.md -text
+handoff/2026-12-09-forecast120/** -text
+.gitignore -text
+MO_DEMO_CANH_BAO.cmd -text
+ir_eeg_poc/tools/kss_causal_prefix/** -text
+ir_eeg_poc/tools/kss_stability/** -text
+ir_eeg_poc/tools/kss_rolling_runtime/** -text
+ir_eeg_poc/tools/kss_future_combination/** -text
+ir_eeg_poc/tools/kss_short_eeg/** -text
+ir_eeg_poc/tools/eeg_connectivity_future/** -text
+ir_eeg_poc/tools/machine_event_forecast/** -text
+ir_eeg_poc/tools/machine_event_forecast_followup/** -text
+ir_eeg_poc/tools/event_label_audit/** -text
+ir_eeg_poc/tools/assisted_event_review/** -text
+ir_eeg_poc/tools/blind_event_review/** -text
+ir_eeg_poc/tools/webcam_pvt_capture/** -text
+ir_eeg_poc/tools/webcam_timeline/** -text
+ir_eeg_poc/tools/webcam_followup/** -text
+ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/** -text
+ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/** -text
+ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/** -text
+ir_eeg_poc/outputs/recall_ba_20261206_run02/code/** -text
+ir_eeg_poc/outputs/early_warning_recall_20261206_run03/** -text
+ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/** -text
+ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/kiem_ke.py -text
+ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/cham_mu/schema_nhan.json -text
+ir_eeg_poc/outputs/v3_2_pc_first_20261128/v2_ref_snapshot/code/p3_extract_eeg_psg.py -text
+ir_eeg_poc/outputs/v3_2_pc_first_20261128/v2_ref_snapshot/code/p2_metrics_and_utils.py -text

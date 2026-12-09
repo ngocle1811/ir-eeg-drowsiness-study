@@ -1,0 +1,37 @@
+HƯỚNG EEG QUANH SỰ KIỆN — BÀN GIAO ĐIỀU PHỐI
+
+VIỆC LÀM TRƯỚC
+
+Chỉ giao thư mục cham_mu cho hai người chưa tham gia chấm chính các đoạn được chọn. Gửi riêng mỗi người một phiếu mẫu. Danh sách có 33 đoạn thuộc 18 phiên, 13 người, với 21 đoạn ngắn và 12 đoạn liên tục đã xuất sẵn. Thời lượng phát cộng lại khoảng 28 phút 29 giây mỗi người, chưa kể xem lại. Mọi người trong nguồn này đã được dùng trong phát triển. Đây là lượt hiệu chỉnh cách chấm.
+
+Giữ kín chi_dieu_phoi và bang_chung_kha_thi.json. Nhận hai phiếu rồi khóa bản gốc từng phiếu bằng mã kiểm tra SHA-256 trước khi mở khóa ghép. Giữ cả hai phiếu và lý do bất đồng. Người thứ ba có thể hòa giải sau đó. Người này chỉ xem hình ảnh và hai phiếu, chưa xem tín hiệu sinh lý hay điểm máy. Không sửa nhãn đoạn cũ.
+
+MỐC VÀ CHẤT LƯỢNG
+
+Đích chính đã khóa là một đợt nhắm mắt hai bên kéo dài ít nhất 1,0 giây quan sát liên tục trên đồng hồ nguồn. Mốc 1,0 giây và khoảng báo trước 10 giây theo tham chiếu trong báo cáo run04. Mốc 1,2 giây lấy từ giao thức chấm V3-0 cũ và chỉ dùng cho phân tích độ nhạy đã định trước. Cùng một tập phiếu và quy tắc độ rõ cho cả hai mốc. Không chọn mốc sau khi xem kết quả.
+
+Đầu và cuối do người chấm đặt lại. Khi đánh giá báo trước tại giây t, đích là có mốc bắt đầu rõ với 0 < mốc bắt đầu − t ≤ 10 giây. Dùng phần quan sát tiếp theo để kiểm đủ thời lượng nhắm. Trường hợp đã nhắm tại t ghi riêng là đang diễn ra. Cửa sổ có đoạn không rõ có thể làm thay đổi kết luận thì giữ unknown, kể cả ở ranh giới 10 giây. Gật đầu có hồi và các biểu hiện miệng được ghi riêng. Nhãn đoạn O2 quan sát mỗi 5 giây chỉ giúp chọn chỗ xem. Không suy ra mốc bắt đầu, mốc kết thúc hay khởi phát ngủ từ nhãn đoạn.
+
+Dùng khóa riêng để quy về giây nguồn trước khi tính độ dài. Video xem cũ có bản đồ từng khung VFR, tức tốc độ khung thay đổi. Với 12 video liên tục có bản xuất 15 khung/giây, đồng hồ in trong ảnh bị lặp vì mã xuất bỏ mili giây. Có bốn tệp chạy khoảng một phút dù đại diện khoảng hai phút nguồn. Chỉ mục video đã khớp số khung tái lập. Dùng khung phát, tra dãy khung nguồn riêng, rồi lấy thời gian nguồn của khung. Không cộng giờ từ thanh chạy video. Nếu thiếu biên rõ, có phần mất quan sát trong sự kiện hoặc quanh biên, hoặc khoảng cách khung nguồn vượt 0,20 giây ở phần cần xác nhận, giữ unknown cho cả hai ngưỡng. Biên chạm đầu hay cuối đoạn là biên bị cắt. Các trường hợp này không tính âm.
+
+Chấm độ đồng thuận trên phần hai người cùng thấy rõ. Ghép một-một các sự kiện cùng loại theo lệch mốc đầu tối đa 0,50 giây, ưu tiên ghép được nhiều nhất rồi tổng lệch nhỏ nhất. Mốc bị cắt hoặc unknown không dùng để tính sai số mốc. Báo riêng số khung và số đoạn không quan sát được, số sự kiện có hai biên, số đợt chỉ một người thấy, chỉ số F1 đồng thuận và độ lệch trung vị lẫn phân vị 90 ở hai biên. F1 là 2 lần số sự kiện ghép được chia tổng số sự kiện mà hai người ghi. Không gộp các loại hành vi vào cùng chỉ số.
+
+Đề xuất cổng chất lượng trước khi phân tích EEG. Ít nhất 80% thời lượng chấm được ở cả hai người cho bộ phận đích, F1 ít nhất 0,80 và lệch trung vị của mỗi biên không quá 0,30 giây. Kiểm thêm đồng bộ camera và điện não đồ bằng dấu thời gian ghi cùng hoặc xung đã đo, với phân vị 95 sai lệch tuyệt đối không quá 30 mili giây và không có dấu nhảy chu kỳ không giải quyết được. Đây là ngưỡng dự án đề xuất cần khóa trước khi mở đối chiếu. Không coi cờ đồng bộ toàn phiên là bằng chứng đủ cho từng đợt.
+
+GIỜ ÂM VÀ CHUẨN BỊ QUAY 08/12/2026
+
+Giờ âm là thời gian quan sát liên tục mà hai người cùng thấy rõ và đồng ý không có sự kiện đích. Gói đã có 12 đoạn liên tục để chuẩn bị chấm vùng âm và có 0 giờ âm được xác nhận. Các đoạn này đã được chọn theo tầng ở lượt cũ nên dùng để tập chấm. Để có mẫu số xác nhận, dùng các khối liên tục chọn trước, giữ vùng âm theo ngưỡng chính 1,0 giây và báo riêng nếu áp dụng mốc phụ 1,2 giây. Không lấy giờ âm bằng cách chọn đoạn máy không báo hoặc mượn nhãn đoạn cũ.
+
+Trong buổi 08/12, ưu tiên quay các khối liên tục đã ấn định trước, có sự đồng ý tham gia. Ghi mã người, mã phiên, giờ bắt đầu/kết thúc, tốc độ khung thực tế, mất khung, điều kiện ánh sáng và việc che khuất; nếu có ghi tín hiệu sinh lý, lưu phương pháp đồng bộ riêng từ lúc bắt đầu. Camera đơn lẻ có thể kiểm quy trình chấm và góp giờ âm, chưa đủ để ghép EEG. Ghi các chuyển động dễ nhầm an toàn trong một khối riêng, ví dụ chớp mắt tự nhiên, cúi nhìn, nói và chỉnh tư thế. Giữ chúng là hành vi quan sát hoặc bài thao tác, không dán nhãn buồn ngủ. Phiên kiểm không cần gây thiếu ngủ hoặc thử khi lái xe.
+
+Mốc lập kế hoạch là 10 người mới × 30 phút, tức 5 giờ thô. Thu thêm nếu sau lọc còn dưới 3 giờ âm hợp lệ, dưới 8 người có giờ âm, hoặc một người chiếm quá 25% giờ âm. Mỗi người được tính nên có ít nhất 15 phút quan sát hợp lệ. Chốt trước đoạn liên tục cần chấm bằng lịch thu, độc lập với báo động máy. Trừ hợp các khoảng unknown/exclude, thời gian thiếu đồng bộ hoặc thiếu khung, và vùng bảo vệ từ 10 giây trước tới 10 giây sau các sự kiện đích đã chốt. Với sự kiện bị cắt, loại phần có thể chứa sự kiện cho tới mốc rõ. Không tính trùng thời gian cùng phiên khi các đoạn giao nhau.
+
+Đếm các đợt báo nhầm riêng theo loại sự kiện và chuẩn hóa trên số giờ âm còn lại. Khóa trước quy tắc gộp các cảnh báo cùng loại cách nhau không quá 3 giây thành một đợt; không nối qua khoảng loại. Báo cả số báo nhầm, giờ âm, tỷ lệ theo người và bất định khi lấy mẫu lại theo trọn người. Với 0 báo nhầm trên 3 giờ, cận trên một phía 95% theo mô hình Poisson gần 1 báo/giờ. Đây là ước tính quy hoạch, vì các báo động trong cùng người có thể phụ thuộc nhau.
+
+KHI NÀO MỞ THỬ EEG TIẾP
+
+Chỉ mở phép so đã định trước khi qua cổng mốc, có giờ âm ở trên, có ít nhất 20 sự kiện đồng thuận đủ sóng ở ít nhất 5 người, mỗi người ít nhất 2 sự kiện và không ai chiếm quá 40%. Khi bỏ riêng người đóng góp nhiều nhất, cần còn ít nhất 12 sự kiện từ ít nhất 4 người. Nếu dùng nhóm cũ để kiểm kỹ thuật, báo phân tích bỏ người 4. Nhóm cũ hiện không đạt cổng phân bố. Tách theo toàn bộ người khi chọn xử lý, ngưỡng và kiểm ngoài. Sau khi thích nghi trên nhóm cũ, giữ một nhóm người mới chưa xem để xác nhận.
+
+Khóa trước một so sánh trên cùng tập đợt và giờ âm. Dùng camera đơn lẻ, camera cộng điện nhãn đồ EOG, camera cộng EEG đủ kênh, camera cộng EEG bỏ Fz và camera cộng EEG bỏ Fz đã xáo. Nhánh bỏ Fz chỉ dùng Cz/C3/C4/Pz, bỏ cả tổ hợp và đặc trưng gộp phụ thuộc Fz. Nhánh xáo chuyển cả vector hoặc khối tín hiệu giữa người khác trong cùng số thứ tự phiên và cùng cửa sổ tương đối. Chỉ dùng các người được phép trong nhóm của phép so, lưu ánh xạ và số trường hợp không ghép được. Không đổi ghép dựa trên nhãn hay kết quả. Dùng cùng băng tần, khoảng lấy tín hiệu, tiêu chí phủ và mức báo nhầm đã khóa. Với mô tả sinh lý, có thể đo các đoạn [-10,-2), [-2,+2), [+2,+10) giây quanh mốc đã chốt. Nếu đánh giá một máy cảnh báo tại giây t, chỉ dùng tín hiệu trước hoặc đến t theo quy tắc khóa, không lấy đoạn sau mốc phát báo.
+
+Đề nghị chỉ gọi là tín hiệu đáng kiểm ở người mới nếu nhánh bỏ Fz ghép đúng hơn camera, EOG và EEG xáo ở cùng mức báo nhầm, không tăng bỏ sót, và kết luận giữ khi bỏ người đóng góp nhiều nhất. So theo người với khoảng bất định. EOG trội bằng EEG hoặc kết quả suy sụp khi bỏ Fz giữ kết luận ở mức mô tả hỗn hợp mắt và EEG. Hiện mới chuẩn bị chấm và khóa điều kiện. Chưa có nhãn hành vi độc lập hay bằng chứng EEG thêm lợi ích.

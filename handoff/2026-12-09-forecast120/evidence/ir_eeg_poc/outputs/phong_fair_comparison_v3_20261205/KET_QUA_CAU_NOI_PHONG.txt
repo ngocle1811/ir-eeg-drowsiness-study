@@ -1,0 +1,25 @@
+KẾT QUẢ CẦU NỐI QUY TRÌNH PHONG — 05/12/2026
+Trạng thái: hoàn thành đủ 56 lượt giữ người ngoài (4 nhánh x 14 người).
+
+Giữ nguyên 18 cấu hình thầy gốc và cách chọn cấu hình bỏ từng người lồng nhau. Thực hiện bỏ thông tin bằng đưa các cột đặc trưng PVT/EEG về hằng số 0, giữ nguyên cấu trúc và số lựa chọn. Mỗi nhánh được chọn lại cấu hình trong phần luyện. Các nhánh thầy chỉ có nguồn bị bỏ trở thành mô hình chỉ còn hằng số.
+
+Nhánh                         Đúng cân bằng  Sai/36  AUC      Log-loss  Brier
+Quy trình gốc, đủ thông tin    89,375%        4       0,9094   0,4291    0,1312
+Bỏ đặc trưng PVT              86,875%        5       0,9063   0,4698    0,1376
+Bỏ đặc trưng EEG              86,875%        5       0,9031   0,4832    0,1394
+Bỏ cả EEG và PVT              86,875%        5       0,9094   0,4450    0,1344
+
+PVT: bài kiểm tra thời gian phản ứng. EEG: điện não đồ.
+AUC đo khả năng xếp hai nhóm, cao hơn tốt hơn. Log-loss và Brier đo sai của xác suất, thấp hơn tốt hơn.
+
+Ở cả ba nhánh bỏ thông tin, duy nhất phiên 9-2 chuyển từ đúng sang sai. Phiên có KSS=6 (nhóm cao); xác suất nhóm cao giảm từ 71,97% xuống 44,38% khi bỏ PVT, 44,53% khi bỏ EEG, 44,89% khi bỏ cả hai. Các quyết định nhị phân khác giữ nguyên, dù xác suất có thay đổi.
+
+Khoảng ước lượng 95% cho chênh lệch nhánh bỏ trừ nhánh gốc, lấy mẫu lại theo người trên dự đoán đã có: bỏ PVT [-7,89;0,00], bỏ EEG [-8,01;0,00], bỏ cả hai [-7,89;0,00] điểm phần trăm. Mỗi phép là lấy mẫu cặp; các lượt lấy mẫu giữa ba phép không giống nhau nên hai khoảng có thể hơi khác dù các quyết định giống nhau. Không huấn luyện lại trong bootstrap và chưa hiệu chỉnh nhiều phép thử; đây là kết quả thăm dò.
+
+Diễn giải được: quy trình chọn mô hình gốc phụ thuộc vào các nguồn này để quyết định đúng phiên 9-2 trong bộ dữ liệu hiện tại. Thay đổi gồm cả quá trình chọn lại cấu hình. Chưa đủ để nói một nguồn sinh lý luôn tốt hơn hoặc đóng góp thêm đúng 2,5 điểm trong mọi điều kiện.
+Không cộng 2,5+2,5 thành 5 điểm: hai phép bỏ đều ảnh hưởng cùng một phiên; bỏ cả hai cũng chỉ giảm 2,5 điểm.
+Không thầy gốc 84,375% không phải mốc đối chứng duy nhất cho nguyên nhân: phần còn lại sau bỏ cả hai vẫn là quy trình thầy camera với cách chọn cấu hình gốc, nên đạt 86,875% không có gì mâu thuẫn.
+
+Kết quả này trả lời sát câu hỏi về quy trình Phong hơn bảng cố định K4/beta50% trước đó. Hai hướng Sol tiếp tục kiểm tra độ nhạy cách học và độ phức tạp. Chưa có tập người độc lập mới để xác nhận.
+
+Nguồn có thể kiểm tra: legacy_bridge/metrics.json, comparisons.json, predictions.csv, folds/*.json, signature.json.

@@ -1,0 +1,300 @@
+{
+  "audit_date": "2026-12-09",
+  "scope": "Read-only preparation; no new training, no labels changed, no raw media exported",
+  "frozen120": {
+    "n": 35,
+    "positive": 20,
+    "negative": 15,
+    "tp": 14,
+    "fn": 6,
+    "fp": 3,
+    "tn": 12,
+    "person_recall": 0.6666666666666666,
+    "person_fpr": 0.25,
+    "person_ba": 0.7083333333333333,
+    "pooled_ba": 0.75,
+    "expected": 36,
+    "unknown": 1
+  },
+  "rolling_candidate120": {
+    "n": 35,
+    "positive": 20,
+    "negative": 15,
+    "tp": 4,
+    "fn": 16,
+    "fp": 0,
+    "tn": 15,
+    "person_recall": 0.16666666666666666,
+    "person_fpr": 0.0,
+    "person_ba": 0.5833333333333334,
+    "pooled_ba": 0.6,
+    "expected": 36,
+    "unknown": 1
+  },
+  "throughout_session": {
+    "frozen": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 18,
+      "fn": 2,
+      "fp": 14,
+      "tn": 2,
+      "person_recall": 0.875,
+      "person_fpr": 0.9358974358974359,
+      "person_ba": 0.46955128205128205,
+      "pooled_ba": 0.5125,
+      "unknown_sessions": 0
+    },
+    "rolling": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    }
+  },
+  "feature_names": [
+    "mar_p95",
+    "yawn_frac",
+    "pitch_std",
+    "nod_rate",
+    "yaw_std",
+    "roll_std",
+    "motion",
+    "scale_std",
+    "brow_std",
+    "brow_p95"
+  ],
+  "pvt_feasibility": {
+    "existing_paired_all": {
+      "rows": 235,
+      "positive": 51,
+      "negative": 184,
+      "people": 13,
+      "positive_people": 11,
+      "new_slow_rows": 20,
+      "recovered_rows": 12
+    },
+    "existing_paired_at120": {
+      "rows": 28,
+      "positive": 4,
+      "negative": 24,
+      "people": 13,
+      "positive_people": 4,
+      "new_slow_rows": 2,
+      "recovered_rows": 1
+    },
+    "joined_available_rolling10_all": {
+      "rows": 217,
+      "positive": 47,
+      "negative": 170,
+      "people": 13,
+      "positive_people": 10,
+      "new_slow_rows": 18,
+      "recovered_rows": 11
+    },
+    "joined_available_rolling10_at120": {
+      "rows": 27,
+      "positive": 4,
+      "negative": 23,
+      "people": 13,
+      "positive_people": 4,
+      "new_slow_rows": 2,
+      "recovered_rows": 1
+    },
+    "checkpoints": [
+      60,
+      120,
+      180,
+      240,
+      300,
+      360,
+      420,
+      480,
+      540
+    ],
+    "note": "Join/count only; this is not a trained or evaluated 10-feature future predictor. Availability is inherited from the saved quality gate."
+  },
+  "legacy_labels": {
+    "nguon_nhan_5_giay_cu": {
+      "so_hang": 833,
+      "so_phien": 7,
+      "so_nguoi": 5,
+      "trang_thai": {
+        "completed": 462,
+        "unrated": 370,
+        "draft": 1
+      },
+      "nhan_dung_duoc": 462,
+      "O_theo_phien": {
+        "1-2": {
+          "O0": 48
+        },
+        "1-3": {
+          "O0": 88,
+          "O1": 27,
+          "O2": 1
+        },
+        "2-1": {
+          "O0": 27
+        },
+        "4-2": {
+          "O0": 17,
+          "O1": 24,
+          "O2": 36
+        },
+        "4-3": {
+          "O0": 22,
+          "O1": 21,
+          "O2": 51
+        },
+        "5-1": {
+          "O0": 24,
+          "O1": 1
+        },
+        "6-1": {
+          "O0": 49,
+          "O1": 26
+        }
+      },
+      "O2": {
+        "so_hang": 88,
+        "so_phien": 3,
+        "so_nguoi": 2
+      },
+      "O2_so_giay_o": 440.0,
+      "O2_theo_nguoi": {
+        "1": 1,
+        "4": 87
+      },
+      "so_cum": 24,
+      "so_cum_co_san_bien_trai_luoi": 22,
+      "so_cum_co_san_bien_phai_luoi": 20,
+      "so_cum_co_san_hai_bien_luoi": 19,
+      "so_cum_sach_gap_theo_cache_cu": 15,
+      "so_cum_o2_co_nhan_su_kien_doc_lap": 0,
+      "ghi_chu": "Biên lưới 5 giây chỉ là biên cụm nhãn. Không được dùng làm mốc bắt đầu/kết thúc hành vi.",
+      "phu_song_dau_o_cong_tru_10s_du": {
+        "so_hang": 12,
+        "so_phien": 1,
+        "so_nguoi": 1
+      },
+      "phu_song_cum_cong_dem_2s_du": {
+        "so_hang": 12,
+        "so_phien": 1,
+        "so_nguoi": 1
+      }
+    },
+    "moc_bieu_hien_cu": {
+      "tong_de_xuat": {
+        "so_hang": 59,
+        "so_phien": 4,
+        "so_nguoi": 3
+      },
+      "da_chap_nhan": {
+        "so_hang": 40,
+        "so_phien": 2,
+        "so_nguoi": 1
+      },
+      "theo_loai_va_trang_thai": {
+        "eye_closed/confirmed": 38,
+        "head_nod/rejected": 18,
+        "yawn/confirmed": 2,
+        "yawn/rejected": 1
+      },
+      "so_cap_moc_khop_khung_cu": 40,
+      "so_moc_cham_moi_doc_lap": 0,
+      "ghi_chu": "Người duyệt chấp nhận hoặc bác mốc do máy gợi ý. Không có hai lượt đặt mốc độc lập."
+    },
+    "moc_tu_dong_v30": {
+      "tong": {
+        "so_hang": 86,
+        "so_phien": 11,
+        "so_nguoi": 7
+      },
+      "theo_loai": {
+        "eye_long_ge1p2s": {
+          "so_hang": 65,
+          "so_phien": 7,
+          "so_nguoi": 4
+        },
+        "head_nod_ge1p0s": {
+          "so_hang": 21,
+          "so_phien": 8,
+          "so_nguoi": 5
+        }
+      },
+      "ghi_chu": "Mốc do máy gợi ý, không có nhãn hành vi độc lập trong hai phiếu Pack C cũ."
+    },
+    "historical_manifest_check": {
+      "checked": 60,
+      "missing": 0,
+      "changed": 0,
+      "meaning": "Historical aggregate audit is quoted, with its source hashes checked where available; no visual re-annotation performed."
+    }
+  },
+  "latest_label_history": {
+    "assisted_event_review_20261207": {
+      "databases": 1,
+      "stored_revisions": 57,
+      "latest_items": 1,
+      "coverage": {
+        "pending": 1
+      },
+      "decision_choices": {
+        "yes": 30
+      },
+      "boundary_status": {
+        "approximate": 30
+      },
+      "confirmed_yes_long_ge1s": 0,
+      "added_events": 0,
+      "warning": "Counts of stored work, not independent adjudicated labels or verified negative hours; pending is never negative."
+    },
+    "blind_event_review_20261207": {
+      "databases": 1,
+      "stored_revisions": 0,
+      "latest_items": 0,
+      "coverage": {},
+      "decision_choices": {},
+      "boundary_status": {},
+      "confirmed_yes_long_ge1s": 0,
+      "added_events": 0,
+      "warning": "Counts of stored work, not independent adjudicated labels or verified negative hours; pending is never negative."
+    }
+  },
+  "machine_event_timing": {
+    "eligible_old_protocol": 70,
+    "people": 6,
+    "starts_after120": 66,
+    "per_person_after120": {
+      "11": 5,
+      "14": 29,
+      "4": 6,
+      "5": 2,
+      "7": 21,
+      "9": 3
+    },
+    "cadence30_potential_onsets_in_5_to10s": 9,
+    "cadence30_potential_people": 2,
+    "human_confirmed": 0,
+    "warning": "Timing illustration on the OLD 70-event cohort only. Does not establish eligibility with 120s camera history, teacher signals, new target or continuous negative coverage. Rebuild eligibility before training."
+  },
+  "source_sha256": {
+    "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/rolling_dataset.npz": "6585afb309e1b9bbf5119ab3d54804c057ce551fe8422cbf34beb182bdf883de",
+    "ir_eeg_poc/outputs/kss_future_combination_20261208_run01/paired_dataset.npz": "6eff8d27b16678bc9fc699b4cb6bb0ff71b55a31b43df7ea6c1c42573af3dc6a",
+    "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/summary.json": "8c94e502d2283d866e0849b278bca5661c1700a20b091c29c5b9d3a68779273d",
+    "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/bang_chung_kha_thi.json": "aa8e3f7677e65a8df428d70ac974b55dceed922eae5d22bdb543b2abada3ae89",
+    "ir_eeg_poc/outputs/assisted_event_review_20261207/round_A/history.sqlite3": "02ff64d45186c4768e0892427ac353fc0ca6397e261fd2870a1847b2ec976443",
+    "ir_eeg_poc/outputs/blind_event_review_20261207/round_A/history.sqlite3": "401b7711f98bc5f78c9c236d1151b2e5b2db806a87bec57ad61bf8b2b52120bd",
+    "ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/eligible_events.json": "2ea56ccb0c0839103f844e26ad296dc7fb6dff00eb3a53f3bc79d60214da2d8c"
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chấm hành vi trong video</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><div class="eyebrow">PHIẾU QUAN SÁT RIÊNG · <span id="round"></span></div><h1>Xem video, ghi đúng điều thấy được.</h1>
+<p>Ghi mốc hành vi của mắt, miệng và đầu. Nếu không nhìn rõ, chọn “Không rõ”. Các mốc dùng giây của trình phát; bỏ qua số giây in sẵn trong ảnh.</p></header>
+<details><summary>Đọc trước lần đầu (1 phút)</summary><p>Xem hết đoạn ở tốc độ thường, rồi xem chậm lại để đặt mốc. Ghi cả những lần khép mắt ngắn; phần mềm sẽ tính thời lượng trên video nguồn sau. Nếu không thấy rõ khung bắt đầu hoặc kết thúc, chọn “Không rõ” hoặc “Bị cắt ở mép đoạn”; không đoán mốc.</p><p>Chỉ ghi chuyển động nhìn thấy, không suy đoán đang ngủ. Nếu nhớ kết luận của lần chấm cũ, loại đoạn và ghi rõ lý do. Hai người chấm làm riêng, chưa trao đổi trước khi nộp phiếu. Một người tự chấm lại không trở thành hai người độc lập.</p></details>
+<div class="identity"><label>Mã người chấm <input id="reviewer" placeholder="VD: NGOC_A" maxlength="40" autocomplete="off"></label><span id="progress"></span><button id="export">Xuất phiếu đã lưu</button></div>
+<div class="layout"><section class="viewer card">
+<div class="toolbar"><button id="previous">← Trước</button><select id="clip" aria-label="Chọn đoạn"></select><button id="next">Sau →</button></div>
+<video id="video" muted playsinline preload="metadata"></video>
+<div id="bounds" class="small"></div><input id="seek" type="range" step="0.01" aria-label="Vị trí trong đoạn">
+<div class="toolbar"><button id="play">Phát / Dừng</button><button id="back">−0,10 s</button><button id="forward">+0,10 s</button><label>Tốc độ <select id="speed"><option value="1">1×</option><option value="0.5">0,5×</option><option value="0.25">0,25×</option></select></label><output id="time">0,000 s</output></div>
+<p class="small">Bước 0,10 giây là dịch vị trí trình phát, không bảo đảm đúng một khung hình. Nếu biên không rõ, hãy đánh dấu không rõ.</p>
+<label class="check"><input id="watched" type="checkbox"> Tôi đã xem hết đoạn và đánh dấu phần không nhìn rõ.</label>
+</section><section class="card editor">
+<h2>1. Ghi một hành vi</h2>
+<label>Hành vi <select id="eventType"><option value="nham_mat_hai_ben">Hai mắt khép kín</option><option value="chop_mat">Chớp mắt nhanh</option><option value="nheo_hoac_nhin_xuong">Nheo mắt / nhìn xuống</option><option value="gat_dau_co_hoi">Đầu gật rồi hồi lên</option><option value="cui_chinh_tu_the">Cúi / chỉnh tư thế</option><option value="ngap">Ngáp</option><option value="noi">Nói</option><option value="khong_phan_biet">Không phân biệt được</option></select></label>
+<div class="boundary"><label>Biên bắt đầu <select id="startMode"><option value="thay_ro">Thấy rõ</option><option value="vuot_mep_doan">Bị cắt ở mép đoạn</option><option value="unknown">Không rõ</option></select></label><input id="start" type="number" step="0.001" aria-label="Giây bắt đầu"><button id="getStart">Lấy mốc hiện tại</button></div>
+<div class="boundary"><label>Biên kết thúc <select id="endMode"><option value="thay_ro">Thấy rõ</option><option value="vuot_mep_doan">Bị cắt ở mép đoạn</option><option value="unknown">Không rõ</option></select></label><input id="end" type="number" step="0.001" aria-label="Giây kết thúc"><button id="getEnd">Lấy mốc hiện tại</button></div>
+<button id="addEvent">Thêm hành vi vào bản nháp</button><div id="events" class="entries"></div>
+<h2>2. Đánh dấu khoảng không dùng được</h2>
+<p class="small">Dùng các mốc bắt đầu/kết thúc ở trên (hai biên đều phải có số).</p>
+<div class="toolbar"><select id="excludeLevel" aria-label="Loại khoảng"><option value="unknown">Không chắc</option><option value="exclude">Lỗi kỹ thuật</option></select><select id="bodyPart" aria-label="Bộ phận"><option value="mat">Mắt</option><option value="mieng">Miệng</option><option value="dau">Đầu</option><option value="tat_ca">Tất cả</option></select><select id="reason" aria-label="Lý do"><option value="che_mat">Bị che</option><option value="mo">Mờ</option><option value="lech_khung">Lệch khung</option><option value="thieu_khung">Thiếu khung</option><option value="hong_video">Hỏng video</option><option value="khac">Khác (ghi chú)</option></select></div>
+<button id="addExclude">Thêm khoảng vào bản nháp</button><div id="exclusions" class="entries"></div>
+<h2>3. Lưu đoạn này</h2>
+<label>Trạng thái <select id="status"><option value="pending">Đang chấm / chưa xem hết</option><option value="done">Đã xem và chấm xong</option><option value="unknown">Cả đoạn không đủ rõ</option><option value="exclude">Loại cả đoạn (ghi lý do)</option></select></label>
+<label>Ghi chú <textarea id="note" rows="2" placeholder="Lý do không rõ, đoạn đã từng chấm, hoặc quan sát cần ghi lại"></textarea></label>
+<button id="save" class="primary">Lưu đoạn xuống máy</button><p class="small">Nút thêm chỉ sửa bản nháp. Bấm Lưu trước khi chuyển đoạn. Phiếu gốc và mọi phiên bản đã lưu được giữ lại.</p>
+</section></div><p id="message" role="status" aria-live="polite">Đang tải…</p>
+</main><script src="/app.js"></script></body></html>

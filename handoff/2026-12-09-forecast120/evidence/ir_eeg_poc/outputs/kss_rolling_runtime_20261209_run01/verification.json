@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "new_model_replays": 64,
+  "threshold_checks": 16,
+  "metric_cells": 36,
+  "pvt_timing_boundaries": 248,
+  "protected_files_unchanged": 162,
+  "source_changes": [],
+  "no_camera_opened": true,
+  "max_logistic_gradient": 8.108703033471443e-07,
+  "gradient_below_1e5": true,
+  "caution": "No physical webcam acceptance or externally independent validation has been performed."
+}

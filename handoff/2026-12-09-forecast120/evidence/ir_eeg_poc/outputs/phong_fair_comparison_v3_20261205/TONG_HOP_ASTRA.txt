@@ -1,0 +1,87 @@
+SO SÁNH THẦY–TRÒ: KẾT QUẢ VÀ BƯỚC TIẾP THEO
+Ngày 05/12/2026 — Hai hướng Sol triển khai; Astra kiểm tra và tổng hợp.
+
+ĐÃ HOÀN THÀNH
+Đã dùng dữ liệu thật tải từ Kaggle: 36 phiên của 14 người. Sol A chạy 36 cấu hình cố định và 3 quy trình tự chọn; Sol B chạy 33 nhánh; Astra chạy thêm 4 nhánh đối chiếu quy trình Phong. Cả 76 nhánh đều đủ người. Các phép kiểm tra mã đạt 13/13. Sáu cấu hình chung giữa A và B khớp xác suất; Astra tính lại điểm từ dự đoán và kiểm tra 101 phép so cặp. Không cần tải video hay tệp output lớn để đọc kết quả này.
+
+KẾT LUẬN DỄ HIỂU
+1. Trong quy trình Phong, bỏ EEG hoặc PVT làm giảm từ 89,375% xuống 86,875%. Nhưng cả hai lần đều làm sai cùng phiên 9-2. Chưa thể nói mỗi tín hiệu đóng góp riêng 2,5 điểm rồi cộng lại.
+2. Trong phép so sánh mới giữ cùng cách học, thầy không tự động tốt hơn không thầy. Mức nghe thầy cao hơn cũng không bảo đảm điểm cao hơn.
+3. Trong 10 đặc trưng camera, bỏ nhóm lông mày gây giảm điểm lớn nhất ở các phép bỏ nhóm đã thử. Đây là bằng chứng nhóm số đo này hữu ích trong bộ dữ liệu hiện tại, chưa chứng minh một cơ chế sinh lý.
+4. Chưa có cơ sở nói mọi mô hình phức tạp đều được thầy giúp ít hơn: trên mẫu này, mạng 4 nút giảm điểm khi có thầy, còn mạng 16 nút tăng từ 82,500% lên 85,625% với thầy có EEG. Chưa xác nhận lợi ích ổn định trên người mới.
+
+CÁCH ĐỌC ĐIỂM
+Độ đúng cân bằng là trung bình tỷ lệ nhận đúng hai nhóm buồn ngủ thấp và cao. Ví dụ nhận đúng 15/16 phiên thấp và 16/20 phiên cao cho (93,75% + 80%)/2 = 86,875%. KSS là điểm tự đánh giá buồn ngủ của cả phiên: thấp đến 5, cao từ 6. Điểm dưới đây đều chấm theo phiên, không chấm từng khung hình.
+
+1. ĐỐI CHIẾU TRỰC TIẾP QUY TRÌNH PHONG
+Giữ lưới lựa chọn và cách chọn gốc; lần lượt xóa thông tin của nguồn bằng đặt cột về hằng số rồi học và chọn lại.
+
+Quy trình                         Đúng cân bằng    Sai/36
+Phong đủ thông tin                 89,375%           4
+Bỏ PVT                            86,875%           5
+Bỏ EEG                            86,875%           5
+Bỏ cả hai                         86,875%           5
+
+PVT là bài kiểm tra thời gian phản ứng; EEG là điện não đồ. Phiên 9-2 có KSS=6: xác suất nhóm cao từ 71,97% xuống khoảng 44–45% khi bỏ nguồn, đi qua ngưỡng quyết định 50%. Bỏ cả hai cũng chỉ giảm 2,5 điểm. Khoảng ước lượng chênh lệch từ lấy mẫu lại người có chứa 0; chưa xác nhận mức giảm ổn định trên người mới.
+Mốc không thầy của mã Phong là 84,375%, khác mốc 86,875% của thí nghiệm kiểm soát bên dưới vì quy trình học và chọn cấu hình khác. Không lấy hai mốc này thay thế nhau.
+
+2. SOL A — NGUỒN TÍN HIỆU VÀ MỨC NGHE THẦY
+Trò giữ đúng 10 đặc trưng dynamic, dùng hồi quy logistic: mô hình phân loại đơn giản. Thử hai cách gom cửa sổ, bốn mức nghe thầy 25/50/75/100%, bốn nguồn thầy, cùng các mức phạt C=0,1/0,3/1.
+“Chọn C” nghĩa là thử ba mức linh hoạt của mô hình trên những người thuộc phần luyện, rồi chọn mức làm tốt nhất ở các nhóm kiểm tra bên trong. Người được chấm cuối không tham gia việc chọn này.
+
+Ở K=4, mức nghe thầy 50%:
+Cách học                          Đúng cân bằng    Sai/36
+Không thầy                        86,875%           5
+Làm mềm nhãn, không thầy           86,875%           5
+Thầy camera                       83,750%           6
+Thầy camera + PVT                 86,875%           5
+Thầy camera + EEG                 86,875%           5
+Thầy camera + PVT + EEG           86,875%           5
+
+Không cấu hình thầy cố định nào trong lưới mới vượt mốc không thầy cùng K về điểm chính. Ở K=2, nghe thầy EEG hoặc cả hai nguồn 100% còn giảm 7,5 điểm. Khi cho quy trình tự chọn nguồn/K/mức nghe/C hoàn toàn bên trong, điểm là 84,375%; quy trình chỉ chọn K/C không thầy đạt 86,875%. Việc có nhiều lựa chọn hơn chưa cải thiện kết quả giữ ngoài. Phiên 13-1 đổi từ đúng sang sai; chênh lệch −2,5 điểm có khoảng 95% [−8,82; 0].
+
+K=4 là gom bốn cửa sổ liên tiếp, không phải chia phiên thành bốn phần bằng nhau. Với 19 cửa sổ, các đoạn có 4/4/4/7 cửa sổ do gộp phần dư. Mỗi cửa sổ dài 60 giây, cách nhau 30 giây. Mức nghe thầy là tỷ lệ trộn nhãn học, không phải độ chính xác của thầy. Ngay mức 100%, nhãn do thầy tạo vẫn được hiệu chỉnh dựa vào KSS của phiên luyện.
+
+3. SOL B — ĐỘ PHỨC TẠP VÀ NHÓM ĐẶC TRƯNG
+Giữ K=4, nghe thầy 50%, cùng người và cách chọn C. Mạng 4/16 nút có một tầng tính toán phi tuyến, đều nhận cùng 10 đầu vào như mô hình đơn giản.
+
+Trò                  Không thầy   Camera     +PVT       +EEG      +PVT+EEG
+Đơn giản, 10 cột       86,875%     83,750%    86,875%    86,875%    86,875%
+Mạng 4 nút            88,750%     83,750%    80,000%    83,750%    83,125%
+Mạng 16 nút           82,500%     80,625%    80,625%    85,625%    83,125%
+
+Các cột có thầy đều gồm camera. Mạng 4 nút với EEG+PVT làm sai thêm phiên 2-3 và 5-1, giảm 5,625 điểm; khoảng 95% [−14,17; 0]. Mạng 16 nút với EEG sửa đúng phiên 3-1, tăng 3,125 điểm; khoảng [0; 7,89]. Hiệu quả tùy mô hình, không có quy luật đơn giản “càng phức tạp càng kém khi có thầy”.
+Tất cả lượt học bắt buộc cuối cùng đều đạt điều kiện dừng đã đặt. Có 376 lần thử tối ưu chưa đạt và được chạy tiếp theo ngân sách định trước; không lấy kết quả chưa đạt để chấm. Đạt điều kiện dừng không chứng minh đã tìm nghiệm tốt nhất toàn cục.
+
+Phép bỏ nhóm, dùng trò đơn giản không thầy:
+Đầu vào                           Đúng cân bằng    Sai/36
+Đủ 10 đặc trưng                    86,875%           5
+Bỏ nhóm đầu/chuyển động, còn 4     89,375%           4
+Bỏ nhóm miệng, còn 8              86,875%           5
+Bỏ nhóm lông mày, còn 8           73,125%          10
+
+Bỏ lông mày làm sai thêm 5 phiên, giảm 13,75 điểm; khoảng 95% [−26,67; −4,55]. Đây là dấu hiệu mạnh nhất trong các phép bỏ nhóm, nhưng vẫn là phân tích thăm dò với nhiều phép so sánh chưa hiệu chỉnh. Bỏ đầu sửa đúng 3 phiên nhưng làm sai thêm 2, tăng ròng 2,5 điểm; khoảng [−5,88; 11,82] chưa xác nhận cải thiện. Bỏ miệng không đổi quyết định ở 36 phiên, không đồng nghĩa miệng vô ích trong mọi điều kiện.
+Điểm cao nhất quan sát ở B là 89,375%, gồm một số nhánh dùng ít đầu vào hơn. Không chọn dòng cao nhất sau khi xem điểm rồi gọi là mô hình đã được xác nhận tốt nhất.
+
+VÌ SAO THẦY CÓ THỂ LÀM KÉM ĐI?
+Đã quan sát được: nhãn thầy làm đổi cách học và xác suất, đôi khi đẩy phiên đúng sang sai. Chưa xác định được: nhãn nào của từng đoạn thực sự sai, vì ta chỉ có KSS cho cả phiên. Giả thuyết cần kiểm tra là nhãn suy ra từ thầy không phù hợp với biến đổi thực tế của từng đoạn, và các mô hình phản ứng khác nhau với nhãn đó. Không dùng riêng bảng điểm để kết luận chắc chắn do nhiễu, do quá khớp hay do sinh lý.
+
+4. VÌ SAO BẢNG MỚI KHÁC BẢNG KAGGLE CŨ?
+Đã kiểm tra nguồn và dữ liệu. Dùng đúng C cũ cho cả 84 lượt người–nhánh tái tạo 216 xác suất Kaggle, sai khác tối đa khoảng 2,85×10⁻¹⁴. Mã study.py gốc chạy trên máy hiện tại khớp toàn bộ điểm chọn C và dự đoán với bộ chạy mới. Chênh lệch xuất hiện khi chọn lại C bên trong.
+Bản Kaggle thiếu danh sách nhóm người dùng để chọn C. Thứ tự xử lý người có cùng số phiên là một giả thuyết chưa xác nhận. Lượt mới đã ấn định và lưu rõ 14 lượt giữ ngoài cùng 42 nhóm bên trong; A và B dùng chung. Vì vậy bảng cũ là kết quả lịch sử, bảng mới là lần đánh giá có quy tắc chia được lưu rõ, không âm thầm sửa điểm cũ.
+
+5. ASTRA ĐỀ XUẤT BƯỚC TIẾP THEO
+Việc trước mắt: giữ mô hình dynamic không thầy làm mốc; giữ quy trình Phong và mô hình bốn đặc trưng miệng+lông mày làm ứng viên cần kiểm chứng. Chưa thay mô hình đang dùng chỉ vì một dòng điểm cao hơn.
+Khóa mã, nhóm chia, cách hiệu chỉnh và tiêu chí chấm trước khi xem dữ liệu độc lập mới. So ba ứng viên trên người mới; ưu tiên số phiên buồn ngủ cao bị bỏ sót, đồng thời theo dõi báo nhầm. Nếu không cải thiện ổn định thì giữ mốc đơn giản.
+Để trả lời “thầy sửa đúng đoạn nào và tại sao”: cần người đánh giá các đoạn theo thời gian bằng tiêu chí độc lập. KSS phiên không thay thế được nhãn theo thời gian; hai loại nhãn phải báo riêng.
+Trước khi loại nhóm đầu, kiểm tra chất lượng đo đầu/lông mày và độ ổn định giữa người; nếu số đo bị nhiễu thì sửa khâu đo rồi đánh giá lại theo kế hoạch mới.
+
+GIỚI HẠN CHUNG
+Chỉ 14 người, 36 phiên đã xem kết quả nhiều lần: đây là thăm dò, chưa phải phép kiểm chứng độc lập. Khoảng 95% lấy mẫu lại theo người từ dự đoán đã có, không huấn luyện lại và chưa hiệu chỉnh nhiều phép so sánh. Khoảng [0;0] chỉ nói các quyết định quan sát trùng nhau.
+Dữ liệu đã trừ nền từ ba cửa sổ đầu của phiên sớm nhất của chính người được chấm. Kết quả yêu cầu có đoạn nền cá nhân, chưa chứng minh cảnh báo sớm hay hoạt động không cần hiệu chỉnh. Không có dữ liệu mới để thực hiện bước xác nhận trong lượt này.
+
+TỆP KIỂM TRA
+astra_audit.json: điểm tính lại, 101 chênh lệch, khoảng ước lượng và phiên đổi quyết định.
+route_a_final/: kết quả A chính thức; route_b/: kết quả B chính thức; legacy_bridge/: bốn phép đối chiếu Phong.
+route_a/ cũ được giữ để truy vết; không dùng thay route_a_final trong báo cáo này.
+Kế hoạch và mã ở ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/.

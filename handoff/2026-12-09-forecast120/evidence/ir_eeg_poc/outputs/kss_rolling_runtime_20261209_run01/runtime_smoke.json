@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "first120_exact_features": true,
+  "unknown_scenarios": 5,
+  "future_poison": true,
+  "live_extractor_exact_frame_matches": 60,
+  "frame_media_clock_source_match": true,
+  "camera_opened": false,
+  "extraction_ms": {
+    "median": 67.14610000199173,
+    "p95": 195.47570497816196
+  },
+  "limitation": "Recorded IR frames; not a physical visible-light webcam or long-duration latency test."
+}

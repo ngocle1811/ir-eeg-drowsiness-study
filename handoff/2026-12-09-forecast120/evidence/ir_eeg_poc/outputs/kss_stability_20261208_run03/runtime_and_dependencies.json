@@ -1,0 +1,12 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.0",
+  "dependencies": {
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_future_combination\\common.py": "b877c019b14933ed0c748b0e8402cb3b1a82e8b3c1dcc2c5fae630fa5a1ad18d",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\recall_ba_20261206_run02\\code\\threshold_rules.py": "7b087fe48e87c04a9420975dbe38626ae9e73e2f8a2f61be78d35d52ce801ca8",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\recall_ba_20261206_run02\\code\\run_new_candidates.py": "cc2694a6d8a029a9ba8f1daaa4220c5ed652e44578ada15b044b501077cdfd20"
+  },
+  "note": "Snapshot is provenance, not a standalone dataset bundle; original directories are required for reproduction."
+}

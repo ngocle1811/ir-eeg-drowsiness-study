@@ -1,0 +1,15 @@
+{
+  "status": "registered_before_fitting",
+  "rationale": "OR9 recovers9 missed positives but adds32 false-positive windows; optimal2threshold OR did not generalize. Learn joint evidence with one fixed2input logistic.",
+  "source_results_sha": "455481b9a2455cadc68a2fb6058147f3676787b9e6110bd34c10e6d4cc596058",
+  "inputs": "logit(K9_score), logit(F_MEAN_score); C=.3; no interaction or parameter search",
+  "leakage_control": "meta-training inputs cross-fitted inside each inner training population; never reuse outer-globalOOF for inner training",
+  "evaluation": "same235 rows and original13 outer/3inner person partitions",
+  "thresholds": [
+    "personBA",
+    "recall within2pp of optimalBA",
+    "same innerFPR budget as primaryF"
+  ],
+  "stop": "After this one fusion family, finish paired uncertainty/error analysis; no more model grids in this run",
+  "interpretation": "adaptive development followup on already studied data, not independent confirmation"
+}

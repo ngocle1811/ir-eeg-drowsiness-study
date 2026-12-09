@@ -1,0 +1,1787 @@
+{
+  "date": "2026-12-09",
+  "parent_commit": "8bb7b8b190ceb8bb780916fab391f13c0f20dd13",
+  "copied_from": "Local D:/test_cam worktree, including relevant uncommitted research code",
+  "scope": "Explicit allowlist; no raw data, model binaries, SQLite review stores, private blind-review keys or third-party papers",
+  "files": [
+    {
+      "source": ".gitignore",
+      "path": ".gitignore",
+      "role": "support_code",
+      "bytes": 2963,
+      "sha256": "45b48e96dd2c2ec22b468d219c1742dbbd1bd8515b57968749730c23314e4969"
+    },
+    {
+      "source": "handoff/2026-12-09-forecast120/audit_available_evidence.py",
+      "path": "handoff/2026-12-09-forecast120/audit_available_evidence.py",
+      "role": "new_handoff",
+      "bytes": 7176,
+      "sha256": "855882165c7300a7ba9c2a48532c2b17d182c93877e5d75a0a19cc41d8f6b065"
+    },
+    {
+      "source": "handoff/2026-12-09-forecast120/AUDIT_COUNTS.json",
+      "path": "handoff/2026-12-09-forecast120/AUDIT_COUNTS.json",
+      "role": "new_handoff",
+      "bytes": 8452,
+      "sha256": "393f1c496c9f0d77e8c60edd520791a995d35320b58146ed72c52a067ea77573"
+    },
+    {
+      "source": "handoff/2026-12-09-forecast120/AUDIT_VA_CAU_HOI.md",
+      "path": "handoff/2026-12-09-forecast120/AUDIT_VA_CAU_HOI.md",
+      "role": "new_handoff",
+      "bytes": 14495,
+      "sha256": "1f4dcf9faac76cacb1a2f747e76c76a556b7ef7f1a8fb918f23751ab4134bf32"
+    },
+    {
+      "source": "handoff/2026-12-09-forecast120/CODE_MAP.md",
+      "path": "handoff/2026-12-09-forecast120/CODE_MAP.md",
+      "role": "new_handoff",
+      "bytes": 7006,
+      "sha256": "67f58d3b62e3637ff32c73b2ee0abc8c8f53072305c09ec432e6b93f56b5194d"
+    },
+    {
+      "source": "handoff/2026-12-09-forecast120/prepare_snapshot.py",
+      "path": "handoff/2026-12-09-forecast120/prepare_snapshot.py",
+      "role": "new_handoff",
+      "bytes": 10381,
+      "sha256": "3702b85c76860bfa1e60f92d27969eb03a05c4762bdd4b1eb24889c168fa725a"
+    },
+    {
+      "source": "handoff/2026-12-09-forecast120/PROMPT_AGENT.md",
+      "path": "handoff/2026-12-09-forecast120/PROMPT_AGENT.md",
+      "role": "new_handoff",
+      "bytes": 11387,
+      "sha256": "1fa82578e5546dc0ff03d92b2aae5f9d9a79b99562f8375831d12b8988649ee5"
+    },
+    {
+      "source": "handoff/2026-12-09-forecast120/README.md",
+      "path": "handoff/2026-12-09-forecast120/README.md",
+      "role": "new_handoff",
+      "bytes": 4557,
+      "sha256": "be2d78581fa4aa264d278c470b8dccfcaa064df5deb1805374057c249dd2915e"
+    },
+    {
+      "source": "handoff/2026-12-09-forecast120/VALIDATION.md",
+      "path": "handoff/2026-12-09-forecast120/VALIDATION.md",
+      "role": "new_handoff",
+      "bytes": 3917,
+      "sha256": "1c6b7ca148127837b5529bee32314c06fe712baa93e20f63a7abbe025e45db26"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/build_dataset.py",
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/build_dataset.py",
+      "role": "research_code",
+      "bytes": 13303,
+      "sha256": "8b72faf877da6c599a9d37f62711732aee7ed097f27ff1fb64dff12abd587d98"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/evaluate_sequence.py",
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/evaluate_sequence.py",
+      "role": "research_code",
+      "bytes": 16795,
+      "sha256": "4e39d972827636362daa80bd8f18212b02119bef235df7ee63de4495a39b4e4b"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/evaluate_sequence_at_camera_lock.py",
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/evaluate_sequence_at_camera_lock.py",
+      "role": "research_code",
+      "bytes": 16487,
+      "sha256": "d582f7c304380e01d21a44319cd79362ed26334c28fdda4fdf9b6f24b8c8b93a"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/evaluate_tabular.py",
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/evaluate_tabular.py",
+      "role": "research_code",
+      "bytes": 21648,
+      "sha256": "f1eb26e288bd50148e696682450d1bebc88d1c7238b3dd316f8608458f19f9e1"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/evaluate_teachers_selected.py",
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/evaluate_teachers_selected.py",
+      "role": "research_code",
+      "bytes": 20940,
+      "sha256": "955beffa81e3d8e0e684f5a54a407b8163b1c0fc83def73a5d148572d64762e5"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/extract_resnet_eyes.py",
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/extract_resnet_eyes.py",
+      "role": "research_code",
+      "bytes": 18196,
+      "sha256": "31683bba2c3234e5b96af392f3a50d02881efc7f7f43280f5433bb80089a0707"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/lock_protocol.py",
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/lock_protocol.py",
+      "role": "research_code",
+      "bytes": 2120,
+      "sha256": "b499bad0e76e9e6acfa4fcfefdb02581d323e9023648e2ff783caed61a0d07b1"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/summarize_run.py",
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/summarize_run.py",
+      "role": "research_code",
+      "bytes": 6044,
+      "sha256": "69ee223faa8a2730e90632f4a777095cf45d907d27ff92b6f2517321e1b67e37"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/KET_QUA_VA_HUONG_TIEP.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/KET_QUA_VA_HUONG_TIEP.txt",
+      "role": "historical_evidence",
+      "bytes": 11842,
+      "sha256": "faba781be9ff73fbfb7ce4abd05d31ff65ccb2694b76bbd42370a821e20310a2"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/locked_protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/locked_protocol.json",
+      "role": "historical_evidence",
+      "bytes": 1913,
+      "sha256": "bc1ffdc0225d698d1b20f8c456aa9a0981387ca618596af983f69d5fe44eb874"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/results_summary.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/results_summary.json",
+      "role": "historical_evidence",
+      "bytes": 56494,
+      "sha256": "56e7e753a6213f2b2fb52137b7e7a0ae75e4d7f52c3f9d97746dad6899d8e239"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/boost/run_boost.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/boost/run_boost.py",
+      "role": "research_code",
+      "bytes": 18397,
+      "sha256": "415e4367f90e4784c92b0dcd7510193dad9ce06e9e154f43332743f41908ff28"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/lapse/run_lapse_fraction.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/lapse/run_lapse_fraction.py",
+      "role": "research_code",
+      "bytes": 22747,
+      "sha256": "aa3c319ae569a841d32b56522156b254f967a460405e23f0f0c54c4cc751a36b"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/lapse/verify_lapse.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/lapse/verify_lapse.py",
+      "role": "research_code",
+      "bytes": 12497,
+      "sha256": "e6e5346991794308307163a00271e2f556b2a3a075d691f2d7f856d9ff94a366"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/policy/evaluate_rank_fusion.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/policy/evaluate_rank_fusion.py",
+      "role": "research_code",
+      "bytes": 3084,
+      "sha256": "c8bed0efbe601f4475349b80bdb5077e3740e396936079826ffefaeae37a404a"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/policy/evaluate_warning_policy.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/policy/evaluate_warning_policy.py",
+      "role": "research_code",
+      "bytes": 5592,
+      "sha256": "2e5debe46e94007ca35be0f8893492fa6a5f5782850e51c9e228e2aefc805e29"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/policy/verify_transitions.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/policy/verify_transitions.py",
+      "role": "research_code",
+      "bytes": 22623,
+      "sha256": "47b57fadfb02d48572ca0582386edcd47b407855c87ce71605196d440205ddfb"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/regression/run_regression.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/regression/run_regression.py",
+      "role": "research_code",
+      "bytes": 19091,
+      "sha256": "a30ce45cb09c29082f244cbd1fc3846017513f347c4cc1cc35bbf726ec3e0c5e"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/build_report.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/build_report.py",
+      "role": "research_code",
+      "bytes": 36443,
+      "sha256": "5d2f137d697d256fee55177446ab6d2182ce3e161505964cc8c40121121f7f3d"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/consolidate_results.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/consolidate_results.py",
+      "role": "research_code",
+      "bytes": 17227,
+      "sha256": "db864e1d0198ab64e2c9ca8870e2b4f5bf0ba30213077eda9ca8435d2de2b336"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/render_report.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/report/render_report.py",
+      "role": "research_code",
+      "bytes": 3011,
+      "sha256": "7befd2a979371cefa13b475d04ef036a420d2d015a3740c005a189ca743771d6"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/timing/add_h30_control.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/timing/add_h30_control.py",
+      "role": "research_code",
+      "bytes": 7245,
+      "sha256": "f9059b350efbc0f5f63f08599968906173a6d0e891de34118e16225dda81a568"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/timing/build_paired_features.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/timing/build_paired_features.py",
+      "role": "research_code",
+      "bytes": 13009,
+      "sha256": "a4bab1e195f0bd133491c4eb84d43448abe7798609afdbe7f5ded4617e8dd17e"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/timing/evaluate_horizons.py",
+      "path": "ir_eeg_poc/outputs/early_warning_recall_20261206_run03/timing/evaluate_horizons.py",
+      "role": "research_code",
+      "bytes": 19842,
+      "sha256": "0f9784188003fa49949fa6d810245e377ce25c1b2175d0a7ee1dff00447875ff"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/KET_QUA_VA_HUONG_TIEP.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/KET_QUA_VA_HUONG_TIEP.txt",
+      "role": "historical_evidence",
+      "bytes": 15855,
+      "sha256": "1a724f5f96ff0e388c64049c4f55e5afde8d3f2cf782dd2d9099a17f2bec3cbb"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/protocol.json",
+      "role": "historical_evidence",
+      "bytes": 2234,
+      "sha256": "9876ca16c2430220ffbf1f5c711be4a1c474a1bf29c9dfcdb46ab3425492e806"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/results.json",
+      "role": "historical_evidence",
+      "bytes": 1197778,
+      "sha256": "13a766a7e55347320993d70d9e800b6a9b82e475ba75fc664b255c3bfa2758e9"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/summary.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/summary.json",
+      "role": "historical_evidence",
+      "bytes": 73836,
+      "sha256": "9e069e4508046191dd90425a5c0bda3f220cd188fd176d3b0de76feb1be6a31d"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/eeg_connectivity_future_20261208_run04/verification.json",
+      "role": "historical_evidence",
+      "bytes": 6795,
+      "sha256": "a6a277d48c47c4a422f1c6bc5b1f6c684215ed39439dcfd04f64a93bc70cb342"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/eeg_audit/audit_alignment.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/eeg_audit/audit_alignment.py",
+      "role": "research_code",
+      "bytes": 37089,
+      "sha256": "e05cdb1e49c3eb6b10e5d04b958d3cf75f33f8c1737794a93a11e065541fbdb9"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/audit_sources_and_contract.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/audit_sources_and_contract.py",
+      "role": "research_code",
+      "bytes": 3407,
+      "sha256": "c9a0f10225059d845c13a9a31a42febe5f9f94134ee8b65e995409e526d3fa6c"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/epoc_metadata/summarize_feasibility.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/epoc_metadata/summarize_feasibility.py",
+      "role": "research_code",
+      "bytes": 2639,
+      "sha256": "11735830c127dc19863f2750fcdd0e41c2e7115facd85f0f08c0d2d900d7472b"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/export_reference.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/export_reference.py",
+      "role": "research_code",
+      "bytes": 7868,
+      "sha256": "50e1caba4f722a73780d4d6e3b4b5b95b29da8b3a17970585ad6adb93138c437"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/inference_runtime.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/inference_runtime.py",
+      "role": "research_code",
+      "bytes": 2830,
+      "sha256": "436a703039fb498ead8a62eec2ce331d08a6e8a2353e149d7b9dc73911f7f2d0"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/run_frozen.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/run_frozen.py",
+      "role": "research_code",
+      "bytes": 8579,
+      "sha256": "9bb9527ca11faf856c8b5f5a33d8233365e1060ed81c3b8ffed580776bdcf7c7"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/verify_runtime.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/verify_runtime.py",
+      "role": "research_code",
+      "bytes": 8780,
+      "sha256": "a1d45458648542c87e17e583c34dd3bd455979008165d2f6dc4eb40eabb80213"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/future_aux/anchor_followup/run_anchor_followup.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/future_aux/anchor_followup/run_anchor_followup.py",
+      "role": "research_code",
+      "bytes": 17935,
+      "sha256": "4dff8e0993fdfbe908d5c0383193ae8781b913bdb181510868a838e33f53d522"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/future_aux/prepare_targets.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/future_aux/prepare_targets.py",
+      "role": "research_code",
+      "bytes": 18164,
+      "sha256": "0691cee6b9aaf3d1c32fd358c00e8cfd3f344fbb528d9cb0b381fa22eef417a8"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/future_aux/run_family_a.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/future_aux/run_family_a.py",
+      "role": "research_code",
+      "bytes": 27066,
+      "sha256": "b991c39d5382318c7c5af674de3dd52c8ac3c7ea240c82a90918d60c1b534322"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/normalized_followup/prepare_reference_deltas.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/normalized_followup/prepare_reference_deltas.py",
+      "role": "research_code",
+      "bytes": 4535,
+      "sha256": "8319f738b15e74c7574618f411c02615ed671f768423e743590cd8ffa2319116"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/past_distill/anchor_followup/run_anchor_followup.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/past_distill/anchor_followup/run_anchor_followup.py",
+      "role": "research_code",
+      "bytes": 19766,
+      "sha256": "189dc66ed92fd33f43a1886148320ad501b7b380b8644ddb26f8b22e7a660177"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/past_distill/run_eeg24_shuffle_supplement.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/past_distill/run_eeg24_shuffle_supplement.py",
+      "role": "research_code",
+      "bytes": 14000,
+      "sha256": "cce2de4ebb37ef78ed8a47dac6eed48a27fc5e667b6ff1a000ff767839b9636c"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/past_distill/run_family_b.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/past_distill/run_family_b.py",
+      "role": "research_code",
+      "bytes": 28644,
+      "sha256": "f9cdf75e07cc0b84b2dac938a71e43cd8289a777132023957adf032e95e5c1da"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/BAO_CAO_THAY_EEG_RUN04.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/BAO_CAO_THAY_EEG_RUN04.txt",
+      "role": "historical_evidence",
+      "bytes": 25757,
+      "sha256": "0a425dcbdfbc71e6bc340727730118f53cf879d3c752a7c95062d36a16d0df64"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/build_report.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/build_report.py",
+      "role": "research_code",
+      "bytes": 32825,
+      "sha256": "655dc752e2c394e2c133ac4c092e94df6a7e598ce2a2ffc647af213639ea6f24"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/consolidate_run04.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/consolidate_run04.py",
+      "role": "research_code",
+      "bytes": 16936,
+      "sha256": "449065623763dc8dae86554ef642c42a2c41324666103af99cf347ca80366fab"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/render_report.py",
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/report/render_report.py",
+      "role": "research_code",
+      "bytes": 3115,
+      "sha256": "37e36fd37095004654361fe64ae49813c2ac0e8e169e98e4fd06a8378de7e26a"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/staged_protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/staged_protocol.json",
+      "role": "historical_evidence",
+      "bytes": 6479,
+      "sha256": "9204d39c7b537c44853735afda50ae30a52061fa5b8edf79d102d838f3331f47"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/KET_QUA_VA_HUONG_TIEP.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/KET_QUA_VA_HUONG_TIEP.txt",
+      "role": "historical_evidence",
+      "bytes": 18313,
+      "sha256": "f9f4ed9ebf213dfe827f9afafb589fd5cea90540088b5817d7d1d2a540ebbdf9"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/protocol.json",
+      "role": "historical_evidence",
+      "bytes": 3732,
+      "sha256": "0b7d8e1f22c5395052e921c9edc84cb61e20c7a3453d9b18183df3b615b276f1"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/results.json",
+      "role": "historical_evidence",
+      "bytes": 232555,
+      "sha256": "338744fc2c1bda56f4f4ce8b7e241bd8e7fd8395be7106eb4577fc94622d90a7"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/summary.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/summary.json",
+      "role": "historical_evidence",
+      "bytes": 8668,
+      "sha256": "5dd20d59bef1fc542a56534d73355cfb979dea2028235ff77c1fae3a29783c48"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_causal_prefix_20261208_run02/verification.json",
+      "role": "historical_evidence",
+      "bytes": 423,
+      "sha256": "16534979fc596476f70c5c4fabd3809b0fe13f8435de22e2a9dca8bf2eba9bb7"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_future_combination_20261208_run01/diagnostic_controls.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_future_combination_20261208_run01/diagnostic_controls.json",
+      "role": "historical_evidence",
+      "bytes": 1165,
+      "sha256": "369d8d7f3b4d35b43553e6cb57d918a13b346b61fc2f1342617d06d8fdbf8503"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_future_combination_20261208_run01/final_results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_future_combination_20261208_run01/final_results.json",
+      "role": "historical_evidence",
+      "bytes": 146600,
+      "sha256": "f97086f50db69cfddb67d54c64763f88b46a4c9f6eeedd26f11a1d9463c9b35e"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_future_combination_20261208_run01/followup_protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_future_combination_20261208_run01/followup_protocol.json",
+      "role": "historical_evidence",
+      "bytes": 981,
+      "sha256": "2cbb5d5e7c9657c139a2a01080de52e390f3dd0eb5e3f65c3a4deab476dcc924"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_future_combination_20261208_run01/KET_QUA_VA_HUONG_TIEP.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_future_combination_20261208_run01/KET_QUA_VA_HUONG_TIEP.txt",
+      "role": "historical_evidence",
+      "bytes": 15066,
+      "sha256": "9973ed8be592343946a399569bb12e3fa35ab89b03ad4e3f3aa99b13f7935ac8"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_future_combination_20261208_run01/protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_future_combination_20261208_run01/protocol.json",
+      "role": "historical_evidence",
+      "bytes": 1923,
+      "sha256": "d26d6e029b7972e321829ab457350e2ba74bc60bb585d09ae93ea915eddb041a"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_future_combination_20261208_run01/verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_future_combination_20261208_run01/verification.json",
+      "role": "historical_evidence",
+      "bytes": 6464,
+      "sha256": "165dcec484dfae1754920dea0f3738f74750e88a212665b41f50cf29c365d869"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/KET_QUA_VA_CACH_DUNG.md",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/KET_QUA_VA_CACH_DUNG.md",
+      "role": "historical_evidence",
+      "bytes": 12557,
+      "sha256": "74b5e5917b8cf9f7097d1a8c92cae9b6b59e5182468e98e4df295da019eeb681"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/protocol.json",
+      "role": "historical_evidence",
+      "bytes": 3054,
+      "sha256": "cd841983135d2b787fe1dd5bf5e42694fd73d35eecb75065897c4c0dd4a51e7e"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/quality_specification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/quality_specification.json",
+      "role": "historical_evidence",
+      "bytes": 326,
+      "sha256": "e8dfb6e1b4de8b5a5a1082928bc1525d0ac7b85c404a6a6bd9cb5119e159cedc"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/results.json",
+      "role": "historical_evidence",
+      "bytes": 39087,
+      "sha256": "3b7b24b931569174a815b3af05c94646abbd848f7d385cdd786bb72373a8846c"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/runtime_smoke.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/runtime_smoke.json",
+      "role": "historical_evidence",
+      "bytes": 430,
+      "sha256": "13a410bd81fafd5bd84d2bab71182e9a273df970df533a489002841f7a0e8886"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/scheduler_verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/scheduler_verification.json",
+      "role": "historical_evidence",
+      "bytes": 327,
+      "sha256": "5e2b5c6d94a85eacf2e1d5ea4a1e3996b11520e1678a07d85768a0de3b2ecfb9"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/summary.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/summary.json",
+      "role": "historical_evidence",
+      "bytes": 17531,
+      "sha256": "8c94e502d2283d866e0849b278bca5661c1700a20b091c29c5b9d3a68779273d"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/verification.json",
+      "role": "historical_evidence",
+      "bytes": 414,
+      "sha256": "bfbb057a8ec9e05bc2116e63f69febe92fc2fc7296a6e336c2e2d1f4697b63b0"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/KET_QUA_VA_GIAI_PHAP.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/KET_QUA_VA_GIAI_PHAP.txt",
+      "role": "historical_evidence",
+      "bytes": 13733,
+      "sha256": "35edca8d4cb8eec3d587ff54388c18326fb311f00d86e426c0ead8146096e74a"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/protocol.json",
+      "role": "historical_evidence",
+      "bytes": 5574,
+      "sha256": "4306dae18a873a9f14d57f8a290c658ae1eef04990ac66eacb7c5f151d0e3b93"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/results.json",
+      "role": "historical_evidence",
+      "bytes": 83512,
+      "sha256": "af2e247f6b98d23880c6d8485eaaf146dc0a82269189b0bde6ee252805ccb0fa"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/summary.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/summary.json",
+      "role": "historical_evidence",
+      "bytes": 7373,
+      "sha256": "04388cd5b545f4f5e28e808a7ffad7b46b844d7a42acc45c0ebdda455652c091"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/verification.json",
+      "role": "historical_evidence",
+      "bytes": 7003,
+      "sha256": "1e98fa0a7c7152b60515de08baf72dd5596f24767d070a8a09dd2248ba08cfe9"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_stability_20261208_run03/KET_QUA_VA_HUONG_TIEP.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_stability_20261208_run03/KET_QUA_VA_HUONG_TIEP.txt",
+      "role": "historical_evidence",
+      "bytes": 13540,
+      "sha256": "5ba9a31fe984e4f3b47350e8f2a35e582ecef904600c44f5db7e38bd26cc667f"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_stability_20261208_run03/protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_stability_20261208_run03/protocol.json",
+      "role": "historical_evidence",
+      "bytes": 2959,
+      "sha256": "1aef3ce74d5bfab25d2d6b7efb555dc1c02be501e916fafd2df3c509924e12ff"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_stability_20261208_run03/results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_stability_20261208_run03/results.json",
+      "role": "historical_evidence",
+      "bytes": 16085,
+      "sha256": "1c3d511f839d8ff230d7794ba266263543f3e255624b6ccf91b3ab90ea8dcb61"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_stability_20261208_run03/runtime_and_dependencies.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_stability_20261208_run03/runtime_and_dependencies.json",
+      "role": "historical_evidence",
+      "bytes": 787,
+      "sha256": "b2df4916ed96411b5e45182805cf2ac0da05926b36871f1ab421b9491ba68673"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_stability_20261208_run03/summary.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_stability_20261208_run03/summary.json",
+      "role": "historical_evidence",
+      "bytes": 4485,
+      "sha256": "b408c876793bf450d0859de191c2cc8a99f155aad8f9453fe05a4a7ea8c494ac"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/kss_stability_20261208_run03/verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/kss_stability_20261208_run03/verification.json",
+      "role": "historical_evidence",
+      "bytes": 762,
+      "sha256": "b5122e0bdafab05c47fc7f1a4eb387cd97041e6df5ad5af5c796ddb17c8b57b6"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/KET_QUA_VA_HUONG_TIEP.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/KET_QUA_VA_HUONG_TIEP.txt",
+      "role": "historical_evidence",
+      "bytes": 9106,
+      "sha256": "79dfba36877549f70c364dbda2238a37126642a293fdde20b44804a8da6f2eff"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/protocol.json",
+      "role": "historical_evidence",
+      "bytes": 1449,
+      "sha256": "1e0afcc26e5454dd3707bda62f4ab054159344a789f1e4eb5717be771710584d"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/results.json",
+      "role": "historical_evidence",
+      "bytes": 202613,
+      "sha256": "d66432df56aba1180a5a3128825328eca262417c7c22d035b695a0f2a492e67c"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run01/verification.json",
+      "role": "historical_evidence",
+      "bytes": 5733,
+      "sha256": "60fbf6b1542075770b3dc8ab07c6a7e317ade3e041e4aaa7e54d0b75d2d53b56"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/CHAY_LAI.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/CHAY_LAI.txt",
+      "role": "historical_evidence",
+      "bytes": 927,
+      "sha256": "0a447b10b09be289494a1df5d0b38ff997f48fc19399d3ca380b7b9172aacddb"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/final_provenance.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/final_provenance.json",
+      "role": "historical_evidence",
+      "bytes": 520,
+      "sha256": "20cbf08622aa0bcf8d3738d29b9899de1c1e1e068ac16f046b236299511c5c32"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/final_results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/final_results.json",
+      "role": "historical_evidence",
+      "bytes": 357520,
+      "sha256": "b8f46f4f39cc8a43b1e0793d5db047751115071005ffce2c300d38d74025f3b7"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/final_revised_results.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/final_revised_results.json",
+      "role": "historical_evidence",
+      "bytes": 165205,
+      "sha256": "c469d1388951ed6b91e1720ac0c4f3c36ba2ed2115465a9d09064daf6ce75ee1"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/KET_LUAN_ASTRA.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/KET_LUAN_ASTRA.txt",
+      "role": "historical_evidence",
+      "bytes": 13897,
+      "sha256": "81bcae5d70724d2afad5717e3d798f30b0a7c030edccfac7012473fa4bdf4243"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/protocol.json",
+      "role": "historical_evidence",
+      "bytes": 1799,
+      "sha256": "fd87923ca248f36ecec4e1b45654f00b5e0e2ec642f4f24dc5c7a10647b95579"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/summary.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/summary.json",
+      "role": "historical_evidence",
+      "bytes": 685,
+      "sha256": "dbbe25c4a3562b9e3bcc05364bd949516d96932a4383654b5386d535f43a3e93"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/verification.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/machine_event_forecast_20261207_run02/verification.json",
+      "role": "historical_evidence",
+      "bytes": 1455,
+      "sha256": "2f15cc3f0c3cd71cfc840870f2d55e9a9c705d1570df923505eed594c2cb1c08"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/KET_QUA_CAU_NOI_PHONG.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/KET_QUA_CAU_NOI_PHONG.txt",
+      "role": "historical_evidence",
+      "bytes": 3205,
+      "sha256": "15dbf4a5366503e76fca5b28cb5bb3e7f41fc48ff4a59601337d8d30ce999034"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/TONG_HOP_ASTRA.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205/TONG_HOP_ASTRA.txt",
+      "role": "historical_evidence",
+      "bytes": 11294,
+      "sha256": "0f689ed4321c5f38ece1ee0550bb9ba49547b9ef8d1443c430d0a60c6a89a7c5"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/build_context_features.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/build_context_features.py",
+      "role": "research_code",
+      "bytes": 11426,
+      "sha256": "b25c51e64a48a38a0073f9d079b8153592ba976dbcf067686d62613d21ab66a5"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/consolidate_results.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/consolidate_results.py",
+      "role": "research_code",
+      "bytes": 6878,
+      "sha256": "253513e8e46ebcbc591fef5f2028f9fa4b41fb3b09e08b2d167ff98a9e5d652b"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/lock_protocol.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/lock_protocol.py",
+      "role": "research_code",
+      "bytes": 3068,
+      "sha256": "b8ff9cd2f92e6173cbc1bc65ac21736ee924d21b10e86c451f447cae7c22d3bb"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/reuse_scores.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/reuse_scores.py",
+      "role": "research_code",
+      "bytes": 23424,
+      "sha256": "984753a166b49b5e9611465ed0046905019d2bdc0e6d3a4efb7d6e7e5468606b"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/run_final_followup.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/run_final_followup.py",
+      "role": "research_code",
+      "bytes": 3435,
+      "sha256": "40723ec1b2e88f88a262e3d47a454cac9b60a523220a033c3ecda43c660d692f"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/run_new_candidates.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/run_new_candidates.py",
+      "role": "research_code",
+      "bytes": 6217,
+      "sha256": "cc2694a6d8a029a9ba8f1daaa4220c5ed652e44578ada15b044b501077cdfd20"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/run_protected_teachers.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/run_protected_teachers.py",
+      "role": "research_code",
+      "bytes": 5290,
+      "sha256": "21cf94fb5f89dab9dd2ed2992a288cf140d5baa6ff17576364dc9a30b4215f29"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/teacher_targets.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/teacher_targets.py",
+      "role": "research_code",
+      "bytes": 10599,
+      "sha256": "fcde05725ada6943dcdfa971fbacaa9a7fd0568bde083b73a81bd1e5949f7e5e"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/threshold_rules.py",
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/threshold_rules.py",
+      "role": "research_code",
+      "bytes": 3058,
+      "sha256": "7b087fe48e87c04a9420975dbe38626ae9e73e2f8a2f61be78d35d52ce801ca8"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/followup_protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/recall_ba_20261206_run02/followup_protocol.json",
+      "role": "historical_evidence",
+      "bytes": 764,
+      "sha256": "da7ee723347c8a2bdf25fe3205bf39308b9c6996c4e10878432bc5497af25494"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/KET_QUA_VA_HUONG_TIEP.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/recall_ba_20261206_run02/KET_QUA_VA_HUONG_TIEP.txt",
+      "role": "historical_evidence",
+      "bytes": 20275,
+      "sha256": "1ebef852967b55fffedc91f65e505e731e86d55df5e02f7f42807bc3108d8c2c"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/recall_ba_20261206_run02/locked_protocol.json",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/outputs/recall_ba_20261206_run02/locked_protocol.json",
+      "role": "historical_evidence",
+      "bytes": 2867,
+      "sha256": "4bd721918c95d2a5e2c275550301c9e674f0ec2a8233a61cf5d4eb8423379368"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/v3_2_pc_first_20261128/v2_ref_snapshot/code/p2_metrics_and_utils.py",
+      "path": "ir_eeg_poc/outputs/v3_2_pc_first_20261128/v2_ref_snapshot/code/p2_metrics_and_utils.py",
+      "role": "support_code",
+      "bytes": 12246,
+      "sha256": "571f726dbd798e4ecd52a8c4633f7e481240dcb03bf1d6c41582b07ea126d594"
+    },
+    {
+      "source": "ir_eeg_poc/outputs/v3_2_pc_first_20261128/v2_ref_snapshot/code/p3_extract_eeg_psg.py",
+      "path": "ir_eeg_poc/outputs/v3_2_pc_first_20261128/v2_ref_snapshot/code/p3_extract_eeg_psg.py",
+      "role": "support_code",
+      "bytes": 25970,
+      "sha256": "2e7eaccc3fdd3bca50f9bd0c9e24edf00b85e7e3236b629f220b79f4c41f737d"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/distill.py",
+      "path": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/distill.py",
+      "role": "research_code",
+      "bytes": 7585,
+      "sha256": "d26a3ca914a45d44a15b04eb86260ce49e47eb20b382b979e440abfd7fea1227"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/distill2.py",
+      "path": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/distill2.py",
+      "role": "research_code",
+      "bytes": 12016,
+      "sha256": "49c6498e839644275ed9fa31cac2d74416b77813bfd5981799e0fd1be5f0730c"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/extract.py",
+      "path": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/extract.py",
+      "role": "research_code",
+      "bytes": 7794,
+      "sha256": "8be2d17718d8b798030ae6ef981c69fe52f0b2a4ccad532e990772e49e0cf8f5"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/features.py",
+      "path": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/features.py",
+      "role": "research_code",
+      "bytes": 8444,
+      "sha256": "054f08abdd4884652015beed2c8b8599f1ac8c61275dfeef96b36857a476db76"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/privileged.py",
+      "path": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/privileged.py",
+      "role": "research_code",
+      "bytes": 4260,
+      "sha256": "e3a687586f0ab74c7231acbbfa0fecee0494dd90f90762af41b5cdc3898809aa"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/train.py",
+      "path": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/train.py",
+      "role": "research_code",
+      "bytes": 10282,
+      "sha256": "811cae8fbb5a3322d16721ec03cc56b57b4ef21d073d8bab6709a48b397b3a99"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/verify.py",
+      "path": "ir_eeg_poc/plans/20261203_phong_kaggle_full_v2/original/verify.py",
+      "role": "research_code",
+      "bytes": 7199,
+      "sha256": "648a4df116e62a7e50b9a9f7edbd4876bb38528324d6744ca1c3d48a299b9824"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/check_input_replay.py",
+      "path": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/check_input_replay.py",
+      "role": "research_code",
+      "bytes": 3327,
+      "sha256": "9fe3f3e2e1cd12e6781d60c67a8fdcc1d5c7acabaa35de2f3bd04afba115328e"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/legacy_ablation.py",
+      "path": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/legacy_ablation.py",
+      "role": "research_code",
+      "bytes": 6530,
+      "sha256": "495114c0a95ade6a613454bdda63e90607f02e1dabe8fbdf03f3ec45479a1e25"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_a/reference_audit.py",
+      "path": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_a/reference_audit.py",
+      "role": "research_code",
+      "bytes": 8862,
+      "sha256": "8d229559270bbb2bf44f0706f6679de0e3c9703c35c48cfd25c20b6a1c623676"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_a/route_a.py",
+      "path": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_a/route_a.py",
+      "role": "research_code",
+      "bytes": 35728,
+      "sha256": "68d21c30f4c4f1b3e50da48ae7ba8ff5f41bdf8f252aab524cb27bbf5e7a0c60"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_a/test_route_a.py",
+      "path": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_a/test_route_a.py",
+      "role": "research_code",
+      "bytes": 9417,
+      "sha256": "d03079b6aec00b226b76e734796d90aee2abc1cb583143b231cc7367201c67de"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_b/route_b.py",
+      "path": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_b/route_b.py",
+      "role": "research_code",
+      "bytes": 26997,
+      "sha256": "0571f9a0b633ca892a157c870a8d50b691f0ba712179c28fb37a2c7aad18774e"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_b/test_route_b.py",
+      "path": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/route_b/test_route_b.py",
+      "role": "research_code",
+      "bytes": 9011,
+      "sha256": "820f6e38a3cad2bc99f6812e177f056d5d734d47b4095efce63fa4189f274852"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/synthesize_results.py",
+      "path": "ir_eeg_poc/plans/20261205_phong_fair_comparison_v3/synthesize_results.py",
+      "role": "research_code",
+      "bytes": 9072,
+      "sha256": "9c8fc8b4f6d358f17183f83cad17d8d7bbaf1a3a2eee8337411e688141d42fee"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/DU_BAO_SOM_DA_CHAY_VOI_NHAN_MAY.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/DU_BAO_SOM_DA_CHAY_VOI_NHAN_MAY.txt",
+      "role": "historical_plan",
+      "bytes": 1222,
+      "sha256": "b0534df5f4c9fd93a2376f1c8a5c28314912c927a6b20d56d7b0610947b25688"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/cham_mu/schema_nhan.json",
+      "path": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/cham_mu/schema_nhan.json",
+      "role": "support_code",
+      "bytes": 4077,
+      "sha256": "08ec2074acbbd43e54d2e6e235d1ecbcadc3a90c3d19466691d65be52b48345a"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/KE_HOACH_CHAM_VA_GIO_AM.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/KE_HOACH_CHAM_VA_GIO_AM.txt",
+      "role": "historical_plan",
+      "bytes": 9658,
+      "sha256": "acb9421ea2bfb27ba4e340ee52b89fb6bb2eb848032aac8d66154b941ec4bdd3"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/kiem_ke.py",
+      "path": "ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/kiem_ke.py",
+      "role": "support_code",
+      "bytes": 41501,
+      "sha256": "56775c392ed758e34e9a1d0a81e81b36ae2cea0653c6c3d5fba930a4a401384c"
+    },
+    {
+      "source": "ir_eeg_poc/plans/20261208_kss_precautionary_next_stage/CAP_NHAT_20261209.txt",
+      "path": "handoff/2026-12-09-forecast120/evidence/ir_eeg_poc/plans/20261208_kss_precautionary_next_stage/CAP_NHAT_20261209.txt",
+      "role": "historical_plan",
+      "bytes": 3102,
+      "sha256": "39670a8ac0f4e7b325fc15ea0cbeea6e9ea31f09dd2c18e4b6fe0fd540ff10fc"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/launch.py",
+      "path": "ir_eeg_poc/tools/assisted_event_review/launch.py",
+      "role": "research_code",
+      "bytes": 2405,
+      "sha256": "e96a4c57805a95dad4164e5bb905142477081609d7c596c031ebdaafbde10b40"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/prepare_media.py",
+      "path": "ir_eeg_poc/tools/assisted_event_review/prepare_media.py",
+      "role": "research_code",
+      "bytes": 3892,
+      "sha256": "3c6faa781e1fbacb109884713a23d37413fad954b290d7c2fa3d2a265434f5a2"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/proposals.py",
+      "path": "ir_eeg_poc/tools/assisted_event_review/proposals.py",
+      "role": "research_code",
+      "bytes": 14995,
+      "sha256": "423447e0313dfe822595d8d133b76218f0e057154401a90f66876b8fb112dff0"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/server.py",
+      "path": "ir_eeg_poc/tools/assisted_event_review/server.py",
+      "role": "research_code",
+      "bytes": 18704,
+      "sha256": "0affd7b1e75d589121a3691b182c9935c7c0b7198623163f7a94a856468be345"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/test_proposals.py",
+      "path": "ir_eeg_poc/tools/assisted_event_review/test_proposals.py",
+      "role": "research_code",
+      "bytes": 4792,
+      "sha256": "3ab9e2c8762fd4e293922617de5bc3a66ea007f1faaef544c14f58975e5f0aaa"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/verify.py",
+      "path": "ir_eeg_poc/tools/assisted_event_review/verify.py",
+      "role": "research_code",
+      "bytes": 17336,
+      "sha256": "9946917b2a3c0f4d17049310c2873fdcb67cb2d243b109cf2306eb5620c6a8c6"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/verify_real_media.py",
+      "path": "ir_eeg_poc/tools/assisted_event_review/verify_real_media.py",
+      "role": "research_code",
+      "bytes": 4016,
+      "sha256": "776b05f1f4bbf00262fa1494a05e0274ed36e2674a6071c35c25caeac8b36e27"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/web/app.js",
+      "path": "ir_eeg_poc/tools/assisted_event_review/web/app.js",
+      "role": "research_code",
+      "bytes": 33116,
+      "sha256": "20efd5cffd6ffeb90d9211d8b2c3b0d16e78916d5e68e5d4e45cc930dba94fe0"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/web/index.html",
+      "path": "ir_eeg_poc/tools/assisted_event_review/web/index.html",
+      "role": "research_code",
+      "bytes": 6675,
+      "sha256": "46c728e73c511dc196b6b2717900cdd374e4d2c64031687d08131e0867d45836"
+    },
+    {
+      "source": "ir_eeg_poc/tools/assisted_event_review/web/style.css",
+      "path": "ir_eeg_poc/tools/assisted_event_review/web/style.css",
+      "role": "research_code",
+      "bytes": 5190,
+      "sha256": "607ef11a36c2e5c2083747efe753dfb634f0f4f4b95e62f7355df596621ce692"
+    },
+    {
+      "source": "ir_eeg_poc/tools/blind_event_review/server.py",
+      "path": "ir_eeg_poc/tools/blind_event_review/server.py",
+      "role": "research_code",
+      "bytes": 15013,
+      "sha256": "cb5baeca46090feb3e46165fff6b34d46140b690646912d64e8311a2225d21e8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/blind_event_review/verify.py",
+      "path": "ir_eeg_poc/tools/blind_event_review/verify.py",
+      "role": "research_code",
+      "bytes": 10166,
+      "sha256": "d5517e6cfbe7c066e0f7170636e3ea39e4d1645c726febc1d2420cabadd6511a"
+    },
+    {
+      "source": "ir_eeg_poc/tools/blind_event_review/web/app.js",
+      "path": "ir_eeg_poc/tools/blind_event_review/web/app.js",
+      "role": "research_code",
+      "bytes": 9311,
+      "sha256": "4a714a30b2726f6e12c21fb0f01d7556f6711e3d1fb3367b7f89b3679dd8ae8c"
+    },
+    {
+      "source": "ir_eeg_poc/tools/blind_event_review/web/index.html",
+      "path": "ir_eeg_poc/tools/blind_event_review/web/index.html",
+      "role": "research_code",
+      "bytes": 5868,
+      "sha256": "aba36d706b5aeac64481359adf471f2a34a6382b167623b8894df057614b9bb9"
+    },
+    {
+      "source": "ir_eeg_poc/tools/blind_event_review/web/style.css",
+      "path": "ir_eeg_poc/tools/blind_event_review/web/style.css",
+      "role": "research_code",
+      "bytes": 2979,
+      "sha256": "b688bf3b747a439b6a557d8a0b1f9790e643602409fd9266674a33596412bc30"
+    },
+    {
+      "source": "ir_eeg_poc/tools/eeg_connectivity_future/features.py",
+      "path": "ir_eeg_poc/tools/eeg_connectivity_future/features.py",
+      "role": "research_code",
+      "bytes": 4419,
+      "sha256": "30a882dd4db319ef8103dfce8f4efb2fb05f4ce25976a69896def835ca7b6c1a"
+    },
+    {
+      "source": "ir_eeg_poc/tools/eeg_connectivity_future/register.py",
+      "path": "ir_eeg_poc/tools/eeg_connectivity_future/register.py",
+      "role": "research_code",
+      "bytes": 3120,
+      "sha256": "21ef1e018a3d06e909ad8ddbc5ea0da4e05e2d0b8500336bfb199d7c4f04b631"
+    },
+    {
+      "source": "ir_eeg_poc/tools/eeg_connectivity_future/report.py",
+      "path": "ir_eeg_poc/tools/eeg_connectivity_future/report.py",
+      "role": "research_code",
+      "bytes": 24531,
+      "sha256": "8096cf1c9f8db1424bbecb40b6f6f1c27aac2a8ec1b5e6b6f722270a97fc07d5"
+    },
+    {
+      "source": "ir_eeg_poc/tools/eeg_connectivity_future/run.py",
+      "path": "ir_eeg_poc/tools/eeg_connectivity_future/run.py",
+      "role": "research_code",
+      "bytes": 8696,
+      "sha256": "fa2b55e57a0c96d3c1cf3e4524d97d2f0b8b26d8aec3c0bb9e82f71e9723a6b2"
+    },
+    {
+      "source": "ir_eeg_poc/tools/eeg_connectivity_future/shared.py",
+      "path": "ir_eeg_poc/tools/eeg_connectivity_future/shared.py",
+      "role": "research_code",
+      "bytes": 2624,
+      "sha256": "b8e72818273b1904d505b7a44b774b6bfea00459bdf142cd5d74c8adf8e0d8aa"
+    },
+    {
+      "source": "ir_eeg_poc/tools/eeg_connectivity_future/verify.py",
+      "path": "ir_eeg_poc/tools/eeg_connectivity_future/verify.py",
+      "role": "research_code",
+      "bytes": 11311,
+      "sha256": "36f9602712c0b1b75d8919cb5cae39efbbc884835858573f79424439d6bc5543"
+    },
+    {
+      "source": "ir_eeg_poc/tools/event_label_audit/__init__.py",
+      "path": "ir_eeg_poc/tools/event_label_audit/__init__.py",
+      "role": "research_code",
+      "bytes": 184,
+      "sha256": "d0fb5d739f2a0b16031a637aca2537016d6f43fe68f568fa063dbc0730c5cff0"
+    },
+    {
+      "source": "ir_eeg_poc/tools/event_label_audit/audit.py",
+      "path": "ir_eeg_poc/tools/event_label_audit/audit.py",
+      "role": "research_code",
+      "bytes": 53676,
+      "sha256": "84dca70082efbcbf9eab81901f594434f62a2744c36b472b7b2595e42e2aa8b3"
+    },
+    {
+      "source": "ir_eeg_poc/tools/event_label_audit/test_audit.py",
+      "path": "ir_eeg_poc/tools/event_label_audit/test_audit.py",
+      "role": "research_code",
+      "bytes": 18147,
+      "sha256": "a2b305f9237eb48e9983d682d9cd6312ce8b322fdeae005d47e5e551347adc1e"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/audit_solver.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/audit_solver.py",
+      "role": "research_code",
+      "bytes": 3055,
+      "sha256": "49d12de178560727644e0fe2e4d0b2835a6259eb7d1abc1ed7a616629c18bd1f"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/build_data.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/build_data.py",
+      "role": "research_code",
+      "bytes": 9729,
+      "sha256": "ce24701fb29b8843583877fac62b88f154365ea46bfce444ee58bf7060c99ca9"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/build_report.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/build_report.py",
+      "role": "research_code",
+      "bytes": 21692,
+      "sha256": "87294d2fd3ca95b379225062a91fae10889c79a2deb987b7d2a14077e810818a"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/diagnose.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/diagnose.py",
+      "role": "research_code",
+      "bytes": 2736,
+      "sha256": "f0421be974e51b720d856e205d7688bd1c275cff48c0c5cb2af76d86311294b0"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/finalize.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/finalize.py",
+      "role": "research_code",
+      "bytes": 1986,
+      "sha256": "a55abf0b089c862b9c15f13fec09cc0eef7a7c02924fb2efa36dee06479f21b5"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/register_protocol.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/register_protocol.py",
+      "role": "research_code",
+      "bytes": 3837,
+      "sha256": "0f769cae9157d4419189c7d18b4b37ff5f7e189ee63f89f3e748585a54be0e87"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/run_evaluation.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/run_evaluation.py",
+      "role": "research_code",
+      "bytes": 6026,
+      "sha256": "6a8f56323500d275cb81c6a2932889e70bb1f1dfeb0aecb29f128055943ffde2"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/run_extract.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/run_extract.py",
+      "role": "research_code",
+      "bytes": 6811,
+      "sha256": "7f1ad6c403bde69a5910263554b353a785802644b0b46b401451fa3a7bea2d26"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/run_pooled_time.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/run_pooled_time.py",
+      "role": "research_code",
+      "bytes": 4822,
+      "sha256": "83c5a547a9a9f63b63ca10167e22f5b44be5f31c94548a43e24477c82ce1a324"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/test_semantics.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/test_semantics.py",
+      "role": "research_code",
+      "bytes": 1800,
+      "sha256": "f139ba42dfb1b9a81bed955327056c7e3fa3c324b93d26006178b241a2e218ac"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/verify.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/verify.py",
+      "role": "research_code",
+      "bytes": 4432,
+      "sha256": "24859af1e43aa0ae19bcc6681484f02df8131c85958962e89d62306e6d54b152"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_causal_prefix/verify_followup.py",
+      "path": "ir_eeg_poc/tools/kss_causal_prefix/verify_followup.py",
+      "role": "research_code",
+      "bytes": 2739,
+      "sha256": "bd6a3d487d7c87028f7c5f9c3e78adffdc894bb2b6cb88f7b258edc9b6340c7c"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_future_combination/build_data.py",
+      "path": "ir_eeg_poc/tools/kss_future_combination/build_data.py",
+      "role": "research_code",
+      "bytes": 7908,
+      "sha256": "f1cfed5dbcf442664404d4622307fedec843fd28dd534261c92d63989567599f"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_future_combination/build_report.py",
+      "path": "ir_eeg_poc/tools/kss_future_combination/build_report.py",
+      "role": "research_code",
+      "bytes": 17837,
+      "sha256": "5697840a5a2e703546eb74aab67fc887762cdc4dd0ac4d6ba91c0957ba655102"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_future_combination/common.py",
+      "path": "ir_eeg_poc/tools/kss_future_combination/common.py",
+      "role": "research_code",
+      "bytes": 3458,
+      "sha256": "b877c019b14933ed0c748b0e8402cb3b1a82e8b3c1dcc2c5fae630fa5a1ad18d"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_future_combination/run_primary.py",
+      "path": "ir_eeg_poc/tools/kss_future_combination/run_primary.py",
+      "role": "research_code",
+      "bytes": 6154,
+      "sha256": "a0d35bcc5962e6ee2d5ec675b502436e3cc01fd086190294fae78345d80251a7"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_future_combination/run_stacking.py",
+      "path": "ir_eeg_poc/tools/kss_future_combination/run_stacking.py",
+      "role": "research_code",
+      "bytes": 4753,
+      "sha256": "86ec8274baa556729924a3882ffa9acc9d2e74d0c22db32342fd55a474d760b9"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_future_combination/run_state.py",
+      "path": "ir_eeg_poc/tools/kss_future_combination/run_state.py",
+      "role": "research_code",
+      "bytes": 2064,
+      "sha256": "6cdc3890a2a585de9b4bc879856b5030cf9c05eb9a09ef6cbd293630a628ae90"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_future_combination/test_semantics.py",
+      "path": "ir_eeg_poc/tools/kss_future_combination/test_semantics.py",
+      "role": "research_code",
+      "bytes": 2284,
+      "sha256": "a60591f7404205923de24c24780289e8ee211cec33ea9e97fae220224ecbd6ed"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_future_combination/verify_and_summarize.py",
+      "path": "ir_eeg_poc/tools/kss_future_combination/verify_and_summarize.py",
+      "role": "research_code",
+      "bytes": 7281,
+      "sha256": "3c83a9771d51355134ce81fdc1e858da2e7d6ca113271353fbdd458f1ea34e34"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/app.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/app.py",
+      "role": "research_code",
+      "bytes": 6990,
+      "sha256": "0113cc0f97feb7c04fc3438715502605868c8f3e4cd6cc5682e6b0e8ffc0f4a3"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/build_report.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/build_report.py",
+      "role": "research_code",
+      "bytes": 16694,
+      "sha256": "f7f4e62ff8ce7b065bdf9bdaf6f3703b21866004acb429b95c09d9400525796c"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/build_rolling.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/build_rolling.py",
+      "role": "research_code",
+      "bytes": 3732,
+      "sha256": "93eb13ece21e67b172c1fc64f902bd10662f67eac2f0647653915ee431b1098f"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/common_runtime.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/common_runtime.py",
+      "role": "research_code",
+      "bytes": 1258,
+      "sha256": "ad9652109938a9781a2c6f19035c3383c99e5ea4450618ada3b1a41903cc141b"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/evaluate.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/evaluate.py",
+      "role": "research_code",
+      "bytes": 7622,
+      "sha256": "198ffa8d97c5b1a69b090462f05cd4fcab6e27be14a7289863c783f8613d7add"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/export_replay.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/export_replay.py",
+      "role": "research_code",
+      "bytes": 3604,
+      "sha256": "fb81e7b4507b54d311458c7dbf3cc24608e02f868346dcfd7a7d68cf8f54a795"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/feature_engine.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/feature_engine.py",
+      "role": "research_code",
+      "bytes": 2693,
+      "sha256": "e8a423d7c86921f45b0468fa550e3688150a6a8339993ce6682256f143891f90"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/finish_pipeline.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/finish_pipeline.py",
+      "role": "research_code",
+      "bytes": 1031,
+      "sha256": "bfea9810818fee1656e0c061b3ecb75251d56d7450c02aaef318cca9f1278af9"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/live_runtime.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/live_runtime.py",
+      "role": "research_code",
+      "bytes": 7604,
+      "sha256": "fc432e2e735974d5b67dc2cccda826e62afb285215221adb9dd16559e08092da"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/plot_results.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/plot_results.py",
+      "role": "research_code",
+      "bytes": 1663,
+      "sha256": "c3b94639288c4f252e58ab165622b27e6c1956d996e0e0808ba129d21ee7277a"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/prepare.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/prepare.py",
+      "role": "research_code",
+      "bytes": 5360,
+      "sha256": "c17a7301037972a569731d1df77049e9dca9728ea133c6a2903fa4b22c245dc7"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/smoke_runtime.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/smoke_runtime.py",
+      "role": "research_code",
+      "bytes": 2624,
+      "sha256": "279e13b17ba97b6d09cca07c70f8908da6c155e6dd710340ecf45b996f76c0ee"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/test_control.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/test_control.py",
+      "role": "research_code",
+      "bytes": 2884,
+      "sha256": "0012efd0c9504777ecb41a587f88fed0fc78866a303a6a8d068c1c9b7183360e"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/ui.html",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/ui.html",
+      "role": "research_code",
+      "bytes": 15694,
+      "sha256": "fc37e34b28d7b6a8983663cf8f69f27c84fc30da8495cedcfde0ee4b3acd42a8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/verify.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/verify.py",
+      "role": "research_code",
+      "bytes": 6731,
+      "sha256": "3c75fa6be58156c491c3ed58f3c9c14bf03c0d17666613ac4f5656e14d340878"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/verify_ui.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/verify_ui.py",
+      "role": "research_code",
+      "bytes": 6612,
+      "sha256": "ab79299fac85200a4341f1c7bfe6b9b5c3ff97dfdd415b3944eabf2d6625be19"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_rolling_runtime/video_preview.py",
+      "path": "ir_eeg_poc/tools/kss_rolling_runtime/video_preview.py",
+      "role": "research_code",
+      "bytes": 3190,
+      "sha256": "22a5baf746120571e65d570de08b895164ad60e81a8e4c4aa23f4eb00ae1aba2"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_short_eeg/prepare.py",
+      "path": "ir_eeg_poc/tools/kss_short_eeg/prepare.py",
+      "role": "research_code",
+      "bytes": 8865,
+      "sha256": "2825bf0504dd73edefdde5d1b655fa5a31161a35340496312d51a920e0b02a82"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_short_eeg/report.py",
+      "path": "ir_eeg_poc/tools/kss_short_eeg/report.py",
+      "role": "research_code",
+      "bytes": 19939,
+      "sha256": "7056366af25460ce73d34a8f7eda401224b8274f3df140bf72d25997c9e7231d"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_short_eeg/run.py",
+      "path": "ir_eeg_poc/tools/kss_short_eeg/run.py",
+      "role": "research_code",
+      "bytes": 7719,
+      "sha256": "aa112ed6dc6b2e3f96aaacfba037a2b19d02c652a1af6ae4ffc31cc742022c12"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_short_eeg/shared.py",
+      "path": "ir_eeg_poc/tools/kss_short_eeg/shared.py",
+      "role": "research_code",
+      "bytes": 3140,
+      "sha256": "18598a9a71c020170de6e4d3113999ba6a724e4ebffa3cffcd0021ead03d84e8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_short_eeg/verify.py",
+      "path": "ir_eeg_poc/tools/kss_short_eeg/verify.py",
+      "role": "research_code",
+      "bytes": 7800,
+      "sha256": "820474e96b558af9ad44e22d14caad211a7fdf220ce6ad01eeb3e6d93f4b4389"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_stability/audit_common.py",
+      "path": "ir_eeg_poc/tools/kss_stability/audit_common.py",
+      "role": "research_code",
+      "bytes": 3086,
+      "sha256": "1176d2a48b8392bda75ed50d67b1744836aa0a63322e9e2e6f1fc51c0ee0bc81"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_stability/build_report.py",
+      "path": "ir_eeg_poc/tools/kss_stability/build_report.py",
+      "role": "research_code",
+      "bytes": 26182,
+      "sha256": "dace9533611e5c0bb1bab239409b5b1e05d296a540b486d3eaa1a87d80ad5b82"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_stability/finalize.py",
+      "path": "ir_eeg_poc/tools/kss_stability/finalize.py",
+      "role": "research_code",
+      "bytes": 3060,
+      "sha256": "f37ae3bf1972d7fd675c76b28796c85db79d17cb93281a2fed5dbd0231509431"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_stability/prepare.py",
+      "path": "ir_eeg_poc/tools/kss_stability/prepare.py",
+      "role": "research_code",
+      "bytes": 3880,
+      "sha256": "9ee91723e04d352ddd29a4d4e5afa6a6c2ff025135e144d68cd5e8a72c68bbb5"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_stability/remedy.py",
+      "path": "ir_eeg_poc/tools/kss_stability/remedy.py",
+      "role": "research_code",
+      "bytes": 8495,
+      "sha256": "b91529dc3f04fbc1d5c62737dd5017a203bf2e5fc26666ae63d5f0651ce4fce4"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_stability/run_audit.py",
+      "path": "ir_eeg_poc/tools/kss_stability/run_audit.py",
+      "role": "research_code",
+      "bytes": 8318,
+      "sha256": "704856e3b02c27b569724ad2bf11fc5c18f316712c0f0558cb0232bb932d0cb2"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_stability/verify.py",
+      "path": "ir_eeg_poc/tools/kss_stability/verify.py",
+      "role": "research_code",
+      "bytes": 10561,
+      "sha256": "4e0a3729f4059bf2c9f7d63738675641817ebf12ffb8680a1812e0c896d3b9c3"
+    },
+    {
+      "source": "ir_eeg_poc/tools/kss_stability/verify_remedy.py",
+      "path": "ir_eeg_poc/tools/kss_stability/verify_remedy.py",
+      "role": "research_code",
+      "bytes": 6527,
+      "sha256": "d5f9116e5fe058b41e42fb6cc19b52abcb2c20fb0189f6e43088220661f452d2"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast/build_data.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast/build_data.py",
+      "role": "research_code",
+      "bytes": 4371,
+      "sha256": "5636903d99b8154a4f2d2007ea3a8fb0a3bcf59b6cc8fe1b552211fad40921dd"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast/build_report.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast/build_report.py",
+      "role": "research_code",
+      "bytes": 13277,
+      "sha256": "b92eec8e27715aba6f9a95bc410d8ea582729ff12ead6bc6e790bb2fa3ccca09"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast/core.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast/core.py",
+      "role": "research_code",
+      "bytes": 6220,
+      "sha256": "c9ab4f7c60e9a551301b0b296b35dc022f6a8f2a28d001104e24e31df97dc1f3"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast/evaluate.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast/evaluate.py",
+      "role": "research_code",
+      "bytes": 14078,
+      "sha256": "6f18c7047fdd7cfd653242fb1e7ad5e318a7a60e1067d077e84b138878c1d511"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast/test_forecast.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast/test_forecast.py",
+      "role": "research_code",
+      "bytes": 3761,
+      "sha256": "844b5b4beb36798a78c45551b4fb04a4f56e81bdc2cee60267ed1107a052fd8d"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast/verify_results.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast/verify_results.py",
+      "role": "research_code",
+      "bytes": 2329,
+      "sha256": "a4a726a8c1eb7430b2582abe2a5d8a59902cd3e0d18341f8d0042f2f0473882c"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast/verify_wave_cache.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast/verify_wave_cache.py",
+      "role": "research_code",
+      "bytes": 1789,
+      "sha256": "5c53f71573fbbdd9febc2d1f122e02be1e3fc2826dff862be44ab0755cb0bf44"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/audit.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/audit.py",
+      "role": "research_code",
+      "bytes": 3521,
+      "sha256": "9e3bad63c50b1291df76fe4f19bb321968d139ddc135e21765184d0b68a292a3"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/build_features.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/build_features.py",
+      "role": "research_code",
+      "bytes": 4328,
+      "sha256": "5e31bd09307adda1373a0d9b9d43714734bdcf76544e6be3758b00e103784be8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/build_report.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/build_report.py",
+      "role": "research_code",
+      "bytes": 18704,
+      "sha256": "7461a68cc74ce8ae5c5beb6d27f13f6427de1ee4b687720fb94a155cb1ad22a2"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/common.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/common.py",
+      "role": "research_code",
+      "bytes": 1331,
+      "sha256": "a17d83923a223c63b82c1b6d3c2275d8f48c317be2a4fa08554ca19cf2cef9e8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/ecg_v2.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/ecg_v2.py",
+      "role": "research_code",
+      "bytes": 3264,
+      "sha256": "18e08da77bbefd78405ab0f97bac04b5c23a7bf062807c8d60958094697a1a0f"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/finalize_metrics.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/finalize_metrics.py",
+      "role": "research_code",
+      "bytes": 3568,
+      "sha256": "5eba73428c61d0029cf0677e66fd1701c48d35400adc0f5378d45ce6af839198"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/plot_diagnostics.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/plot_diagnostics.py",
+      "role": "research_code",
+      "bytes": 1597,
+      "sha256": "ce8b8fb44a82c058edaf0549dccd6a34a5ca532ebd843d35fa91ca93e59dc3bd"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/research.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/research.py",
+      "role": "research_code",
+      "bytes": 1694,
+      "sha256": "a2beffa2a2941271de9b8574378729de2c46b2c3303f8a1df11cd2c90c08bf48"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/revised_targets.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/revised_targets.py",
+      "role": "research_code",
+      "bytes": 2546,
+      "sha256": "e46e0f5d736a786bfd9423f446dfd9885e36a3dd72bed656395e41c1040de172"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/run_ecg_corrected.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/run_ecg_corrected.py",
+      "role": "research_code",
+      "bytes": 4283,
+      "sha256": "d12cd267c4fe56d4f19f202afbd718bddc053202bab50e9f2788186c9a681583"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/run_experiment.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/run_experiment.py",
+      "role": "research_code",
+      "bytes": 9917,
+      "sha256": "572847bc6c58925406cc465e37ec9b4d1b5008ec12084f28c5a4fe8024cb98fc"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/run_revised.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/run_revised.py",
+      "role": "research_code",
+      "bytes": 2714,
+      "sha256": "ed77b7bfb802dd5a42f63da3860104ceace627f212370afe856ea3117d3c6782"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/test_followup.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/test_followup.py",
+      "role": "research_code",
+      "bytes": 2771,
+      "sha256": "d93f0e57ef615716deae296a54ec1741186100c8067052b4b9275701b6858a91"
+    },
+    {
+      "source": "ir_eeg_poc/tools/machine_event_forecast_followup/verify.py",
+      "path": "ir_eeg_poc/tools/machine_event_forecast_followup/verify.py",
+      "role": "research_code",
+      "bytes": 5687,
+      "sha256": "27a8a18299c6e8d6f350c17c49d4e57949de02d60f86ec4a113ab33774494acb"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/__init__.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/__init__.py",
+      "role": "research_code",
+      "bytes": 83,
+      "sha256": "bc0f71acf353b93a05679e17934dcb5706a6292cbdf4ef056972a24d8a1522b0"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/analyze_behavior_followup.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/analyze_behavior_followup.py",
+      "role": "research_code",
+      "bytes": 11934,
+      "sha256": "670d80445dbe4cd3c9e64734fb1745440de58c5e130e656ff34d599bf2b7c8c8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/behavior_visual_audit.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/behavior_visual_audit.py",
+      "role": "research_code",
+      "bytes": 4137,
+      "sha256": "75be6c3814a357e8e0bbcbd0470339c0e882f5919d170287f4d194a8fad29da8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/build_evidence.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/build_evidence.py",
+      "role": "research_code",
+      "bytes": 6383,
+      "sha256": "47dae17d64ed56911715b549ccbac4baebbeedeaad39cd5d6440314550051050"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/build_report.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/build_report.py",
+      "role": "research_code",
+      "bytes": 28452,
+      "sha256": "8d86a779af438af44e37599e3438f116d5496effb180ea2a6fb1d698a8d388ca"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/quality_sequence.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/quality_sequence.py",
+      "role": "research_code",
+      "bytes": 13708,
+      "sha256": "d992fdec45b1cb817783d445aace3b68a6e4e632fbdcf8840e75272efcfef9c5"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/run_ablation.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/run_ablation.py",
+      "role": "research_code",
+      "bytes": 12264,
+      "sha256": "0146927b309fe92b4e1b9fafc1f750f6fe206a0094720c7370256b4bcfe1c2e6"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/run_pose_extension.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/run_pose_extension.py",
+      "role": "research_code",
+      "bytes": 10357,
+      "sha256": "5473ce5a8570081c3989f3ad678bb65325c8e6f2f58ce39459a27df1f6d1497e"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/test_behavior_followup.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/test_behavior_followup.py",
+      "role": "research_code",
+      "bytes": 1645,
+      "sha256": "7bcec31d4fe0fd972358ffae8558bfd41385855b5c60f22022c6c12f829602fc"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/test_capture_behavior.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/test_capture_behavior.py",
+      "role": "research_code",
+      "bytes": 2495,
+      "sha256": "9e8ca7420e91d911c8f9782aee1398f115367de2c10bfd88c7451d1d55e82f0e"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/test_capture_framing.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/test_capture_framing.py",
+      "role": "research_code",
+      "bytes": 6054,
+      "sha256": "52c51d2aad9d509ad52907b0be78f951060f26c9b3c58916e8b2c12ba55447b3"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/test_capture_quick.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/test_capture_quick.py",
+      "role": "research_code",
+      "bytes": 5974,
+      "sha256": "71c31692d5a3776bb31b1ce20c9036817c69736131f1548abae5539265e55ae7"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/test_followup.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/test_followup.py",
+      "role": "research_code",
+      "bytes": 3597,
+      "sha256": "f77e3df670e89861b3612d0a276619e6b416e462396437e9770f2fb0665cc865"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_followup/test_pose_extension.py",
+      "path": "ir_eeg_poc/tools/webcam_followup/test_pose_extension.py",
+      "role": "research_code",
+      "bytes": 1272,
+      "sha256": "b9a1e6432afa23978707f4b5d72c4bc6b9b60871da5ae2ade5aaea7b45191f06"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_pvt_capture/capture_app.py",
+      "path": "ir_eeg_poc/tools/webcam_pvt_capture/capture_app.py",
+      "role": "research_code",
+      "bytes": 31713,
+      "sha256": "5ace0b1ce84a12b773d1eca5514cdb896dccd5bd21af066a9c762e7ca4d970b8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_pvt_capture/capture_core.py",
+      "path": "ir_eeg_poc/tools/webcam_pvt_capture/capture_core.py",
+      "role": "research_code",
+      "bytes": 14978,
+      "sha256": "c6e36ee3f7d0e65059a0d35d68b1b66ac4e31880aa5adc72663bd569e7f53a10"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_pvt_capture/check_session.py",
+      "path": "ir_eeg_poc/tools/webcam_pvt_capture/check_session.py",
+      "role": "research_code",
+      "bytes": 536,
+      "sha256": "3af8e62d814b00978acc77793e245c7953cfd76e868608cf4bea60bb3382a36c"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_pvt_capture/framing_guide.py",
+      "path": "ir_eeg_poc/tools/webcam_pvt_capture/framing_guide.py",
+      "role": "research_code",
+      "bytes": 6646,
+      "sha256": "3ace881ad99baf243f839d1be55b8f2c132e5d797bb9c0c1cfc71d5d4f8091ac"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_pvt_capture/verify_capture.py",
+      "path": "ir_eeg_poc/tools/webcam_pvt_capture/verify_capture.py",
+      "role": "research_code",
+      "bytes": 8560,
+      "sha256": "59294b612fe7fd6ff59a57995d4161ca0fa3c5ff6abd58e77bc4524b7a1a9ed3"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_timeline/adapter.py",
+      "path": "ir_eeg_poc/tools/webcam_timeline/adapter.py",
+      "role": "research_code",
+      "bytes": 27091,
+      "sha256": "760560286d31abdc823f446a9665e0b200a191ebdf843b21e79ad6bc23c109b8"
+    },
+    {
+      "source": "ir_eeg_poc/tools/webcam_timeline/verify_timeline.py",
+      "path": "ir_eeg_poc/tools/webcam_timeline/verify_timeline.py",
+      "role": "research_code",
+      "bytes": 18196,
+      "sha256": "74c9ed3867f9663ec408c7f4b53dace2a0d22b0f8a123843c6331a8c72537875"
+    },
+    {
+      "source": "MO_DEMO_CANH_BAO.cmd",
+      "path": "MO_DEMO_CANH_BAO.cmd",
+      "role": "support_code",
+      "bytes": 141,
+      "sha256": "9fa13b5c1a1e8119e752add2629dc1d32517eec4811a537a3d5dfaf22545037f"
+    },
+    {
+      "source": null,
+      "path": ".gitattributes",
+      "role": "generated_index",
+      "bytes": 1580,
+      "sha256": "efae4f22010d267fe4218bdc016e6b1a99c9aebe993675819f82996965b875d7"
+    },
+    {
+      "source": null,
+      "path": "README.md",
+      "role": "generated_index",
+      "bytes": 858,
+      "sha256": "8661a6540e1cc2c516e133ee0f1750bc202e984219cc752718d2d8675b4edfdb"
+    }
+  ],
+  "generated_manifest_not_self_hashed": true
+}
