@@ -1,0 +1,6307 @@
+[
+  {
+    "tag": "p2_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6131,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p2_outer",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2
+    ],
+    "training_rows": 8968,
+    "positive_rows": 598,
+    "test_rows": 1296,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6131,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p2_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2
+    ],
+    "training_rows": 8968,
+    "positive_rows": 598,
+    "test_rows": 1296,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6131,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p2_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2
+    ],
+    "training_rows": 8968,
+    "positive_rows": 598,
+    "test_rows": 1296,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6131,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p2_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2
+    ],
+    "training_rows": 8968,
+    "positive_rows": 598,
+    "test_rows": 1296,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6131,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p2_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p2_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2
+    ],
+    "training_rows": 8968,
+    "positive_rows": 598,
+    "test_rows": 1296,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5653,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p3_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3
+    ],
+    "training_rows": 9014,
+    "positive_rows": 598,
+    "test_rows": 1280,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5653,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p3_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3
+    ],
+    "training_rows": 9014,
+    "positive_rows": 598,
+    "test_rows": 1280,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5653,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p3_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3
+    ],
+    "training_rows": 9014,
+    "positive_rows": 598,
+    "test_rows": 1280,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5653,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p3_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3
+    ],
+    "training_rows": 9014,
+    "positive_rows": 598,
+    "test_rows": 1280,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6198,
+    "positive_rows": 564,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p3_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5653,
+    "positive_rows": 284,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p3_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      3
+    ],
+    "training_rows": 9014,
+    "positive_rows": 598,
+    "test_rows": 1280,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6526,
+    "positive_rows": 498,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p4_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      4
+    ],
+    "training_rows": 9342,
+    "positive_rows": 532,
+    "test_rows": 902,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6526,
+    "positive_rows": 498,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p4_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      4
+    ],
+    "training_rows": 9342,
+    "positive_rows": 532,
+    "test_rows": 902,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6526,
+    "positive_rows": 498,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p4_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      4
+    ],
+    "training_rows": 9342,
+    "positive_rows": 532,
+    "test_rows": 902,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6526,
+    "positive_rows": 498,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p4_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      4
+    ],
+    "training_rows": 9342,
+    "positive_rows": 532,
+    "test_rows": 902,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6526,
+    "positive_rows": 498,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6177,
+    "positive_rows": 348,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p4_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4237,
+    "single_class": false
+  },
+  {
+    "tag": "p4_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      4
+    ],
+    "training_rows": 9342,
+    "positive_rows": 532,
+    "test_rows": 902,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6262,
+    "positive_rows": 394,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p5_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      5
+    ],
+    "training_rows": 9427,
+    "positive_rows": 578,
+    "test_rows": 759,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6262,
+    "positive_rows": 394,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p5_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      5
+    ],
+    "training_rows": 9427,
+    "positive_rows": 578,
+    "test_rows": 759,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6262,
+    "positive_rows": 394,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p5_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      5
+    ],
+    "training_rows": 9427,
+    "positive_rows": 578,
+    "test_rows": 759,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6262,
+    "positive_rows": 394,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p5_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      5
+    ],
+    "training_rows": 9427,
+    "positive_rows": 578,
+    "test_rows": 759,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3404,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6262,
+    "positive_rows": 394,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p5_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 5981,
+    "positive_rows": 218,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p5_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      5
+    ],
+    "training_rows": 9427,
+    "positive_rows": 578,
+    "test_rows": 759,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6177,
+    "positive_rows": 238,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p6_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      6
+    ],
+    "training_rows": 9623,
+    "positive_rows": 598,
+    "test_rows": 713,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6177,
+    "positive_rows": 238,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p6_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      6
+    ],
+    "training_rows": 9623,
+    "positive_rows": 598,
+    "test_rows": 713,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6177,
+    "positive_rows": 238,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p6_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      6
+    ],
+    "training_rows": 9623,
+    "positive_rows": 598,
+    "test_rows": 713,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6177,
+    "positive_rows": 238,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p6_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      6
+    ],
+    "training_rows": 9623,
+    "positive_rows": 598,
+    "test_rows": 713,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6611,
+    "positive_rows": 544,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3780,
+    "single_class": false
+  },
+  {
+    "tag": "p6_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6177,
+    "positive_rows": 238,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p6_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      6
+    ],
+    "training_rows": 9623,
+    "positive_rows": 598,
+    "test_rows": 713,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6604,
+    "positive_rows": 360,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p7_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      7
+    ],
+    "training_rows": 9616,
+    "positive_rows": 414,
+    "test_rows": 631,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6604,
+    "positive_rows": 360,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p7_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      7
+    ],
+    "training_rows": 9616,
+    "positive_rows": 414,
+    "test_rows": 631,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6604,
+    "positive_rows": 360,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p7_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      7
+    ],
+    "training_rows": 9616,
+    "positive_rows": 414,
+    "test_rows": 631,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6604,
+    "positive_rows": 360,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p7_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      7
+    ],
+    "training_rows": 9616,
+    "positive_rows": 414,
+    "test_rows": 631,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6604,
+    "positive_rows": 360,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6458,
+    "positive_rows": 414,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p7_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      8,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4380,
+    "single_class": false
+  },
+  {
+    "tag": "p7_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      7
+    ],
+    "training_rows": 9616,
+    "positive_rows": 414,
+    "test_rows": 631,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6336,
+    "positive_rows": 592,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p8_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      8
+    ],
+    "training_rows": 9494,
+    "positive_rows": 592,
+    "test_rows": 803,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6336,
+    "positive_rows": 592,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p8_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      8
+    ],
+    "training_rows": 9494,
+    "positive_rows": 592,
+    "test_rows": 803,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6336,
+    "positive_rows": 592,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p8_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      8
+    ],
+    "training_rows": 9494,
+    "positive_rows": 592,
+    "test_rows": 803,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6336,
+    "positive_rows": 592,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p8_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      8
+    ],
+    "training_rows": 9494,
+    "positive_rows": 592,
+    "test_rows": 803,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      9,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3450,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6336,
+    "positive_rows": 592,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p8_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6170,
+    "positive_rows": 54,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p8_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      8
+    ],
+    "training_rows": 9494,
+    "positive_rows": 592,
+    "test_rows": 803,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6012,
+    "positive_rows": 26,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p9_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      9
+    ],
+    "training_rows": 9336,
+    "positive_rows": 564,
+    "test_rows": 946,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6012,
+    "positive_rows": 26,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p9_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      9
+    ],
+    "training_rows": 9336,
+    "positive_rows": 564,
+    "test_rows": 946,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6012,
+    "positive_rows": 26,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p9_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      9
+    ],
+    "training_rows": 9336,
+    "positive_rows": 564,
+    "test_rows": 946,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6012,
+    "positive_rows": 26,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p9_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      9
+    ],
+    "training_rows": 9336,
+    "positive_rows": 564,
+    "test_rows": 946,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6482,
+    "positive_rows": 538,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      10,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3862,
+    "single_class": false
+  },
+  {
+    "tag": "p9_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6012,
+    "positive_rows": 26,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p9_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      9
+    ],
+    "training_rows": 9336,
+    "positive_rows": 564,
+    "test_rows": 946,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6568,
+    "positive_rows": 572,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p10_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      10
+    ],
+    "training_rows": 9422,
+    "positive_rows": 598,
+    "test_rows": 909,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6568,
+    "positive_rows": 572,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p10_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      10
+    ],
+    "training_rows": 9422,
+    "positive_rows": 598,
+    "test_rows": 909,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6568,
+    "positive_rows": 572,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p10_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      10
+    ],
+    "training_rows": 9422,
+    "positive_rows": 598,
+    "test_rows": 909,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6568,
+    "positive_rows": 572,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p10_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      10
+    ],
+    "training_rows": 9422,
+    "positive_rows": 598,
+    "test_rows": 909,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6568,
+    "positive_rows": 572,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6178,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p10_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      11,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 4208,
+    "single_class": false
+  },
+  {
+    "tag": "p10_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      10
+    ],
+    "training_rows": 9422,
+    "positive_rows": 598,
+    "test_rows": 909,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 5827,
+    "positive_rows": 490,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p11_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      11
+    ],
+    "training_rows": 9071,
+    "positive_rows": 524,
+    "test_rows": 1346,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 5827,
+    "positive_rows": 490,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p11_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      11
+    ],
+    "training_rows": 9071,
+    "positive_rows": 524,
+    "test_rows": 1346,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 5827,
+    "positive_rows": 490,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p11_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      11
+    ],
+    "training_rows": 9071,
+    "positive_rows": 524,
+    "test_rows": 1346,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 5827,
+    "positive_rows": 490,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p11_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      11
+    ],
+    "training_rows": 9071,
+    "positive_rows": 524,
+    "test_rows": 1346,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      12
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 3307,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 5827,
+    "positive_rows": 490,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p11_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6098,
+    "positive_rows": 60,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p11_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "test_subjects": [
+      11
+    ],
+    "training_rows": 9071,
+    "positive_rows": 524,
+    "test_rows": 1346,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6808,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p12_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      12
+    ],
+    "training_rows": 9781,
+    "positive_rows": 598,
+    "test_rows": 449,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6808,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p12_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      12
+    ],
+    "training_rows": 9781,
+    "positive_rows": 598,
+    "test_rows": 449,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6808,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p12_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      12
+    ],
+    "training_rows": 9781,
+    "positive_rows": 598,
+    "test_rows": 449,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6808,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p12_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      12
+    ],
+    "training_rows": 9781,
+    "positive_rows": 598,
+    "test_rows": 449,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 6217,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      13
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3899,
+    "single_class": false
+  },
+  {
+    "tag": "p12_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6808,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p12_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "test_subjects": [
+      12
+    ],
+    "training_rows": 9781,
+    "positive_rows": 598,
+    "test_rows": 449,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5743,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p13_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      13
+    ],
+    "training_rows": 9307,
+    "positive_rows": 598,
+    "test_rows": 960,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5743,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p13_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      13
+    ],
+    "training_rows": 9307,
+    "positive_rows": 598,
+    "test_rows": 960,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5743,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p13_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      13
+    ],
+    "training_rows": 9307,
+    "positive_rows": 598,
+    "test_rows": 960,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5743,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p13_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      13
+    ],
+    "training_rows": 9307,
+    "positive_rows": 598,
+    "test_rows": 960,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5743,
+    "positive_rows": 498,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6537,
+    "positive_rows": 564,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p13_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      14
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3771,
+    "single_class": false
+  },
+  {
+    "tag": "p13_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "test_subjects": [
+      13
+    ],
+    "training_rows": 9307,
+    "positive_rows": 598,
+    "test_rows": 960,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_inner0",
+    "method": "camera",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_inner1",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6401,
+    "positive_rows": 350,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_inner2",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p14_outer",
+    "method": "camera",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "test_subjects": [
+      14
+    ],
+    "training_rows": 9171,
+    "positive_rows": 384,
+    "test_rows": 1329,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eog_inner0",
+    "method": "camera_eog",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eog_inner1",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6401,
+    "positive_rows": 350,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eog_inner2",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p14_outer",
+    "method": "camera_eog",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "test_subjects": [
+      14
+    ],
+    "training_rows": 9171,
+    "positive_rows": 384,
+    "test_rows": 1329,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_all_inner0",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_all_inner1",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6401,
+    "positive_rows": 350,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_all_inner2",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p14_outer",
+    "method": "camera_eeg_all",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "test_subjects": [
+      14
+    ],
+    "training_rows": 9171,
+    "positive_rows": 384,
+    "test_rows": 1329,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_no_fz_inner0",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_no_fz_inner1",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6401,
+    "positive_rows": 350,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_no_fz_inner2",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p14_outer",
+    "method": "camera_eeg_no_fz",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "test_subjects": [
+      14
+    ],
+    "training_rows": 9171,
+    "positive_rows": 384,
+    "test_rows": 1329,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_no_fz_shuffled_inner0",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "test_subjects": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "training_rows": 5607,
+    "positive_rows": 284,
+    "test_rows": 4204,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_no_fz_shuffled_inner1",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "test_subjects": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "training_rows": 6401,
+    "positive_rows": 350,
+    "test_rows": 3388,
+    "single_class": false
+  },
+  {
+    "tag": "p14_camera_eeg_no_fz_shuffled_inner2",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "test_subjects": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "training_rows": 6334,
+    "positive_rows": 134,
+    "test_rows": 3402,
+    "single_class": false
+  },
+  {
+    "tag": "p14_outer",
+    "method": "camera_eeg_no_fz_shuffled",
+    "training_subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "test_subjects": [
+      14
+    ],
+    "training_rows": 9171,
+    "positive_rows": 384,
+    "test_rows": 1329,
+    "single_class": false
+  }
+]

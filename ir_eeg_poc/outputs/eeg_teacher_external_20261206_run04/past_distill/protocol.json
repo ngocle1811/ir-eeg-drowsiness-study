@@ -1,0 +1,168 @@
+{
+  "status": "locked_before_all_family_B_fits",
+  "locked_at_utc": "2026-12-06T16:36:10.207247+00:00",
+  "registered_family": {
+    "name": "Past EEG contribution beyond a PVT teacher",
+    "owner": "Noether / Sol B",
+    "write_scope": "past_distill/",
+    "teacher_features": [
+      "EEG24",
+      "PVT4",
+      "PVT4+EEG24",
+      "PVT4+EOG17",
+      "PVT4+EEG24_SHUFFLED"
+    ],
+    "timing": "EEG/EOG [t-30,t), PVT completed responses [t-60,t), from aligned_past.npz. Do not silently call EEG a60s feature.",
+    "teacher": "Fixed logistic C=0.3 with training-only median imputation, weighted scaling, person/class weights. No camera inputs in these teachers.",
+    "crossfit": "For every student training scope, generate each person's teacher targets using only the OTHER people in that scope. Inner-held-out and outer-held-out people never enter those teacher fits. Cache by exact allowed people and source; save provenance.",
+    "student": "run02 C_weighted logistic on original10 camera, C=.3; target .70*y + .30*p_teacher; same weights and scaler as hard-label baseline.",
+    "controls": [
+      "reuse C_weighted and F_MEAN",
+      "matched .70*y+.30*.5 smoothing",
+      "PVT only",
+      "EEG only",
+      "PVT+EOG",
+      "PVT+shuffled EEG"
+    ],
+    "primary_deployment_score": "Fixed 50/50 mean of each student and existing C_tree camera probabilities, including nested inner scores. Corresponding hard-label control is exactly existing F_MEAN.",
+    "secondary_score": "Student logistic alone, report all arms with its matched C_weighted comparator.",
+    "direct_teacher_audit": "Also generate teacher probabilities on held-out people under same outer/inner partitions. Report person-mean Brier, BA and missed positives, separate from camera-only student. Class weighting means probabilities need not be calibrated.",
+    "shuffle": "Same whole-vector cross-person training-only stratum-constrained permutation principle as family A; PVT and labels stay aligned."
+  },
+  "primary_policy": "ba",
+  "secondary_policy": "recall_near_ba",
+  "screen": {
+    "meaning": "Project screening thresholds for further independent evaluation, not literature standards or proof.",
+    "absolute": "Person BA >=.65; person false-positive rate <=.45; FN<=18/51 (at most three more than observed F_MEAN).",
+    "matched_improvement": "Versus same-family hard camera: person BA improves >=.02 without extra FN, OR at least3 fewer FN with nondecreasing person BA.",
+    "EEG_specificity_screen": "EEG candidate must not lose person BA or add FN versus corresponding smoothing and EEG-shuffled controls. Combined teacher must also be compared with PVT-only; EOG parity limits a brain-specific claim.",
+    "uncertainty": "Report fixed2000 whole-person paired bootstrap draws, seed2026, changes by participant and all arms. Intervals are conditional on adapted development data, not confirmatory.",
+    "if_promising": "One fixed sensitivity check using seeds2027 and2028 for A, or outer-heldout EEG channel/teacher-error audit for B; no new parameter grid. Freeze candidate before independent testing.",
+    "if_no_candidate_passes": "Do not force an EEG win. Diagnose direct-teacher quality versus transfer failure; choose only a reasoned follow-up or move to compatible new data/another separately registered endpoint."
+  },
+  "source_hashes_sha256": {
+    "eeg_teacher_external_20261206_run04/past_distill/run_family_b.py": "f9cdf75e07cc0b84b2dac938a71e43cd8289a777132023957adf032e95e5c1da",
+    "eeg_teacher_external_20261206_run04/staged_protocol.json": "9204d39c7b537c44853735afda50ae30a52061fa5b8edf79d102d838f3331f47",
+    "eeg_teacher_external_20261206_run04/eeg_audit/aligned_past.npz": "d5b0c85657c63542ed2b771e8941fdf7bc7829747e58d6ac33cf841ac559e047",
+    "eeg_teacher_external_20261206_run04/eeg_audit/alignment.csv": "5f15e3f2679b6a8c7b77f7aa68234a8f75bf9194b76c624085d08c1e25f53560",
+    "eeg_teacher_external_20261206_run04/eeg_audit/audit.json": "1fa927ca9547d8840e2525fc46428d6c5085f92cd004e88c61cd83777dee273d",
+    "recall_ba_20261206_run02/context_dataset.npz": "2b4e80009f01f8620798715d03384b679a8cd30871f7f43f4805465652d66d6c",
+    "recall_ba_20261206_run02/new_camera_scores.npz": "ea34ea84bc2eed02473b92b06dc600fcdaf4c625e5b797ea51261fc3565e72f6",
+    "recall_ba_20261206_run02/followup_scores.npz": "188d25a1cbd70f963149b7aee74e68281fb54a26d38e3b3d1de7b91e8fdefbf2",
+    "brow_mouth_eye_forecast_20261206_run01/split.json": "e449686ac2683bdb3b8fdd9052b90f54b5302490b929b5b530a6034f0c3c329d",
+    "brow_mouth_eye_forecast_20261206_run01/dataset.npz": "bebf4057516ba3d48d21e74678669d43575d2de1551dabb48ec916fc7ee4d23c",
+    "recall_ba_20261206_run02/code/run_new_candidates.py": "cc2694a6d8a029a9ba8f1daaa4220c5ed652e44578ada15b044b501077cdfd20",
+    "recall_ba_20261206_run02/code/threshold_rules.py": "7b087fe48e87c04a9420975dbe38626ae9e73e2f8a2f61be78d35d52ce801ca8",
+    "brow_mouth_eye_forecast_20261206_run01/code/evaluate_tabular.py": "f1eb26e288bd50148e696682450d1bebc88d1c7238b3dd316f8608458f19f9e1"
+  },
+  "software": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.0"
+  },
+  "teachers": [
+    "EEG24",
+    "PVT4",
+    "PVT4_EEG24",
+    "PVT4_EOG17",
+    "PVT4_EEG24_SHUFFLED"
+  ],
+  "teacher_fit_sets": 287,
+  "scopes": 52,
+  "teacher_fit_budget": 1435,
+  "student_fit_budget": 312,
+  "models": {
+    "C": 0.3,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "tol": 1e-10,
+    "reuse": "run02 fit_predict C_weighted and policy_result"
+  },
+  "input_feature_names": {
+    "EEG24": [
+      "mean_ln_power__Cz__1_4Hz",
+      "mean_ln_power__Cz__4_8Hz",
+      "mean_ln_power__Cz__8_10Hz",
+      "mean_ln_power__Cz__10_13Hz",
+      "mean_ln_power__Cz__13_20Hz",
+      "mean_ln_power__Cz__20_30Hz",
+      "mean_ln_power__C3__1_4Hz",
+      "mean_ln_power__C3__4_8Hz",
+      "mean_ln_power__C3__8_10Hz",
+      "mean_ln_power__C3__10_13Hz",
+      "mean_ln_power__C3__13_20Hz",
+      "mean_ln_power__C3__20_30Hz",
+      "mean_ln_power__C4__1_4Hz",
+      "mean_ln_power__C4__4_8Hz",
+      "mean_ln_power__C4__8_10Hz",
+      "mean_ln_power__C4__10_13Hz",
+      "mean_ln_power__C4__13_20Hz",
+      "mean_ln_power__C4__20_30Hz",
+      "mean_ln_power__Pz__1_4Hz",
+      "mean_ln_power__Pz__4_8Hz",
+      "mean_ln_power__Pz__8_10Hz",
+      "mean_ln_power__Pz__10_13Hz",
+      "mean_ln_power__Pz__13_20Hz",
+      "mean_ln_power__Pz__20_30Hz"
+    ],
+    "EOG17": [
+      "ln_slow_eye_power__EOG-V",
+      "ln_slow_eye_power__EOG-H",
+      "ln_fast_eye_power__EOG-V",
+      "ln_fast_eye_power__EOG-H",
+      "ln_slow_over_total_power__EOG-V",
+      "ln_slow_over_total_power__EOG-H",
+      "ln_slow_over_fast_power__EOG-V",
+      "ln_slow_over_fast_power__EOG-H",
+      "sd_block_ln_slow_power__EOG-V",
+      "sd_block_ln_slow_power__EOG-H",
+      "q90_minus_q50_block_ln_slow_power__EOG-V",
+      "q90_minus_q50_block_ln_slow_power__EOG-H",
+      "ln_p90_abs_uV__EOG-V",
+      "ln_p90_abs_uV__EOG-H",
+      "ln_sd_uV__EOG-V",
+      "ln_sd_uV__EOG-H",
+      "ln_slow_power_sum"
+    ],
+    "PVT4": [
+      "mean_rt_s",
+      "fraction_rt_ge_500ms",
+      "sd_rt_s_ddof0",
+      "log1p_completed_responses"
+    ],
+    "student": [
+      "brow_std",
+      "brow_p95_minus_median",
+      "mar_p95",
+      "yawn_fraction",
+      "closed_fraction",
+      "p_closed_mean",
+      "closure_episodes_per_minute",
+      "closure_duration_mean",
+      "closure_duration_p90",
+      "long_closure_fraction"
+    ]
+  },
+  "shuffle": {
+    "seed": 2026,
+    "fallback_count": 0,
+    "mapping_sha256": "ab1ec67b392ce44b7ce2216b9f0468ca0016db37735335e6eadbac1e157bef05",
+    "audit_sha256": "dfc25c841b73335b120dc27e732d72175ee605c5972e402a2ccab2d6ac9e3f5a",
+    "test_EEG": "aligned and unshuffled",
+    "mapping_index": "fit_id by lexicographic allowed people, donor row by sample ID order"
+  },
+  "score_layout": {
+    "outer": "[sample]",
+    "inner": "[outer split index, sample]",
+    "inner_missing": "NaN on outer held-out rows",
+    "teacher_targets": "[student fit scope index, sample], NaN outside its fit people",
+    "probability_hash": "sha256 of contiguous little-endian float64 bytes"
+  },
+  "inner_teacher_errors": "Use fixed 0.5 decision for pre-threshold diagnostics, and per-person Brier.",
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 2026,
+    "unit": "person",
+    "count_delta": "sums on a resample of 13 people with replacement"
+  }
+}

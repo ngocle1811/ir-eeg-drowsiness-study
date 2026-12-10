@@ -1,0 +1,154 @@
+{
+  "protocol_version": 1,
+  "date_planned_local": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "plan_status": "prepared_for_collection",
+  "planned_participants": 1,
+  "cohort": "development_technical_pilot",
+  "goal": "Kiểm bộ ghi webcam mặt và sự kiện PVT tại bàn trên chính người dùng.",
+  "safety": {
+    "seated": true,
+    "driving": false,
+    "sleep_deprivation": false,
+    "stop_if_uncomfortable_or_too_sleepy": true
+  },
+  "camera": {
+    "first_device": "Webcam thường của người dùng, model chính xác chưa biết",
+    "target_device_user_confirmed": "OV5647 NoIR",
+    "target_module_details_status": "unverified",
+    "proposed_start": {
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "distance_cm": [
+        50,
+        70
+      ],
+      "near_eye_level": true,
+      "frontal_offset_deg_up_to": 15,
+      "source": "Thiết lập ban đầu của dự án, điều chỉnh theo ảnh."
+    },
+    "keep_visible": [
+      "hai mắt",
+      "lông mày",
+      "miệng",
+      "cằm"
+    ],
+    "lighting": "Ánh sáng ổn định chiếu mặt từ trước, tránh chói kính và cửa sổ sau lưng."
+  },
+  "modes": [
+    {
+      "id": "camera_check",
+      "duration_s": 120,
+      "role": "technical_only",
+      "sequence": [
+        {
+          "start_s": 0,
+          "end_s": 30,
+          "instruction": "Ngồi như làm bài, chớp tự nhiên, xem nét và khung."
+        },
+        {
+          "start_s": 30,
+          "end_s": 90,
+          "instruction": "Chớp, thử 2–3 lần nhắm 1–2 giây, nhướng mày, há miệng như ngáp, nhìn xuống nhẹ."
+        },
+        {
+          "start_s": 90,
+          "end_s": 120,
+          "instruction": "Trở về tư thế làm bài. Quay mốc quang trong lượt kỹ thuật nếu có."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "duration_s": 60,
+      "role": "technical_only",
+      "instruction": "Làm quen màn hình/phím, kiểm sau khi lưu."
+    },
+    {
+      "id": "pvt",
+      "duration_s": 600,
+      "role": "natural_reaction_measurement_technical_pilot",
+      "instruction": "Nhấn Space khi thấy vòng tròn đỏ. Nhìn màn hình và đáp ứng tự nhiên. KSS 1–9 trước, tùy chọn sau, lưu mốc riêng. Lượt kiểm camera và tập bấm có tệp riêng.",
+      "session_t0": "start_of_main_pvt",
+      "same_session_reference_interval_s": [
+        0,
+        60
+      ],
+      "target_isi_s": [
+        2,
+        10
+      ],
+      "isi_definition": "Ghi chính xác anchor, feedback và timeout từ hiện thực của app. Khoảng 2–10 giây là tham chiếu phương pháp.",
+      "physical_pvt_validated": false
+    }
+  ],
+  "minimum_records": {
+    "video": "Tệp gốc MP4/AVI và số khung trình ghi mở thành công, giữ khung đầy đủ.",
+    "frame_times": "JSONL nối theo chỉ số của từng frame thực ghi, với read_start_ns, read_end_ns và cờ lỗi/bỏ nếu có. Tên key ở đây mô tả ý nghĩa, tương ứng schema thực của bộ ghi.",
+    "pvt_events": "Mốc lập lịch và submit draw, keypress tới ứng dụng, response, false start, timeout, mất tiêu điểm hoặc dừng nếu đo được. Mốc bắt đầu/kết thúc bài chính.",
+    "metadata": "Mã người và phiên, mode và bản app, OS, camera/backend, độ phân giải/fps yêu cầu và thực tế, codec, ánh sáng, kính, màn hình/refresh rate, bàn phím, KSS có thời điểm.",
+    "retain_locally": true
+  },
+  "timing": {
+    "app_clock": "perf_counter_ns",
+    "video_timeline_source": "Lấy thời gian từ mốc recording_origin của bộ ghi và trừ pvt_start_s trên cùng trục. Tính t_model_s = t_recording_s - pvt_start_s cho cả khung và sự kiện.",
+    "camera_timestamp_status": "host read interval, hardware exposure and buffering unverified",
+    "draw_timestamp_status": "submit proxy, physical screen onset unverified",
+    "key_timestamp_status": "OS/app delivery, physical switch onset unverified",
+    "verify": [
+      "Đếm khung giải mã và khung có chỉ số lưu.",
+      "Kiểm thứ tự tăng, các khoảng trống và log lỗi/nhảy thời gian.",
+      "Kiểm mốc kích thích/phím nhất quán và thời lượng của bài chính.",
+      "Thử dấu sáng chung có ID ở đầu/cuối (và giữa nếu có) clip kỹ thuật. Ghi phần lệch và trôi.",
+      "Khi không có dấu kiểm, ghi physical_sync_unverified."
+    ],
+    "for_later_validated_measurement": "Đo trễ/mức dao động do màn hình và bàn phím với thiết bị ngoài trên cấu hình sẽ dùng. Đo lại sau khi đổi thiết bị hoặc cài đặt có ảnh hưởng."
+  },
+  "existing_frozen_endpoint": {
+    "cutoffs_s": [60, 120, 180, 240, 300, 360, 420, 480, 540],
+    "history_s": 60,
+    "future_window_start_after_cutoff_s": 30,
+    "future_window_duration_s": 30,
+    "min_completed_valid_rt_ms": 100,
+    "min_completed_valid_responses": 3,
+    "label": "mean_RT_ms >= 450",
+    "boundaries": "Chỉ nhận lượt có stimulus >= đầu cửa sổ và keypress < cuối cửa sổ. Chọn khung camera trước t từ timeline đã kiểm.",
+    "min_coverage_each_history_half_face": 0.8,
+    "min_coverage_each_history_half_eyes": 0.8,
+    "missing": "Không đủ độ phủ/đáp án được ghi là thiếu. Chưa đối chuẩn thời gian thì các nhãn chỉ dùng thử đường dữ liệu.",
+    "fair_comparison_against_eeg": "Cùng người, camera, đặc trưng và cửa sổ cho mọi nhánh học với/không thầy. Một phiên tự quay không kiểm được lợi ích EEG."
+  },
+  "bridge": {
+    "state": "awaiting_target_nir_capture",
+    "pairing": "Quay đồng thời cùng người, cùng tư thế, ánh sáng và hành động hoặc bài PVT. Hai ống kính gần nhau, cùng tầm cao. Ghi độ lệch vị trí.",
+    "lighting_order": [
+      "Sáng đều, cả hai cùng thấy rõ.",
+      "Ánh sáng yếu với đèn IR phù hợp nếu có.",
+      "Ánh sáng hỗn hợp nếu gần điều kiện triển khai."
+    ],
+    "variables": [
+      "Module, sensor, lens, IR-cut, thiết bị điều khiển, driver",
+      "Khoảng cách, góc, kích thước mặt và hai vùng mắt gốc",
+      "Loại/nhãn bước sóng nguồn IR, bố trí đèn, điều kiện ánh sáng thường",
+      "Độ phân giải, tốc độ khung thực, codec, crop",
+      "Phơi sáng, gain, focus, cân bằng trắng và tự động/manual nếu có"
+    ],
+    "alignment": "Dấu sáng chung nhìn ở cả hai camera, dùng đầu/cuối căn lệch và độ trôi, giữ nhiều dấu giữa để đo sai số độc lập. Dùng mốc cảm biến nếu có và khai báo cụ thể sự kiện vật lý của nó.",
+    "proposed_pair_residual_p95_limit_ms": 50,
+    "pair_residual_limit_scope": "Mục tiêu cho ghép thô tín hiệu IR96 lưới 5 Hz, không phải chuẩn xác thực thời điểm nhắm hay PVT.",
+    "compare": [
+      "Độ phủ mặt/trái/phải/cả hai mắt và phân bố kích thước/mờ/chói.",
+      "Chất lượng IR96 với mốc mở/đóng chấm tay độc lập. So phần giao cả hai thấy được và báo tỷ lệ mất quan sát mỗi thiết bị.",
+      "Độ phủ cửa sổ, chênh điểm và quyết định trên cùng cửa sổ với cùng đáp án. Báo độ đúng cân bằng theo người, bỏ sót, báo nhầm khi đủ lớp và người."
+    ],
+    "heldout_rule": "Thử cầu nối và chọn quy trình trên người phát triển. Khóa pipeline và ngưỡng trước khi mở nhãn nhóm người độc lập. Không dùng dữ liệu giữ kín để sửa preprocessing hay cấu hình."
+  },
+  "decisions": {
+    "capture_go": "File kiểm giải mã được, frame log khớp, mặt/mắt thấy rõ khi ngồi làm bài, và tập bấm ghi đủ mốc.",
+    "proposed_capture_coverage_goal": 0.9,
+    "extract_go": "Ghép đúng khung/thời gian và hợp đồng bộ trích, phút mốc hợp lệ, báo độ phủ và khoảng trống.",
+    "external_score_go": "Cầu nối đạt trên thiết bị/ánh sáng định dùng, đồng hồ/thiên lệch PVT được kiểm và có nhóm người mới giữ kín đủ dữ liệu. Khóa quy tắc trước.",
+    "fail_action": "Giữ dấu vết, sửa nguyên nhân, quay lại đoạn kiểm ngắn trước khi lặp bài 10 phút."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "branches": 23,
+  "expected_branches": 23,
+  "all_have_25_common_sessions": true,
+  "subjects": 13,
+  "person1_in_development": false,
+  "finite_predictions": true,
+  "neural_seeds": [
+    11.0,
+    29.0,
+    47.0
+  ],
+  "neural_fold_files": 117,
+  "head_labels": 18,
+  "head_mapped": 18,
+  "head_in_common_eval": 12,
+  "historical_labels_preserved": true,
+  "source_replication_achieved": false,
+  "model_reload_count": 29,
+  "max_reload_error": 1.1102230246251563e-16,
+  "bootstrap_vectorized_matches_explicit_resampling": true,
+  "all_23_branches_complete": true,
+  "holdout_rows": 69
+}

@@ -1,0 +1,52 @@
+
+5. DỰ BÁO NHẮM MẮT: ĐÃ THỬ, KẾT QUẢ CHƯA ĐỦ
+Tập mới có10.918 thời điểm đủ đầu vào120 giây ở13 người. Chỉ7 người có sự kiện máy đủ điều kiện chấm. Quy tắc máy dùng xác suất mắt cũ, biên hỗ trợ>=0,20, đỉnh>=0,35, đủ liên tục và thời lượng>=1 giây. Đây không phải nhãn ngủ thật hoặc nhắm hai mắt đã được người xác nhận. Nhịp xuất điểm1 giây, khoảng báo trước chính5–10 giây; yêu cầu ít nhất4 mốc dự báo hợp lệ trước mỗi sự kiện. Bỏ vùng đang diễn ra, vùng thiếu quan sát và vùng bảo vệ quanh sự kiện khỏi mẫu âm. Gộp báo gần nhau<=3 giây, mỗi đợt báo khớp tối đa một sự kiện. Một báo dài bắt đầu quá sớm không tự được ghi thành nhiều lần dự báo đúng.
+
+Có69 sự kiện đủ điều kiện với2,258 giờ âm theo quy tắc máy. Camera10 bắt1/69,9 báo không khớp, tương đương3,99 báo/giờ âm máy. Trò học EMG bắt2/69,10 báo,4,43 báo/giờ; cả hai lần bắt thuộc người9. Bỏ người9 khỏi bảng chấm còn0/66 sự kiện, không học lại mô hình trong phép loại người này. Trò học ECG giữ1/69, giảm còn3 báo nhưng chưa chứng minh ổn định. Các khoảng bất định rộng, đối chứng không ủng hộ kết luận thầy giúp chắc chắn. Không so trực tiếp69 này với70 của giao thức cũ: thời gian lịch sử, mức báo trước và điều kiện đủ mốc đã đổi.
+
+Đã giảm yêu cầu xuống báo trước1–10 giây: có92 sự kiện đủ điều kiện; camera10 vẫn1/92,13 báo,5,76 báo/giờ âm máy. Thầy camera dùng mắt trực tiếp bắt5/92, chỉ1 báo, thời gian báo trước trung vị3,72 giây; trò10 học thầy vẫn1/92. Trò học EMG bắt2/92,8 báo,3,54 báo/giờ. Rút khoảng báo trước chưa giải quyết được chất lượng hoặc truyền kiến thức. Thầy dùng chính bộ đọc mắt tạo nhãn máy có thể học sự lặp của bộ đọc mắt; không chứng minh dự báo ngủ.
+
+Ngưỡng chỉ được chọn trong người học với ngân sách5 báo/giờ âm máy và tỷ lệ thời gian bật báo<=20%. Mức thực ở người giữ ngoài có thể cao hơn. Tỷ lệ báo/giờ ở đây chỉ chia cho thời gian được quy tắc máy coi là âm, không phải toàn bộ giờ quan sát, cũng không phải giờ âm đã được người duyệt. Thời gian báo trước tính theo mốc bắt đầu của quy tắc máy, không phải khởi phát sinh lý ngủ.
+
+Nhãn người cũ:38 mốc nhắm mắt đã được người chấp nhận từ gợi ý máy; kiểm trực tiếp tệp thấy26 mốc dài>=1 giây,12 mốc ngắn hơn1 giây. Cả38 đều có trường side=unknown; không tự nâng thành xác nhận hai mắt. Chúng thuộc hai phiên của một người. Không có giờ âm đã duyệt đủ để tính báo nhầm thật. Các ô O2 dài5 giây không phải mốc khởi đầu. Đã kiểm lại60 dấu vân tay nguồn lịch sử, không tệp nào thay đổi; không sửa nhãn hay tự gán âm cho vùng chưa xem.
+
+6. ĐÃ THỬ MỚI, ĐÃ ĐỌC LẠI, VÀ CHƯA BIẾT
+Đã thử mới: bảy nguồn camera mạnh/EEG/EOG/EMG/ECG/PVT/KSS; ba tổ hợp EEG+PVT, camera+EEG, EEG+EOG+EMG; hai đối chứng chất lượng ECG và thứ tự phiên/thời gian; đối chứng thầy xáo và làm mềm nhãn; trò tuyến tính/phi tuyến cùng10 số; chỉ phút thứ hai; tập mở rộng422; tám cách biểu diễn/mô hình camera; thầy trên ứng viên36; hai mức báo trước sự kiện. Đây là ngân sách hữu hạn, không phải mọi thuật toán có thể tưởng tượng.
+
+Đã đọc lại, KHÔNG tính là chạy mới trên120 giây: EEG quan hệ pha, học thêm EEG tương lai làm đáp án phụ, trừ nền EEG và mạng camera nhỏ trong run04 cũ. Báo cáo cũ đã nêu lợi ích nhỏ/không ổn định. Chúng khác đầu vào và giao thức hiện tại; không lấy thất bại cũ để khẳng định bất khả thi cho mọi mô hình. Không có nguồn thầy mới được tải từ mạng hoặc dữ liệu được gửi đi. Công cụ tìm web trả lỗi route_not_found, nên báo cáo không bổ sung trích dẫn nghiên cứu bên ngoài chưa kiểm.
+
+Chưa biết: hiệu quả trên người mới chưa dùng phát triển; nhãn mắt thật đa người và giờ âm thật; độ đúng của ECG so với nhịp chuẩn; khả năng dùng bộ đọc mắt IR trên webcam khác miền; tốc độ/điện năng toàn hệ trên ESP32-P4. Không kết luận EEG vô ích nói chung; chỉ nói các cấu hình đã thử chưa chứng minh lợi ích đủ chắc và đủ tốt cho bài toán này.
+
+7. PHƯƠNG ÁN CÓ THỂ BẢO VỆ TRONG ĐỒ ÁN
+Câu hỏi nghiên cứu nên viết: 'Với camera chỉ được dùng120 giây quá khứ và mốc cá nhân đã có, các nguồn hướng dẫn lúc học có giúp dự báo phản ứng chậm sau30–60 giây trên người giữ ngoài hay không?' Đích nhắm mắt là phần nghiên cứu phụ về điều kiện dữ liệu và giới hạn báo trước. Không dùng điểm KSS để chứng minh dự báo sự kiện.
+
+Đóng góp có căn cứ hiện nay gồm: đường xử lý đúng thứ tự thời gian; tập ghép có kiểm đồng bộ; so cùng người/mốc/đáp án; tách năng lực thầy với năng lực trò; đối chứng xáo và làm mềm nhãn; kiểm tác động mất thứ tự thời gian/mất mắt; chỉ ra giới hạn nhãn và số người. Kết quả âm được báo đầy đủ có giá trị phương pháp, nhưng không thay lời khẳng định mô hình đã đạt chất lượng ứng dụng.
+
+TRONG3–7 NGÀY TIẾP THEO (đề xuất, chưa thực hiện)
+1) Khóa hai nhánh riêng: KSS hiện có; PVT tương lai. Đóng băng toàn bộ kết quả lượt này. Với xác nhận tiếp, tối đa giữ camera10 phi tuyến, camera10 phi tuyến học EEG và camera36 tuyến tính; thêm đối chứng xáo tương ứng nếu kiểm thầy. Không tiếp tục chọn mô hình mới bằng đáp án nhóm xác nhận.
+2) Chọn nhịp30 giây cho PVT, vẫn quan sát120 giây. Báo riêng mốc120 và các mốc sau; kiểm 'mới chuyển chậm' và 'hồi phục', không chỉ tổng đoạn chậm. Các giá trị quá khứ PVT chỉ dùng phân nhóm chấm, không đi vào trò camera khi chạy.
+3) Chuẩn bị thu camera+PVT đồng bộ và kiểm chất lượng khung mặt/mắt trước. Nhóm kiểm camera cuối không bắt buộc đeo EEG nếu mô hình trò đã được học và đóng băng từ dữ liệu EEG có sẵn. Muốn kiểm lại chính thầy EEG thì cần EEG đồng bộ ở nhóm đó. Bản webcam khác loại ảnh cần kiểm chuyển miền, không mặc định kết quả IR còn giữ được.
+4) Nếu làm đích nhắm mắt: chấm liên tục các khoảng đã chọn từ nhiều người, có cả khoảng không sự kiện; hai người đặt mốc độc lập rồi xử lý bất đồng. Ghi rõ hai mắt/không rõ, nguồn thời gian, thời lượng>=1 giây, vùng che mắt/mất mặt và biên không chắc. Nhắm mắt chủ động dùng làm đối chứng hành vi, không thay nhắm do buồn ngủ. Không chỉ duyệt các gợi ý dương của máy rồi coi phần còn lại là âm.
+
+TRONG2–4 TUẦN (kế hoạch xác nhận, chưa có kết quả)
+Tạo nhóm người mới riêng. Một mốc chuẩn bị thực dụng là8–10 người mới và ít nhất50 vùng phản ứng chậm phân bố trên nhiều người; với nhắm mắt cần nhiều người có sự kiện và ít nhất vài giờ âm được chấm đầy đủ. Đây là mục tiêu vận hành ban đầu, không phải tính cỡ mẫu bảo đảm đủ lực thống kê. Dùng tỷ lệ sự kiện quan sát trong đợt đầu để lập tính cỡ mẫu theo người và mức cải thiện muốn phát hiện trước khi mở nhóm xác nhận.
+
+Cổng đi tiếp: chỉ nói thầy giúp nếu trò cùng đầu vào/cùng mô hình tăng đủ mức đã khóa, hơn không thầy, hơn làm mềm nhãn và hơn thầy xáo; khoảng bất định không còn cho phép mức giảm đáng kể; không chỉ do một người; không đổi bằng việc tăng báo sai ngoài mức chấp nhận. Có thể chọn trước mức tăng BA5 điểm phần trăm hoặc tăng bắt mới chậm10 điểm phần trăm với giới hạn báo sai cụ thể; đó là đề xuất tiêu chí, chưa phải mục tiêu đã đạt. Nếu không đạt, kết luận giới hạn truyền kiến thức, dừng thêm tổ hợp thầy trên chính tập kiểm đó.
+
+Với nhắm mắt, cần khóa tối thiểu thời gian báo trước và cách dùng khoảng bất định của biên: báo trước5 giây nên được tính từ mốc khởi đầu sớm nhất còn có thể đúng. Nếu nhãn hoặc giờ âm chưa đủ, tiếp tục thu/chấm dữ liệu; không thay nhãn chưa rõ bằng0 để chạy được mô hình.
+
+8. ĐỌC BẰNG CHỨNG VÀ CHẠY LẠI
+Thư mục gốc kết quả: ir_eeg_poc/outputs/forecast120_research_20261209_run01/.
+- all_comparisons.csv:205 dòng kết quả, gồm lặp lại mốc và các đối chứng; không phải205 thí nghiệm độc lập.
+- pvt, pvt_nonlinear, pvt_first120: ma trận thầy trên tập chung và kiểm phút thứ hai.
+- expanded, pvt_expanded, pvt_expanded_tree: dựng tập mở rộng và kết quả.
+- representation, pvt_rich36: thay biểu diễn camera và kiểm thầy trên ứng viên36.
+- events, events_lead1: nhãn máy, các sự kiện đủ điều kiện, dự đoán, cảnh báo và chia người.
+- Mỗi nhóm có protocol.json, predictions.npz, results.json; các nhóm thầy còn có nested_scope_audit.json, teacher_fit_audit.json và thresholds.json.
+- verification.json/verify.log: kiểm mã và số liệu; statistical_supplement.json: khoảng bất định, phép so có sửa số lượng phép thử, kiểm loại người bắt được sự kiện.
+- label_inventory.json/human_duration_audit.json: nguồn nhãn người và giới hạn.
+- ket_qua_tong_hop.png/svg: hình tóm tắt. code_and_runtime_manifest.json: mã và phiên bản môi trường.
+
+Các khoảng95% là lấy lại mẫu theo toàn người với dự đoán đã cố định,3.000 lần, không học lại mô hình. Chưa sửa việc đã khảo sát nhiều nhánh khi tính khoảng đó. Phép đảo dấu theo người và Holm trong statistical_supplement chỉ là kiểm bổ sung có điều kiện, không xóa ảnh hưởng chọn mô hình sau kết quả hay tái dùng người. Không chọn một ô có p nhỏ rồi gọi nghiên cứu đã xác nhận.
+
+Mã mới ở tools/forecast120_research/. Dùng môi trường Python có sẵn của repo. verify.py chạy lại kiểm mà không huấn luyện lại. Các script huấn luyện từ chối ghi đè predictions.npz. Khi muốn tái lập từ đầu, đặt FORECAST120_RUN_OUT thành một thư mục lượt mới dưới outputs rồi chạy theo thứ tự: prepare_pvt.py; run_pvt.py; run_extensions.py pvt_nonlinear; run_extensions.py pvt_first120; prepare_events.py; run_events.py; run_representation.py; prepare_expanded.py; hai run_extensions cho pvt_expanded và pvt_expanded_tree; run_extensions.py pvt_rich36; run_events.py --lead 1; verify.py; supplement.py; write_report.py. Dữ liệu gốc/cache cục bộ vẫn cần có; đây không phải gói tái lập trên máy trống chỉ bằng mã nguồn.

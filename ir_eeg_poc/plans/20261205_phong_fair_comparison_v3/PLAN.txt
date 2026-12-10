@@ -1,0 +1,81 @@
+KẾ HOẠCH SO SÁNH THẦY–TRÒ VÀ TÌM CẤU HÌNH PHÙ HỢP
+Ngày lập: 05/12/2026. Điều phối, kiểm tra và tổng hợp: Astra.
+Hai hướng triển khai song song: Sol A (nguồn tín hiệu), Sol B (cách học và độ phức tạp).
+
+1. VIỆC LÀM TRƯỚC MẮT
+Lấy lại study_bags.pkl từ Kaggle Version 3: dữ liệu đã trích đặc trưng, khoảng 207 kB. Giữ nguyên nguồn V2 và báo cáo cũ. Kiểm tra đủ 36 phiên, 14 người, 16 phiên KSS thấp và 20 phiên KSS cao; kiểm tra cột, giá trị và nguồn. Dùng thư viện cùng phiên bản đã chạy Kaggle khi có thể. Không phải trích lại video để thử mô hình học trên các bảng số này.
+Trước chạy lớn: kiểm tra tách người, cách trộn nhãn, đạo hàm của mạng, xử lý học chưa hội tụ và tính tiếp từ kết quả lưu. Chạy thử có giới hạn, ước lượng thời gian, rồi chạy đủ người. Mọi dữ liệu thử nhân tạo phải được ghi rõ và không vào bảng kết quả nghiên cứu.
+
+2. BA CÂU HỎI KHÁC NHAU
+A. EEG/PVT có giúp trò không, giúp phiên nào, mức giúp có ổn định không?
+B. Trò ít phức tạp hay nhiều phức tạp được giúp hơn? Đầu, miệng và lông mày đóng góp ra sao?
+C. Trong các lựa chọn định trước, quy trình chọn cách học nào dự đoán người chưa tham gia huấn luyện tốt nhất?
+Không dùng bảng trả lời C để tự khẳng định nguyên nhân A/B. Thử nhiều cấu hình có thể tìm điểm cao tình cờ.
+
+3. QUY TẮC SO SÁNH CHUNG
+- Đơn vị chấm là phiên, không phải khung hình hay đoạn được coi là người độc lập.
+- Mỗi lượt giữ riêng toàn bộ phiên của một người để chấm; lặp đủ 14 người. Bên trong phần huấn luyện chia tiếp ba nhóm người để chọn cài đặt. Người chấm ngoài không tham gia chọn nguồn tín hiệu, cách gom cửa sổ thành đoạn, mức nghe thầy, độ phức tạp, tham số phạt hay ngưỡng.
+- Thầy gán hướng dẫn cho người u trong phần luyện cũng phải được học từ người khác, không có u và không có người chấm ngoài hoặc nhóm chọn cài đặt đang được giữ ngoài.
+- Cùng phiên, thứ tự cột, cách chuẩn hóa, trọng số phiên/lớp và cách lấy dự đoán cả phiên cho các nhánh trong cùng bảng. Ghi bất kỳ khác biệt không tránh được.
+- Dữ liệu kế thừa có hiệu chỉnh cá nhân: trừ nền từ ba cửa sổ đầu của phiên sớm nhất của chính người đó. Không dùng nhãn người chấm để học; vẫn có yêu cầu lấy đoạn nền của người mới. Vì vậy kết quả chỉ áp dụng cho điều kiện có đoạn nền này. Không gọi là triển khai không cần hiệu chỉnh hay cảnh báo sớm theo thời gian thực.
+- KSS là điểm tự đánh giá buồn ngủ cả phiên (thấp <=5, cao >=6). Nhãn suy ra từng đoạn không phải nhãn quan sát thật. Chưa thể từ KSS kết luận thầy nhận đúng từng lần gật.
+- 36 phiên đã được xem kết quả nhiều lần: mọi phân tích mới là thăm dò trên DROZY, cần dữ liệu độc lập để xác nhận kết luận chung.
+- Giữ ngưỡng phân lớp 50% trong phân tích chính. Nếu về sau chọn ngưỡng khác, phải chọn trong dữ liệu luyện và ghi thành thí nghiệm riêng.
+- Tệp lưu kết quả gắn mã băm dữ liệu, mã nguồn, thư viện, cấu hình và nhóm người. Không trộn kết quả khi một thành phần thay đổi.
+
+4. SOL A — NGUỒN TÍN HIỆU VÀ MỨC NGHE THẦY
+Trò chính: hồi quy logistic (mô hình phân loại đơn giản) với đúng 10 đặc trưng dynamic.
+Các nguồn thầy: camera; camera+PVT (bài kiểm tra thời gian phản ứng); camera+EEG (điện não đồ); camera+PVT+EEG.
+Giữ hai nhánh thầy và trọng số mỗi nhánh 1/2 để hạn chế lẫn ảnh hưởng kiến trúc với nguồn tín hiệu.
+Thử gom K=2 hoặc K=4 cửa sổ liên tiếp thành một đoạn và mức nghe thầy beta=25%,50%,75%,100%. beta=0 là không thầy; trong mã gốc alpha=1-beta. Đây là tỷ lệ trộn nhãn, không phải độ chính xác thầy.
+Có mốc không thầy tương ứng từng K, và đối chứng làm mềm nhãn không có thông tin thầy. Không dùng một mốc học cả phiên để tính lợi ích riêng của thầy học từ đoạn.
+C=0,1/0,3/1 là các mức cho phép mô hình linh hoạt khác nhau; được chọn ở ba nhóm bên trong, cùng cơ hội cho từng nguồn.
+
+Đầu ra A1: bảng từng cấu hình K/beta đã định trước; mỗi nguồn trừ đúng mốc không thầy cùng K. Bảng này cho biết kết quả phụ thuộc vào cài đặt ra sao. C có thể thay đổi theo quy trình chọn trong từng nhánh; kết quả là ảnh hưởng của thay nguồn trong quy trình đó, không cô lập mọi cơ chế toán học.
+Đầu ra A2: quy trình tự chọn K, beta, C và nguồn (có lựa chọn không thầy) hoàn toàn trong phần luyện; chấm ngoài một lần cho quy trình đã chọn. Báo tỷ lệ chọn mỗi cấu hình theo người. Đây là ứng viên tìm kết quả tốt, không chọn dòng cao nhất trên bảng chấm ngoài rồi gọi là ước lượng khách quan.
+Đầu ra A3: nối lại phép tái hiện Phong: xác định khác biệt giữa lưới gốc và lưới mới. Muốn quy mức tăng 5 điểm của quy trình Phong cho nguồn tín hiệu, phải chạy biến thể bỏ nguồn trong cùng lưới/cách chọn gốc; không suy trực tiếp từ A1. Cần ghi rõ phần này đã được triển khai/chạy đến đâu.
+
+5. SOL B — ĐỘ PHỨC TẠP, NHÓM ĐẶC TRƯNG VÀ HỘI TỤ
+Giữ cùng 10 đầu vào, so hồi quy logistic với mạng một tầng 4 và 16 nút. Nút là đơn vị tính trong mạng; tăng nút làm mô hình có thể học quan hệ linh hoạt hơn. Không thay số đầu vào khi kiểm tra riêng độ phức tạp.
+Phép chính giữ K=4 cửa sổ/đoạn, beta=50% để đối chiếu lại V2, các cách học none/smooth/camera/PVT/EEG/both. Hướng A kiểm tra độ nhạy K/beta; không chọn cài đặt tốt nhất từ kết quả ngoài của A rồi coi kết quả B là xác nhận độc lập.
+Mọi mạng dùng cùng ba khởi tạo 11/29/47 (ba trạng thái ngẫu nhiên ban đầu), cùng quy tắc chọn C và ngân sách tối ưu.
+Hội tụ: thuật toán đạt điều kiện dừng tối ưu đã đặt. Nếu chạm giới hạn bước, thử tiếp theo quy tắc cố định; nếu vẫn không đạt, ghi nhánh không hợp lệ để kết luận độ phức tạp. Kiểm tra cả lúc chọn C và lúc học mô hình cuối. Không giấu người khó hay lấy trung bình chỉ trên người đã chạy tốt.
+Chạy các phép bỏ nhóm: bỏ đầu/chuyển động, bỏ miệng, bỏ lông mày; so với đủ 10 đặc trưng dưới cùng điều kiện. Đối chiếu phụ 13 và 19 đặc trưng phải ghi là thay thông tin đầu vào, không phải phép thử riêng độ phức tạp.
+Mức được giúp của mỗi trò = điểm có thầy trừ điểm không thầy của chính trò đó. So chênh lệch của hai mức được giúp để kiểm tra giả thuyết trò đơn giản hưởng lợi hơn.
+Độ phức tạp và tham số phạt của các họ mô hình không hoàn toàn tương đương dù dùng cùng tên C. Báo rõ công thức trọng số/phạt và giới hạn của phép so sánh.
+
+6. ASTRA — TỔNG HỢP VÀ SUY LUẬN
+Kiểm tra mã hai hướng, số người/phiên, nguồn, cách tách người, học hội tụ và tính khớp của dự đoán. Chỉ gộp nhánh đủ người và hợp lệ.
+Thước đo chính: độ đúng cân bằng, tức trung bình tỷ lệ nhận đúng KSS thấp và cao. Báo đồng thời số phiên sai, số bỏ sót KSS cao, số báo nhầm KSS thấp; không che đánh đổi giữa hai nhóm.
+Thước đo phụ: AUC (xếp hạng hai nhóm, cao tốt); log-loss và Brier (mức sai của xác suất dự đoán, thấp tốt). Báo bất đồng giữa thước đo thay vì chỉ chọn thước đo có lợi.
+Tính khoảng ước lượng bằng lấy mẫu lại theo người, dùng cùng lượt lấy mẫu cho các nhánh; ghi đây là dựa trên dự đoán giữ ngoài đã có, chưa huấn luyện lại ở mỗi mẫu. Khoảng chứa 0 => chưa xác nhận cải thiện. Nhiều phép so sánh thăm dò không tự thành bằng chứng thống kê chắc chắn; không dùng bootstrap để tự gọi là p-value.
+Với mỗi kết luận phải có: so cặp nào, chênh bao nhiêu, khoảng dao động, sửa phiên nào, làm sai phiên nào, có sát ngưỡng 50% không, có đổi C không, và điều gì chưa biết.
+Chỉ gọi 'tốt nhất trong phạm vi đã thử'; ưu tiên điểm chính, tính ổn định, tỷ lệ bỏ sót và chi phí tính toán. Khi hòa ở bước chọn nội bộ, dùng quy tắc cố định ưu tiên đơn giản, không nhìn người chấm ngoài để phá hòa.
+
+7. CÁC MỐC HOÀN THÀNH
+M0: kế hoạch + dữ liệu nguồn + hai agent được giao việc.
+M1: mã chạy và kiểm tra nhân tạo đạt; phát hiện lỗi tách người/đạo hàm phải sửa trước.
+M2: kiểm tra một phần dữ liệu thật, ước lượng chi phí; thử này không được dùng để đổi lưới nhằm đẩy điểm.
+M3: đủ các người của từng hướng, xuất dự đoán, cấu hình, hội tụ và khoảng ước lượng; nhánh chưa hội tụ giữ trạng thái không đủ điều kiện.
+M4: Astra xuất báo cáo chung và đề xuất bước tiếp theo căn cứ vào kết quả.
+Không đánh đồng hoàn tất M1 với đã có kết quả mới M3.
+
+8. QUY TẮC QUYẾT ĐỊNH LƯỢT SAU
+- Nếu EEG/PVT chỉ giúp ở một K/beta hoặc một vài phiên sát ngưỡng: ưu tiên kiểm tra độ ổn định trên dữ liệu độc lập, chưa tuyên bố nguồn đó luôn tốt.
+- Nếu mạng lớn vẫn chưa hội tụ: sửa quy trình tối ưu theo tiêu chí độc lập với điểm chấm; chạy lại toàn bộ chọn C và fit cuối liên quan.
+- Nếu thầy không giúp: giữ không thầy là ứng viên hợp lệ; nghiên cứu quan hệ nhãn/nguồn, không ép ra kết quả có thầy thắng.
+- Nếu nhóm đặc trưng bị bỏ làm tăng điểm: kiểm tra độ ổn định và chất lượng đo trước khi xóa vĩnh viễn nhóm đó.
+- Muốn giải thích theo sinh lý hoặc chứng minh từng đoạn thầy sửa đúng: cần nhãn theo thời gian độc lập hoặc thí nghiệm bổ sung, không suy từ bảng KSS phiên.
+- Sau khi khóa ứng viên, đánh giá trên tập người/phiên độc lập trước tuyên bố khả năng sử dụng thực tế; chưa có tập đó thì ghi rõ chưa xác nhận.
+
+9. PHẠM VI VÀ TỆP BÀN GIAO
+Mã/plan A: route_a/. Mã/plan B: route_b/. Kế hoạch chung: PLAN.txt.
+Dữ liệu gốc, môi trường và kết quả chạy: thư mục outputs/phong_fair_comparison_v3_20261205, độc lập với V2.
+Gói kết quả gọn chỉ chứa bảng số, cấu hình, nhật ký và báo cáo, không kèm video hay môi trường Python nhiều GB.
+Không cam kết một phần trăm chính xác trước khi chạy. Chất lượng kết quả gồm cả tính công bằng, khả năng chạy lại và giới hạn được trình bày đúng.
+
+ĐÍNH CHÍNH THUẬT NGỮ: K là số cửa sổ liên tiếp gom thành một đoạn, không phải số đoạn chia đều của phiên. Cửa sổ dài 60 giây, bước 30 giây: K=2 thường phủ 90 giây, K=4 thường phủ 150 giây; phần dư gộp vào đoạn cuối. Với phiên điển hình, K4 cho khoảng bốn đoạn, nhưng không cố định bốn đoạn cho mọi phiên.
+
+TRIỂN KHAI BỔ SUNG CẦU NỐI PHONG (ASTRA)
+legacy_ablation.py giữ 18 cấu hình thầy gốc, cách chọn lồng nhau bỏ từng người của verify.py. Chạy bốn nhánh: nguyên gốc, bỏ PVT, bỏ EEG, bỏ cả hai. Bỏ bằng đặt toàn bộ cột của nguồn đó về hằng số 0 sau hiệu chỉnh, giữ số nhánh thầy và số cấu hình. Nhánh chỉ nhận nguồn đã bỏ sẽ chỉ còn dự đoán hằng theo phần luyện; đây là phép bỏ thông tin trong quy trình gốc, khác phép thay bằng camera ở Sol A. Mọi nhánh được chọn lại cấu hình trên dữ liệu luyện. Điểm gốc phải đối chiếu lại 89,375% trước diễn giải các mức thay đổi.
+check_input_replay.py đã xác nhận dữ liệu+nhãn+nguồn khớp mã kiểm tra Kaggle; học lại bằng cấu hình đã chọn trước tái tạo đúng 84,375% và 89,375%, chênh xác suất tối đa dưới 3e-15. Đây là kiểm tra khả năng chạy lại, không phải lượt chọn mô hình mới.

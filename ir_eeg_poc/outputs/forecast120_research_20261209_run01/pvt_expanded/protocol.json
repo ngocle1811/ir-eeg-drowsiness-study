@@ -1,0 +1,16 @@
+{
+  "status": "locked_before_followup_fit",
+  "reason": "Primary same10 logistic is weak; test model capacity or first120 train/eval matching",
+  "exploratory_amendment": true,
+  "teachers": [
+    "PVT",
+    "KSS",
+    "NUISANCE"
+  ],
+  "student": "logistic",
+  "tree": "ExtraTreesRegressor256 depth4 leaf6, same10, fixed recipe; soft targets same rows",
+  "policy": "same FPR<=.20 inner3; no new tuning",
+  "cohort": "expanded422",
+  "alpha": 0.25,
+  "limits": "Followup motivated by primary findings; repeated exploratory use, not confirmation"
+}

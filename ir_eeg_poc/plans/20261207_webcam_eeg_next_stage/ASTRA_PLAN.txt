@@ -1,0 +1,113 @@
+CẬP NHẬT: xem DA_LAM_TRUOC_KHI_CO_NHAN.txt trước; các đoạn dưới mô tả kế hoạch và bằng chứng trước lượt chuẩn bị mới.
+
+KẾ HOẠCH ĐÃ TRIỂN KHAI: WEBCAM, OV5647 NoIR VÀ THẦY EEG
+Astra tổng hợp · 07/12/2026 · Buổi thử dự kiến 08/12/2026
+
+VIỆC TRƯỚC MẮT
+Ngày mai bạn tự quay khoảng 15–20 phút để kiểm cách thu. Mở MO_QUAY_WEBCAM_PVT.cmd ở thư mục D:/test_cam.
+Đọc QUAY_NGAY_MAI.txt: kiểm camera 2 phút, làm quen bấm 1 phút, PVT chính 10 phút. Mỗi lượt lưu riêng.
+Đã xác nhận camera đích là OV5647 NoIR. Hiện quay bằng webcam màu. Người quay thử là bạn và thuộc nhóm phát triển.
+Không cần EEG ở người kiểm trò camera. EEG chỉ cần nếu thu để học/kiểm thầy hay nghiên cứu sinh lý mới.
+
+CÁCH GHÉP CÁC HƯỚNG
+Ba Sol làm các phần có thể chạy song song; Astra giữ chung định nghĩa, rà bằng chứng và quyết định thứ tự.
+Không ghép điểm KSS cả phiên, phản ứng PVT tương lai và sự kiện nhắm mắt vào một bảng độ chính xác.
+
+Nhánh A — Chuẩn bị dữ liệu người mới và khác biệt camera
+Sol C nghiên cứu camera/nhãn/đồng bộ. Astra viết bộ thu local và bộ kiểm tệp.
+Đã làm: kịch bản cụ thể; bộ ghi webcam + sự kiện PVT trên cùng đồng hồ máy; nhật ký từng khung; dấu sáng phần mềm ở lượt kỹ thuật; lưu riêng KSS đầu/cuối; kiểm dữ liệu giả lập.
+Chưa làm: bật webcam thật, thu người thật, kiểm tốc độ vật lý màn hình/phím/cảm biến, hay đo độ chính xác trên người mới.
+Đầu ra: sol_camera/, tools/webcam_pvt_capture/, QUAY_NGAY_MAI.txt, capture_checks*.json.
+
+Nhánh B — EEG và KSS theo phiên
+Sol B thực thi kiểm lại dự đoán đã lưu của 36 phiên/14 người. Lượt kiểm ban đầu không học lại. Cập nhật sau đó xuất một lô mô hình với công thức cố định, không tìm tham số mới.
+Phép so cùng cách học: không thầy và camera+EEG cùng 86,875% độ đúng cân bằng.
+Phong đủ nguồn 89,375%; bỏ EEG 86,875%; chỉ một phiên 9-2 đổi quyết định.
+Bỏ người 9 khỏi bảng chấm dự đoán đã lưu, cả hai cùng 88,542% trên 34 phiên/13 người.
+Đây là kiểm độ nhạy của kết quả cũ, không phải học loại người 9 khỏi mọi lượt, cũng không phải kết quả độc lập.
+Quyết định: chưa mở lưới học EEG mới. Hoàn thiện hồ sơ cặp mô hình/đối chứng trước phép xác nhận.
+KSS trước bài dùng cho câu hỏi tương tự Phong/DROZY ở cấp phiên; KSS sau bài lưu riêng để mô tả.
+Nếu muốn hỏi “trạng thái ngay cuối bài”, phải khóa một bài riêng; không chọn thời điểm có điểm đẹp hơn.
+Đầu ra: sol_kss/KSS_REVIEW.txt và KSS_EVIDENCE.json; xem cập nhật kiểm kê mô hình trong các tệp này.
+Đã tìm và kiểm gói M0–M3 xuất trước đây. M1 dùng thầy camera + PVT, không dùng EEG.
+Cặp M1/M0 có thể kiểm đường chạy khi dữ liệu phù hợp; không được dùng chênh lệch của nó để chứng minh đóng góp EEG.
+Cập nhật 07/12: đã có tám bản xuất KSS cùng cấu hình, năm công thức đầu ra khác nhau. Xem DA_LAM_TRUOC_KHI_CO_NHAN.txt; chưa có độ đúng mới.
+
+Nhánh C — EEG quanh sự kiện và cảnh báo trước
+Sol A kiểm các nhãn người chấm, dấu vết mắt/EEG/EOG và đường video đang có; tạo gói chấm độc lập.
+Đã làm phần kiểm kê và chuẩn bị; nhãn O2 cũ theo đoạn không tự là thời điểm bắt đầu nhắm mắt/ngủ.
+Người chấm hành vi phải xem video và ghi mốc mà không thấy EEG, điểm máy hoặc nhãn cũ. Cần hai người chấm độc lập.
+Khóa nhãn hành vi rồi mới đối chiếu EEG và EOG (tín hiệu điện do mắt).
+Nhãn bị tập trung vào một người chỉ cho phép kiểm cách làm, chưa đủ kết luận tổng quát.
+Đầu ra: sol_event/; gói đưa người chấm phải tách khỏi khóa nhãn cũ do Astra giữ.
+Đã chuẩn bị 33 đoạn thuộc 18 phiên/13 người, tổng thời lượng phát khoảng 28 phút 29 giây mỗi người chấm.
+Trong nguồn nhãn 5 giây cũ, 87/88 đoạn O2 thuộc người 4. Đây không phải 88 sự kiện khởi phát độc lập.
+Gói này chưa có giờ âm hay mốc sự kiện được hai người xác nhận. Giữ chi_dieu_phoi riêng; chỉ giao cham_mu cho người chấm.
+
+THỨ TỰ ĐI TIẾP VÀ ĐIỂM DỪNG
+1. Buổi quay của bạn: kiểm dữ liệu thu.
+   Đọc được video, số khung giải mã khớp nhật ký, không thiếu phần đầu/cuối bài; kiểm khoảng trống khung và phản ứng.
+   Xem được mặt/mắt/lông mày/miệng. Mức 90% giây nhìn rõ là mục tiêu sàng lọc thực dụng, không phải chuẩn khoa học.
+   Nếu lỗi: sửa đúng khâu thu và quay lại đoạn kiểm 2 phút; không cần làm lại cả nghiên cứu.
+   Nếu đạt: dùng phiên này để kiểm bộ trích trên RGB và cách ánh xạ thời gian. Chưa báo BA hoặc “bắt buồn ngủ tốt”.
+
+2. Kiểm thay đổi do loại camera trước khi quy lỗi cho mô hình/thầy.
+   RGB là ảnh màu của ánh sáng nhìn thấy; NIR là hồng ngoại gần. Chuyển ảnh RGB thành xám không tạo dữ liệu NIR.
+   IR96 là bộ đọc mắt đã học ảnh hồng ngoại. Chạy được trên ảnh xám webcam chưa chứng minh nó đọc mắt đúng.
+   Giữ ảnh gốc. Chấm một tập mắt mở/đóng/không thấy rõ đã chọn trước từ clip kỹ thuật, kiểm bộ trích và điểm IR96.
+   Nếu mắt RGB đọc sai rõ: ưu tiên sửa vùng cắt/độ nét/ánh sáng hoặc kiểm bộ đọc RGB đã có trên nhóm phát triển.
+   Chưa đưa tín hiệu mắt chưa đạt vào so thầy rồi kết luận EEG làm hỏng hệ thống.
+
+3. Khi có OV5647 NoIR: thu cặp cầu nối.
+   Cùng người, cùng lúc, cùng bài; đặt hai camera gần nhau, nhìn rõ mắt ở cả hai.
+   Có các dấu sáng chung và mốc từng khung để kiểm lệch/trôi đồng hồ. Phần log chung không thay cho đo trễ vật lý.
+   Một cặp sáng thường giúp tách ảnh hưởng bộ thu; điều kiện ít sáng với đèn IR kiểm riêng hoàn cảnh dùng.
+   Ghi hãng module, ống kính, đèn, khoảng cách, phơi sáng; thông số cảm biến không bảo đảm tốc độ ghi thực.
+   So tỷ lệ nhìn được mặt/mắt, sai số đọc mắt, độ phủ dự đoán, rồi mới so đầu ra cuối trên cùng khoảng thời gian.
+   Tối mà webcam không thấy mắt được tính là mất quan sát; không gán “tỉnh”.
+
+4. Thực hiện nhánh sự kiện trên dữ liệu sẵn có trong lúc chờ thiết bị.
+   Hai người chấm mù gói đã chuẩn bị. Giữ cả giờ không có sự kiện và đoạn không rõ; không chỉ chọn ca mô hình đoán sai.
+   Chấm thời điểm bắt đầu/kết thúc nhắm liên tục; thống nhất định nghĩa trước khi chấm.
+   Bất đồng được giữ riêng rồi phân xử. Chỉ sau khi khóa nhãn mới kiểm EEG/EOG quanh cùng sự kiện.
+   So camera, EOG, EEG không kênh trán và EEG đã xáo tương ứng; không lấy EEG làm đáp án rồi dùng EEG chấm lại chính nó.
+   Nếu mốc không tin cậy hoặc chỉ một người đóng góp phần lớn sự kiện: dừng ở kiểm giao thức, cần thêm nhãn/người.
+   Nếu EEG có thông tin bổ sung qua đối chứng: Astra khóa một phép học mới với cùng trò và ngân sách; giữ nhãn gốc/làm mềm/EEG xáo/EOG.
+   Khi có sự kiện bắt đầu đáng tin, dùng một mốc chính báo trước 10 giây như điểm nghiên cứu tham khảo.
+   Nhắm ≥1 giây trong nghiên cứu tham khảo là sự kiện hành vi, không đồng nghĩa đã xác nhận ngủ bằng EEG.
+   Đo sự kiện bắt được, số giây báo trước, báo nhầm mỗi giờ và báo lặp; tách cảnh báo sớm với báo nhắm đang diễn ra.
+
+5. Kiểm độc lập sau khi khóa.
+   Người khác chưa dùng để sửa cách ghi, bộ trích, mô hình hoặc ngưỡng. Tất cả phiên cùng người nằm một nhóm.
+   Khóa riêng định nghĩa KSS, PVT hoặc sự kiện; cùng đầu vào/thời gian/cách xử lý thiếu dữ liệu cho hai trò.
+   Ưu tiên ít bỏ sót: tiêu chí so chính dự kiến là tăng tỷ lệ bắt ít nhất 5 điểm phần trăm mà BA không giảm.
+   BA là trung bình tỷ lệ nhận đúng hai lớp. Tiêu chí này là lựa chọn dự án, không phải chuẩn hệ thống an toàn.
+   Chốt mức tuyệt đối và cỡ mẫu sau thử kỹ thuật, trước mở đáp án nhóm xác nhận; không bê mẫu số 51/197 từ DROZY sang.
+   Cần đủ người có hai loại đáp án; một phiên chỉ tỉnh không đo được độ nhạy. Báo khoảng bất định lấy mẫu theo người.
+   EEG+PVT phải hơn PVT cùng cách học mới quy được phần tăng cho EEG.
+   Không chọn nhiều mô hình/ngưỡng trên lô kiểm rồi gọi kết quả tốt nhất là xác nhận độc lập.
+
+NẾU KẾT QUẢ TIẾP THEO TỐT / CHƯA TỐT
+Cách thu tốt, điểm mắt tốt -> khóa bước trích rồi chạy dự đoán đã khóa; ghép đáp án sau, không học trên đáp án lô cuối.
+Cả trò có/không thầy cùng giảm -> kiểm thay đổi camera, thời gian, nền cá nhân, trạng thái mất mắt trước.
+Chỉ trò có thầy giảm -> kiểm thầy đúng đích và khả năng thông tin EEG truyền được sang camera; chỉ thử một thay đổi có lý do trên phát triển.
+EEG có ích riêng ở KSS -> giới hạn kết luận ở nhận biết trạng thái cấp phiên; chưa nói đã báo trước giấc ngủ.
+EEG chỉ giúp mạng yếu, chất lượng còn thấp -> giữ kết quả thăm dò, không đổi mục tiêu để gọi là thành công.
+EEG/PVT ghép tốt nhưng không hơn PVT -> ghi lợi ích chưa được quy cho EEG.
+EEG qua đối chứng và chất lượng đủ -> giữ bản đó, kiểm thêm người/điều kiện rồi mới tối ưu tốc độ, bộ nhớ và điện năng.
+
+GIỚI HẠN CỦA LƯỢT TRIỂN KHAI NÀY
+Chưa có người mới được chấm, không có điểm độ chính xác mới. Không học lại mạng mắt, không dò tham số EEG.
+Các kiểm tự động bộ thu dùng dữ liệu giả lập và video tổng hợp trong thư mục tạm, không dùng video của bạn.
+Đã chuẩn bị mã/tài liệu; việc thu thật và hai người chấm hành vi là phần phụ thuộc tiếp theo.
+Không cần chờ UL-DD mới làm các việc trên. Nếu được cấp, UL-DD dùng cho KSS riêng; KSS mỗi 4 phút không thay đáp án PVT tương lai.
+
+NGUỒN VÀ HỒ SƠ
+sol_camera/source_evidence.json: nguồn hãng camera và bài phương pháp.
+sol_camera/CAMERA_TRANSFER.txt: khác biệt ảnh, độ trễ và phép so cặp.
+sol_kss/KSS_EVIDENCE.json: phép chấm cũ, cùng người/cùng phiên và kiểm bỏ người 9.
+sol_event/bang_chung_kha_thi.json: khả năng nhãn, đường dữ liệu và giới hạn sự kiện.
+https://www.raspberrypi.com/documentation/accessories/camera.html
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3079937/
+https://pubmed.ncbi.nlm.nih.gov/32556295/
+https://proceedings.mlr.press/v226/makowski24a.html

@@ -1,0 +1,50 @@
+BỘ GHÉP THỜI GIAN WEBCAM VÀ PHẢN ỨNG
+Chuẩn bị ngày 07/12/2026 cho lượt tự quay 08/12/2026
+
+Việc dùng được ngay
+
+Sau khi bộ ghi lưu xong một phiên, adapter.py đọc video và các nhật ký để chuẩn bị danh sách khung hình cùng những khoảng phản ứng có thể tính được. “Trục thời gian” ở đây là thời gian của từng khung và thao tác tính từ lúc bài chính bắt đầu. Mô hình đọc khuôn mặt/mắt có thể dùng danh sách này ở bước sau. Bộ chuyển chưa chạy nhận diện hoặc chấm mô hình.
+
+Chạy tại D:\test_cam bằng PowerShell, thay DUONG_DAN_PHIEN bằng thư mục phiên đã lưu và chọn một tên tệp đầu ra mới.
+
+& .\ir_eeg_poc\.venv\Scripts\python.exe -B -X utf8 .\ir_eeg_poc\tools\webcam_timeline\adapter.py 'DUONG_DAN_PHIEN' --verify-video --output 'DUONG_DAN_TIMELINE_MOI.json'
+
+--verify-video giải mã tệp video đã có để đối chiếu số khung với nhật ký. Nếu bỏ tùy chọn này, vẫn có kế hoạch ghép theo giờ ghi nhưng trạng thái liên kết với video là chưa kiểm. --output tạo tệp mới hoàn chỉnh và từ chối ghi đè tệp cũ.
+
+Đầu vào cần session.json, events.jsonl, frame_times.jsonl và face.mp4, hoặc tên .mp4/.avi đã ghi rõ trong metadata của bộ thu. session_final.json hoặc capture_complete.json giúp xác nhận phiên đã đóng. Dữ liệu thiếu vẫn được mô tả trong kết quả, với cờ hạn chế sử dụng. Một phiên dừng ở giây 150 có thể còn phần đầu hoàn chỉnh để nghiên cứu. Khoảng tương lai kết thúc sau giây 150 giữ đáp án null, tức chưa có giá trị.
+
+Quy tắc thời gian đã thực hiện
+
+1. Mốc gốc recording_origin là origin_monotonic_ns trong session.json. Mốc bài chính là sự kiện pvt_started. Ví dụ máy bắt đầu ghi lúc 100 giây và bài bắt đầu lúc 102 giây, khung ở 107 giây nằm tại giây 5 của bài. Adapter xuất pvt_start_s=2 và dùng (mốc nguồn − mốc bài)/1.000.000.000. Mọi so sánh biên dùng số nguyên nano giây trước khi hiển thị thành giây. Bài tập cũng dùng pvt_started, còn lượt kiểm camera dùng task_started.
+
+2. Kế hoạch mặc định lấy 5 mốc mỗi giây, cách nhau 0,2 giây. Mỗi mốc chọn khung gần nhất đã được đọc xong ở hoặc trước mốc đó. Chênh lệch tối đa 0,2 giây. Nếu khung đó đã được chọn một lần thì mốc sau không nhận lại khung ấy. Chỗ thiếu hình, khoảng cách khung quá lớn hoặc lỗi thứ tự được lưu rõ. Không nội suy thêm hình. Tốc độ 30 hình/giây ghi trong MP4 không được dùng để tạo giờ thu.
+
+3. read_end_ns cho biết lúc phần mềm nhận xong khung. Thời điểm camera phơi sáng thật vẫn chưa biết. Với mỗi ứng viên, kết quả giữ thời gian thực trong nhật ký, sai lệch có dấu, độ lớn sai lệch, độ dài thao tác read và cờ read kéo dài hơn 0,2 giây. Một khung ảnh có chỉ số mới trong tệp chưa bảo đảm phần cứng đã chụp một ảnh vật lý mới. Bộ chuyển chỉ bảo đảm không lặp lại cùng chỉ số khung khi lập kế hoạch.
+
+4. Các cửa sổ PVT có t=60,120,…,540 giây. Lịch sử dùng [t−60,t), mốc phiên dùng [0,60) đang làm bài. Đáp án dùng [t+30,t+60). Chỉ nhận lượt kích thích xuất hiện từ đầu cửa sổ, phản ứng hoàn tất trước cuối cửa sổ và thời gian phản ứng ít nhất 100 ms. Bộ ghi quy định hết hạn ở 10 giây, nên phản ứng từ mức đó trở lên bị loại dù tệp cũ lỡ đánh dấu hợp lệ. Cần ít nhất ba lượt hoàn tất hợp lệ. Trung bình từ 450 ms được gán mục tiêu thử bằng 1, thấp hơn là 0. Thiếu dữ liệu hoặc có gián đoạn ảnh hưởng thì giữ cả giá trị trung bình và mục tiêu là null.
+
+5. Lượt hết hạn bấm vẫn có trong events và future_timeout_count. Nó không được thay bằng phản ứng 0 ms hoặc điểm “tỉnh”. Nếu vẫn có ba lượt hợp lệ khác thì trung bình chỉ tính trên các lượt hoàn tất ấy. Bởi vậy bảng này mô tả mục tiêu phản ứng đã định của dự án, có thể bỏ qua các lần hoàn toàn không đáp ứng. Khi thiếu kết quả của một kích thích, khoảng có thể chứa phản ứng đó được đánh dấu chưa rõ. KSS là điểm buồn ngủ tự báo, còn khởi phát ngủ là một đích khác. Bộ chuyển giữ nhật ký gốc và không suy ra hai loại đáp án đó từ phản ứng bấm.
+
+6. Nhật ký focus_change trong khi làm bài có thể là chuyển ô nhập hoặc chuyển ứng dụng. Phiên bản bộ ghi hiện chưa có cặp mốc xác nhận trở lại. Lựa chọn thận trọng của bộ chuyển là loại phần còn lại từ mốc ấy. focus_change trước lúc bài bắt đầu được giữ như sự kiện chuẩn bị. focus_lost, lỗi camera hoặc lỗi ứng dụng cũng tạo khoảng loại. Quy tắc này có thể loại nhiều dữ liệu hơn cần thiết. Chưa tự suy thời điểm hồi phục từ một khung hình mới hoặc cú bấm kế tiếp.
+
+Những trường main cần dùng
+
+• timebase cung cấp recording_origin_ns, task_start_ns, pvt_start_s và observed_task_end_ns. Nếu thiếu mốc duy nhất, trường tương ứng là null.
+• frames và events giữ các dòng nguồn, thêm task_s. sources ghi tên, kích thước và SHA256, tức mã kiểm nội dung, của các nhật ký. video có kết quả giải mã và mã kiểm video khi bật --verify-video.
+• sampling_plan cho từng mốc có target_ns, candidate_frame_index, frame_host_ns, frame_task_s, signed_mismatch_ns và absolute_mismatch_ns. selected=true cùng sample_frame_index là khung được chọn một lần. Một candidate có thể xuất hiện lại để giải thích lỗi nhưng sample_frame_index sẽ là null nếu đã dùng. within_tolerance chỉ trả lời sai lệch giờ có nằm trong mức 0,2 giây hay không.
+• invalid_intervals và frame_gaps giữ vùng gián đoạn và khoảng trống. events_integrity_ok và frames_integrity_ok kiểm cấu trúc, mốc và thứ tự nguồn. Xem issues trước khi dùng.
+• future_pvt_windows chứa n_completed_responses, response_event_seqs, mean_future_rt_ms, candidate_target_mean_rt_ge450 và target_available. “Candidate” nghĩa là đáp án thử theo giờ phần mềm hiện có, chờ đối chuẩn thiết bị trước nghiên cứu độc lập.
+• history_sampling và reference_sampling cho biết các chỉ số khung trong lịch sử/phút mốc. selected_grid_fraction là số mốc có khung riêng hợp lệ chia tổng mốc mong đợi. Ví dụ một nửa 30 giây mong đợi 150 mốc ở 5 Hz, có 120 khung dùng được thì phần này đạt 80%. Đây là kiểm bước ghép thời gian của dự án. Khả năng nhìn rõ mặt/mắt cần được đo sau khi chạy bộ trích.
+• history_frame_plan_ready yêu cầu giải mã khớp, mốc hợp lệ, mỗi nửa 30 giây và phút mốc đủ ít nhất 80% mốc có khung, cùng khoảng đó không bị loại do gián đoạn. candidate_pair_ready_for_feature_checks=true nghĩa là có thể đưa cặp lịch sử/đáp án thử sang bước kiểm đặc trưng. Chưa được xem đó là cửa sổ dự đoán hợp lệ của mô hình. Cần tiếp tục kiểm thấy mặt, hai mắt, lông mày, miệng và đúng định nghĩa bộ trích đã khóa.
+
+Giới hạn cần giữ khi tích hợp
+
+Mọi đầu ra thuộc technical_development, tức dữ liệu dùng phát triển và kiểm cách thu. external_validation_eligible luôn false vì chưa đo trễ vật lý và khả năng chuyển giữa webcam với OV5647 NoIR. Chưa có thí nghiệm trên người mới được chấm ở bước này. Chế độ kiểm camera và tập bấm có timeline riêng, future_pvt_windows để rỗng. Động tác diễn trong lượt kiểm phục vụ kiểm hình.
+
+Lưới 5 Hz phù hợp để chuẩn bị nhánh mắt IR96 hiện có. Bộ trích khuôn mặt và cách tổng hợp đặc trưng của mô hình đã khóa có quy tắc riêng, trong đó độ phủ mặt ban đầu được tính trên nhịp khác. Không đưa tỷ lệ mốc 5 Hz vào thay cho tỷ lệ nhìn rõ mặt/mắt cũ. Bước này chưa thay đổi định nghĩa đặc trưng và chưa xuất features.npz.
+
+Có thể gọi từ Python bằng build_timeline(session_dir, verify_video=True) trong tools/webcam_timeline/adapter.py. Dữ liệu kết quả chỉ gồm các kiểu JSON. Hàm save_new_json(path, result) lưu kết quả. Kiểm hồi quy bằng lệnh sau, dùng toàn bộ dữ liệu giả trong thư mục tạm.
+
+& .\ir_eeg_poc\.venv\Scripts\python.exe -B -X utf8 .\ir_eeg_poc\tools\webcam_timeline\verify_timeline.py
+
+Bằng chứng chạy được lưu trong TIMELINE_CHECKS.json cùng mã kiểm adapter. Kiểm bao gồm tốc độ khung thay đổi, lặp ứng viên khung, biên cửa sổ/phản ứng, phiên dừng sớm, log trống/hỏng, focus, hết hạn bấm, thiếu kết quả kích thích, giải mã MP4 giả và đường chạy CLI. Các kiểm này không kích hoạt camera.

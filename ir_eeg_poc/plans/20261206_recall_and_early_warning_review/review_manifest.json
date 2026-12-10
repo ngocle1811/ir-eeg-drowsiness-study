@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-06",
+  "status": "revised_brow_mouth_eye_fast_iteration",
+  "active_plan": "KE_HOACH_RUT_GON.txt",
+  "scope": "planning_only_no_new_training",
+  "files": [
+    {
+      "file": "DOC_TRUOC.txt",
+      "bytes": 1470,
+      "sha256": "de6dba8c6a56ddb551d8750484ba6da10b1650fad4a02ed0e3c7903dc0347118"
+    },
+    {
+      "file": "KE_HOACH_RUT_GON.txt",
+      "bytes": 6676,
+      "sha256": "d01a167b85dae91b7ad2a2b2dbb6d67d4f842534c5914b79231c28c36c1a7d4f"
+    },
+    {
+      "file": "PLAN_TONG_HOP.txt",
+      "bytes": 29734,
+      "sha256": "8fb8a658b95757331c67514125638e83cd53a71d0603a6fcf314b0725f0a476b"
+    },
+    {
+      "file": "SOL1_CAMERA_HISTORY.txt",
+      "bytes": 22283,
+      "sha256": "fab5eade4fb22b5534ab904066104528439fef9820ca6fa55f0f911aa86b1900"
+    },
+    {
+      "file": "SOL2_TEACHER_HISTORY.txt",
+      "bytes": 23306,
+      "sha256": "3c84bfb1970c8714b24ad13050aa78667bfa7d5ab022bcc1fd57136f14655449"
+    },
+    {
+      "file": "SOL3_RESEARCH.txt",
+      "bytes": 21369,
+      "sha256": "b57b8578f79069b194445daed1e53c6ee4d4065a21a10bade53e36fe40fd26bd"
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "status": "passed",
+  "dataset_sha256": "2b4e80009f01f8620798715d03384b679a8cd30871f7f43f4805465652d66d6c",
+  "source_sha256": {
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\dataset.npz": "bebf4057516ba3d48d21e74678669d43575d2de1551dabb48ec916fc7ee4d23c",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\code\\build_dataset.py": "8b72faf877da6c599a9d37f62711732aee7ed097f27ff1fb64dff12abd587d98",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\dataset_signature.json": "4cbbb7186393fe1d482c5e2414b90837233a7a1d835b7ed2be67808b8a2c136d",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\dataset_sources.json": "e4519b66bc5b6109f38c3036a9457dfe1dc6eb1790eb41793cca41481ed548af",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\10-1.npz": "908d4090a9a26a3bf8d9a6e6b67c775cc7cc17492d8e8df746bdf573c1b29e1b",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\10-1.npz": "18c6e8ec03b1fdc70a324017222164378ef8576fd2bbee030c9226dd6eb99866",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\10-3.npz": "2a44e308e12dbabba3682b3670197fd3af1739f939facfd32a5a18919d705baa",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\10-3.npz": "c1e93ce3f93196b1d22a40289bc04bfbd9c25cae973ed4d092b388d6f22beeae",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\11-1.npz": "b717e8eed03089f52dc3a4d1cdf186a730ec6cbf1466fe3da8a271d95c7fff7c",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\11-1.npz": "2dd159a7b3a21efd526e038fe9dc11ed6bed0cb7101a29d4ba31e67ad265830b",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\11-2.npz": "788097dd6449a57e8df1e98ad15c3702eeb9f42407dfe88c9b888033cd7ab35e",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\11-2.npz": "4b32ff20a8164fdfd8e872723c868b577bbbd5b768ce012e0950e151633c2abb",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\11-3.npz": "30307cd1dd95a55e7e677ca36b0acc032f6c1a47c1a1c1b1d87b8040ea69b13b",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\11-3.npz": "7b17c7cb6e4b087ddf3b1438af53406572754db724d976a402887d796699cced",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\12-1.npz": "628d44ed127375e6894044fab603ee23e73857630d281f54dc1e9343bb2c0457",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\12-1.npz": "6bde39a090d44ebe97cf2074b1deb10f279dc29aa6acef1543d8afa7282eee55",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\13-1.npz": "f4701060944625820e1712698477b7b9e9a18f13c7ddb211b5ac64a7939f65f3",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\13-1.npz": "68104126a55e9dc598752fba0ed44751bc53d4cadc62413a7a7bd15d5875886e",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\13-2.npz": "9d7853cbc437aeeca3097e4508a2ce4a297d79744056b3436b681f8cc924e8ef",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\13-2.npz": "81f0b11f92301edbf07fce3235425408a4f253aa2eb56d4ccf5ebe682edda80d",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\14-1.npz": "712054ca4903561bd1a68a03216d845b2f0eb765af70c6062cddd29c4288ef4d",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\14-1.npz": "d74e1bf161f36f767f6021e6c6c4adbe7e497e7df73db21fc803fa385eae0bdc",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\14-2.npz": "7e4b3c16a1d11b9303961736eb7ef72354f494d00c0f77ff69b5322d099b8125",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\14-2.npz": "600b09b6e9736f4f451242b3b0fa12971ec91ca5bd02a140b539a8400bd6be59",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\14-3.npz": "92a3957ae201c9d29b9f473ec170217cda4355f855d6829825ff5eefa832a68a",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\14-3.npz": "8311247891250fdf014af325f3d27e3903773723505894654f40349a5c1156a4",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\2-1.npz": "d872ac4fdca3c2e021528c8dadef12ab9457a7f22d989c4d47ff8a9128a84b09",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\2-1.npz": "8ec331ad283d8baf846d1c6cdff9ea137228df0cc445715fe5d7919ee6714d09",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\2-2.npz": "e25f284d39a086a1cd3fcc5f4eea669009c5a0e90c47334c4ddd5dbdb0a18b5e",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\2-2.npz": "75a7166001e35628e214811bdf8152a3472d3e3ebe6c7e98372ccc4b6fff5cd9",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\2-3.npz": "ce2c625f1997c0ff576e191e76ad46c36b577050985a7da311794efc33156c2b",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\2-3.npz": "ac9f465e01ee8ef47ca5c9349cb57562a00a866cca4fdaa14757832655200ef5",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\3-1.npz": "5347241f0922beb552c2807ddc48129263706d1e11aa278ea8f6d3ac3ddbc040",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\3-1.npz": "a05d653f17e229cf6f0db4651f19a9aabe4dafdfcaf6503045927de38ee8b40d",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\3-2.npz": "7b143f9a242c233d7cf772d1b0b55f319cf5e0ab26bd86869deb2353bc608935",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\3-2.npz": "b31ea47a576271db2efe399c56a304b30526cb4a6f2341f5f366caee7971baa7",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\3-3.npz": "4412ea377fc5d45a82fdd5627ed903e2f80ec0856620a0fd56a64d09c5c3f336",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\3-3.npz": "c2890dad343da2dc7237366e6475243dafa0caa152f1cd67e1aa999fd223e307",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\4-1.npz": "4449d9aea619e9ee57f7e160ad61828ae1aaa16c8c8bb44c397aa10452f93399",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\4-1.npz": "fc24a261d0bb3068f9038ae5cec4dd8a38bf7b409edd37066d6e967d6f7cbf91",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\4-3.npz": "ba80e17569fae78885e23e53e19872e6e57d417e652a304837bac00e3c060fb7",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\4-3.npz": "f322c1ce932d048e382251dfdc6c6f7b6e9541eb054146a637fd221ffd5a275e",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\5-1.npz": "6ad056c9eb881cbac295bc1cee2e63f8bf2c306b0d19e69e99078876dd7b12eb",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\5-1.npz": "0aca3741d5096c0c3b580385f3ba62d79af503de0c39ff8abea57fd4a42ee327",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\5-2.npz": "ea823e4ba9bb9956c95bcb6f0bc8edd90ee13b9055f27be8c00060bb0323d204",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\5-2.npz": "61ffead903bde4f744ec48e0efc3257ee5c549d01719fcfb55a57c51abcd3a25",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\6-1.npz": "0cc48ffd276d5b3aede7f268ded7d5cc909281fc69670cac8923267718e845ef",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\6-1.npz": "87a7c7bc6318630e13acaf7fb7b3e2a4fed302fc234b7eb367320b0c165880c8",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\6-2.npz": "1c2b95af350e71008d88cbe203a82f753703ae4366e53ad4a593d179c163e069",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\6-2.npz": "03f34a375740efb8e56e90d2dffb0220ac2a36d8a8114ec1bcd847482e408906",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\7-2.npz": "3cca3e4f3ac9cf7dc730ec8c9eaf8c6f104866fbfad9e7f770cedbdb68ed8723",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\7-2.npz": "ca10f7f0b834c2f29efb315d73fd7805a5be5817ba077d8930548845bae734dc",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\7-3.npz": "fc32cadbe5788dd298a53f7ae97d6a590b9f822d702f581ec14bec16756e0217",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\7-3.npz": "dad90027163eef98041f226fa63bc0a95dd3c2c90f60ae9089a66a76d7625623",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\8-1.npz": "d6dc6c2cfced5a8fa2c7b6ced3d1112cb09339c2c604ba97e6877ed3aed717e5",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\8-1.npz": "6f0e12865170c5bdc24451f9077890cf9167b742c9723212c1605d6db46c9e3d",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\8-3.npz": "2995ac699a4af31c4f509e6bb3d3415a9096d53651de002967e68c3d7d04c6d5",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\8-3.npz": "07095355acd7296a91aaac0d96a9f5bb6e7c6baefae04682a2abb3fc1fc81bc0",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\9-2.npz": "1f0b9d85d10617ea321faa93b18d3b650ead7dbba0ce19d9709ee01fd6289b6f",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\9-2.npz": "76a8ab821daa5ab61daa37d8210e96536a07dce08c995fc3aec187407934ad2c",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p1_fullface\\traces\\9-3.npz": "31fb66c8d384c84c844ed4f766cb8ee903da4f952c2fa4f55cda53c9fb8fb96f",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\brow_mouth_eye_forecast_20261206_run01\\eye_cache\\9-3.npz": "4aacab8f3faa22ddbe8ee614436c6e87ac09d7aa2bc12a54952a858220c68f7c"
+  },
+  "builder_sha256": "b25c51e64a48a38a0073f9d079b8153592ba976dbcf067686d62613d21ab66a5",
+  "context_shape": [
+    248,
+    40
+  ],
+  "context_dtype": "float32",
+  "n_sessions": 29,
+  "n_subjects": 13,
+  "rows_and_order_unchanged": true,
+  "baseline_rows_at_t60": 29,
+  "all_baseline_timestamps_strictly_before_prediction": true,
+  "t60_session_delta_exact_zero": true,
+  "all_features_finite": true,
+  "absolute_replay_exact_float32_rows": 248,
+  "raw_prefix_replay_exact_rows": 87,
+  "labels_used_in_feature_calculation": false,
+  "labels_copied_after_feature_validation": true,
+  "normalization": "Original first-minute mouth reference only; no cohort-wide scaler fitted.",
+  "session_baseline_rule": "Same-session camera observations from [0,60); no assumed alertness.",
+  "intervals": "Seconds relative to the session; left closed, right open.",
+  "feature_blocks_in_column_order": {
+    "abs": "Original X1 from [t-60,t).",
+    "delta_session_first60": "Original X1 minus original X1 at t=60 of the same session.",
+    "recent10": "Exact summaries on [t-10,t).",
+    "recent10_minus_prev50": "Exact summaries on [t-10,t) minus exact summaries on [t-60,t-10)."
+  },
+  "sessions": {
+    "10-1": {
+      "baseline_sample_id": "F30_10-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.029627710580825806,
+      "mouth_baseline_latest_s": 59.997,
+      "baseline_face_latest_s": 59.997,
+      "baseline_eye_latest_s": 59.997,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "10-3": {
+      "baseline_sample_id": "F30_10-3_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.015274492092430592,
+      "mouth_baseline_latest_s": 59.983,
+      "baseline_face_latest_s": 59.983,
+      "baseline_eye_latest_s": 59.983,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "11-1": {
+      "baseline_sample_id": "F30_11-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.015626713633537292,
+      "mouth_baseline_latest_s": 59.949,
+      "baseline_face_latest_s": 59.949,
+      "baseline_eye_latest_s": 59.949,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "11-2": {
+      "baseline_sample_id": "F30_11-2_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.02270340360701084,
+      "mouth_baseline_latest_s": 59.996,
+      "baseline_face_latest_s": 59.996,
+      "baseline_eye_latest_s": 59.996,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "11-3": {
+      "baseline_sample_id": "F30_11-3_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.018753611482679844,
+      "mouth_baseline_latest_s": 59.985,
+      "baseline_face_latest_s": 59.985,
+      "baseline_eye_latest_s": 59.985,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "12-1": {
+      "baseline_sample_id": "F30_12-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.014358901418745518,
+      "mouth_baseline_latest_s": 59.938,
+      "baseline_face_latest_s": 59.938,
+      "baseline_eye_latest_s": 59.938,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "13-1": {
+      "baseline_sample_id": "F30_13-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.02296171337366104,
+      "mouth_baseline_latest_s": 59.958,
+      "baseline_face_latest_s": 59.958,
+      "baseline_eye_latest_s": 59.958,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "13-2": {
+      "baseline_sample_id": "F30_13-2_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.036217715591192245,
+      "mouth_baseline_latest_s": 59.957,
+      "baseline_face_latest_s": 59.957,
+      "baseline_eye_latest_s": 59.957,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "14-1": {
+      "baseline_sample_id": "F30_14-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.023414812982082367,
+      "mouth_baseline_latest_s": 59.993,
+      "baseline_face_latest_s": 59.993,
+      "baseline_eye_latest_s": 59.993,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "14-2": {
+      "baseline_sample_id": "F30_14-2_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.03754280507564545,
+      "mouth_baseline_latest_s": 59.983,
+      "baseline_face_latest_s": 59.983,
+      "baseline_eye_latest_s": 59.983,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "14-3": {
+      "baseline_sample_id": "F30_14-3_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.045793481171131134,
+      "mouth_baseline_latest_s": 59.986,
+      "baseline_face_latest_s": 59.986,
+      "baseline_eye_latest_s": 59.986,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "2-1": {
+      "baseline_sample_id": "F30_2-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.029770771972835064,
+      "mouth_baseline_latest_s": 59.932,
+      "baseline_face_latest_s": 59.932,
+      "baseline_eye_latest_s": 59.799,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "2-2": {
+      "baseline_sample_id": "F30_2-2_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.018796011805534363,
+      "mouth_baseline_latest_s": 59.932,
+      "baseline_face_latest_s": 59.932,
+      "baseline_eye_latest_s": 59.932,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "2-3": {
+      "baseline_sample_id": "F30_2-3_t060",
+      "n_rows": 6,
+      "mouth_baseline_mar": 0.030313638970255852,
+      "mouth_baseline_latest_s": 59.976,
+      "baseline_face_latest_s": 59.976,
+      "baseline_eye_latest_s": 59.976,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        360
+      ]
+    },
+    "3-1": {
+      "baseline_sample_id": "F30_3-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.018951816484332085,
+      "mouth_baseline_latest_s": 59.974,
+      "baseline_face_latest_s": 59.974,
+      "baseline_eye_latest_s": 59.974,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "3-2": {
+      "baseline_sample_id": "F30_3-2_t060",
+      "n_rows": 8,
+      "mouth_baseline_mar": 0.016981029883027077,
+      "mouth_baseline_latest_s": 59.987,
+      "baseline_face_latest_s": 59.987,
+      "baseline_eye_latest_s": 59.987,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "3-3": {
+      "baseline_sample_id": "F30_3-3_t060",
+      "n_rows": 8,
+      "mouth_baseline_mar": 0.021142213605344296,
+      "mouth_baseline_latest_s": 59.938,
+      "baseline_face_latest_s": 59.938,
+      "baseline_eye_latest_s": 59.938,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        240,
+        540
+      ]
+    },
+    "4-1": {
+      "baseline_sample_id": "F30_4-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.027389680966734886,
+      "mouth_baseline_latest_s": 59.961,
+      "baseline_face_latest_s": 59.961,
+      "baseline_eye_latest_s": 59.961,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "4-3": {
+      "baseline_sample_id": "F30_4-3_t060",
+      "n_rows": 8,
+      "mouth_baseline_mar": 0.02763708308339119,
+      "mouth_baseline_latest_s": 59.999,
+      "baseline_face_latest_s": 59.999,
+      "baseline_eye_latest_s": 59.999,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "5-1": {
+      "baseline_sample_id": "F30_5-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.03144707903265953,
+      "mouth_baseline_latest_s": 59.999,
+      "baseline_face_latest_s": 59.999,
+      "baseline_eye_latest_s": 59.999,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "5-2": {
+      "baseline_sample_id": "F30_5-2_t060",
+      "n_rows": 6,
+      "mouth_baseline_mar": 0.016320452094078064,
+      "mouth_baseline_latest_s": 59.978,
+      "baseline_face_latest_s": 59.978,
+      "baseline_eye_latest_s": 59.978,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        360
+      ]
+    },
+    "6-1": {
+      "baseline_sample_id": "F30_6-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.01769790891557932,
+      "mouth_baseline_latest_s": 59.957,
+      "baseline_face_latest_s": 59.957,
+      "baseline_eye_latest_s": 59.957,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "6-2": {
+      "baseline_sample_id": "F30_6-2_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.01976933889091015,
+      "mouth_baseline_latest_s": 59.964,
+      "baseline_face_latest_s": 59.964,
+      "baseline_eye_latest_s": 59.964,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "7-2": {
+      "baseline_sample_id": "F30_7-2_t060",
+      "n_rows": 6,
+      "mouth_baseline_mar": 0.057647742331027985,
+      "mouth_baseline_latest_s": 59.988,
+      "baseline_face_latest_s": 59.988,
+      "baseline_eye_latest_s": 59.988,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        360
+      ]
+    },
+    "7-3": {
+      "baseline_sample_id": "F30_7-3_t060",
+      "n_rows": 8,
+      "mouth_baseline_mar": 0.06410327926278114,
+      "mouth_baseline_latest_s": 59.971,
+      "baseline_face_latest_s": 59.971,
+      "baseline_eye_latest_s": 59.971,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "8-1": {
+      "baseline_sample_id": "F30_8-1_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.029712151736021042,
+      "mouth_baseline_latest_s": 59.935,
+      "baseline_face_latest_s": 59.935,
+      "baseline_eye_latest_s": 59.8,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "8-3": {
+      "baseline_sample_id": "F30_8-3_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.01974651589989662,
+      "mouth_baseline_latest_s": 59.986,
+      "baseline_face_latest_s": 59.986,
+      "baseline_eye_latest_s": 59.986,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "9-2": {
+      "baseline_sample_id": "F30_9-2_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.014582398347556591,
+      "mouth_baseline_latest_s": 59.946,
+      "baseline_face_latest_s": 59.946,
+      "baseline_eye_latest_s": 59.946,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    },
+    "9-3": {
+      "baseline_sample_id": "F30_9-3_t060",
+      "n_rows": 9,
+      "mouth_baseline_mar": 0.017150871455669403,
+      "mouth_baseline_latest_s": 59.948,
+      "baseline_face_latest_s": 59.948,
+      "baseline_eye_latest_s": 59.948,
+      "raw_prefix_replay_cutoffs_s": [
+        60,
+        300,
+        540
+      ]
+    }
+  }
+}

@@ -1,0 +1,159 @@
+EEG ÍT THAM SỐ VÀ KSS SAU 60 GIÂY — 09/12/2026
+
+
+
+QUYẾT ĐỊNH VÀ VIỆC TRƯỚC MẮT
+
+Không kết luận EEG không thể hữu ích. Đã thực hiện thêm một phép thử gọn, ghi quy tắc trước kết quả: thầy chỉ thêm ba số đo EEG vào camera, dự đoán nhãn KSS từ phút đầu và truyền kiến thức cho trò camera. Kết quả chưa đủ thay mô hình đã giữ. Không dùng một trường hợp sửa đúng để che các trường hợp sai thêm.
+
+Giữ 120 giây làm mốc quan sát ban đầu của nguyên mẫu KSS đang hoàn thiện. Đây là mốc đã có phép đánh giá, chưa phải thời gian tối thiểu hoặc thời gian đủ bảo đảm cảnh báo. Phong cả phiên không bắt buộc sản phẩm phải đợi 10 phút; nhưng không được lấy điểm cả phiên gán cho cửa sổ 60 giây.
+
+Mục tiêu thiết kế: lần đầu sau 120 giây dữ liệu hợp lệ; sau đó cập nhật mỗi 30 giây bằng cửa sổ 120 giây gần nhất. Nhịp cập nhật và cửa sổ trượt này là đề xuất cần học/chấm riêng, chưa được xác nhận bởi kết quả đầu phiên. Không cộng 120 giây lấy nền với thêm 120 giây quan sát: chúng có thể diễn ra trên cùng dữ liệu đầu. Trước khi đủ dữ liệu, trạng thái là chưa đủ dữ liệu.
+
+
+
+1. CÓ THỂ NÓI EEG CÓ ẢNH HƯỞNG Ở MỨC NÀO?
+
+Mức 1: EEG làm đổi điểm hoặc quyết định. Đây là ảnh hưởng của thuật toán, chưa chứng minh dự đoán tốt hơn.
+
+Mức 2: EEG sửa đúng vài phiên hoặc tăng điểm trong một cấu hình. Có thể trình bày như bằng chứng thăm dò nếu báo cả số sai thêm, đối chứng và khoảng bất định.
+
+Mức 3: EEG cải thiện ổn định trên người chưa dùng phát triển, với cùng mô hình/đích/ngưỡng chọn đúng và mức báo nhầm phù hợp. Dữ liệu hiện tại chưa chứng minh mức này.
+
+Lượt cũ về phản ứng tương lai có mạng nhỏ tăng BA từ 55,91% lên 60,37% khi học thêm EEG tương lai đã trừ mốc, nhưng vẫn bỏ sót 29/51 và khoảng bất định của mức tăng chứa 0. Vì vậy không nói mọi phép thử EEG đều hoàn toàn không có dấu hiệu; cũng không coi dấu hiệu đó là kết quả đủ tốt.
+
+
+
+2. THỜI GIAN THỰC TẾ CẦN PHÂN BIỆT
+
+Thời gian lấy nền: dữ liệu để điều chỉnh theo người/camera. Trong quy trình đã giữ, nền cá nhân là trung vị ba cửa sổ 60 giây kết thúc thường ở 60/90/120 giây. Nền này không được xác nhận là lúc tỉnh. Cùng 120 giây đầu có thể vừa lấy nền vừa tính quyết định; không phải bắt buộc đợi bốn phút.
+
+Độ dài cửa sổ: khoảng dữ liệu để tính một đầu vào. Bản 120 giây đã thử dùng ba cửa sổ con 60 giây chồng nhau. Bản mới chỉ dùng một cửa sổ 60 giây và không cần nền cá nhân.
+
+Nhịp cập nhật: bao lâu tính lại một lần. Ví dụ quan sát 120 giây nhưng cập nhật mỗi 30 giây: ở giây120 dùng0–120; ở giây150 dùng30–150; ở giây180 dùng60–180. Không đợi từng lô 120 giây rời nhau. Bộ làm trơn tín hiệu có thể giữ trạng thái từ dữ liệu đã xem trước cửa sổ.
+
+Số giây báo trước: chỉ có khi xác định một sự kiện/đáp án ở tương lai. KSS cao/thấp không tự cho số giây trước ngủ gật. KSS là thang tự báo buồn ngủ1–9; giữ thấp<=5/cao>=6. Nhãn DROZY hỏi trước phiên, không có KSS thật từng30giây để xác nhận máy bám theo thay đổi tức thời.
+
+Mốc 120 giây hiện có: 14/20 phiên cao được nhận ra,3/16 phiên thấp báo nhầm với quy tắc đã chọn; chưa xác nhận trên người mới. Mô hình/ngưỡng120 đọc dữ liệu tích lũy đến180 từng giảm xuống13/20 và5/16. Vì vậy không thể nói chỉ cần tăng thời gian hoặc cập nhật liên tục là chắc chắn tốt hơn.
+
+
+
+3. PHÉP THỬ GỌN ĐÃ LÀM
+
+Camera: chín số đo miệng/đầu/lông mày của Phong trước trừ nền cá nhân. Bỏ yawn_frac vì số đo ấy cần nền miệng720mẫu hợp lệ, thường gần60giây hoặc lâu hơn. Mô hình hồi quy logisticC=0,3 cố định, dữ liệu và phép tính dùng số thực64bit. Không tìm hàng loạt tham số.
+
+EEG là điện não đồ. Chỉ ba đầu vào: tỷ số công suất delta/beta,theta/beta,alpha/beta trên thang logarit; lấy trung vị qua Cz/C3/C4/Pz. EEG từ giây30–60, không dùng tương lai. Ba số đo mắt EOG làm đối chứng cùng kích thước. EEG xáo giữa người trong phần học giữ thứ tự phiên để kiểm cải thiện có cần ghép đúng tín hiệu hay không.
+
+Trò camera có chín đầu vào; thầy camera+EEG có12đầu vào, chỉ thêm ba hệ số so với thầy camera. Trò học70% nhãn thật và30% điểm thầy. Có đối chứng không thầy, làm mềm nhãn không EEG, thầy camera, thầy camera+EEG xáo và thầy camera+EOG.
+
+Mỗi lượt giữ người chấm ngoài toàn bộ quá trình học, chuẩn hóa và chọn ngưỡng. Điểm thầy dùng dạy một người cũng do thầy chưa học người đó tạo ra; không dùng người chấm của lớp ngoài hoặc lớp trong. Ngưỡng chính tối đa BA theo phiên ở phần chọn ngưỡng; ngưỡng0,5 chỉ là chẩn đoán phụ đã ghi trước.
+
+Camera có36phiên/14người:20KSS cao,16thấp. Phép so EEG chỉ dùng29phiên/13người:14cao,15thấp theo nhóm ghép thời gian lịch sử. Bảy phiên ngoài nhóm không được đoán mốc EEG. Không trộn mẫu số29với36 hoặc kết quả cũ.
+
+Quy tắc đồng bộ chính kế thừa audit cũ: sai khác thời điểm phản ứng mức95%<=30ms, ghép phản ứng>=95%, camera hợp lệ. Bốn phiên5-2,7-3,8-3,9-3 không đạt cờ tháng11khắt khe hơn có thêm điều kiện cạnh kích thích. Cờ cũ không được đổi thành đạt; báo riêng độ nhạy khi bỏ bốn phiên khỏi bảng chấm dự đoán đã lưu.
+
+
+
+4. KẾT QUẢ TRÒ CHỈ CÓ CAMERA — CÙNG29PHIÊN
+
+Phương án | Bắt KSS cao/14 | Báo nhầm KSS thấp/15 | BA theo phiên
+
+Camera không thầy | 6/14 | 3/15 | 61.43%
+
+Camera làm mềm nhãn, không EEG | 6/14 | 3/15 | 61.43%
+
+Trò học thầy camera | 6/14 | 8/15 | 44.76%
+
+Trò học thầy camera + EEG ba chỉ số | 6/14 | 6/15 | 51.43%
+
+Trò học thầy camera + EEG đã xáo | 8/14 | 4/15 | 65.24%
+
+Trò học thầy camera + ba chỉ số mắt | 6/14 | 5/15 | 54.76%
+
+BA là độ đúng cân bằng: trung bình tỷ lệ nhận đúng hai lớp. Trò có EEG tăng từ44,76% lên51,43% so với trò học thầy camera, nhưng vẫn kém61,43% của camera học nhãn thật không thầy và kém65,24% của đối chứng EEG đã xáo. Không chọn một đối chứng yếu để tuyên bố EEG đã hữu ích.
+
+So với không thầy, trò EEG sửa đúng các phiên ['4-3', '8-3'], đồng thời làm sai thêm ['3-1', '3-3', '8-1', '11-2', '13-1']. Đây là ví dụ EEG có tác động nhưng chưa tạo ích lợi tổng thể.
+
+Tất cả điều kiện nâng cấp đã ghi trước được giữ trong results.json. Nhánh mới không đạt; không thay mô hình cảnh báo.
+
+
+
+5. CÓ DẤU HIỆU KHI DÙNG EEG THẬT LÚC DỰ ĐOÁN
+
+Đây là phép chẩn đoán thầy trực tiếp, đòi có điện cực EEG khi chạy; không được báo là hiệu năng camera đã học được từ EEG.
+
+Đầu vào lúc dự đoán | Bắt cao/14 | Báo nhầm thấp/15 | BA theo phiên
+
+CAM | 6/14 | 3/15 | 61.43%
+
+CAM_EEG3 | 9/14 | 5/15 | 65.48%
+
+CAM_SHUFFLE3 | 7/14 | 6/15 | 55.00%
+
+CAM_EOG3 | 5/14 | 8/15 | 41.19%
+
+EEG3 | 5/14 | 8/15 | 41.19%
+
+Camera+EEG thật tăng BA 4.05điểm so với camera, từ61,43% lên65,48%; bắt thêm ròng ba phiên cao nhưng báo nhầm thêm hai phiên thấp. Khoảng95% của chênh BA từ-6.14đến18.41điểm, lấy mẫu lại5.000lần theo trọn người với cùng mẫu cho hai cách. Đây là dấu hiệu kết hợp có thể bổ sung thông tin trong cửa sổ ngắn, chưa là lợi ích ổn định được chứng minh.
+
+Các phiên được thầy camera+EEG sửa đúng so với camera: ['4-3', '5-2', '11-3', '12-1']; sai thêm: ['3-1', '5-1', '11-1']. Toàn bộ thay đổi được lưu, không chỉ chọn ví dụ đẹp.
+
+Ngưỡng0,5 cũng được lưu đủ; không thay kết quả ngưỡng chính bằng ngưỡng có số đẹp hơn. EEG ba chỉ số đứng riêng còn yếu. Các đối chứng mắt/xáo giúp giới hạn diễn giải nhưng không chứng minh sạch nhiễu mắt hoặc quan hệ nhân quả thần kinh.
+
+
+
+6. CỬA SỔ TIẾP THEO KHÔNG TỰ NHIÊN ỔN ĐỊNH
+
+Giữ nguyên mô hình và ngưỡng học từ giây0–60, đọc lần lượt0–60,60–120,120–180. Không học lại hoặc chỉnh ngưỡng ở các cửa sổ sau. Mỗi cửa sổ vẫn đối chiếu cùng nhãn KSS đầu phiên; đây là kiểm độ ổn định theo thời gian, chưa phải kiểm KSS thật thay đổi.
+
+Mốc xuất | Cửa sổ camera | Camera không thầy trên36phiên: bắt cao/20; báo nhầm/16
+
+60giây | 0–60giây | 7/20; 2/16
+
+120giây | 60–120giây | 12/20; 6/16
+
+180giây | 120–180giây | 10/20; 5/16
+
+Bản một phút không cần nền đã xuất được điểm nhưng bỏ sót13/20phiên cao ở phút đầu. Ở các cửa sổ sau, số báo nhầm tăng. Nó chưa đủ lý do thay bản120giây. Đổi đồng thời cửa sổ, chuẩn hóa và đầu vào nghĩa là chênh lệch với bản120giây không cô lập riêng tác động rút ngắn thời gian.
+
+
+
+7. HƯỚNG HOÀN THIỆN TRONG THỜI GIAN CÒN LẠI
+
+Giữ một giải pháp có mục tiêu vận hành rõ: KSS từ120giây quan sát ban đầu cho nhắc phòng ngừa; Phong cả phiên làm mốc phương pháp; PVT tương lai chấm riêng vùngt+30đếnt+60. Không ép KSS cao thành dự đoán chắc chắn sẽ chuyển sang phản ứng chậm hoặc KSS8–9.
+
+Việc đáng làm tiếp là kiểm/học đúng cửa sổ120giây trượt với mô hình cố định theo thời gian và nhãn đúng mốc nếu có. Với dữ liệu hiện có chỉ làm được kiểm tính ổn định với nhãn phiên; không tự đổi nhãn đó thành sự thật tức thời. Không thêm nhiều thầy để tìm riêng một ô có điểm tăng.
+
+Nếu ưu tiên chứng minh ích lợi EEG, phải tách câu hỏi dùng EEG thật khi chạy khỏi truyền kiến thức sang camera. Dấu hiệu thầy trực tiếp ở bảng trên đáng giữ trong báo cáo; khả năng truyền sang camera chưa đạt. Muốn khẳng định rộng hơn cần phép kiểm đã khóa trên người chưa dùng phát triển. Có thể trình bày kết quả âm của trò cùng tín hiệu thăm dò của thầy một cách nhất quán.
+
+
+
+8. KIỂM CHỨNG VÀ GIỚI HẠN
+
+Đã hoàn tất1833lần học:1.465thầy,312trò,56camera trên36phiên. Kiểm lại2017lần dự đoán từ trọng số đã lưu,1833bộ chuẩn hóa,2340ranh giới tạo điểm thầy,293phạm vi xáo,157ngưỡng bằng cách liệt kê độc lập và52ô kết quả.
+
+Độ dốc mục tiêu lớn nhất sau học:1.45e-07,đạt kiểm1e-5; không có cảnh báo bộ giải chưa hội tụ. Có216phép cắt/đổi tương lai của camera và58phép của EEG/EOG; đầu vào quá khứ không đổi. Năm kiểm thử công thức tín hiệu nhân tạo đạt. 76tệp nguồn và dữ liệu cũ khớp mã kiểm nội dung.
+
+Mọi người DROZY trong phép thử đã được dùng phát triển từ trước. Giữ người ngoài từng lượt học không phải xác nhận độc lập bên ngoài. Khoảng bất định chỉ có điều kiện trên điểm đã lưu, chưa tính tìm nhiều hướng và chưa học lại trong từng lần lấy mẫu. Dữ liệu KSS là tự báo, khác PVT đo phản ứng và nhãn khép mắt máy.
+
+Lượt này một agent thực hiện và kiểm bằng mã riêng, không có agent độc lập. Tra cứu web gặp route_not_found; không coi lượt này đã hoàn tất một tổng quan tài liệu mới.
+
+Đã làm: phép thử gọn60giây, kiểm cửa sổ tiếp theo, phân tích và đề xuất thời gian vận hành. Chưa làm: học/chấm cửa sổ120giây trượt, xuất mô hình triển khai, tích hợp cảnh báo vào webcam, kiểm KSS liên tục hoặc xác nhận trên người mới.
+
+
+
+TỆP TRA CỨU
+
+D:\test_cam\ir_eeg_poc\outputs\kss_short_eeg_20261209_run01\protocol.json
+
+D:\test_cam\ir_eeg_poc\outputs\kss_short_eeg_20261209_run01\results.json
+
+D:\test_cam\ir_eeg_poc\outputs\kss_short_eeg_20261209_run01\diagnostics.json
+
+D:\test_cam\ir_eeg_poc\outputs\kss_short_eeg_20261209_run01\verification.json
+
+D:\test_cam\ir_eeg_poc\outputs\kss_short_eeg_20261209_run01\per_session.csv
+
+D:\test_cam\ir_eeg_poc\outputs\kss_stability_20261208_run03\KET_QUA_VA_HUONG_TIEP.txt
+
+D:\test_cam\ir_eeg_poc\outputs\eeg_teacher_external_20261206_run04\report\BAO_CAO_THAY_EEG_RUN04.txt

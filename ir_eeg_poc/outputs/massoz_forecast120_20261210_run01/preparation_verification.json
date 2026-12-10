@@ -1,0 +1,13 @@
+{
+  "preparation_checks_passed": true,
+  "comparison_complete": false,
+  "source_files_verified_unchanged": 742,
+  "changed_sources": [],
+  "local_links_checked": 9,
+  "downloaded_artifacts_verified": 30,
+  "mapped_development_sessions": 29,
+  "training_executed": false,
+  "prepare_executed": false,
+  "human_labels_modified": false,
+  "ready_for_primary_forecast_comparison": false
+}

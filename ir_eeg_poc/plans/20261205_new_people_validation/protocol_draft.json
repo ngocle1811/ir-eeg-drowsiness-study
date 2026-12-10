@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "models_frozen_evaluation_protocol_pending_data_access",
+  "source_priority": "public_data_requested_by_user",
+  "training_people": "previous14DROZYonly",
+  "primary_comparison": [
+    "M1",
+    "M0"
+  ],
+  "secondary_comparison": [
+    "M3",
+    "M2"
+  ],
+  "models": {
+    "M0": "original verify.NT_CFGS dynamic session, select on old data only",
+    "M1": "original verify.T_CFGS teacher student dynamic, select on old data only",
+    "M2": "dynamic no teacher K4 C0.1/0.3/1, fixed group split on old data",
+    "M3": "no_head four camera features no teacher K4, same selection as M2"
+  },
+  "threshold": 0.5,
+  "tie_class": "low",
+  "primary_label": "self_reported_KSS_low_le5_high_ge6",
+  "label_timing": "must_verify_source_and_lock_before_final_collection",
+  "calibration": "original enroll from earliest session of each person; requires personal baseline",
+  "new_person_eeg_required": false,
+  "new_person_pvt_features_required": false,
+  "technical_people_proposal": [
+    3,
+    5
+  ],
+  "evaluation_people_proposal": [
+    20,
+    30
+  ],
+  "sample_size_note": "operational target only; no power guarantee; final size pending precision planning",
+  "pending": [
+    "accessible independent full-face videos",
+    "identity overlap and prior usage audit",
+    "target-specific label and baseline rules",
+    "technical extraction verification and quality rules",
+    "sample size and final participant registration"
+  ],
+  "prohibited": [
+    "selecting model or threshold on new evaluation labels",
+    "relabeling previously inspected DROZY as new",
+    "mapping observed behavior labels to KSS without justification",
+    "treating synthetic people as real independent validation"
+  ],
+  "prepared_models": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\models\\model_registry.json",
+  "new_people_evaluated": 0,
+  "access_issues": {
+    "UTA": "official ZIP files rejected by Google Drive quota; one directory index retrieved",
+    "UL_DD": "restricted files require registered account and institutional access request",
+    "SENSE42": "restricted files"
+  }
+}

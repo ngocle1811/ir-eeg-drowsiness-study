@@ -1,0 +1,644 @@
+{
+  "person": 8,
+  "scopes": [
+    {
+      "train_people": [
+        10,
+        12
+      ],
+      "eval_people": [
+        9,
+        13
+      ],
+      "crossfit": [
+        {
+          "train_people": [
+            12
+          ],
+          "recipient_people": [
+            10
+          ]
+        },
+        {
+          "train_people": [
+            10
+          ],
+          "recipient_people": [
+            12
+          ]
+        }
+      ],
+      "training_rows": 24
+    },
+    {
+      "train_people": [
+        9,
+        12,
+        13
+      ],
+      "eval_people": [
+        10
+      ],
+      "crossfit": [
+        {
+          "train_people": [
+            12,
+            13
+          ],
+          "recipient_people": [
+            9
+          ]
+        },
+        {
+          "train_people": [
+            9,
+            13
+          ],
+          "recipient_people": [
+            12
+          ]
+        },
+        {
+          "train_people": [
+            9,
+            12
+          ],
+          "recipient_people": [
+            13
+          ]
+        }
+      ],
+      "training_rows": 40
+    },
+    {
+      "train_people": [
+        9,
+        10,
+        13
+      ],
+      "eval_people": [
+        12
+      ],
+      "crossfit": [
+        {
+          "train_people": [
+            10,
+            13
+          ],
+          "recipient_people": [
+            9
+          ]
+        },
+        {
+          "train_people": [
+            9,
+            13
+          ],
+          "recipient_people": [
+            10
+          ]
+        },
+        {
+          "train_people": [
+            9,
+            10
+          ],
+          "recipient_people": [
+            13
+          ]
+        }
+      ],
+      "training_rows": 48
+    },
+    {
+      "train_people": [
+        9,
+        10,
+        12,
+        13
+      ],
+      "eval_people": [
+        8
+      ],
+      "crossfit": [
+        {
+          "train_people": [
+            10,
+            12
+          ],
+          "recipient_people": [
+            9,
+            13
+          ]
+        },
+        {
+          "train_people": [
+            9,
+            12,
+            13
+          ],
+          "recipient_people": [
+            10
+          ]
+        },
+        {
+          "train_people": [
+            9,
+            10,
+            13
+          ],
+          "recipient_people": [
+            12
+          ]
+        }
+      ],
+      "training_rows": 56
+    }
+  ],
+  "teacher_audit": [
+    {
+      "teacher": "EEG",
+      "train_people": [
+        12
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 8,
+      "train_positive": 0
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        12
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 8,
+      "train_positive": 0
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        10
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "train_rows": 16,
+      "train_positive": 1
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        10
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "train_rows": 16,
+      "train_positive": 1
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        10,
+        12
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 24,
+      "train_positive": 1
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        10,
+        12
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 24,
+      "train_positive": 1
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        12,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 24,
+      "train_positive": 0
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        12,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 24,
+      "train_positive": 0
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        9,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 32,
+      "train_positive": 8
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        9,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 32,
+      "train_positive": 8
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        9,
+        12
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 24,
+      "train_positive": 8
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        9,
+        12
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 24,
+      "train_positive": 8
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        9,
+        12,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 40,
+      "train_positive": 8
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        9,
+        12,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 40,
+      "train_positive": 8
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        10,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 32,
+      "train_positive": 1
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        10,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 32,
+      "train_positive": 1
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        9,
+        10
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14
+      ],
+      "train_rows": 32,
+      "train_positive": 9
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        9,
+        10
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14
+      ],
+      "train_rows": 32,
+      "train_positive": 9
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        9,
+        10,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 48,
+      "train_positive": 9
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        9,
+        10,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 48,
+      "train_positive": 9
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        9,
+        10,
+        12,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        14
+      ],
+      "train_rows": 56,
+      "train_positive": 9
+    },
+    {
+      "teacher": "PVT",
+      "train_people": [
+        9,
+        10,
+        12,
+        13
+      ],
+      "recipients": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        14
+      ],
+      "train_rows": 56,
+      "train_positive": 9
+    }
+  ]
+}

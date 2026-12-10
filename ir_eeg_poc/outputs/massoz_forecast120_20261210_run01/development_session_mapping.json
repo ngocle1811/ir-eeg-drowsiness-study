@@ -1,0 +1,147 @@
+[
+  {
+    "local": "10-1",
+    "remote": "data/raw/rt/12-1.txt",
+    "sequence": "data/raw/eld-seq/12-1.t7"
+  },
+  {
+    "local": "10-3",
+    "remote": "data/raw/rt/12-3.txt",
+    "sequence": "data/raw/eld-seq/12-3.t7"
+  },
+  {
+    "local": "11-1",
+    "remote": "data/raw/rt/13-1.txt",
+    "sequence": "data/raw/eld-seq/13-1.t7"
+  },
+  {
+    "local": "11-2",
+    "remote": "data/raw/rt/13-2.txt",
+    "sequence": "data/raw/eld-seq/13-2.t7"
+  },
+  {
+    "local": "11-3",
+    "remote": "data/raw/rt/13-3.txt",
+    "sequence": "data/raw/eld-seq/13-3.t7"
+  },
+  {
+    "local": "12-1",
+    "remote": "data/raw/rt/14-1.txt",
+    "sequence": "data/raw/eld-seq/14-1.t7"
+  },
+  {
+    "local": "13-1",
+    "remote": "data/raw/rt/16-1.txt",
+    "sequence": "data/raw/eld-seq/16-1.t7"
+  },
+  {
+    "local": "13-2",
+    "remote": "data/raw/rt/16-2.txt",
+    "sequence": "data/raw/eld-seq/16-2.t7"
+  },
+  {
+    "local": "14-1",
+    "remote": "data/raw/rt/21-1.txt",
+    "sequence": "data/raw/eld-seq/21-1.t7"
+  },
+  {
+    "local": "14-2",
+    "remote": "data/raw/rt/21-2.txt",
+    "sequence": "data/raw/eld-seq/21-2.t7"
+  },
+  {
+    "local": "14-3",
+    "remote": "data/raw/rt/21-3.txt",
+    "sequence": "data/raw/eld-seq/21-3.t7"
+  },
+  {
+    "local": "2-1",
+    "remote": "data/raw/rt/2-1.txt",
+    "sequence": "data/raw/eld-seq/2-1.t7"
+  },
+  {
+    "local": "2-2",
+    "remote": "data/raw/rt/2-2.txt",
+    "sequence": "data/raw/eld-seq/2-2.t7"
+  },
+  {
+    "local": "2-3",
+    "remote": "data/raw/rt/2-3.txt",
+    "sequence": "data/raw/eld-seq/2-3.t7"
+  },
+  {
+    "local": "3-1",
+    "remote": "data/raw/rt/3-1.txt",
+    "sequence": "data/raw/eld-seq/3-1.t7"
+  },
+  {
+    "local": "3-2",
+    "remote": "data/raw/rt/3-2.txt",
+    "sequence": "data/raw/eld-seq/3-2.t7"
+  },
+  {
+    "local": "3-3",
+    "remote": "data/raw/rt/3-3.txt",
+    "sequence": "data/raw/eld-seq/3-3.t7"
+  },
+  {
+    "local": "4-1",
+    "remote": "data/raw/rt/4-1.txt",
+    "sequence": "data/raw/eld-seq/4-1.t7"
+  },
+  {
+    "local": "4-3",
+    "remote": "data/raw/rt/4-3.txt",
+    "sequence": "data/raw/eld-seq/4-3.t7"
+  },
+  {
+    "local": "5-1",
+    "remote": "data/raw/rt/5-1.txt",
+    "sequence": "data/raw/eld-seq/5-1.t7"
+  },
+  {
+    "local": "5-2",
+    "remote": "data/raw/rt/5-2.txt",
+    "sequence": "data/raw/eld-seq/5-2.t7"
+  },
+  {
+    "local": "6-1",
+    "remote": "data/raw/rt/6-1.txt",
+    "sequence": "data/raw/eld-seq/6-1.t7"
+  },
+  {
+    "local": "6-2",
+    "remote": "data/raw/rt/6-2.txt",
+    "sequence": "data/raw/eld-seq/6-2.t7"
+  },
+  {
+    "local": "7-2",
+    "remote": "data/raw/rt/7-2.txt",
+    "sequence": "data/raw/eld-seq/7-2.t7"
+  },
+  {
+    "local": "7-3",
+    "remote": "data/raw/rt/7-3.txt",
+    "sequence": "data/raw/eld-seq/7-3.t7"
+  },
+  {
+    "local": "8-1",
+    "remote": "data/raw/rt/8-1.txt",
+    "sequence": "data/raw/eld-seq/8-1.t7"
+  },
+  {
+    "local": "8-3",
+    "remote": "data/raw/rt/8-3.txt",
+    "sequence": "data/raw/eld-seq/8-3.t7"
+  },
+  {
+    "local": "9-2",
+    "remote": "data/raw/rt/11-2.txt",
+    "sequence": "data/raw/eld-seq/11-2.t7"
+  },
+  {
+    "local": "9-3",
+    "remote": "data/raw/rt/11-3.txt",
+    "sequence": "data/raw/eld-seq/11-3.t7"
+  }
+]

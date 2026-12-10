@@ -1,0 +1,106 @@
+CẬP NHẬT PHẦN UL-DD — 10/12/2026
+Người dùng đã báo được cấp quyền UL-DD. Thiết kế UL-DD hiện hành nằm tại:
+D:/test_cam/ir_eeg_poc/plans/20261210_ul_dd_evaluation_update/KE_HOACH_DANH_GIA_UL_DD.md
+Bản mới đã thu gọn theo phạm vi đồ án: chọn một phương án cải thiện trên dữ liệu phát triển, giữ bản trước cải thiện và đối chiếu Massoz phù hợp, rồi chỉ kiểm nhóm đã khóa trên dữ liệu mới có đúng loại nhãn. Chưa chốt phương án; KSS cửa sổ trượt, Phong 8 phút và KSS tương lai không được tự đưa vào lịch thử. Nếu đích là PVT mà UL-DD chưa có nhãn PVT tương thích thì chưa chấm được đích đó; không dùng KSS thay thế. Lượt cập nhật chỉ lập kế hoạch, chưa huấn luyện/dự đoán/chấm UL-DD. Phần dưới cùng protocol_draft.json là hồ sơ thiết kế ngày 05/12; không dùng bốn mô hình/ngưỡng cũ như giao thức UL-DD mới đã khóa.
+
+KẾ HOẠCH KIỂM CHỨNG TRÊN NGƯỜI MỚI
+Ngày 05/12/2026 — Bản thiết kế, chưa bắt đầu chấm người mới.
+
+VIỆC LÀM TRƯỚC MẮT
+Rà soát video có sẵn và lịch sử sử dụng để tìm người chưa tham gia học, chọn cấu hình hoặc xem kết quả. Song song, chuẩn bị bốn mô hình cố định từ dữ liệu DROZY cũ. Chỉ chấm bộ mới sau khi đã khóa mô hình, cách xử lý video, nhãn và tiêu chí đánh giá.
+Nếu không có nguồn phù hợp, chuyển sang thu video người mới. Không đổi tên 14 người DROZY cũ thành bộ kiểm tra mới; không dùng video sinh thay người thật.
+
+1. CÂU HỎI CẦN TRẢ LỜI
+Chính: quy trình trò có thầy của Phong có dự đoán người mới tốt hơn quy trình không thầy của Phong không?
+Phụ: mô hình chỉ giữ miệng+lông mày có giữ được chất lượng so với đủ 10 đặc trưng dynamic không?
+Chưa kiểm trong lượt này: cảnh báo trước từng lần gật, chẩn đoán sức khỏe, hay khẳng định EEG/PVT là nguyên nhân sinh lý tạo cải thiện.
+
+2. BỐN MÔ HÌNH — KHÔNG MỞ THÊM LƯỚI SAU KHI XEM NGƯỜI MỚI
+M0: Trò dynamic 10 đặc trưng không thầy theo quy trình Phong gốc. Chọn trong verify.NT_CFGS: học theo phiên, C=0,1/0,3/1.
+M1: Trò dynamic có thầy theo quy trình Phong gốc. Chọn trong đúng 18 cấu hình verify.T_CFGS đã lưu. EEG/PVT chỉ dùng ở dữ liệu luyện cũ; khi dự đoán người mới, trò chỉ dùng camera.
+M2: Trò dynamic không thầy, học theo đoạn K=4 như thí nghiệm A/B mới. Chọn C=0,1/0,3/1.
+M3: Như M2 nhưng bỏ sáu đặc trưng đầu/chuyển động, giữ bốn đặc trưng miệng+lông mày. Cùng cách chọn C như M2.
+
+So chính M1 với M0; so phụ M3 với M2. Bổ sung M2 giúp tránh so mô hình bốn đặc trưng học theo đoạn với một mốc học theo phiên rồi quy toàn bộ chênh lệch cho đặc trưng.
+M1–M0 đo khác biệt hai quy trình học hoàn chỉnh, không cô lập riêng tác động của EEG, PVT hoặc mức nghe thầy. Muốn tách nguyên nhân cần một thí nghiệm khác được định trước.
+Không thêm mạng 4/16 nút vào lượt chính này. Chúng vẫn có kết quả nghiên cứu cũ, nhưng thêm nhiều ứng viên sau khi xem điểm mới sẽ làm phép kiểm chứng mất ý nghĩa.
+
+3. HỌC VÀ KHÓA MÔ HÌNH TRƯỚC KHI CHẤM
+M0/M1: chỉ dùng 14 người DROZY cũ. Lần lượt giữ một người cũ để chọn cấu hình theo quy trình gốc; tổng hợp điểm các phiên giữ ngoài, chọn điểm đúng cân bằng cao nhất. Khi hòa, giữ cấu hình xuất hiện trước trong lưới nguồn. Học mô hình cuối bằng toàn bộ người cũ với cấu hình đã chọn.
+M2/M3: chia 14 người cũ thành ba nhóm bằng quy tắc đã cố định: số phiên giảm dần, mã người giảm dần khi bằng nhau, phân vào nhóm ít phiên nhất. Chọn C theo điểm gộp trên các nhóm giữ ngoài; hòa thì chọn C nhỏ. Lưu chính xác danh sách nhóm; học lại trên toàn bộ dữ liệu cũ.
+Thầy gán nhãn luyện vẫn phải loại người nhận nhãn khỏi dữ liệu học của thầy, như mã nguồn đã kiểm tra. Không chọn một mô hình của lượt giữ ngoài có điểm đẹp nhất làm mô hình cuối.
+Khóa ngưỡng phân lớp 0,5; đúng 0,5 xếp nhóm KSS thấp. Không điều chỉnh ngưỡng bằng người mới.
+Lưu cấu hình, thứ tự cột, hệ số chuẩn hóa, trọng số mô hình, phiên bản thư viện, mã kiểm SHA-256 và ngày khóa. Kiểm tra tệp xuất cho xác suất khớp mô hình trong bộ nhớ trên đầu vào cũ. Đây là kiểm tra triển khai, không phải điểm người mới.
+Không gắn sẵn điểm 89,375% cho mô hình cuối: đó là điểm của quy trình giữ ngoài cũ, chưa phải hiệu năng trên nhóm mới.
+
+4. CHỌN DỮ LIỆU NGƯỜI MỚI
+Điều kiện cho bảng KSS chính:
+- Video khuôn mặt đủ để trích đúng các cột đã dùng, có mã người/phiên và thời gian thật.
+- Có KSS do chính người tham gia báo, kèm thời điểm đo; không lấy máy đoán hoặc người xem video đoán làm KSS.
+- Người và bản sao/phần cắt của họ chưa dùng học, chỉnh hệ thống hoặc chọn ứng viên ở bất kỳ bước nào. Ghi cả nguồn đã dùng tiền huấn luyện bộ trích đặc trưng; nếu chưa xác minh được trùng người thì không ghi độc lập hoàn toàn.
+- Đủ thông tin xác định phiên sớm nhất để hiệu chỉnh cá nhân. Không dùng nhãn “tỉnh” để tìm đoạn nền đẹp.
+- Xác minh quyền sử dụng nguồn và khả năng truy vết từng tệp trước xử lý.
+
+Nguồn đã kiểm trong thư mục hiện tại:
+- DROZY: 14 người đã dùng phát triển; không phải bộ mới.
+- MRL trong public_eye_20261119: ảnh mắt, không đủ video toàn mặt và KSS cho phép kiểm này.
+- UTA trong cùng thư mục: gói đặc trưng chớp mắt; tài liệu nội bộ ghi chưa tải video thô và thiếu mã người từng hàng. Không đưa trực tiếp vào mô hình 10 cột này.
+- Cui EEG: không dùng riêng tín hiệu điện não thay đầu vào camera của trò; cần kiểm hồ sơ nguồn nếu muốn sử dụng cho câu hỏi khác.
+Đây là rà soát các thư mục đã thấy, không khẳng định máy không còn nguồn nào khác. Bước thực hiện phải rà tiếp danh mục video và lịch sử các thí nghiệm trước.
+
+Nếu có video công khai với nhãn tỉnh/buồn ngủ nhưng không có KSS: có thể lập bảng chuyển sang nguồn khác riêng. Giữ đúng nhãn gốc và định nghĩa lớp trước khi chạy; không tự đổi thành KSS thấp/cao. Không gộp bảng đó vào bảng KSS hoặc dùng nó xác nhận trực tiếp con số Phong cũ.
+Nếu nguồn khác camera, ánh sáng hay nhiệm vụ, ghi đây là kiểm đồng thời người mới và điều kiện mới, không quy sự giảm điểm chỉ cho người mới.
+
+5. NẾU CẦN THU VIDEO MỚI
+Đề xuất hai nhóm người tách biệt:
+A. 3–5 người kiểm tra kỹ thuật: kiểm camera, thời gian, trích đặc trưng, phiếu KSS và cách lưu. Có thể sửa hệ thống ở giai đoạn này. Những người này không vào bảng cuối.
+B. Mục tiêu thực tế ban đầu 20–30 người chưa dùng, mỗi người 2–3 phiên khoảng 10 phút nếu thu được. Đây là mục tiêu tổ chức, chưa phải cỡ mẫu đã chứng minh đủ để phân biệt chênh lệch 2,5 điểm.
+Không nhân các đoạn của một người thành nhiều người độc lập. Trước chốt số người cuối, tính độ chính xác mong muốn của ước lượng theo người bằng mô phỏng từ dữ liệu phát triển và nguồn lực; ghi giả định, không coi dữ liệu 14 người cũ là bảo đảm.
+Cần cả phiên KSS thấp và cao từ nhiều người. Nếu thiếu một nhóm thì chưa tính được đầy đủ độ đúng cân bằng; báo thiếu dữ liệu, không tạo nhãn cao bằng diễn nhắm mắt/ngáp. Không dừng thu sớm chỉ vì điểm mô hình đã đẹp.
+
+Quy trình một phiên dự kiến:
+- Người tham gia đồng ý ghi hình và lưu dữ liệu theo phạm vi đã thông báo; dùng mã người thay tên trong bảng phân tích.
+- Ghi camera, ánh sáng, góc, kính, thời gian bắt đầu và hoạt động trong phiên. Các mô hình cùng dùng một video.
+- Thu KSS ngay trước và ngay sau phiên, lưu hai giá trị riêng. Đề xuất dùng KSS trước phiên làm nhãn chính; phải xác minh thời điểm KSS ở nguồn DROZY và chốt quy ước trước thu nhóm cuối. Nếu quy ước khác nguồn cũ, công khai khác biệt; không chọn trước/sau theo điểm mô hình.
+- Ghi hình khoảng 10 phút và dấu thời gian đầy đủ, không yêu cầu diễn buồn ngủ. Nếu dùng nhiệm vụ khác PVT thì ghi khác biệt nhiệm vụ.
+- Thực hiện tại chỗ an toàn, không lái xe thật hoặc cố gây thiếu ngủ để lấy lớp buồn ngủ. Người tham gia có thể dừng phiên.
+Trò không cần EEG/PVT ở đầu vào mới. Tuy nhiên, việc làm nhiệm vụ PVT hay ngồi tự nhiên có thể ảnh hưởng hành vi camera; phải ghi điều kiện và giữ nhất quán trong nhóm chấm chính.
+
+6. GIỮ ĐÚNG ĐẦU VÀO VÀ ĐOẠN NỀN
+Dùng đúng mô hình tìm mặt/điểm mặt PFLD và mã trích đặc trưng đã kiểm cho Phong; khóa cả phiên bản và xử lý ảnh. Nếu đổi bộ đo thì đó là phiên bản mới, phải kiểm trên nhóm kỹ thuật trước khi khóa.
+Giữ cửa sổ 60 giây, bước 30 giây, cách gom K=4 và cách lấy đặc trưng trung bình phiên như mã nguồn. Phiên đầy đủ 10 phút thường tạo 19 cửa sổ.
+Giữ phép hiệu chỉnh enroll: trừ trung vị ba cửa sổ đầu hợp lệ theo quy tắc nguồn của phiên sớm nhất của chính người mới, rồi dùng nền đó cho các phiên tiếp theo. Với cửa sổ đầy đủ ở 0/30/60 giây, nền phủ hai phút đầu. Không dùng nhãn KSS để chọn nền và không cập nhật nền bằng phiên tương lai.
+Giữ cả các bước chuẩn hóa trong bộ trích đặc trưng. Tệp dự đoán chỉ cần các cột camera mà trò sử dụng; không yêu cầu người mới có EEG/PVT và không lấp tín hiệu thiếu để giả như đã đo.
+Bảng chính vẫn là dự đoán sau khi có đủ phiên. Không gọi đây là cảnh báo sớm hoặc hệ thống không cần đoạn nền. Nếu muốn nền độc lập trước phiên hoặc dự đoán từng giây, phải định nghĩa nhánh đánh giá khác trước khi chạy.
+
+7. CHẤT LƯỢNG VÀ KHÓA ĐÁP ÁN
+Kiểm tệp trùng, mã người, độ dài, dấu thời gian, khả năng đọc mặt và các giá trị thiếu bằng quy tắc V2. Chốt ngưỡng chất lượng và cách xử lý thiếu sau nhóm kỹ thuật, trước nhóm cuối; không đặt ngưỡng theo việc mô hình đúng/sai.
+Thiếu dữ liệu thì giữ phiên trong sổ theo dõi với lý do không có dự đoán. Báo độ phủ: có kết quả bao nhiêu trên tổng số phiên/người. Bảng so cặp dùng đúng tập phiên chung đủ điều kiện; báo riêng số phiên/người bị loại khỏi bảng và kết quả khả dụng của toàn hệ thống. Không giấu ca khó để tăng điểm.
+Tệp nhãn cuối lưu riêng. Bộ chạy dự đoán chỉ đọc video/đặc trưng, mã người và nền; không đọc KSS mới. Lưu dự đoán và mã kiểm trước khi ghép với nhãn để chấm. Nếu cùng người phụ trách mọi bước, đây là tách bằng quy trình/phần mềm, không tự gọi là chấm mù độc lập bởi bên thứ ba.
+Sau mở bảng cuối, không sửa mô hình rồi chấm lại cùng tập và gọi là kiểm chứng độc lập. Muốn sửa: chuyển nhóm đó sang phát triển và tìm một nhóm khác cho lần kiểm chứng tiếp theo.
+
+8. CHẤM VÀ QUYẾT ĐỊNH
+Điểm chính: độ đúng cân bằng = trung bình tỷ lệ nhận đúng KSS thấp và cao. Báo kèm số bỏ sót KSS cao, báo nhầm KSS thấp, số phiên sai và độ phủ dữ liệu. Báo từng người và điều kiện ghi hình; không chỉ báo trung bình.
+Điểm phụ: AUC đo khả năng xếp hạng hai nhóm; Brier và log-loss đo sai số xác suất. Các thước đo này chỉ tính với đúng nhãn mục tiêu; không lấy xác suất KSS để tuyên bố đã được hiệu chỉnh cho nhãn quan sát khác.
+So cặp trên cùng phiên, lấy mẫu lại theo người với cùng lượt lấy mẫu cho các mô hình để ước lượng khoảng 95%. Đây là bất định trên tập người mới đã thu, có giới hạn khi ít người. Không huấn luyện lại mô hình bằng người mới trong bước này.
+Chỉ có một so sánh chính M1–M0. M3–M2 là phụ và phải ghi vậy; không chọn phép phụ thắng để thay câu hỏi chính sau khi xem kết quả.
+- Nếu khoảng chênh lệch chính hoàn toàn trên 0: có bằng chứng lợi ích trong nhóm/điều kiện đã thu; vẫn kiểm số bỏ sót và độ phủ trước đề xuất sử dụng.
+- Nếu khoảng chứa 0: chưa phân biệt chắc chắn, không kết luận hai mô hình tương đương. Báo độ rộng khoảng, dữ liệu còn thiếu và cân nhắc nghiên cứu tiếp theo.
+- Nếu M1 kém hoặc làm tăng bỏ sót: không ưu tiên chỉ vì có thầy; giữ mốc và phân tích lỗi để lập lượt nghiên cứu mới.
+- Nếu M3 bằng hoặc hơn theo điểm quan sát: mới là ứng viên gọn. Muốn chứng minh không kém đáng kể cần chọn trước mức giảm chấp nhận được và cỡ mẫu phù hợp; kế hoạch này chưa đặt giả một mức an toàn.
+Điểm cao trong nghiên cứu không tự là chứng nhận dùng trong lái xe thật. Chưa có ngưỡng vận hành được xác lập ở đây.
+
+9. MỐC THỰC HIỆN VÀ TỆP BÀN GIAO
+P0 — Danh mục nguồn/người/nhãn và lịch sử sử dụng. Đi tiếp khi xác nhận nguồn phù hợp; thiếu thì chọn thu mới hoặc báo riêng kiểm nhãn khác.
+P1 — Xuất M0–M3 từ dữ liệu cũ, kiểm khớp dự đoán; hoàn tất model_registry.json. Không sửa mô hình từ kết quả người mới.
+P2 — Chạy nhóm kỹ thuật riêng, chốt camera, thời điểm KSS, quy tắc chất lượng, hiệu chỉnh và cỡ mẫu. Lưu protocol_locked.json và danh sách người tách biệt.
+P3 — Nhận/thu nhóm cuối, chạy bốn mô hình đã khóa, lưu predictions_locked.csv và mã kiểm trước mở nhãn.
+P4 — Ghép nhãn, xuất metrics/comparisons, độ phủ, lỗi từng người và báo cáo quyết định. Ghi mọi lệch khỏi kế hoạch.
+Đã làm ở lượt này: lập kế hoạch và rà sơ bộ nguồn cục bộ. Chưa làm: xuất bốn mô hình cuối, xác nhận bộ người mới đủ điều kiện, thu dữ liệu và chạy đánh giá mới.
+
+NGUỒN NỘI BỘ ĐÃ ĐỌC
+outputs/phong_fair_comparison_v3_20261205/TONG_HOP_ASTRA.txt và astra_audit.json.
+plans/20261203_phong_kaggle_full_v2/original/verify.py: T_CFGS/NT_CFGS.
+plans/20261119_public_eye_data/DU_LIEU_DA_LAY.md: hồ sơ MRL/UTA.
+data/DROZY/README.md: KSS theo người/phiên, video và dấu thời gian.
+plans/20261110_canh_bao_som/11_HOP_DONG_NHAN_VA_DANH_GIA.md: tách nhãn, chia theo người, giữ riêng cảnh báo sớm.

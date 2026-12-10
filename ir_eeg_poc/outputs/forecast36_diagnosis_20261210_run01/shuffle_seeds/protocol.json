@@ -1,0 +1,242 @@
+{
+  "arms": [
+    {
+      "name": "CAM36_LR",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_EEG_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_EEG_LR_0.25_seed101",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 101
+    },
+    {
+      "name": "SHUFFLE_EEG_LR_0.25_seed102",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 102
+    },
+    {
+      "name": "SHUFFLE_EEG_LR_0.25_seed103",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 103
+    },
+    {
+      "name": "SHUFFLE_EEG_LR_0.25_seed104",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 104
+    },
+    {
+      "name": "SHUFFLE_EEG_LR_0.25_seed105",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 105
+    },
+    {
+      "name": "TRUE_EOG_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EOG",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_EOG_LR_0.25_seed101",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EOG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 101
+    },
+    {
+      "name": "SHUFFLE_EOG_LR_0.25_seed102",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EOG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 102
+    },
+    {
+      "name": "SHUFFLE_EOG_LR_0.25_seed103",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EOG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 103
+    },
+    {
+      "name": "SHUFFLE_EOG_LR_0.25_seed104",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EOG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 104
+    },
+    {
+      "name": "SHUFFLE_EOG_LR_0.25_seed105",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EOG",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 105
+    },
+    {
+      "name": "TRUE_PVT_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_PVT_LR_0.25_seed101",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 101
+    },
+    {
+      "name": "SHUFFLE_PVT_LR_0.25_seed102",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 102
+    },
+    {
+      "name": "SHUFFLE_PVT_LR_0.25_seed103",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 103
+    },
+    {
+      "name": "SHUFFLE_PVT_LR_0.25_seed104",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 104
+    },
+    {
+      "name": "SHUFFLE_PVT_LR_0.25_seed105",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 105
+    },
+    {
+      "name": "TRUE_KSS_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_KSS_LR_0.25_seed101",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 101
+    },
+    {
+      "name": "SHUFFLE_KSS_LR_0.25_seed102",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 102
+    },
+    {
+      "name": "SHUFFLE_KSS_LR_0.25_seed103",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 103
+    },
+    {
+      "name": "SHUFFLE_KSS_LR_0.25_seed104",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 104
+    },
+    {
+      "name": "SHUFFLE_KSS_LR_0.25_seed105",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "shuffle",
+      "shuffle_seed": 105
+    }
+  ],
+  "n": 217,
+  "positive": 47,
+  "people": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "train_filter": false
+}

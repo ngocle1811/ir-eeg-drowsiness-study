@@ -1,0 +1,29 @@
+[
+  {
+    "comparison": "remove_pvt minus original",
+    "delta_pp": -2.500000000000002,
+    "ci95_pp": [
+      -7.894736842105255,
+      0.0
+    ],
+    "method": "paired subject resampling of fixed outer predictions; exploratory"
+  },
+  {
+    "comparison": "remove_eeg minus original",
+    "delta_pp": -2.500000000000002,
+    "ci95_pp": [
+      -8.00833333333333,
+      0.0
+    ],
+    "method": "paired subject resampling of fixed outer predictions; exploratory"
+  },
+  {
+    "comparison": "remove_both minus original",
+    "delta_pp": -2.500000000000002,
+    "ci95_pp": [
+      -7.8947368421052655,
+      0.0
+    ],
+    "method": "paired subject resampling of fixed outer predictions; exploratory"
+  }
+]

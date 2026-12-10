@@ -1,0 +1,134 @@
+{
+  "arms": [
+    {
+      "name": "CAM36_LR",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_PVT_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_PVT_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "DIRECT_CAM36_PVT_LR",
+      "model": "LR",
+      "feature": "X36+PVT",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_KSS_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_KSS_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "DIRECT_CAM36_KSS_LR",
+      "model": "LR",
+      "feature": "X36+KSS",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "CAM36_TREE",
+      "model": "TREE",
+      "feature": "X36",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_PVT_TREE_0.25",
+      "model": "TREE",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_PVT_TREE_0.25",
+      "model": "TREE",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "DIRECT_CAM36_PVT_TREE",
+      "model": "TREE",
+      "feature": "X36+PVT",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_KSS_TREE_0.25",
+      "model": "TREE",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_KSS_TREE_0.25",
+      "model": "TREE",
+      "feature": "X36",
+      "teacher": "KSS",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "DIRECT_CAM36_KSS_TREE",
+      "model": "TREE",
+      "feature": "X36+KSS",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    }
+  ],
+  "n": 419,
+  "positive": 95,
+  "people": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "train_filter": false
+}

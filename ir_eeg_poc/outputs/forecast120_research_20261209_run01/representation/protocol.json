@@ -1,0 +1,20 @@
+{
+  "status": "locked_before_fit",
+  "reason": "Separate compression/input bottleneck from teacher transfer",
+  "exploratory_followup": true,
+  "cohort": "same217",
+  "representations": [
+    "mean10",
+    "ordered30",
+    "mean10_eye6",
+    "ordered30_eye6"
+  ],
+  "models": [
+    "same LR C=.3",
+    "ExtraTreesRegressor256 depth4 leaf6"
+  ],
+  "threshold": "inner3 people FPR<=.20",
+  "no_teacher": true,
+  "no_search": true,
+  "eyes": "six frozen ResNet eye summaries from past60s; additional input, never credited to teacher"
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "eye_checkpoint_numpy_reference_max_abs": 6.112618322617891e-07,
+  "eye_batch_vs_single_max_abs": 4.76837158203125e-07,
+  "pooling_max_abs": [
+    1.7204658661285066e-05,
+    7.812906687831855e-06,
+    8.178305279216147e-06
+  ],
+  "forecast_parameters": 284177,
+  "temporal_shape_and_gradient_passed": true,
+  "missing_pixel_mean_blocks_preprocessing": true,
+  "native_torch7_parity": false,
+  "real_image_extractor_validated": false,
+  "training_executed": false,
+  "scope": "Numerical port checks; not validation of original image preprocessing or published sequence timestamps."
+}

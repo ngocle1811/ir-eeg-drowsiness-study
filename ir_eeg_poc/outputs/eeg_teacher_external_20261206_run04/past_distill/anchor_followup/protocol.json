@@ -1,0 +1,127 @@
+{
+  "status": "registered_before_all_anchor_fits_after_phase1",
+  "locked_at_utc": "2026-12-06T16:44:58.131196+00:00",
+  "family_B": {
+    "owner": "Sol B",
+    "scope": "past_distill/anchor_followup/",
+    "teacher_sources": [
+      "EEG24_DELTA",
+      "EEG24_DELTA_SHUFFLED",
+      "PVT4_EEG24_DELTA",
+      "PVT4_EEG24_DELTA_SHUFFLED",
+      "PVT4_EOG17_DELTA"
+    ],
+    "recipe": "Exact phase1 C=.3 teachers and nested crossfit, beta=.30 camera student, original10 and optional fixed50/50 C_tree fusion. Reuse hard camera, smoothing and PVT-only scores. EEG/EOG delta computed before applying existing training-only donor permutations. PVT unchanged.",
+    "controls": "Corresponding hard camera, smoothing, matched delta shuffle, PVT-only and EOG-delta; also compare original absolute EEG."
+  },
+  "source_hashes_sha256": {
+    "eeg_teacher_external_20261206_run04/past_distill/anchor_followup/run_anchor_followup.py": "189dc66ed92fd33f43a1886148320ad501b7b380b8644ddb26f8b22e7a660177",
+    "eeg_teacher_external_20261206_run04/normalized_followup/protocol.json": "a96a35b5a4b24bea4e38e9a935be73bde7fe4b1122dcf22f74bb2dd43392bf77",
+    "eeg_teacher_external_20261206_run04/normalized_followup/prepared_inputs.npz": "674c09cad672007ff1d08e997bea8eee2d9be04655498c46a053c3fc22dbd549",
+    "eeg_teacher_external_20261206_run04/normalized_followup/preparation_audit.json": "3d9632bddd6be249d5bb1293b87f194143b147e3038165d3e291d73a665ab026",
+    "eeg_teacher_external_20261206_run04/past_distill/run_family_b.py": "f9cdf75e07cc0b84b2dac938a71e43cd8289a777132023957adf032e95e5c1da",
+    "eeg_teacher_external_20261206_run04/past_distill/protocol.json": "5f5d2106d052294991b3daa70516b8c1a4daa008d72462ec5fb84298fdc44c18",
+    "eeg_teacher_external_20261206_run04/past_distill/metrics.json": "a9eb828ffd536c0f72fd018ed3e45c4e742b2de16afae2c22ad33e8f74f99126",
+    "eeg_teacher_external_20261206_run04/past_distill/scores.npz": "4e19a995f8fa1e41691da143d90eb29d2a4d48ba33944327b87e300917824994",
+    "eeg_teacher_external_20261206_run04/past_distill/provenance.json": "fc61989be93d58dd1745cffdea2652103bce8c415d54c9f11d84b6493b057f55",
+    "eeg_teacher_external_20261206_run04/past_distill/teacher_targets.npz": "2e066f9929d4eae720892b75042823338f071b12e0a43018c81c15d7ffc1fb3c",
+    "eeg_teacher_external_20261206_run04/past_distill/shuffle_mapping.npz": "ab1ec67b392ce44b7ce2216b9f0468ca0016db37735335e6eadbac1e157bef05",
+    "eeg_teacher_external_20261206_run04/past_distill/shuffle_audit.json": "dfc25c841b73335b120dc27e732d72175ee605c5972e402a2ccab2d6ac9e3f5a",
+    "eeg_teacher_external_20261206_run04/control_amendment_pre_result.json": "94a9cb3a417d0e4ca985c4ac470b5c1d1a31b40077e8aed388b487cc3f249daf",
+    "eeg_teacher_external_20261206_run04/past_distill/supplemental_protocol.json": "0f8917740ba88cc78200261af6e104a8609cedd93f6415bb0024ba3b4640ddb2",
+    "eeg_teacher_external_20261206_run04/past_distill/supplemental_scores.npz": "0b2788411dc3458b2bd78948989dc93d29e83c59afd01de0d15f30636f7149e8",
+    "eeg_teacher_external_20261206_run04/past_distill/supplemental_teacher_targets.npz": "9a473ce5ad389f8498e820e7f3f311398e4b6180b10df4bb561e1d5960757e3f",
+    "eeg_teacher_external_20261206_run04/past_distill/supplemental_provenance.json": "9ba6f94afd710469ecd9ee142731de7f1580bd591ee046005cfdd894de0d198b",
+    "eeg_teacher_external_20261206_run04/past_distill/supplemental_metrics.json": "0f30bdc68e32bdf98f6f8dff3474f25bc16fa67d76e72c1e618d0fd8aba47d47",
+    "eeg_teacher_external_20261206_run04/past_distill/run_eeg24_shuffle_supplement.py": "cce2de4ebb37ef78ed8a47dac6eed48a27fc5e667b6ff1a000ff767839b9636c"
+  },
+  "initial_input_hashes_sha256": {
+    "eeg_teacher_external_20261206_run04/past_distill/run_family_b.py": "f9cdf75e07cc0b84b2dac938a71e43cd8289a777132023957adf032e95e5c1da",
+    "eeg_teacher_external_20261206_run04/staged_protocol.json": "9204d39c7b537c44853735afda50ae30a52061fa5b8edf79d102d838f3331f47",
+    "eeg_teacher_external_20261206_run04/eeg_audit/aligned_past.npz": "d5b0c85657c63542ed2b771e8941fdf7bc7829747e58d6ac33cf841ac559e047",
+    "eeg_teacher_external_20261206_run04/eeg_audit/alignment.csv": "5f15e3f2679b6a8c7b77f7aa68234a8f75bf9194b76c624085d08c1e25f53560",
+    "eeg_teacher_external_20261206_run04/eeg_audit/audit.json": "1fa927ca9547d8840e2525fc46428d6c5085f92cd004e88c61cd83777dee273d",
+    "recall_ba_20261206_run02/context_dataset.npz": "2b4e80009f01f8620798715d03384b679a8cd30871f7f43f4805465652d66d6c",
+    "recall_ba_20261206_run02/new_camera_scores.npz": "ea34ea84bc2eed02473b92b06dc600fcdaf4c625e5b797ea51261fc3565e72f6",
+    "recall_ba_20261206_run02/followup_scores.npz": "188d25a1cbd70f963149b7aee74e68281fb54a26d38e3b3d1de7b91e8fdefbf2",
+    "brow_mouth_eye_forecast_20261206_run01/split.json": "e449686ac2683bdb3b8fdd9052b90f54b5302490b929b5b530a6034f0c3c329d",
+    "brow_mouth_eye_forecast_20261206_run01/dataset.npz": "bebf4057516ba3d48d21e74678669d43575d2de1551dabb48ec916fc7ee4d23c",
+    "recall_ba_20261206_run02/code/run_new_candidates.py": "cc2694a6d8a029a9ba8f1daaa4220c5ed652e44578ada15b044b501077cdfd20",
+    "recall_ba_20261206_run02/code/threshold_rules.py": "7b087fe48e87c04a9420975dbe38626ae9e73e2f8a2f61be78d35d52ce801ca8",
+    "brow_mouth_eye_forecast_20261206_run01/code/evaluate_tabular.py": "f1eb26e288bd50148e696682450d1bebc88d1c7238b3dd316f8608458f19f9e1"
+  },
+  "software": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.0"
+  },
+  "shuffle_audit_sha256": "0b3b192f98bfc3b08e96a33bcbfa9f727e7ec925189042ab9a97113ee304f426",
+  "donor_mapping_sha256": "ab1ec67b392ce44b7ce2216b9f0468ca0016db37735335e6eadbac1e157bef05",
+  "models": {
+    "C": 0.3,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "tol": 1e-10,
+    "reuse": "run02 fit_predict C_weighted and policy_result"
+  },
+  "policies": [
+    "ba",
+    "recall_near_ba"
+  ],
+  "screen": {
+    "meaning": "Project screening thresholds for further independent evaluation, not literature standards or proof.",
+    "absolute": "Person BA >=.65; person false-positive rate <=.45; FN<=18/51 (at most three more than observed F_MEAN).",
+    "matched_improvement": "Versus same-family hard camera: person BA improves >=.02 without extra FN, OR at least3 fewer FN with nondecreasing person BA.",
+    "EEG_specificity_screen": "EEG candidate must not lose person BA or add FN versus corresponding smoothing and EEG-shuffled controls. Combined teacher must also be compared with PVT-only; EOG parity limits a brain-specific claim.",
+    "uncertainty": "Report fixed2000 whole-person paired bootstrap draws, seed2026, changes by participant and all arms. Intervals are conditional on adapted development data, not confirmatory.",
+    "if_promising": "One fixed sensitivity check using seeds2027 and2028 for A, or outer-heldout EEG channel/teacher-error audit for B; no new parameter grid. Freeze candidate before independent testing.",
+    "if_no_candidate_passes": "Do not force an EEG win. Diagnose direct-teacher quality versus transfer failure; choose only a reasoned follow-up or move to compatible new data/another separately registered endpoint."
+  },
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 2026,
+    "unit": "person",
+    "count_delta": "sums on a resample of 13 people with replacement"
+  },
+  "sources": [
+    "EEG24_DELTA",
+    "EEG24_DELTA_SHUFFLED",
+    "PVT4_EEG24_DELTA",
+    "PVT4_EEG24_DELTA_SHUFFLED",
+    "PVT4_EOG17_DELTA"
+  ],
+  "teacher_fit_budget": 1435,
+  "student_fit_budget": 260,
+  "reused_controls_refit": 0,
+  "score_layout": {
+    "outer": "[sample]",
+    "inner": "[outer split index, sample]",
+    "inner_missing": "NaN on outer held-out rows",
+    "teacher_targets": "[student fit scope index, sample], NaN outside its fit people",
+    "probability_hash": "sha256 of contiguous little-endian float64 bytes"
+  },
+  "reference_interval_camera_seconds": [
+    30,
+    60
+  ],
+  "reference_session_count": 29,
+  "diagnostic": {
+    "past_absolute": {
+      "mean_feature_between_person_fraction": 0.7859871684147676,
+      "sum_between_person_fraction": 0.8257143119247973
+    },
+    "past_reference_delta": {
+      "mean_feature_between_person_fraction": 0.2998322566257779,
+      "sum_between_person_fraction": 0.31095744708558287
+    },
+    "future_absolute": {
+      "mean_feature_between_person_fraction": 0.7954756970640462,
+      "sum_between_person_fraction": 0.8357805581180938
+    },
+    "future_reference_delta": {
+      "mean_feature_between_person_fraction": 0.32114250738234285,
+      "sum_between_person_fraction": 0.3322038424737332
+    }
+  },
+  "limit": "Adaptive development follow-up on the original exposed cohort. No follow-on fit allowed."
+}

@@ -1,0 +1,84 @@
+VIỆC BẠN LÀM NGÀY 08/12/2026 — TỰ QUAY ĐỂ THỬ CÁCH GHI
+
+Dành khoảng 15–20 phút, tại bàn, sinh hoạt bình thường. Chỉ bạn tham gia.
+Mục tiêu: có video rõ mặt và nhật ký phản ứng để kiểm quy trình. Chưa dùng phiên này chứng minh mô hình chính xác hay EEG có ích.
+
+1. MỞ BỘ GHI
+Nhấp đúp D:/test_cam/MO_QUAY_WEBCAM_PVT.cmd.
+Giữ mã P001 cho mọi lượt của bạn; không đổi mã để tạo ra “người mới”.
+Đọc phần đồng ý, đánh dấu nếu đồng ý, rồi bấm Mở camera. Camera chỉ mở sau thao tác này.
+Nếu không có hình: đóng Zoom/Teams/ứng dụng Camera, kiểm quyền Windows; có thể thử camera số 1 thay số 0. Chương trình không ghi âm.
+Tên webcam chưa biết có thể giữ nguyên; nếu biết thì điền đúng tên.
+
+2. CHỈNH HÌNH
+Đặt máy/camera ngang tầm mắt, ban đầu cách khoảng 50–70 cm. Chỉnh theo ảnh thực tế.
+Thấy đủ hai mắt, lông mày và miệng; tránh cửa sổ sáng sau lưng, kính phản chiếu che mắt và mặt quá nhỏ.
+Dùng ánh sáng phía trước. Để phơi sáng ổn định rồi mới ghi. Chưa cần camera hồng ngoại.
+Mục tiêu yêu cầu là 1280×720, 30 khung/giây; app ghi cả thông số camera thực trả. Không phải máy nào cũng đạt.
+
+3. CHẠY BA LƯỢT RIÊNG
+A. Chọn “Kiểm camera · 2 phút”, bấm Bắt đầu ghi.
+   0–30 giây: nhìn thẳng, chớp tự nhiên.
+   30–50 giây: nhắm nhẹ 1–2 giây rồi mở, thử ba lần.
+   50–70 giây: há miệng rồi khép, nói một câu.
+   70–90 giây: nhìn lệch trái/phải nhẹ rồi trở về giữa.
+   90–120 giây: nhìn thẳng.
+   Các động tác có chủ ý chỉ kiểm hình, KHÔNG là nhãn buồn ngủ.
+   Ô lớn sáng ngắn ở giây 10, 60 và 110 là dấu kiểm đồng bộ phần mềm.
+   Nếu có đường phản xạ để camera thấy ô sáng thì giữ phần đó ở rìa khung trong lượt kỹ thuật.
+   Nếu không thấy dấu trong video, vẫn thu được dữ liệu nhưng chưa kiểm được đồng bộ bằng ánh sáng.
+B. Đợi app kiểm toàn video và báo “Kiểm tệp đạt”. Tự xem lại hình mặt/mắt rõ.
+   Chọn “Làm quen PVT · 1 phút”. Nhấn SPACE một lần ngay khi thấy vòng tròn đỏ.
+   PVT là bài đo thời gian phản ứng. Thả phím sau mỗi lần, không giữ phím hoặc đoán trước.
+C. Đợi lượt tập được kiểm tệp đạt, chọn “PVT tự nhiên · 10 phút”. Điền điểm KSS trước bài, rồi thực hiện như lượt làm quen.
+   KSS là điểm bạn tự báo mức buồn ngủ, dùng bảng ở dưới. Không cố làm điểm cao.
+   Phút đầu vẫn làm PVT bình thường và là mốc so sánh của cùng phiên; không mặc định đó là lúc tỉnh.
+   Không diễn ngáp/nhắm dài hay cố phản ứng chậm trong bài chính.
+   Hình xem trước được ẩn để bạn tập trung; camera vẫn ghi.
+   Khi hết bài, trả lời KSS lần nữa. Nếu không muốn trả lời sau bài, bấm Hủy; video vẫn được lưu.
+
+4. DỪNG VÀ GIỮ TỆP
+Giữ cửa sổ bộ ghi ở trước. Chuyển ứng dụng trong lúc ghi sẽ đánh dấu gián đoạn và dừng để lưu.
+Có thể nhấn Esc hoặc Dừng và lưu bất cứ lúc nào. Không cố tiếp tục nếu khó chịu hoặc quá buồn ngủ.
+Không cần thức khuya, nhịn ngủ hoặc quay khi lái xe.
+Mỗi lượt tự tạo một thư mục mới ở:
+D:\test_cam\ir_eeg_poc\outputs\webcam_technical_20261208\
+Bạn không cần tải lên hay nén lại. Sau khi xong chỉ gửi mình đường dẫn thư mục các lượt đã quay.
+
+Tệp trong mỗi thư mục:
+face.mp4 — video khuôn mặt.
+frame_times.jsonl — thời điểm đọc từng khung hình; PHẢI giữ cùng video.
+events.jsonl — thời điểm kích thích, phím bấm, lỗi, mốc hỏi KSS.
+session.json — mã người, chế độ, phiên bản chương trình và cách ghi.
+session_final.json — hoàn tất hay dừng sớm, số khung.
+capture_complete.json — trạng thái video đã đóng trước khi hỏi KSS cuối bài.
+quick_check.json — kiểm sơ bộ; chưa giải mã toàn video và chưa chấm mô hình.
+full_check.json — kiểm toàn video chạy tự động sau khi lưu. Đạt kiểm tệp chưa có nghĩa mô hình chính xác.
+
+Video dùng tốc độ phát danh nghĩa 30 khung/giây. Nếu webcam thực chạy chậm hơn, thời lượng phát có thể khác thời gian quay.
+Khi phân tích phải dùng frame_times.jsonl, không lấy số khung chia 30 để đo thời gian thật.
+
+BẢNG KSS ĐỂ TỰ BÁO
+1 — Cực kỳ tỉnh táo.
+2 — Rất tỉnh táo.
+3 — Tỉnh táo.
+4 — Khá tỉnh táo.
+5 — Không thấy rõ tỉnh táo hay buồn ngủ.
+6 — Có vài dấu hiệu buồn ngủ.
+7 — Buồn ngủ nhưng chưa phải cố để thức.
+8 — Buồn ngủ, phải cố một chút để thức.
+9 — Rất buồn ngủ, phải cố nhiều để không ngủ.
+Đây là cách diễn giải tiếng Việt để thu thử, chưa phải một bản dịch thang đo đã được kiểm định.
+Giữ điểm trước và sau bài riêng, không dùng một điểm thay cho đáp án từng giây.
+
+LƯU Ý ĐỂ HIỂU ĐÚNG KẾT QUẢ NGÀY MAI
+Bộ này ghi bằng đồng hồ của máy. Chưa đo độ trễ vật lý của webcam, màn hình và bàn phím.
+Phiên của bạn thuộc dữ liệu phát triển, kể cả sau này chương trình chạy rất tốt.
+Một phiên chỉ có phản ứng nhanh vẫn hữu ích để sửa cách thu; chưa đo được tỷ lệ bỏ sót buồn ngủ.
+Độ chính xác và đóng góp EEG cần được kiểm bằng mô hình đã khóa trên nhóm người khác có đáp án phù hợp.
+
+Nguồn tham khảo phương pháp:
+PVT 10 phút và khoảng chờ 2–10 giây: https://pmc.ncbi.nlm.nih.gov/articles/PMC3079937/
+Sai số thời gian của PVT: https://pubmed.ncbi.nlm.nih.gov/32556295/
+KSS và các biến EEG/hiệu suất: https://pubmed.ncbi.nlm.nih.gov/16679057/
+Các nguồn này không xác thực phần mềm tự viết hoặc máy của bạn.

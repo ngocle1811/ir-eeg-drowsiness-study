@@ -1,0 +1,30 @@
+{
+  "status": "locked_before_fit",
+  "target": "mean RT >=450ms, >=3 valid stim>=t+30,response<t+60,RT>=100ms",
+  "history": "trailing120s enrolled10 plus retained personal/initial-mouth references",
+  "grid_s": 60,
+  "teachers": [
+    "CAMERA",
+    "EEG",
+    "EOG",
+    "PVT",
+    "EMG",
+    "ECG",
+    "ECG_QUALITY",
+    "KSS",
+    "NUISANCE",
+    "EEG_PVT",
+    "CAM_EEG",
+    "EEG_EOG_EMG"
+  ],
+  "student": "same10 logistic C=.3",
+  "alpha": 0.25,
+  "teacher": "LR C=.3; CAMERA exact historical LR+256 trees recipe",
+  "split": "outer leave-person-out, inner3 person groups, teacher crossfit3 INSIDE each student scope",
+  "policy": "inner OOF FPR<=.20; maximize recall, then specificity, then threshold",
+  "weights": "equal class then equal people within each class; mean sample weight1",
+  "shuffle": "one deterministic permutation within training scope; marginal preserved, no session matching",
+  "hypothesis": "Can teacher information transfer into same camera10?",
+  "scope": "exploratory development, fixed finite arms, no independent confirmation",
+  "agent_execution": "three CLI launches rejected upstream before work; implemented by primary agent"
+}

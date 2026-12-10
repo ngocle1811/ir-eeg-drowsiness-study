@@ -1,0 +1,65 @@
+SOL B · GỬI NHÓM ĐIỀU PHỐI · 07/12/2026
+
+Cặp chính để so đóng góp của điện não đồ (EEG) là K4_camera_eeg với K4_camera.
+Cả hai bản xuất và sáu đối chứng dùng bộ Dynamic10 của bài KSS cũ khi dự đoán.
+Bộ này gồm 10 đặc trưng miệng, lông mày và đầu, có cả chuyển động đầu.
+Điểm KSS là mức buồn ngủ tự báo trước bài phản ứng PVT, chia thấp 1–5 và cao 6–9.
+Mỗi phiên có một xác suất lớp cao. Xác suất phải lớn hơn 0,5 mới chọn lớp cao.
+F_MEAN dùng bộ đặc trưng bỏ tín hiệu đầu và tiếp tục là mốc thực hành hiện tại
+cho dự đoán kết quả PVT tương lai. Hai bài dùng đích và bộ đặc trưng khác nhau.
+
+Công thức khóa trước khi khớp trong locked_recipe.json.
+Mã kiểm tệp SHA-256 của khóa là 12f49e4f360d52a78a8fa8bff15c2d5815cd87eaceca19d1bff025b5012e1a33.
+K4 gom bốn cửa sổ vào một nhóm học. Mỗi cửa sổ dài 60 giây, bắt đầu cách nhau 30 giây.
+Mã cũ gộp phần dư vào nhóm cuối. Khi dự đoán, lấy trung bình tất cả cửa sổ hợp lệ của phiên
+sau khi trừ nền cá nhân. Nền lấy trung vị ba cửa sổ đầu của phiên sớm nhất của cùng người.
+Áp đổi thang trong JSON lên véc-tơ 10 giá trị theo đúng thứ tự input_features.
+
+Dùng C=0,3 từ M2, mức điều chỉnh phạt độ lớn hệ số, cho cả tám nhánh.
+Bảng lịch sử Route A chọn C riêng theo từng lượt giữ ngoài và từng nhánh.
+Giá trị 0,3 đã được dùng ở cả sáu nhánh Route A tương ứng. Lần xuất này giữ nguyên
+một giá trị chung. Mức đúng cân bằng 86,875% của nhánh nhãn gốc và nhánh EEG
+được đo theo quy trình lịch sử có chọn C theo lượt. Độ đúng cân bằng là trung
+bình tỷ lệ nhận đúng của hai lớp. Bản xuất chung C chưa có số đo độ đúng mới.
+M1 cũ là nhánh thầy camera và PVT học cả phiên theo cấu hình khác.
+
+Nhánh có thầy dùng nhãn gốc 50% và nhãn tạo từ hồi quy KSS theo nhóm 50%.
+Thầy tạo nhãn cho một người bằng cách học từ các phiên của 13 người còn lại.
+Làm mềm nhãn đổi xác suất lớp cao từ 0 thành 0,1 hoặc từ 1 thành 0,9.
+Hai đối chứng bổ sung dùng công thức K4 giống nhau. Nhánh EEG xáo đảo chung năm
+cột EEG giữa các cửa sổ trong từng phiên để phá liên kết thời gian, vẫn giữ phân bố
+EEG trong phiên, có thể giữ lại liên hệ giữa EEG và KSS theo phiên, và dùng cùng
+thầy với nhánh EEG đúng thứ tự. Phép này chỉ kiểm liên kết theo thời gian và tự
+nó chưa đủ để kết luận lợi ích riêng của EEG. Mã khởi tạo số ngẫu nhiên đã khóa
+ở 20261207. Nhánh điện nhãn đồ (EOG) dùng sáu cột EOG có sẵn thay
+cho EEG ở nhánh thầy thứ hai. Cả hai đối chứng bổ sung chưa có kết quả lịch sử
+tương ứng trong bảng Route A.
+
+Đã khớp bản dùng thử trên toàn bộ 36 phiên DROZY của 14 người đã dùng khi phát triển.
+Số người độc lập được kiểm thử là 0. Cần kiểm độ khớp cách trích đặc trưng và lấy
+nền webcam trước khi dùng với phiên webcam ngày 08/12.
+
+KẾT QUẢ BẢN XUẤT
+
+Tám tệp JSON cùng danh mục và mã kiểm tệp nằm ở models/model_registry.json.
+Mỗi mô hình trò được khớp một lần. Bản EEG xáo đổi vị trí dữ liệu ở 645 cửa sổ
+nhưng giữ nguyên nhãn học ở cả 144 nhóm K4, nên có hệ số và bộ đổi thang giống hệt
+bản EEG đúng thứ tự. Bản EEG+PVT cũng trùng bộ hệ số và đổi thang của bản EEG.
+Bản EOG trùng bộ hệ số và đổi thang của bản PVT. Các trùng khớp này thuộc lần
+khớp trên toàn bộ dữ liệu cũ với công thức đã khóa.
+
+KIỂM TRA
+
+• Đối chiếu JSON với mô hình vừa khớp trên 86 véc-tơ mỗi nhánh, gồm 36 đầu vào
+  phiên DROZY và 50 đầu vào tạo bằng số ngẫu nhiên. Sai lệch xác suất lớn nhất là 0.
+• Bản nhãn gốc K4 lệch xác suất tối đa 2,22 × 10⁻¹⁶ so với M2 cũ trên cùng
+  86 đầu vào. Quyết định lớp giống nhau ở cả 86 đầu vào.
+• Trình dự đoán cũ đọc đủ 8 mô hình trên 3 phiên giả lập có tên cột đảo thứ tự.
+  Cả 24 dự đoán khớp quyết định lớp, lệch xác suất tối đa 5,55 × 10⁻¹⁷.
+• Phép đọc kiểm lại từ chối năm ca sai gồm thiếu cột, giá trị NaN, sai thứ tự cột,
+  sai kích thước hệ số và hệ số đổi thang bằng 0. Xác suất bằng 0,5 chọn lớp thấp.
+• Chế độ kiểm nguồn và xác minh bản xuất đều chạy qua. Chốt chống ghi đè từ chối
+  lần gọi lại khi gói đã có. Bước kiểm tra chỉ đọc tệp và không khớp thêm mô hình.
+
+Lệnh kiểm lại từ D:/test_cam bằng PowerShell
+& 'D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe' -X utf8 -B 'ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_models/export_locked.py' --verify

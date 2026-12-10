@@ -1,0 +1,42 @@
+THỰC HIỆN KẾ HOẠCH NGƯỜI MỚI — 05/12/2026
+
+ĐÃ LÀM
+1. Học và xuất bốn mô hình M0–M3 từ đúng đặc trưng của 14 người DROZY cũ. Lưu danh sách chọn cấu hình, nhóm chọn C, mã kiểm và hệ số trong outputs/new_people_validation_20261205/models/.
+2. Mỗi tệp xuất kiểm với 36 đầu vào phiên cũ và 50 vector kiểm toán học, khớp xác suất mô hình trong bộ nhớ (sai khác tối đa 0). Không gọi đây là 86 người hay 86 phiên mới.
+3. Kiểm tra nguồn công khai chính thức; kiểm thư mục Google Drive UTA bằng kỹ năng Google Drive. Lập chỉ mục ZIP Fold3_part2 bằng tải từng dải byte, chỉ chuyển khoảng 2,5 KB cho chỉ mục. Đã thử tải video người 31 để kiểm kỹ thuật, chưa nhận được video hoàn chỉnh do Google Drive trả Quota exceeded. Gói Fold1_part1 cũng bị cùng lỗi. Tệp .partial không phải video hợp lệ và không được đưa vào phân tích.
+
+MÔ HÌNH ĐÃ KHÓA
+M0: dynamic, học theo phiên, C=0,3, không thầy.
+M1: dynamic, học theo phiên, thầy F_pvt, alpha=0,5, C=0,3. Đây là cấu hình đứng trước trong các cấu hình hòa điểm trên dữ liệu phát triển, theo quy tắc đã định. F_pvt có hai nhánh face và pvt; mô hình cuối này không chọn EEG. Không thay bằng cấu hình khác vì thích nguồn đó hơn.
+M2: dynamic, không thầy, K=4, C=0,3.
+M3: miệng+lông mày bốn đặc trưng, không thầy, K=4, C=0,3.
+Mô hình được học lại trên toàn bộ 14 người cũ sau chọn cấu hình. Điểm chọn cấu hình trong tệp là điểm phát triển, không phải điểm kiểm chứng mới.
+
+NGUỒN ƯU TIÊN VÀ VẤN ĐỀ CÒN THIẾU
+UTA-RLDD — https://sites.google.com/view/utarldd/home
+Trang tác giả mô tả 60 người, 180 video, ba nhãn tự báo 0/5/10 tương ứng alert/low-vigilance/drowsy. Đây là ba lớp dựa trên mô tả KSS, không phải tệp điểm KSS số đo từng phiên 1–9. Thư mục video tác giả dẫn:
+https://drive.google.com/drive/folders/1d_QwgpMXnLY_FmLYXDn7TLcw0D-svXEl
+Đọc được metadata 10 ZIP, nhỏ nhất 8.103.809.654 byte. Công cụ Drive từ chối tải vì giới hạn 268.435.456 byte. Tải HTTP theo dải đọc được chỉ mục một gói nhưng yêu cầu lấy nội dung video nhận HTML Quota exceeded; đã xác nhận ở hai gói, không phải lỗi nhận dạng video của mô hình.
+Khi truy cập lại được: nhóm kỹ thuật được chọn trước theo mã người, giữ người đó ngoài bảng cuối. Kiểm tra lịch sử người UTA đã được dùng qua các gói đặc trưng cũ; chưa xác minh được trùng người thì chưa tuyên bố bộ kiểm tra độc lập hoàn toàn.
+Trước khi chấm UTA cần bổ sung quy ước nhãn (0 đối chiếu 5+10, báo riêng từng nhóm) và cách chọn nền: tệp 0/5/10 là tên lớp, không chứng minh thứ tự thời gian. Không tự coi 0 là phiên sớm nhất. Nếu thiết kế dùng nền của video alert thì phải gọi rõ là có video nền tỉnh được biết trước, khác điều kiện enroll gốc; khóa thiết kế trước khi xem dự đoán mới. Chưa chốt sửa đổi đó ở lượt này.
+
+UL-DD — https://zenodo.org/records/17978727
+Nguồn mô tả video mặt và KSS lặp mỗi bốn phút, 19 người. Đây là nguồn gần câu hỏi KSS hơn UTA, nhưng trang công khai chỉ hồ sơ; tệp Restricted. Chủ dữ liệu yêu cầu tài khoản Zenodo, email trường/viện hoặc R&D hợp lệ, mô tả nghiên cứu và đồng ý thỏa thuận sử dụng. Chưa gửi yêu cầu hoặc nhận điều khoản thay người dùng. Dù được cấp quyền vẫn phải xác minh mốc video/KSS, cách tạo đơn vị chấm và nền trước chạy, không sao chép KSS mỗi bốn phút thành nhãn phiên 10 phút tùy ý.
+
+SENSE-42 — https://zenodo.org/records/20328099
+Nguồn mô tả webcam mặt, KSS mỗi năm phút, 42 người; tệp Restricted. Có thể xem xét nếu UL-DD không dùng được, cần xác minh quyền và điều kiện sử dụng.
+
+FatigueView — https://github.com/FatigueView/fatigueview/tree/main/dataset
+Đã đọc README tác giả. Video được dẫn sang Baidu, danh mục annotation công khai hiện thấy yawning. Chưa xác minh gói KSS/nhãn mục tiêu và truy cập video cho phép kiểm chính. Không lấy nhãn ngáp làm KSS.
+
+DD-Database — https://zenodo.org/records/8284057
+Hồ sơ mô tả EEG/EOG/ECG dạng EDF và nhãn sự kiện; không cung cấp đầu vào video mặt trong danh mục được kiểm. Không phù hợp để chấm bốn trò camera.
+
+TRẠNG THÁI THỰC TẾ
+P1 hoàn thành: mô hình đã chọn, học, xuất và kiểm lại.
+P0 đang thiếu: nguồn video người mới truy cập được, thông tin độc lập người và quy tắc nhãn/thời gian tương thích.
+P2–P4 chưa chạy trên người mới. Không có điểm chính xác người mới trong lượt này. Mô hình đã khóa, giao thức đánh giá cuối còn chờ nguồn.
+Tiếp tục thực hiện được khi có video UTA tải được để kiểm kỹ thuật hoặc quyền UL-DD/SENSE-42. Xin quyền UL-DD cần thông tin tổ chức của người dùng và sự cho phép gửi yêu cầu; hiện chỉ chuẩn bị bản nháp.
+
+BỘ DỰ ĐOÁN
+predict_features.py nhận NPZ không chứa nhãn, gồm session_key, feature_names, enrolled_session_mean. Chỉ dùng sau khi trích đúng đặc trưng và hiệu chỉnh nền đã khóa. Tự kiểm mã băm mô hình, ánh xạ cột theo tên, lưu xác suất và mã kiểm dự đoán. Đầu vào này chưa thay thế bộ giải mã video và trích đặc trưng; chưa hoàn tất đường video UTA khi chưa có video kỹ thuật.

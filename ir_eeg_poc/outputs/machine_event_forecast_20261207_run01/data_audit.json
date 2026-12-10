@@ -1,0 +1,606 @@
+{
+  "sessions": [
+    {
+      "session": "10-1",
+      "subject": 10,
+      "raw_span_s": 599.913,
+      "machine_candidates": 159,
+      "complete_long_events": 0,
+      "camera_input_grid": 483,
+      "joint_input_grid": 432,
+      "skip_reason": null
+    },
+    {
+      "session": "10-3",
+      "subject": 10,
+      "raw_span_s": 599.98,
+      "machine_candidates": 58,
+      "complete_long_events": 0,
+      "camera_input_grid": 517,
+      "joint_input_grid": 477,
+      "skip_reason": null
+    },
+    {
+      "session": "11-1",
+      "subject": 11,
+      "raw_span_s": 599.9440000000001,
+      "machine_candidates": 86,
+      "complete_long_events": 0,
+      "camera_input_grid": 525,
+      "joint_input_grid": 475,
+      "skip_reason": null
+    },
+    {
+      "session": "11-2",
+      "subject": 11,
+      "raw_span_s": 599.908,
+      "machine_candidates": 232,
+      "complete_long_events": 5,
+      "camera_input_grid": 459,
+      "joint_input_grid": 426,
+      "skip_reason": null
+    },
+    {
+      "session": "11-3",
+      "subject": 11,
+      "raw_span_s": 599.969,
+      "machine_candidates": 190,
+      "complete_long_events": 7,
+      "camera_input_grid": 496,
+      "joint_input_grid": 445,
+      "skip_reason": null
+    },
+    {
+      "session": "12-1",
+      "subject": 12,
+      "raw_span_s": 599.976,
+      "machine_candidates": 0,
+      "complete_long_events": 0,
+      "camera_input_grid": 500,
+      "joint_input_grid": 449,
+      "skip_reason": null
+    },
+    {
+      "session": "13-1",
+      "subject": 13,
+      "raw_span_s": 599.904,
+      "machine_candidates": 28,
+      "complete_long_events": 0,
+      "camera_input_grid": 502,
+      "joint_input_grid": 470,
+      "skip_reason": null
+    },
+    {
+      "session": "13-2",
+      "subject": 13,
+      "raw_span_s": 599.948,
+      "machine_candidates": 92,
+      "complete_long_events": 0,
+      "camera_input_grid": 550,
+      "joint_input_grid": 490,
+      "skip_reason": null
+    },
+    {
+      "session": "14-1",
+      "subject": 14,
+      "raw_span_s": 599.9300000000001,
+      "machine_candidates": 13,
+      "complete_long_events": 0,
+      "camera_input_grid": 494,
+      "joint_input_grid": 434,
+      "skip_reason": null
+    },
+    {
+      "session": "14-2",
+      "subject": 14,
+      "raw_span_s": 599.9820000000001,
+      "machine_candidates": 241,
+      "complete_long_events": 11,
+      "camera_input_grid": 480,
+      "joint_input_grid": 435,
+      "skip_reason": null
+    },
+    {
+      "session": "14-3",
+      "subject": 14,
+      "raw_span_s": 599.9440000000001,
+      "machine_candidates": 276,
+      "complete_long_events": 44,
+      "camera_input_grid": 520,
+      "joint_input_grid": 460,
+      "skip_reason": null
+    },
+    {
+      "session": "2-1",
+      "subject": 2,
+      "raw_span_s": 599.95,
+      "machine_candidates": 4,
+      "complete_long_events": 0,
+      "camera_input_grid": 510,
+      "joint_input_grid": 460,
+      "skip_reason": null
+    },
+    {
+      "session": "2-2",
+      "subject": 2,
+      "raw_span_s": 599.92,
+      "machine_candidates": 243,
+      "complete_long_events": 0,
+      "camera_input_grid": 590,
+      "joint_input_grid": 530,
+      "skip_reason": null
+    },
+    {
+      "session": "2-3",
+      "subject": 2,
+      "raw_span_s": 599.937,
+      "machine_candidates": 19,
+      "complete_long_events": 0,
+      "camera_input_grid": 348,
+      "joint_input_grid": 306,
+      "skip_reason": null
+    },
+    {
+      "session": "3-1",
+      "subject": 3,
+      "raw_span_s": 599.942,
+      "machine_candidates": 0,
+      "complete_long_events": 0,
+      "camera_input_grid": 491,
+      "joint_input_grid": 441,
+      "skip_reason": null
+    },
+    {
+      "session": "3-2",
+      "subject": 3,
+      "raw_span_s": 599.9390000000001,
+      "machine_candidates": 8,
+      "complete_long_events": 0,
+      "camera_input_grid": 465,
+      "joint_input_grid": 392,
+      "skip_reason": null
+    },
+    {
+      "session": "3-3",
+      "subject": 3,
+      "raw_span_s": 599.945,
+      "machine_candidates": 8,
+      "complete_long_events": 0,
+      "camera_input_grid": 541,
+      "joint_input_grid": 447,
+      "skip_reason": null
+    },
+    {
+      "session": "4-1",
+      "subject": 4,
+      "raw_span_s": 599.9440000000001,
+      "machine_candidates": 13,
+      "complete_long_events": 1,
+      "camera_input_grid": 478,
+      "joint_input_grid": 441,
+      "skip_reason": null
+    },
+    {
+      "session": "4-2",
+      "subject": 4,
+      "raw_span_s": 599.937,
+      "machine_candidates": 201,
+      "complete_long_events": 16,
+      "camera_input_grid": 449,
+      "joint_input_grid": 0,
+      "skip_reason": "no_usable_wave_cache_or_camera_sync"
+    },
+    {
+      "session": "4-3",
+      "subject": 4,
+      "raw_span_s": 599.945,
+      "machine_candidates": 128,
+      "complete_long_events": 8,
+      "camera_input_grid": 551,
+      "joint_input_grid": 461,
+      "skip_reason": null
+    },
+    {
+      "session": "5-1",
+      "subject": 5,
+      "raw_span_s": 599.909,
+      "machine_candidates": 0,
+      "complete_long_events": 0,
+      "camera_input_grid": 538,
+      "joint_input_grid": 485,
+      "skip_reason": null
+    },
+    {
+      "session": "5-2",
+      "subject": 5,
+      "raw_span_s": 599.6790000000001,
+      "machine_candidates": 28,
+      "complete_long_events": 2,
+      "camera_input_grid": 349,
+      "joint_input_grid": 274,
+      "skip_reason": null
+    },
+    {
+      "session": "5-3",
+      "subject": 5,
+      "raw_span_s": 599.934,
+      "machine_candidates": 2,
+      "complete_long_events": 0,
+      "camera_input_grid": 375,
+      "joint_input_grid": 0,
+      "skip_reason": "no_usable_wave_cache_or_camera_sync"
+    },
+    {
+      "session": "6-1",
+      "subject": 6,
+      "raw_span_s": 599.933,
+      "machine_candidates": 11,
+      "complete_long_events": 0,
+      "camera_input_grid": 362,
+      "joint_input_grid": 302,
+      "skip_reason": null
+    },
+    {
+      "session": "6-2",
+      "subject": 6,
+      "raw_span_s": 599.948,
+      "machine_candidates": 85,
+      "complete_long_events": 0,
+      "camera_input_grid": 501,
+      "joint_input_grid": 411,
+      "skip_reason": null
+    },
+    {
+      "session": "6-3",
+      "subject": 6,
+      "raw_span_s": 599.876,
+      "machine_candidates": 107,
+      "complete_long_events": 0,
+      "camera_input_grid": 575,
+      "joint_input_grid": 0,
+      "skip_reason": "no_usable_wave_cache_or_camera_sync"
+    },
+    {
+      "session": "7-2",
+      "subject": 7,
+      "raw_span_s": 599.948,
+      "machine_candidates": 145,
+      "complete_long_events": 1,
+      "camera_input_grid": 338,
+      "joint_input_grid": 231,
+      "skip_reason": null
+    },
+    {
+      "session": "7-3",
+      "subject": 7,
+      "raw_span_s": 599.946,
+      "machine_candidates": 364,
+      "complete_long_events": 47,
+      "camera_input_grid": 473,
+      "joint_input_grid": 400,
+      "skip_reason": null
+    },
+    {
+      "session": "8-1",
+      "subject": 8,
+      "raw_span_s": 599.944,
+      "machine_candidates": 32,
+      "complete_long_events": 0,
+      "camera_input_grid": 452,
+      "joint_input_grid": 392,
+      "skip_reason": null
+    },
+    {
+      "session": "8-2",
+      "subject": 8,
+      "raw_span_s": 599.935,
+      "machine_candidates": 90,
+      "complete_long_events": 1,
+      "camera_input_grid": 463,
+      "joint_input_grid": 0,
+      "skip_reason": "no_usable_wave_cache_or_camera_sync"
+    },
+    {
+      "session": "8-3",
+      "subject": 8,
+      "raw_span_s": 599.989,
+      "machine_candidates": 112,
+      "complete_long_events": 1,
+      "camera_input_grid": 532,
+      "joint_input_grid": 411,
+      "skip_reason": null
+    },
+    {
+      "session": "9-2",
+      "subject": 9,
+      "raw_span_s": 599.942,
+      "machine_candidates": 58,
+      "complete_long_events": 0,
+      "camera_input_grid": 520,
+      "joint_input_grid": 466,
+      "skip_reason": null
+    },
+    {
+      "session": "9-3",
+      "subject": 9,
+      "raw_span_s": 599.945,
+      "machine_candidates": 78,
+      "complete_long_events": 6,
+      "camera_input_grid": 530,
+      "joint_input_grid": 480,
+      "skip_reason": null
+    }
+  ],
+  "feature_shapes": {
+    "camera": [
+      12323,
+      13
+    ],
+    "eeg": [
+      12323,
+      30
+    ],
+    "eog": [
+      12323,
+      6
+    ]
+  },
+  "label_counts": {
+    "0": 9533,
+    "-2": 2022,
+    "1": 598,
+    "-1": 170
+  },
+  "proxy_negative_hours": 2.5619444444444444,
+  "prefix_checks": [
+    {
+      "session": "10-1",
+      "t_s": 70,
+      "prefix_equal": true,
+      "last_wave_source_s": 69.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 71,
+      "prefix_equal": true,
+      "last_wave_source_s": 70.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 72,
+      "prefix_equal": true,
+      "last_wave_source_s": 71.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 73,
+      "prefix_equal": true,
+      "last_wave_source_s": 72.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 74,
+      "prefix_equal": true,
+      "last_wave_source_s": 73.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 75,
+      "prefix_equal": true,
+      "last_wave_source_s": 74.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 76,
+      "prefix_equal": true,
+      "last_wave_source_s": 75.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 77,
+      "prefix_equal": true,
+      "last_wave_source_s": 76.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 78,
+      "prefix_equal": true,
+      "last_wave_source_s": 77.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 79,
+      "prefix_equal": true,
+      "last_wave_source_s": 78.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 80,
+      "prefix_equal": true,
+      "last_wave_source_s": 79.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 81,
+      "prefix_equal": true,
+      "last_wave_source_s": 80.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 82,
+      "prefix_equal": true,
+      "last_wave_source_s": 81.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 83,
+      "prefix_equal": true,
+      "last_wave_source_s": 82.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 84,
+      "prefix_equal": true,
+      "last_wave_source_s": 83.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 85,
+      "prefix_equal": true,
+      "last_wave_source_s": 84.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 86,
+      "prefix_equal": true,
+      "last_wave_source_s": 85.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 87,
+      "prefix_equal": true,
+      "last_wave_source_s": 86.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 88,
+      "prefix_equal": true,
+      "last_wave_source_s": 87.990785
+    },
+    {
+      "session": "10-1",
+      "t_s": 89,
+      "prefix_equal": true,
+      "last_wave_source_s": 88.990785
+    },
+    {
+      "session": "10-3",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.990515
+    },
+    {
+      "session": "11-1",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.992125
+    },
+    {
+      "session": "11-2",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.990985
+    },
+    {
+      "session": "11-3",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.990395
+    },
+    {
+      "session": "13-1",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.991265
+    },
+    {
+      "session": "13-2",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.9848125
+    },
+    {
+      "session": "14-2",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.9850925
+    },
+    {
+      "session": "14-3",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.992175
+    },
+    {
+      "session": "2-1",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.990925
+    },
+    {
+      "session": "2-2",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.990495
+    },
+    {
+      "session": "4-3",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.989685
+    },
+    {
+      "session": "5-1",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.991855
+    },
+    {
+      "session": "5-2",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.989705
+    },
+    {
+      "session": "6-1",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.9845025
+    },
+    {
+      "session": "7-2",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.991235
+    },
+    {
+      "session": "7-3",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.990465
+    },
+    {
+      "session": "8-1",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.9850425
+    },
+    {
+      "session": "8-3",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.9847525
+    },
+    {
+      "session": "9-2",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.991795
+    },
+    {
+      "session": "9-3",
+      "t_s": 300,
+      "prefix_equal": true,
+      "last_wave_source_s": 299.991125
+    }
+  ],
+  "wave_reconstruction": {
+    "overlap_samples_checked": 0,
+    "sources": [
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p3_eeg_teacher\\drozy_m1a_eeg_psg_v2.npz",
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\v3_2_pc_first_20261128\\v2_ref_snapshot\\sample_manifest_v2.csv"
+    ]
+  },
+  "human_negative_hours": null,
+  "note": "Full-session cached traces; no human confirmation. Future coverage is scoring-only, never an input."
+}

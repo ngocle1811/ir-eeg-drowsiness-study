@@ -1,0 +1,27 @@
+BẢN ĐẦY ĐỦ V2 — 03/12/2026
+
+Dùng cặp tệp mới: PHONG_FULL_V2.ipynb và PHONG_FULL_V2.zip.
+1. Kaggle > Import Notebook: chọn PHONG_FULL_V2.ipynb.
+2. Input > Upload: tải PHONG_FULL_V2.zip, tạo dataset riêng tư và gắn vào notebook. Bỏ gói mã cũ để tránh nhầm. Nếu Kaggle tự giải nén ZIP, chương trình cũng nhận được.
+3. Add Input dataset DROZY đã giải nén, có KSS.txt, videos_i8, timestamps, annotations-auto, psg, pvt-rt cùng thư mục.
+4. Settings bật Internet và GPU T4/P100; Run All. Giữ FULL_STUDY=True để chạy đủ nghiên cứu. Notebook sẽ tự tạo Python3.11 riêng, không dùng Python3.13 để cài bộ thư viện cũ.
+5. Tải PHONG_RESULTS_V2.zip gửi lại; giữ PHONG_FEATURES_V2.zip để tránh trích video lại. Nếu lỗi cài môi trường, tải PHONG_SETUP_V2.log hoặc gửi các dòng lỗi đầu tiên ở bước cài, không chỉ dòng CalledProcessError cuối cùng.
+
+Gói dùng pfld_pruned16.onnx Phong mới cung cấp, SHA256 a392fc03fbdbef4cf9a77d3a8bc90a166baa2cba83b968494b38dcfefb5330af. Khác PFLD cũ SHA256 1dced238bd58395ab37b0a500338a33938ff0ec4e424752d4d86987e3b87b339. Không tái sử dụng features trích bằng bản cũ. OUT mặc định mới riêng để tránh trộn.
+
+GPU: PFLD và YuNet. GPU YuNet dùng cùng ONNX 2023mar và công thức giải mã của OpenCV; đầu mỗi phiên so hộp mặt với OpenCV trên ba khung thật, sai hơn 0,5 pixel chuyển về OpenCV CPU. Nếu CUDA không dùng được chuyển CPU và ghi rõ, không nhận là đã chạy GPU. CPU: đọc video, mắt, EEG/PVT, hồi quy và mạng nhỏ. Không bảo đảm mọi phần dùng GPU hoặc giảm thời gian một hệ số cố định.
+
+Đã kiểm tra trong môi trường Python3.11 mới: chạy ba mô hình, đọc EEG/PVT thật phiên 1-1, trích một đoạn kiểm tra có giới hạn bằng hai cách và so đầu ra, một vòng chọn cấu hình gốc, năm vòng học đại diện, đầy đủ đầu vào36phiên. Đường trích thử cho tọa độ PFLD và điểm mắt trùng; hộp mặt khác tối đa khoảng 0,00002pixel. Kiểm tra hồi quy có thầy của nghiên cứu khớp công thức gốc, sai khác đầu ra bằng0. Đã giải được bộ phụ thuộc Linux/Python3.11 chỉ dùng gói nhị phân có sẵn. Chưa chạy thực tế GPU Kaggle; không khẳng định đã kiểm chứng CUDA của tài khoản người dùng hoặc điểm cuối.
+
+NGHIÊN CỨU
+- Hai điểm gốc không thầy/có thầy: giữ nguyên lưới verify.py và bỏ từng người lồng nhau, không sửa hệ số/trọng số để ép đúng.
+-26 nhánh đối chứng: ba trò hồi quy10/13/19 đặc trưng x6 cách học (không thầy, làm mềm nhãn, thầy camera, camera+PVT, camera+EEG, camera+PVT/EEG); hai mạng tanh4/tanh16 cùng10đầu vào x3 cách học (không thầy, làm mềm, đủ thầy); hai bản bỏ nhóm đầu không/có thầy.
+-Các nhánh đối chứng giữK4, alpha0.5, cùngC0.1/0.3/1 và chọn trong3nhóm người; kết quả riêng với tái hiện gốc. Thầy ghép2nhánh trọng số1/2, giữ sốnhánh khi bỏ/thêm nguồn để bớt lẫn ảnh hưởng cáchghép và thôngtin.
+-Cả EEG và PVT được đo lợi ích bổ sung so với thầy camera, cùng hiệu ứng kết hợp; không dùng hệ số hồi quy để quy tín hiệu nào giúp trò nhất.
+-Hai mạng cùng10đầu vào kiểm tra tác động độphức tạp. Chênh lệch mức tăng có bootstrap ghép cặp theo người. Khoảng chứa0 chưa đủ khẳng định khác biệt. Đọc neural_convergence.json trước khi kết luận về mạng chưa hội tụ.
+-Đây là thăm dò trên36phiên cũ, chưa phải đánh giá người/camera mới. Không tái huấn luyện lại CNN/ResNet ảnh MRL hoặc thí nghiệm PVT cũ trong gói này. Không có nhãn thật từng lần gật hoặc từng đoạnKSS.
+
+KET_QUA.txt, metrics.json: hai điểm gốc và mốc thầy; predictions.csv: dự đoán từng phiên.
+NGHIEN_CUU.txt, study_metrics.json, study_comparisons.json, study_predictions.csv: kết quả từng nhánh và các hiệu số.
+startup_check.json, run_manifest.json, source_manifest.json, RESEARCH_PLAN.json: nguồn, mô hình, bộ chạy GPU/CPU thực tế và phiên bản.
+Từng phiên và từng vòng học đã xong có cache. Save Version giữ outputs; phiên Kaggle mới không tự mang theo working cũ. Gói features giữ cả các tệp đặc quyền để dùng lại; đừng trộn cache PFLD cũ và pruned16 mới.

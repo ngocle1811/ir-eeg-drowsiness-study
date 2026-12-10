@@ -1,0 +1,17 @@
+RÀ LẠI SAU SỬA · 07/12/2026
+
+Đã chạy verify_capture.py trong thư mục tạm, không truyền --output. Kết quả 23/23, real_camera_opened=false, human_sessions_collected=0. Không sửa mã. Đọc capture_app.py, capture_core.py và verify_capture.py ở bản có capture_complete.json và camera.end() giới hạn 2 giây khi đợi khóa.
+
+Đã xử lý: `press` và `due` cùng loại phản ứng từ đúng 10 giây trở đi. Kiểm nhanh báo rõ chưa giải mã. Kiểm phát hiện bản ghi ngắn và lệch số khung. `CaptureKeys` đứng trước lớp nút của Tk. Mất focus có log ngay và kiểm lại sau khi Tk xử lý các sự kiện tới. Watchdog đã có giới hạn 10 giây cho khung đầu, 3 giây cho khung tiếp theo. Dấu `capture_complete.json` được ghi trước câu hỏi KSS sau bài. Các giới hạn nghiên cứu vẫn ghi đúng phạm vi thử kỹ thuật.
+
+Đã xác nhận hai lỗi còn lại đã được sửa
+
+1. `capture_app.py` dùng `acquire(blocking=False)` khi lấy khung xem trước. Nếu bộ ghi đang giữ khóa, giao diện bỏ qua lần cập nhật ảnh và hẹn lượt xử lý tiếp theo. Kiểm mới giữ khóa bằng bộ ghi giả và xác nhận lượt xử lý giao diện trả về trong giới hạn kiểm.
+
+2. `capture_core.py` bắt buộc đúng một `pvt_started` và một `pvt_ended` cho cả bài chính và bài tập. Mốc chung chỉ áp dụng cho lượt kiểm camera. Kiểm mới đưa vào một phiên PVT giả có mốc chung và xác nhận bộ kiểm báo thiếu mốc PVT.
+
+Đối chiếu hai bản sửa và hai phép kiểm với `../capture_checks_release.json`. Bản ghi bàn giao có 25/25 kiểm tra giả lập đạt, gồm `preview_never_blocks_GUI_on_writer_lock` và `generic_markers_cannot_replace_PVT_markers`. Lượt rà bổ sung chỉ đọc mã và bằng chứng bàn giao.
+
+Điểm nhỏ về phục hồi: capture_complete.json bảo tồn tín hiệu video đã chốt trước hộp KSS. audit_session vẫn chỉ đọc session_final.json, nên đóng app đột ngột trong hộp KSS sẽ cần xem thủ công dù đã có dấu capture_complete. Giữ thái độ thận trọng. Nếu cần nhận ca này, cho biết KSS sau bài còn thiếu và vẫn kiểm đầy đủ các tệp, không tự cấp pass từ marker.
+
+Với lịch quay ngày mai, thử 120 giây rồi giải mã video thật trước khi làm 10 phút. Kiểm bàn phím thực với giữ Space qua tín hiệu và một lần thử chuyển cửa sổ trong bài tập. 25 kiểm tra giả lập chưa đo độ trễ vật lý, chất lượng camera đích hay độ chính xác dự báo.

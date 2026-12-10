@@ -1,0 +1,548 @@
+{
+  "all30": {
+    "n": 422,
+    "positive": 95,
+    "people": 13,
+    "positive_people": 11
+  },
+  "grid60": {
+    "n": 224,
+    "positive": 50,
+    "people": 13,
+    "positive_people": 10
+  },
+  "t120": {
+    "n": 28,
+    "positive": 5,
+    "people": 13,
+    "positive_people": 5
+  },
+  "new_slow": 36,
+  "prior217_exact_matches": 217,
+  "excluded": [
+    {
+      "key": "2-3",
+      "t": 360,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "2-3",
+      "t": 390,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "2-3",
+      "t": 420,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "2-3",
+      "t": 510,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "2-3",
+      "t": 540,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "4-1",
+      "t": 120,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "4-1",
+      "t": 150,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 120,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 150,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 180,
+      "reason": [
+        "camera120_quality",
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 210,
+      "reason": [
+        "camera120_quality",
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 240,
+      "reason": [
+        "camera120_quality",
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 270,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 300,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 330,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 360,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 390,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 420,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 450,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 480,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 510,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "4-2",
+      "t": 540,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-2",
+      "t": 480,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "5-2",
+      "t": 510,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "5-2",
+      "t": 540,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 120,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 150,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 180,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 210,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 240,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 270,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 300,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 330,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 360,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 390,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 420,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 450,
+      "reason": [
+        "camera120_quality",
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 480,
+      "reason": [
+        "camera120_quality",
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 510,
+      "reason": [
+        "camera120_quality",
+        "sync"
+      ]
+    },
+    {
+      "key": "5-3",
+      "t": 540,
+      "reason": [
+        "camera120_quality",
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 120,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 150,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 180,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 210,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 240,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 270,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 300,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 330,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 360,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 390,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 420,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 450,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 480,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 510,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "6-3",
+      "t": 540,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "7-2",
+      "t": 480,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "7-2",
+      "t": 510,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "7-2",
+      "t": 540,
+      "reason": [
+        "camera120_quality"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 120,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 150,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 180,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 210,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 240,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 270,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 300,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 330,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 360,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 390,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 420,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 450,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 480,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 510,
+      "reason": [
+        "sync"
+      ]
+    },
+    {
+      "key": "8-2",
+      "t": 540,
+      "reason": [
+        "sync"
+      ]
+    }
+  ],
+  "sources": {
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\rolling_dataset.npz": "6585afb309e1b9bbf5119ab3d54804c057ce551fe8422cbf34beb182bdf883de",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\s0_dev_rt_events.csv": "3907898f0f9b922a05343b93848d63c346e6da1cc63afba3b947639a2a4eccfa",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\camera_eeg_target_study_20261125_run01\\sync_audit.csv": "52cba877500705eb347befffbb19368dcbf3c1ff30638b7bc5a15b01808b8120",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\prepare_expanded.py": "6376d4f051d3b3bd1847e1d858f03db24846d78c0fef7e9d207387568cf565d8"
+  }
+}

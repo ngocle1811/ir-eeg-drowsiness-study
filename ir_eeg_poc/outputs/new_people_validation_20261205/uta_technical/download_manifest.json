@@ -1,0 +1,101 @@
+[
+  {
+    "subject": "17",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\17\\0.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold2_part1/Fold2_part1/17/0.mp4",
+    "bytes": 25453993,
+    "sha256": "286034a2ba47625e69b086bbdc01564a54895ed3059655d8cd9649e749c29a8f",
+    "crc32": 2167663040,
+    "author_zip_crc_verified": false,
+    "role": "technical_only_not_final_evaluation"
+  },
+  {
+    "subject": "17",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\17\\10.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold2_part1/Fold2_part1/17/10.mp4",
+    "bytes": 50373756,
+    "sha256": "9bdbfa27097a48d491a6551e628a595a3751f1cc4ef30e91bbb956e5da428571",
+    "crc32": 3932076537,
+    "author_zip_crc_verified": false,
+    "role": "technical_only_not_final_evaluation"
+  },
+  {
+    "subject": "17",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\17\\5.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold2_part1/Fold2_part1/17/5.mp4",
+    "bytes": 166579468,
+    "sha256": "11a940faba3a28f867b7ef2992a6b56f469173a74eb271ad9cff7b710480c2eb",
+    "crc32": 2382087353,
+    "author_zip_crc_verified": false,
+    "role": "technical_only_not_final_evaluation"
+  },
+  {
+    "subject": "31",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\31\\0.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold3_part2/Fold3_part2/31/0.mp4",
+    "bytes": 158946203,
+    "sha256": "b15434a1217777a6bddd907f105a165345d001fa3f409ed1e2098ab79be04d53",
+    "crc32": 1025424789,
+    "author_zip_crc_verified": true,
+    "role": "technical_only_not_final_evaluation"
+  },
+  {
+    "subject": "31",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\31\\10.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold3_part2/Fold3_part2/31/10.mp4",
+    "bytes": 167628754,
+    "sha256": "22f3bb7a9b3f7da34c7296324ecdbd7a69a78ae5195f448d720915f8245092e5",
+    "crc32": 810804853,
+    "author_zip_crc_verified": true,
+    "role": "technical_only_not_final_evaluation"
+  },
+  {
+    "subject": "31",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\31\\5.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold3_part2/Fold3_part2/31/5.mp4",
+    "bytes": 156418119,
+    "sha256": "8ac3906a0bd37c9c3def31db71b0346180ebee3d66416436ce1b7113939ce0b3",
+    "crc32": 3096124281,
+    "author_zip_crc_verified": true,
+    "role": "technical_only_not_final_evaluation"
+  },
+  {
+    "subject": "45",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\45\\0.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold4_part2/Fold4_part2/45/0.mp4",
+    "bytes": 22332253,
+    "sha256": "9f0f5918d1233dabef4089350ccb78547f5e5af43113718dc820a4ed90d03ed9",
+    "crc32": 4078063010,
+    "author_zip_crc_verified": false,
+    "role": "technical_only_not_final_evaluation"
+  },
+  {
+    "subject": "45",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\45\\10.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold4_part2/Fold4_part2/45/10.mp4",
+    "bytes": 29471615,
+    "sha256": "fdc5be0e7553a4fd049c61941146ea53e93eeb0aedfad76e6879d847dfe8a854",
+    "crc32": 4239082868,
+    "author_zip_crc_verified": false,
+    "role": "technical_only_not_final_evaluation"
+  },
+  {
+    "subject": "45",
+    "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\new_people_validation_20261205\\uta_technical\\videos\\45\\5.mp4",
+    "kaggle_ref": "thuannn18022005/uta-rldd-full",
+    "kaggle_member": "Fold4_part2/Fold4_part2/45/5.mp4",
+    "bytes": 25036496,
+    "sha256": "de7f7cbcb23d592239dd7359f3002b7ca47f3ecbbc5a450fad08384f8b0b38f4",
+    "crc32": 2563226252,
+    "author_zip_crc_verified": false,
+    "role": "technical_only_not_final_evaluation"
+  }
+]

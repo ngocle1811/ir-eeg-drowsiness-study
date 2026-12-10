@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "role": "evaluation",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21
+  ],
+  "technical_subjects": [
+    17,
+    31,
+    45
+  ],
+  "target": "0 vs 5+10, additionally report each original UTA class",
+  "calibration": "Known-alert video 0: median first3 windows at [0,60],[30,90],[60,120], reused for all three sessions; chronology is not assumed. Alert reference required at deployment.",
+  "session_duration": "first600s; full60s windows stride30; retain >=10 valid windows per video",
+  "quality": "unchanged V2 >=50% face per window; all3 baseline windows required; person eligibility needs all3sessions",
+  "threshold": 0.5,
+  "tie_class": 0,
+  "model_sha256": {
+    "M0.json": "1be45d5b53743a5abce1bf6c972c29b756e01e80ff721bd1116f7345d7c95f4e",
+    "M2.json": "f222e5f1e23597d8efe3ca3fba207d3399ecf889e01942533371eda5cfddcdd3",
+    "M3.json": "1c679fb445a92c0a0e23ad24c1bbbfab74503b2d4a4a354dc977aa5b414cb1ce",
+    "M1.json": "a439e82dabeb500940cbef9e64c30accc6813471e3ff0286163cc37f2eab52a4"
+  },
+  "execution": {
+    "device": "cuda",
+    "device_id": 0,
+    "batch_size": 32,
+    "gpu_check_sha256": "97fce919bbafab75cb351f313d5187b9fb9293651ad8e3a527f69c3099ad4908"
+  },
+  "limitations": [
+    "New people relative to DROZY classifier training; prior UTA use in project prevents pristine-independent-test claim without full usage audit.",
+    "Known-alert baseline and sensor/task differ from DROZY. UTA targets are participant categories, not individual numeric KSS."
+  ]
+}

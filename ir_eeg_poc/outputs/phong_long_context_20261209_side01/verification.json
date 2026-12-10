@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "models_replayed": 112,
+  "independent_count_groups": 36,
+  "protected_files": 110,
+  "sources_unchanged": true,
+  "heldout_label_test": {
+    "heldout_person": 4,
+    "changed_heldout_labels": true,
+    "model_unchanged": true,
+    "threshold_unchanged": true
+  }
+}

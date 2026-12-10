@@ -1,0 +1,180 @@
+{
+  "status": "completed_read_only_evidence_audit",
+  "new_model_fits": 0,
+  "independent_agents_used": 0,
+  "source_files": {
+    "kss": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\KSS.txt",
+      "sha256": "b19084b8d6ea4c280a103536036ef16dcf25e7eaefa22b9972b220bc563ef59a"
+    },
+    "kss_review": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\plans\\20261207_webcam_eeg_next_stage\\sol_kss\\KSS_REVIEW.txt",
+      "sha256": "0153741d4201ec4dace26d1c49d840cd2061b4b99f83ce1facfb9d61e1860504"
+    },
+    "features": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\plans\\20261203_phong_kaggle_full_v2\\original\\features.py",
+      "sha256": "054f08abdd4884652015beed2c8b8599f1ac8c61275dfeef96b36857a476db76"
+    },
+    "normalization": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\plans\\20261203_phong_kaggle_full_v2\\original\\train.py",
+      "sha256": "811cae8fbb5a3322d16721ec03cc56b57b4ef21d073d8bab6709a48b397b3a99"
+    },
+    "student": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\plans\\20261203_phong_kaggle_full_v2\\original\\distill2.py",
+      "sha256": "49c6498e839644275ed9fa31cac2d74416b77813bfd5981799e0fd1be5f0730c"
+    },
+    "export": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\plans\\20261205_new_people_validation\\prepare_models.py",
+      "sha256": "2a1bf9af5c931e0d2769b33b9c570bf6c8b48bbca55737d27497494500982d3c"
+    },
+    "pvt_results": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\early_warning_recall_20261206_run03\\report\\final_analysis.json",
+      "sha256": "de2ce251869b72e6e556582110a753326194668a7097192567a7f2ff03381ab6"
+    },
+    "pvt_transition_definitions": {
+      "path": "D:\\test_cam\\ir_eeg_poc\\outputs\\early_warning_recall_20261206_run03\\policy\\transition_review.json",
+      "sha256": "1bcdf4c3d3700a75e157c77d4e9ccd3e0fae744f2878cfeff842ce3f7f25f099"
+    }
+  },
+  "kss_decreases_between_sessions": [
+    {
+      "person": 2,
+      "from_session": 2,
+      "to_session": 3,
+      "before": 7,
+      "after": 6
+    },
+    {
+      "person": 13,
+      "from_session": 1,
+      "to_session": 2,
+      "before": 6,
+      "after": 3
+    }
+  ],
+  "kss_zero_is_missing_not_alert": true,
+  "pvt_248_groups": {
+    "newly_slow": {
+      "n": 20,
+      "n_pos": 20,
+      "n_neg": 0,
+      "tp": 12,
+      "fn": 8,
+      "fp": 0,
+      "tn": 0,
+      "confusion": [
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          12
+        ]
+      ],
+      "recall": 0.6,
+      "fpr": null,
+      "ba": null
+    },
+    "persistent_slow": {
+      "n": 31,
+      "n_pos": 31,
+      "n_neg": 0,
+      "tp": 24,
+      "fn": 7,
+      "fp": 0,
+      "tn": 0,
+      "confusion": [
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          24
+        ]
+      ],
+      "recall": 0.7741935483870968,
+      "fpr": null,
+      "ba": null
+    },
+    "recoveries": {
+      "n": 12,
+      "n_pos": 0,
+      "n_neg": 12,
+      "tp": 0,
+      "fn": 0,
+      "fp": 6,
+      "tn": 6,
+      "confusion": [
+        [
+          6,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recall": null,
+      "fpr": 0.5,
+      "ba": null
+    },
+    "stable_negatives": {
+      "n": 185,
+      "n_pos": 0,
+      "n_neg": 185,
+      "tp": 0,
+      "fn": 0,
+      "fp": 51,
+      "tn": 134,
+      "confusion": [
+        [
+          134,
+          51
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recall": null,
+      "fpr": 0.2756756756756757,
+      "ba": null
+    }
+  },
+  "temporal_audit": {
+    "nominal_window_seconds": 60,
+    "nominal_stride_seconds": 30,
+    "reference_first_3_valid_windows": true,
+    "ideal_first_reference_window_edges": [
+      [
+        0,
+        60
+      ],
+      [
+        30,
+        90
+      ],
+      [
+        60,
+        120
+      ]
+    ],
+    "ideal_first_reference_available_at_seconds": 120,
+    "reference_can_be_later_if_windows_missing": true,
+    "prior_completed_reference_can_be_reused_in_later_session": true,
+    "full_session_nominal_end_seconds": 600,
+    "legacy_decision_uses_whole_session_means": true,
+    "mouth_reference_uses_first_720_valid_samples_not_strict_60s": true,
+    "whole_session_score_is_not_validated_online_performance": true,
+    "kss_collected_before_task": "DROZY paper 2016, sections 3.1 and 4.1; checked PDF page 2 visually"
+  },
+  "interpretation_limits": [
+    "PVT transition groups are thresholded mean reaction times, not confirmed recovery from physiological sleepiness.",
+    "Repeated windows are not independent people or exact event-onset labels.",
+    "Session KSS does not label changing KSS at every timestamp.",
+    "Machine eye-closure labels are separate from recorded human KSS and PVT responses.",
+    "Existing whole-session KSS exports trained on historical people cannot score those people as held-out evaluation."
+  ]
+}

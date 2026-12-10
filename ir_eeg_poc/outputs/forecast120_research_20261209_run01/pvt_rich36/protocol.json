@@ -1,0 +1,19 @@
+{
+  "status": "locked_before_followup_fit",
+  "reason": "Primary same10 logistic is weak; test model capacity or first120 train/eval matching",
+  "exploratory_amendment": true,
+  "teachers": [
+    "EEG",
+    "EOG",
+    "PVT",
+    "KSS"
+  ],
+  "student": "logistic",
+  "student_dimensions": 36,
+  "selection_note": "36-input candidate selected after exploratory representation comparison; not independent confirmation",
+  "tree": "ExtraTreesRegressor256 depth4 leaf6, same input per paired teacher/no-teacher comparison; soft targets same rows",
+  "policy": "same FPR<=.20 inner3; no new tuning",
+  "cohort": "same217",
+  "alpha": 0.25,
+  "limits": "Followup motivated by primary findings; repeated exploratory use, not confirmation"
+}

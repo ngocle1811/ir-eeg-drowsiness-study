@@ -1,0 +1,44 @@
+C_LAPSE_FRACTION — KẾT QUẢ CHẶNG 3
+Đã hoàn tất đúng 52 lượt học: 39 nhóm trong, 13 nhóm ngoài. Không quét tham số.
+Đích học là tỷ lệ phản ứng tương lai >=500 ms trong đúng các phản ứng đã dùng
+tạo nhãn cũ. Nhãn chọn ngưỡng và chấm giữ nguyên: RT trung bình >=450 ms.
+Điểm tỷ lệ không được trộn với xác suất phân loại. Không có phép ghép điểm mới.
+
+Đối chiếu sự kiện: cả 248 đoạn khớp số phản ứng và RT trung bình với manifest;
+mỗi đoạn 3–8 phản ứng. Đích tỷ lệ trải từ 0 đến 1; có 158 đoạn tỷ lệ bằng 0.
+
+Nhánh / chính sách | FN/51 | FP/197 | BA theo người | BA gộp đoạn
+C_lapse_fraction / ba | 14 | 52 | 59,966% | 73,077%
+C_lapse_fraction / recall_near_ba | 14 | 82 | 54,304% | 65,462%
+F_MEAN_ba | 15 | 57 | 70,053% | 70,827%
+F_MEAN_recall_near_ba | 15 | 62 | 68,649% | 69,558%
+stage1_regression_ba | 15 | 75 | 47,568% | 66,259%
+stage1_regression_recall_near_ba | 7 | 120 | 50,387% | 62,680%
+
+FN là số đoạn dương bỏ sót; FP là số đoạn âm báo nhầm. BA là độ đúng cân bằng.
+BA theo người tính đều recall trên 11 người có dương và mức nhận đúng âm trên
+13 người có âm; BA gộp tính từ tổng đoạn. Hai cách có thể cho kết luận khác nhau.
+C_lapse_fraction/ba giảm một bỏ sót và năm báo nhầm so với F_MEAN/ba, nhưng BA
+theo người giảm từ 70,053% xuống 59,966%. Chưa đạt cả hai ưu tiên giảm bỏ sót
+và tăng BA theo người. So với hồi quy RT chặng 1/ba thì ba số đều tốt hơn.
+Chính sách recall_near_ba của nhánh mới vẫn bỏ sót 14 đoạn nhưng tăng báo nhầm
+lên 82; không có lợi hơn chính sách ba xét ba số tổng này.
+
+NHÃN GỐC VÀ CÓ ÍT NHẤT MỘT LAPSE KHÁC NHAU
+                         Không có RT>=500ms | Có ít nhất một RT>=500ms
+Nhãn gốc âm (197 đoạn)                  157 | 40
+Nhãn gốc dương (51 đoạn)                  1 | 50
+Có 90 đoạn chứa ít nhất một lapse, so với 51 đoạn dương của đích gốc.
+Đây chỉ là bảng giao nhau giữa nhãn; không chấm mô hình theo một nhãn thay thế.
+
+Đã kiểm độc lập lại 248 cửa sổ sự kiện, 26 ngưỡng từ điểm nhóm trong, thứ tự mẫu,
+và các chỉ số từng người. Cả 52 lượt có nhóm học, phép chuẩn hóa và trọng số
+khớp chặng hồi quy trước. Tất cả mã băm nguồn và dự đoán đối chứng khớp.
+
+Kết quả trên người phát triển đã dùng trước, không phải kiểm chứng ngoài.
+Tỷ lệ lapse trong đoạn 30 giây không được coi là bài PVT lâm sàng đã xác nhận.
+Các nhãn hiệu suất theo khoảng không cho biết mốc khởi phát buồn ngủ hoặc ngủ.
+Tệp policy/ của chặng 2 đã giữ nguyên. Không sửa regression/ hoặc timing/.
+
+Tra cứu: protocol.json, target_checks.json, histograms.json/png, scores.npz,
+results.json, fit_audit.json, verification.json; mã chạy run_lapse_fraction.py.

@@ -1,0 +1,1204 @@
+{
+  "status": "passed",
+  "records": 72,
+  "excluded": [],
+  "checkpoints": {
+    "120": {
+      "n": 36,
+      "positive": 20
+    },
+    "180": {
+      "n": 36,
+      "positive": 20
+    }
+  },
+  "refs": {
+    "1": {
+      "key": "1-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.025543328560722896,
+        0.0,
+        0.03356666343777714,
+        0.0,
+        0.012557213892778338,
+        0.545923672970055,
+        0.014685705821542851,
+        0.012639828943785,
+        0.011629927027540921,
+        0.029715908223105603
+      ],
+      "kss": 3
+    },
+    "2": {
+      "key": "2-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.03812770620867409,
+        0.0,
+        0.00972730766309685,
+        0.0,
+        0.00467358350563717,
+        0.36621921400173973,
+        0.01851316337737755,
+        0.010346147373638991,
+        0.00941061608887099,
+        0.02373122524533433
+      ],
+      "kss": 3
+    },
+    "3": {
+      "key": "3-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.01778769234280333,
+        0.0,
+        0.020903238273055045,
+        0.0,
+        0.007053234907416563,
+        1.4227528088247614,
+        0.026306646194429864,
+        0.016671524234003705,
+        0.010520934043635249,
+        0.02333614689953395
+      ],
+      "kss": 2
+    },
+    "4": {
+      "key": "4-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.047518712994732704,
+        0.0014245014245014246,
+        0.017345144196873514,
+        0.0,
+        0.01196965628148321,
+        0.925905394848035,
+        0.021679315298475433,
+        0.024482659393469174,
+        0.012306599374713107,
+        0.024712301890255528
+      ],
+      "kss": 4
+    },
+    "5": {
+      "key": "5-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.038442109900282635,
+        0.0,
+        0.010577809647692785,
+        0.0,
+        0.005979606293857861,
+        0.505038972646417,
+        0.016123693061996264,
+        0.01742161306124372,
+        0.005401559449871849,
+        0.00782772244692459
+      ],
+      "kss": 3
+    },
+    "6": {
+      "key": "6-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.07383287396818011,
+        0.0125,
+        0.05685541483763165,
+        3.0,
+        0.11267930354025187,
+        3.0683272683557448,
+        0.035298979333436765,
+        0.027534419008629168,
+        0.02055764993540205,
+        0.03829669849554973
+      ],
+      "kss": 2
+    },
+    "7": {
+      "key": "7-2",
+      "ready_s": 120.0,
+      "baseline": [
+        0.08416210688005064,
+        0.0,
+        0.023371193842674578,
+        0.0,
+        0.018555294832871404,
+        0.8774870613424651,
+        0.016555725493872568,
+        0.013176481980229877,
+        0.016042027268212047,
+        0.0336961722346395
+      ],
+      "kss": 4
+    },
+    "8": {
+      "key": "8-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.11841324236152875,
+        0.0,
+        0.025288210458777896,
+        0.0,
+        0.036903795021934964,
+        1.2807218320818488,
+        0.025255567865488524,
+        0.01726584123148345,
+        0.018906430248107762,
+        0.037897324756524686
+      ],
+      "kss": 2
+    },
+    "9": {
+      "key": "9-2",
+      "ready_s": 120.0,
+      "baseline": [
+        0.01876096164696004,
+        0.0,
+        0.042771806852884016,
+        0.0,
+        0.02149720449355978,
+        1.0071546205233106,
+        0.02403066051996504,
+        0.04525908681956574,
+        0.014084544526133993,
+        0.030116561936262554
+      ],
+      "kss": 6
+    },
+    "10": {
+      "key": "10-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.037812222091047364,
+        0.0,
+        0.01784747571326918,
+        0.0,
+        0.01242644680699986,
+        0.4587677968144849,
+        0.014501868481185138,
+        0.006936859435264624,
+        0.012312363331157858,
+        0.024822912936260155
+      ],
+      "kss": 3
+    },
+    "11": {
+      "key": "11-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.0237919362214098,
+        0.0,
+        0.04319828109158872,
+        1.0,
+        0.033154659810133685,
+        1.6473946687639704,
+        0.015751627284168474,
+        0.014309986015376006,
+        0.013304176057916166,
+        0.028354762010260326
+      ],
+      "kss": 4
+    },
+    "12": {
+      "key": "12-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.025502606396764355,
+        0.0,
+        0.020985239479925394,
+        0.0,
+        0.019638246788149467,
+        0.7923241854542471,
+        0.018891159642570134,
+        0.014679880583036223,
+        0.015018023161665988,
+        0.025775351207721786
+      ],
+      "kss": 2
+    },
+    "13": {
+      "key": "13-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.03334144118768662,
+        0.0,
+        0.036156382936536606,
+        0.0,
+        0.04864741166224363,
+        0.7716820233328474,
+        0.021398742085042412,
+        0.021071623696609216,
+        0.01980467366863769,
+        0.03120874810891139
+      ],
+      "kss": 6
+    },
+    "14": {
+      "key": "14-1",
+      "ready_s": 120.0,
+      "baseline": [
+        0.03423580604528686,
+        0.0,
+        0.016435311945016715,
+        0.0,
+        0.010810766363793209,
+        0.5516330258487468,
+        0.012287087402601073,
+        0.012970484191344018,
+        0.009133703707736905,
+        0.013309094815874223
+      ],
+      "kss": 5
+    }
+  },
+  "mouth_reference": [
+    {
+      "key": "1-1",
+      "ready_s": 59.958,
+      "base": 0.017745886287069454,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "1-2",
+      "ready_s": 60.267,
+      "base": 0.024381556156509013,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "1-3",
+      "ready_s": 60.231,
+      "base": 0.026636473297150957,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "2-1",
+      "ready_s": 60.132,
+      "base": 0.028563315598024545,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "2-2",
+      "ready_s": 60.001,
+      "base": 0.015049565547920626,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "2-3",
+      "ready_s": 61.511,
+      "base": 0.022468733797610996,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "3-1",
+      "ready_s": 60.108,
+      "base": 0.013170539009362055,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "3-2",
+      "ready_s": 59.987,
+      "base": 0.023503036027903233,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "3-3",
+      "ready_s": 59.938,
+      "base": 0.023843350271836053,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "4-1",
+      "ready_s": 61.626,
+      "base": 0.0384239317643799,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "4-2",
+      "ready_s": 60.24,
+      "base": 0.05319818833868341,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "4-3",
+      "ready_s": 60.132,
+      "base": 0.03612513679920304,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "5-1",
+      "ready_s": 60.199,
+      "base": 0.028297932741114046,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "5-2",
+      "ready_s": 62.707,
+      "base": 0.02368486052533915,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "5-3",
+      "ready_s": 65.943,
+      "base": 0.041412425994274533,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "6-1",
+      "ready_s": 59.957,
+      "base": 0.01941339219058226,
+      "coverage": [
+        1.0,
+        1.0,
+        0.99721059972106,
+        0.9860529986052998,
+        0.9888888888888889
+      ]
+    },
+    {
+      "key": "6-2",
+      "ready_s": 60.828,
+      "base": 0.024575940678540804,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "6-3",
+      "ready_s": 60.065,
+      "base": 0.018013570603065993,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "7-2",
+      "ready_s": 61.323,
+      "base": 0.04735330884046498,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "7-3",
+      "ready_s": 59.971,
+      "base": 0.06885066778803578,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "8-1",
+      "ready_s": 59.965,
+      "base": 0.027365927843743365,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "8-2",
+      "ready_s": 59.957,
+      "base": 0.015268567302145063,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "8-3",
+      "ready_s": 59.986,
+      "base": 0.018575854686992813,
+      "coverage": [
+        1.0,
+        0.9916666666666667,
+        0.9916666666666667,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "9-2",
+      "ready_s": 60.012,
+      "base": 0.01407267529626811,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "9-3",
+      "ready_s": 60.181,
+      "base": 0.02110537658864175,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "10-1",
+      "ready_s": 60.197,
+      "base": 0.029649848300455306,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "10-3",
+      "ready_s": 60.449,
+      "base": 0.01368024263564417,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "11-1",
+      "ready_s": 60.183,
+      "base": 0.014993272690208087,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "11-2",
+      "ready_s": 60.196,
+      "base": 0.023250057010792267,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "11-3",
+      "ready_s": 60.12,
+      "base": 0.018587125587148905,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "12-1",
+      "ready_s": 59.938,
+      "base": 0.016685252596429945,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "13-1",
+      "ready_s": 60.727,
+      "base": 0.019681026563072745,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "13-2",
+      "ready_s": 59.957,
+      "base": 0.03343072514940524,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "14-1",
+      "ready_s": 60.062,
+      "base": 0.032542941061950104,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "14-2",
+      "ready_s": 60.685,
+      "base": 0.033852115273369086,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "14-3",
+      "ready_s": 59.953,
+      "base": 0.05376382097701086,
+      "coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "causal_checks": [
+    {
+      "key": "1-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "cutoff": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "cutoff": 180,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    }
+  ],
+  "exact_original_camera_formula_checks": 180,
+  "code_sha": {
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_causal_prefix\\build_data.py": "ce24701fb29b8843583877fac62b88f154365ea46bfce444ee58bf7060c99ca9",
+    "D:\\test_cam\\ir_eeg_poc\\plans\\20261203_phong_kaggle_full_v2\\original\\features.py": "054f08abdd4884652015beed2c8b8599f1ac8c61275dfeef96b36857a476db76",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_future_combination\\common.py": "b877c019b14933ed0c748b0e8402cb3b1a82e8b3c1dcc2c5fae630fa5a1ad18d"
+  },
+  "dataset_sha": "caa4c1c055e3d30d495f86423daaf69b3bf18ded82a3da5843cec5a6a9e4e3cd",
+  "protocol_sha": "0b7d8e1f22c5395052e921c9edc84cb61e20c7a3453d9b18183df3b615b276f1",
+  "raw_manifest_sha": "e811ac8266ddf9a766f5c6ef4371c788d03a942d6af7c522dd849fdd23188650"
+}

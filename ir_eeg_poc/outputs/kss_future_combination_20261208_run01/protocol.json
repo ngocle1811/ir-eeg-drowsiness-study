@@ -1,0 +1,39 @@
+{
+  "status": "locked_before_fitting",
+  "scope": "exploratory development; binary KSS only",
+  "kss_label": "recorded pre-session KSS>=6; not a time-resolved state label",
+  "future_target": "unchanged mean RT>=450ms, >=3 valid responses in [t+30,t+60)",
+  "primary_kss_arms": [
+    "K9_Phong_prefix_enrolled_without_yawn",
+    "K4_raw_brow_mouth_prefix"
+  ],
+  "omitted_feature_reason": "yawn_frac depends on first720 valid samples; raw original streams missing for35 sessions, cannot certify this reference cutoff",
+  "K9_audit_level": "saved-window causal composition with source-code audit; not a full raw-frame replay",
+  "K4_audit_level": "raw trace truncation before processing",
+  "kss_checkpoints": [
+    120,
+    180,
+    300,
+    600
+  ],
+  "reference": "K9 median first3 saved valid windows of earliest session; do not use before reference complete; earlier sessions available unlabeled",
+  "K4_reference": "mouth threshold from current first60s; no personal subtraction",
+  "future_cohort": "intersection of old248 and availableK9/K4; retrain F_MEAN on same rows",
+  "kss_training_future": "same paired sample rows/session labels, person-class-session weights",
+  "splits": "original13 outer person folds and3 inner person folds for forecast; nested grouped3 for standalone KSS",
+  "classifiers": "KSS logistic C=.3; F_MEAN unchanged weighted logistic +256 ExtraTrees",
+  "decision_policies": [
+    "own-endpoint thresholds and fixedOR",
+    "future-target BA thresholds",
+    "matched inner FPR budget OR"
+  ],
+  "comparators": [
+    "past PVT persistence diagnostic",
+    "camera current-PVT prediction",
+    "majority"
+  ],
+  "followup": "if primary combination is weak, inspect errors then register at most one additional representation or fusion family before fitting",
+  "no_manual_review": true,
+  "no_new_independent_people": true,
+  "no_teacher_training": true
+}

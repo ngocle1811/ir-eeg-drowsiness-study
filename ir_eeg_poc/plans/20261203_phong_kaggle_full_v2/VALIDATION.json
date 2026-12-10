@@ -1,0 +1,41 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "smoke": {
+    "pfld": [
+      "CPUExecutionProvider"
+    ],
+    "yunet": [
+      "CPUExecutionProvider"
+    ],
+    "eye": [
+      "CPUExecutionProvider"
+    ],
+    "pfld_shape": [
+      1,
+      136
+    ],
+    "finite": true,
+    "video_decode": "CPU",
+    "gpu_fallback_to_cpu_allowed": true
+  },
+  "yunet_cpu_reference_max_box_error_px": 2.288818359375e-05,
+  "extract_fixture_differences": {
+    "box": 1.52587890625e-05,
+    "pts": 0.0,
+    "p_closed_l": 0.0,
+    "p_closed_r": 0.0
+  },
+  "controlled_linear_both_matches_original_max_error": 0.0,
+  "original_one_fold": true,
+  "five_representative_study_folds": true,
+  "edf_pvt_actual_1_1_finite": true,
+  "all_36_inputs_preflight": true,
+  "no_torch_import": true,
+  "original_source_hashes": true,
+  "small_notebook_valid_syntax": true,
+  "payload_all_members_match": true,
+  "linux_dependencies_resolved": true,
+  "kaggle_gpu_tested": false,
+  "multiprocess_fold_passed": true,
+  "all_26_branch_report_export_passed_on_synthetic_fixture": true
+}

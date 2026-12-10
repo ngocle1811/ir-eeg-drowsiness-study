@@ -1,0 +1,10980 @@
+[
+  {
+    "name": "O1",
+    "allowed": [
+      5,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 111,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      5,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 81,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      5,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      7
+    ],
+    "n_labels": 2,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      5,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 111,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      5,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 81,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      5,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      7
+    ],
+    "n_labels": 2,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      5,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      6,
+      11
+    ],
+    "n_labels": 63,
+    "positive": 26,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      5,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      6,
+      11
+    ],
+    "n_labels": 63,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      5,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      6
+    ],
+    "n_labels": 13,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      5,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      6,
+      11
+    ],
+    "n_labels": 63,
+    "positive": 26,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      5,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      6,
+      11
+    ],
+    "n_labels": 63,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      5,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      6
+    ],
+    "n_labels": 13,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 196,
+    "positive": 140,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 65,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 117,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 196,
+    "positive": 84,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 65,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 11,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 15,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 13,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 196,
+    "positive": 140,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 65,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 117,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 196,
+    "positive": 84,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 65,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 11,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 15,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 13,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 200,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 200,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 200,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 200,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 26,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      9
+    ],
+    "n_labels": 6,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 26,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      9
+    ],
+    "n_labels": 6,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 158,
+    "positive": 117,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 220,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7
+    ],
+    "n_labels": 86,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 158,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 220,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7
+    ],
+    "n_labels": 18,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 158,
+    "positive": 117,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 220,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7
+    ],
+    "n_labels": 86,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 158,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 220,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      6,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7
+    ],
+    "n_labels": 18,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      7
+    ],
+    "n_labels": 2,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      7
+    ],
+    "n_labels": 2,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      7,
+      11
+    ],
+    "n_labels": 4,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      7
+    ],
+    "n_labels": 2,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      7
+    ],
+    "n_labels": 2,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 65,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 6,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 89,
+    "positive": 32,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 65,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 5,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 89,
+    "positive": 5,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 8,
+    "positive": 5,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 21,
+    "positive": 5,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 65,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 6,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 89,
+    "positive": 32,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 65,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 5,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 89,
+    "positive": 5,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      7,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 8,
+    "positive": 5,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 21,
+    "positive": 5,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 90,
+    "positive": 32,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 90,
+    "positive": 5,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 21,
+    "positive": 5,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 90,
+    "positive": 32,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 90,
+    "positive": 5,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 21,
+    "positive": 5,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 111,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 81,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 111,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 81,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      7,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      8,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 197,
+    "positive": 140,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9
+    ],
+    "n_labels": 155,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 140,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 197,
+    "positive": 84,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9
+    ],
+    "n_labels": 155,
+    "positive": 84,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 84,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 11,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9
+    ],
+    "n_labels": 14,
+    "positive": 11,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 11,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 197,
+    "positive": 140,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9
+    ],
+    "n_labels": 155,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 140,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 197,
+    "positive": 84,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9
+    ],
+    "n_labels": 155,
+    "positive": 84,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 84,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      6,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 11,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      8,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9
+    ],
+    "n_labels": 14,
+    "positive": 11,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 11,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      9,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      11
+    ],
+    "n_labels": 22,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      9,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 84,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      11
+    ],
+    "n_labels": 22,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 84,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      9
+    ],
+    "n_labels": 11,
+    "positive": 11,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2
+    ],
+    "n_labels": 3,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9
+    ],
+    "n_labels": 14,
+    "positive": 11,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      9,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      11
+    ],
+    "n_labels": 22,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      9,
+      11
+    ],
+    "n_labels": 135,
+    "positive": 84,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      11
+    ],
+    "n_labels": 22,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 84,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      9,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      9
+    ],
+    "n_labels": 11,
+    "positive": 11,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2
+    ],
+    "n_labels": 3,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      9
+    ],
+    "n_labels": 14,
+    "positive": 11,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 24,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 6,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 24,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 5,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 5,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 8,
+    "positive": 5,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 24,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 6,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 24,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 5,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      9,
+      10,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 5,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      7,
+      9
+    ],
+    "n_labels": 8,
+    "positive": 5,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 159,
+    "positive": 117,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 159,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 159,
+    "positive": 117,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 159,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      6,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      11
+    ],
+    "n_labels": 194,
+    "positive": 137,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      11
+    ],
+    "n_labels": 63,
+    "positive": 26,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      11
+    ],
+    "n_labels": 194,
+    "positive": 137,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      6,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      11
+    ],
+    "n_labels": 194,
+    "positive": 81,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      11
+    ],
+    "n_labels": 63,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      11
+    ],
+    "n_labels": 194,
+    "positive": 81,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      6,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6
+    ],
+    "n_labels": 21,
+    "positive": 8,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6
+    ],
+    "n_labels": 13,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6
+    ],
+    "n_labels": 21,
+    "positive": 8,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      6,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      11
+    ],
+    "n_labels": 194,
+    "positive": 137,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      11
+    ],
+    "n_labels": 63,
+    "positive": 26,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      11
+    ],
+    "n_labels": 194,
+    "positive": 137,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      6,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      11
+    ],
+    "n_labels": 194,
+    "positive": 81,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      11
+    ],
+    "n_labels": 63,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      11
+    ],
+    "n_labels": 194,
+    "positive": 81,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      6,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6
+    ],
+    "n_labels": 21,
+    "positive": 8,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6
+    ],
+    "n_labels": 13,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6
+    ],
+    "n_labels": 21,
+    "positive": 8,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      6,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 26,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      6,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      6,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      6,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 26,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      6,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      6,
+      10,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 140,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 84,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 11,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 140,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 84,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "n_labels": 27,
+    "positive": 11,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      7,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 134,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      11
+    ],
+    "n_labels": 197,
+    "positive": 140,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      7,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 134,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      11
+    ],
+    "n_labels": 197,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      7,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 15,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7
+    ],
+    "n_labels": 23,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      7,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 134,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      11
+    ],
+    "n_labels": 197,
+    "positive": 140,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      7,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7,
+      11
+    ],
+    "n_labels": 66,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 134,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      11
+    ],
+    "n_labels": 197,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      7,
+      11,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 15,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7
+    ],
+    "n_labels": 10,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7
+    ],
+    "n_labels": 23,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      7,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7,
+      11
+    ],
+    "n_labels": 25,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 158,
+    "positive": 117,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 159,
+    "positive": 117,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      7,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7,
+      11
+    ],
+    "n_labels": 25,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 158,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 159,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      7,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 5,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      7,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7,
+      11
+    ],
+    "n_labels": 25,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 158,
+    "positive": 117,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 159,
+    "positive": 117,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      7,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7,
+      11
+    ],
+    "n_labels": 25,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 158,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 159,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      7,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 5,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "n_labels": 16,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      11
+    ],
+    "n_labels": 132,
+    "positive": 111,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 155,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      11
+    ],
+    "n_labels": 132,
+    "positive": 81,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 155,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      11
+    ],
+    "n_labels": 132,
+    "positive": 111,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 155,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4,
+      11
+    ],
+    "n_labels": 132,
+    "positive": 81,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 155,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 26,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 26,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 26,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 26,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 83,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [],
+    "n_labels": 0,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 140,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "n_labels": 26,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 140,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      11
+    ],
+    "n_labels": 218,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "n_labels": 26,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 117,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 200,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 200,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 13,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 117,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 200,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 200,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 13,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 86,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      13
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 196,
+    "positive": 140,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 65,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 196,
+    "positive": 84,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 65,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 11,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 15,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 196,
+    "positive": 140,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 65,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 196,
+    "positive": 84,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 65,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      6,
+      9,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      9
+    ],
+    "n_labels": 24,
+    "positive": 11,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      6,
+      7,
+      10,
+      13
+    ],
+    "human_training_people": [
+      6,
+      7
+    ],
+    "n_labels": 15,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 111,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 155,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 81,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 155,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 111,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 155,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 81,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 155,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      14
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 220,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 220,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 220,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 220,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      11
+    ],
+    "human_training_people": [
+      2,
+      7,
+      11
+    ],
+    "n_labels": 25,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      11
+    ],
+    "human_training_people": [
+      2,
+      7,
+      11
+    ],
+    "n_labels": 25,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      11
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 5,
+    "positive": 2,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      11
+    ],
+    "human_training_people": [
+      2,
+      7,
+      11
+    ],
+    "n_labels": 25,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      11
+    ],
+    "human_training_people": [
+      2,
+      7,
+      11
+    ],
+    "n_labels": 25,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      7,
+      10,
+      11
+    ],
+    "human_training_people": [
+      2,
+      7
+    ],
+    "n_labels": 5,
+    "positive": 2,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      11
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 26,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      11
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      11
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      11
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 26,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      11
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      5,
+      6,
+      9,
+      11
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 117,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 13,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 117,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 137,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 199,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      7,
+      9
+    ],
+    "n_labels": 13,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "human_training_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 26,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 26,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 29,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 26,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 29,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      11
+    ],
+    "n_labels": 84,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "n_labels": 87,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      3,
+      5,
+      8,
+      9,
+      12
+    ],
+    "human_training_people": [
+      9
+    ],
+    "n_labels": 3,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      6,
+      8,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6
+    ],
+    "n_labels": 16,
+    "positive": 0,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "human_training_people": [
+      2,
+      6,
+      9
+    ],
+    "n_labels": 19,
+    "positive": 3,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 111,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 81,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 111,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 114,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 131,
+    "positive": 81,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7,
+      11
+    ],
+    "n_labels": 156,
+    "positive": 83,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      4,
+      5,
+      8,
+      10,
+      13
+    ],
+    "human_training_people": [
+      4
+    ],
+    "n_labels": 8,
+    "positive": 8,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      7,
+      8,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      7
+    ],
+    "n_labels": 13,
+    "positive": 10,
+    "shuffled": true
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": false
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": false
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": false
+  },
+  {
+    "name": "O1",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 143,
+    "shuffled": true
+  },
+  {
+    "name": "O2",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "n_labels": 221,
+    "positive": 86,
+    "shuffled": true
+  },
+  {
+    "name": "NOTES",
+    "allowed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "human_training_people": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_labels": 29,
+    "positive": 13,
+    "shuffled": true
+  }
+]

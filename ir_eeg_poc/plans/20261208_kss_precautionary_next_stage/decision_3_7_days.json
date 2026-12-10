@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "user_deadline_days": [
+    3,
+    7
+  ],
+  "status": "recommendation_prepared_not_implemented",
+  "main": "KSS10inputs_120s_precautionary_prototype",
+  "secondary": "F_MEAN_separate_exploratory_futurePVT_results",
+  "new_model_training": false,
+  "independent_agents": false,
+  "web_refresh": "web route_not_found; direct EuropePMC request timed out; recommendations based on verified local results",
+  "sources": {
+    "ir_eeg_poc\\outputs\\kss_stability_20261208_run03\\summary.json": "b408c876793bf450d0859de191c2cc8a99f155aad8f9453fe05a4a7ea8c494ac",
+    "ir_eeg_poc\\outputs\\kss_future_combination_20261208_run01\\KET_QUA_VA_HUONG_TIEP.txt": "9973ed8be592343946a399569bb12e3fa35ab89b03ad4e3f3aa99b13f7935ac8",
+    "ir_eeg_poc\\outputs\\kss_future_combination_20261208_run01\\diagnostic_controls.json": "369d8d7f3b4d35b43553e6cb57d918a13b346b61fc2f1342617d06d8fdbf8503",
+    "ir_eeg_poc\\tools\\webcam_pvt_capture\\capture_app.py": "5ace0b1ce84a12b773d1eca5514cdb896dccd5bd21af066a9c762e7ca4d970b8",
+    "ir_eeg_poc\\tools\\webcam_pvt_capture\\capture_core.py": "c6e36ee3f7d0e65059a0d35d68b1b66ac4e31880aa5adc72663bd569e7f53a10",
+    "ir_eeg_poc\\plans\\20261207_webcam_eeg_next_stage\\sol_kss\\KSS_REVIEW.txt": "0153741d4201ec4dace26d1c49d840cd2061b4b99f83ce1facfb9d61e1860504"
+  },
+  "plan_sha256": "03c53cd0bab8938ad119bfca26131e6a4ed7b001bed202e22d7cbdfa8d90d3e5",
+  "retained_session_KSS_research": "Phong full-session teacher-student results including EEG branches; report alongside camera-only120s KSS, no new EEG training or fusion",
+  "EEG_benefit_claim": "Not established: fair fixed-configuration EEG and no-teacher arms both BA86.875percent"
+}

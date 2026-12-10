@@ -1,0 +1,19 @@
+{
+  "notebook_bytes": 13172,
+  "notebook_under_1MB": true,
+  "notebook_cells": 10,
+  "code_cells": 5,
+  "payload_bytes": 2090195,
+  "payload_sha256": "5b3a1c60efe8f17ef49f8f1d9ddf2a6e8c68a91d22240073fe51cd0536cbf88f",
+  "zip_loader_passed": true,
+  "expanded_loader_passed": true,
+  "corrupt_input_rejected": true,
+  "missing_input_rejected": true,
+  "all_13_members_match_disk": true,
+  "source_model_hashes": true,
+  "ordered_grids_match_original": true,
+  "real_feature_1_1_readable": true,
+  "preflight_36_sessions": "passed separately on local DROZY",
+  "notebook_schema": "passed",
+  "gpu_execution": "not tested; no Kaggle GPU run performed"
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "2026-11-29-mrl96-kaggle-first-v1",
+  "plan_ref": "PLAN_MRL_96_KAGGLE_FIRST_20261129.md",
+  "delivery_mode": "kaggle_direct_download_to_tmp_no_permanent_dataset",
+  "citation_required": "Radovan Fusek, 'Pupil Localization Using Geodesic Distance', Advances in Visual Computing (ISVC 2018), MRL Eye Dataset (VSB-TUO).",
+  "data_contract": {
+    "official_url": "https://mrl.cs.vsb.cz/data/eyedataset/mrlEyes_2018_01.zip",
+    "expected_sha256": "17ff89928005cb6e63a53fe020e419060279ff59e57555cfa49693fc1865fdfc",
+    "label_rule": "y_closed = 1 - eye_state_0_closed_1_open (1=closed, 0=open)",
+    "dedup_rule": "Union of raw-byte MD5 and decoded-pixel MD5; exclude ALL images in label-conflicting groups; keep lexicographically first zip_member in same-label groups; fail if any cross-subject/cross-split duplicate.",
+    "expected_clean_counts": {
+      "raw_total": 84898,
+      "excluded_total": 71,
+      "train_26_subjects": 59725,
+      "val_6_subjects": 19875,
+      "test_5_subjects_pc_only": 5227
+    },
+    "test_excluded_on_kaggle": true,
+    "test_history_disclosure": "5 TEST subjects (s0031, s0033, s0029, s0027, s0024) were previously evaluated on 2026-11-19; future checks on TEST are historical/exploratory, not first-look unseen holdout."
+  },
+  "baseline_cnn64_v2_on_exact_clean_val": {
+    "n_val_clean": 19875,
+    "at_thr_0p50": {
+      "closed_miss_rate": 0.0674,
+      "open_fpr": 0.0428,
+      "macro_f1": 0.9366,
+      "roc_auc": 0.9868,
+      "brier": 0.0443
+    },
+    "at_val_selected_thr_0p49": {
+      "closed_miss_rate": 0.0658,
+      "open_fpr": 0.0436,
+      "macro_f1": 0.9374
+    },
+    "historical_plan_gate_ref": {
+      "closed_miss_lt": 0.0685,
+      "open_fpr_le": 0.0442
+    }
+  },
+  "round1_experiment": {
+    "archs": ["cnn64_v3", "resnet18_ir96"],
+    "seeds_round1": [11],
+    "seeds_full_comparison": [11, 29, 47],
+    "loss": "BCEWithLogitsLoss (unweighted round 1)",
+    "optimizer": "AdamW (wd=1e-4; lr=1e-3 for cnn64_v3; lr=1e-4 backbone / 1e-3 head for resnet18_ir96)",
+    "batch_size_start": 128,
+    "max_epochs": 20,
+    "min_epochs": 3,
+    "early_stop_patience": 5,
+    "smoke_batches": 50,
+    "max_minutes_per_run": 45.0,
+    "val_selection_rule": "Minimize closed_miss_rate subject to open_fpr <= 0.0442 (tie-break: lower open_fpr, then earlier epoch); report both clean CNN64 v2 gate (miss < 0.0658) and historical gate (miss < 0.0685).",
+    "temperature_scaling": "Post-hoc scalar T fitted strictly on VAL logits after selecting best.pt."
+  },
+  "kaggle_kernel": {
+    "id": "b22dcvt377lminhngc/mrl96-eye-v31-train",
+    "is_private": true,
+    "enable_gpu": true,
+    "enable_internet": true
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "role": "technical",
+  "subjects": [
+    17,
+    31,
+    45
+  ],
+  "technical_subjects": [
+    17,
+    31,
+    45
+  ],
+  "target": "0 vs 5+10, additionally report each original UTA class",
+  "calibration": "Known-alert video 0: median first3 windows at [0,60],[30,90],[60,120], reused for all three sessions; chronology is not assumed. Alert reference required at deployment.",
+  "session_duration": "first600s; full60s windows stride30; retain >=10 valid windows per video",
+  "quality": "unchanged V2 >=50% face per window; all3 baseline windows required; person eligibility needs all3sessions",
+  "threshold": 0.5,
+  "tie_class": 0,
+  "model_sha256": {
+    "M0.json": "1be45d5b53743a5abce1bf6c972c29b756e01e80ff721bd1116f7345d7c95f4e",
+    "M0_2f5926436b85e081852a1bea09650d3300f109b8b9132813f1019ecdf5abe1d5.selection.json": "fdf16290a5b2c7c73efef905b413ec193c03a8f37eaf60f5657f88ba17580a70",
+    "M0_8406b9522544ed2cf49776fdf548bd140c3b8157c02affa7fcb4e678f8ec46c9.selection.json": "bd8a6b3984dd9c9232ec4f0d56755d666d15f39d986ec752bf959fffc6245a2a",
+    "M0_e510f0d87d7a63e997a941c25d85f929533fddbb8a2bb3fcc1ce5311a793b084.selection.json": "93b5317a1dcea3b3738f1146c5b06c57e003470ab0cb03f8cebe4b21553e3833",
+    "M1.json": "a439e82dabeb500940cbef9e64c30accc6813471e3ff0286163cc37f2eab52a4",
+    "M1_0293576f943ce8d2b3057edd67f9959b0189a131df4865de83de16e16dc044f6.selection.json": "cdb08e80ed91ddddaba56dc00724234045b9772d5ff9e55e019514a953c256b8",
+    "M1_1097fb36beb123abaa7f864c19b69a9036c7c3d3950f507c220619284a4f3b70.selection.json": "41719a437db8fef9069bb516d8824d3886365514998b78ce8dc2a2fee5e9e95f",
+    "M1_2b67d5288c5286c676cf527d6dc7c43b6ea3dd9cc020768243f915afd58152ae.selection.json": "1841e5b0a429683e908e35aa39406f4030fa278d5650b1d3b25ec2e01eebe7e0",
+    "M1_37f0be8c8ac66237f6acba7276afd42a2d7f023d828d55e37310bcd7d5a43d96.selection.json": "46b70946138708da1b0fc0f5a89eef3b953e5b35e4131f186ac6d53cd0266584",
+    "M1_5a01b544dfcc7886cfa01eb4f53062dc99475a817da6b0a965e59b6df9ea9180.selection.json": "d1b90cedc0c4ae2d3f9897987d51a5f861071c9d63d933a668d7a7bbd5795c8b",
+    "M1_60c5fc9295e0aee7385601976e66f548e24315c336fddab1a047ddef1ff15eb6.selection.json": "965ee8dcd7a51c9c6ed97e62a7e4353a88d8573314577523e8957519d4e6c2da",
+    "M1_6efdeefaa14573a0d40425bfe3a3ab084e4bdefdc79a8977c9a872c758ec59bf.selection.json": "68348da06b9b441a7cd80f0519860df081fc0c37cf59d287447c54c2b3acef24",
+    "M1_77f4bc95694077a22cbae4aff5b2f919d7c7a7a6975259e6b6cf6fcf8bdbd57d.selection.json": "d61b7c689e5436b399107f4082f435cf69f4da8f07c389b0b13e6cce7d8b0f39",
+    "M1_7b7b0a88f44295edade7532b12647c14507001afe442a6828facf8f808a2c10e.selection.json": "77993055cc2f48c869c186f02d059400b973f2ac2a849d6a0916ecf967e05bd5",
+    "M1_846aea82d99793e27b61384d0fd099372c2b292e89163e00cefc78eb6d126638.selection.json": "3dd06b61c97bd52f2d0a269f112c85e4965caaea6778f002b86a4d4aca641eee",
+    "M1_920c05aa4bf9393a616ebbc01a988795648bdaf03d2827255c234777f9f76dfa.selection.json": "404cdbb729b58608a8d1b9c96055b9f65a422d5130210d492d491453e999cbf8",
+    "M1_c0b1ae6578c2816d3e7d12a86016d24a36ba9daa8fcbe0fae96c2203c327a3eb.selection.json": "b019438f2034a69504be76a2c889dcc6a2a0c04b477d95a90a924122e19d7d15",
+    "M1_c49180715abb529ed45441085a5bb60dc6b8a405e9ead8d110e516e0c24eac6f.selection.json": "5f7c7a15d882b6a4ab1fe9765bfa481747f7d46b061b34fe05f7a3ab66e1195c",
+    "M1_cd4a8bece8a3ddcc516bf162501ee60715eb4b2d119254eb629e9b88cc4fcc10.selection.json": "a45b17172c4c0a178e373c1f7d4d6aa7f3ea20150db6c242913365a36caaf41f",
+    "M1_e1868427a9403338378073bb06abef0f27915479ad8871766d6a6b8fac4cd26d.selection.json": "16f088355572c7f1d2e66913c53d556a34abb727a6233ea53558f3e6e731d539",
+    "M1_e86930c3ecfaac1a79d209c789b583644b0e006b6e927c2a88410614c2310807.selection.json": "bf28f7074664f47e2d5ee9f951c3366c295426c89bd9ddfcdecdea2bab0c3826",
+    "M1_f159c0c125c232a5705d08c4b08ea21717a9e5b2bbd9c259a5e62a0c4e68e893.selection.json": "cab6a729ea743032c5f25c6508fcb6ddad119235be2add87d8a51a1eb816f4ee",
+    "M1_fe0f7b49fd3e981016ca6776dd8351285ff1e7906d33260ce5ff31baf35ce76f.selection.json": "8fcef64ae215fe51fc65888ef0d7b39b8286c2e559d81c5938cdb24a67507a9c",
+    "M2.json": "f222e5f1e23597d8efe3ca3fba207d3399ecf889e01942533371eda5cfddcdd3",
+    "M3.json": "1c679fb445a92c0a0e23ad24c1bbbfab74503b2d4a4a354dc977aa5b414cb1ce",
+    "model_registry.json": "197ec03cbcba18fadfb950add278b1fdf1f307ea56d91e30e4daf6bb435fc3de"
+  },
+  "limitations": [
+    "New people relative to DROZY classifier training; prior UTA use in project prevents pristine-independent-test claim without full usage audit.",
+    "Known-alert baseline and sensor/task differ from DROZY. UTA targets are participant categories, not individual numeric KSS."
+  ]
+}

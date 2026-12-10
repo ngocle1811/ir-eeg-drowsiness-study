@@ -1,0 +1,86 @@
+{
+  "arms": [
+    {
+      "name": "CAM36_LR",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_EEG_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_EEG120_MEAN_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG120_MEAN",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_EEG120_MEAN_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG120_MEAN",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "TRUE_EEG120_ORDER_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG120_ORDER",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_EEG120_ORDER_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG120_ORDER",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "TRUE_EEG120_TREE_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG120_TREE",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_EEG120_TREE_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG120_TREE",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    }
+  ],
+  "n": 217,
+  "positive": 47,
+  "people": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "train_filter": false
+}

@@ -1,0 +1,170 @@
+ROUTE B — ĐỘ PHỨC TẠP CỦA TRÒ VÀ NHÓM ĐẶC TRƯNG
+Ngày 05/12/2026
+
+1. VIỆC TIẾP THEO
+
+Chạy theo quy tắc chia lồng nhau cố định của Route A khi Astra duyệt.
+Ở lượt giữ riêng người số 1, khi khóa C theo tệp Kaggle, cả sáu nhánh
+hồi quy logistic của Route B cho xác suất khớp trong 2,5 × 10⁻¹⁴.
+Mã study.py V2 chạy trực tiếp trên máy hiện tại cho cùng ba điểm chọn C
+với Route A ở bốn người đã đối chiếu (1, 9, 11, 14; nhánh dynamic__none).
+Điểm chọn C trong tệp Kaggle khác, khiến C được chọn có thể đổi.
+Cách xếp người có cùng số phiên trong GroupKFold của V2 là một giả
+thuyết về nguồn chênh lệch giữa hai môi trường. Route A đã khóa quy
+tắc dưới đây theo cách chia trong lượt chạy Windows. Đối chiếu với
+study.py V2 trên cùng máy để kiểm tra cách triển khai hiện tại.
+Phép chấm chính tự chọn C từ các nhóm bên trong.
+
+Sau khi Astra duyệt chạy, từ D:\test_cam dùng PowerShell:
+
+  $root = 'ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205'
+  $plan = 'ir_eeg_poc/plans/20261205_phong_fair_comparison_v3'
+  $v2 = 'ir_eeg_poc/plans/20261203_phong_kaggle_full_v2'
+  & "$root/venv/Scripts/python.exe" "$plan/route_b/route_b.py" --bags "$root/input/study_bags.pkl" --source-v2 "$v2" --out "$root/route_b" --profile full --jobs 4
+
+Để thử lệnh với chi phí thấp hơn, dùng --profile smoke và một thư mục
+--out riêng. Smoke giữ ngoài người đầu tiên, thử 7 nhánh và chỉ xuất
+dữ liệu kiểm tra, không xuất điểm nghiên cứu. Full giữ ngoài đủ 14 người,
+chấm trên 36 phiên. Nếu bị gián đoạn, chạy lại cùng lệnh để đọc lại các
+nhánh × người và nhãn thầy đã lưu. Có thể đổi --jobs. Nếu dữ liệu, nguồn,
+mã, phiên bản thư viện hoặc cấu hình đổi, dùng thư mục kết quả mới.
+Route B đọc các hàm kiểm tra đầu vào và mã V2 đã xác thực qua Route A.
+Mã của Route A cũng nằm trong dấu vân tay của lần chạy.
+
+Cả hai chế độ cần tệp study_bags.provenance.json cùng thư mục với pickle
+tin cậy đã có. Đặc tả giống route_a/INPUT_CONTRACT.json. Tệp thí nghiệm
+nhân tạo chỉ chạy trong bộ kiểm tra, không đưa vào lệnh chấm nghiên cứu.
+
+2. THIẾT KẾ SO SÁNH
+
+18 nhánh chính = hồi quy logistic (LR), mạng một tầng tanh 4 nút,
+mạng một tầng tanh 16 nút × sáu nguồn/cách gán nhãn. Cả ba mô hình dùng
+cùng 10 cột dynamic. Nút là một đơn vị tính thêm trong tầng ẩn.
+Tanh là hàm đưa giá trị của mỗi nút vào khoảng (-1, 1).
+15 nhánh bổ sung = 5 tập cột × none, eeg, both, đều dùng logistic.
+Bỏ đầu/chuyển động còn 4 cột, bỏ miệng còn 8, bỏ lông mày còn 8.
+Hai tập 13 cột (all) và 19 cột (with_eye) khảo sát thông tin đầu vào.
+Xem run_identity.json để biết đúng tên cột và thứ tự.
+
+K=4 là số cửa sổ nối tiếp trong một đoạn. Cửa sổ dài 60 giây, cách
+nhau 30 giây. Phiên 19 cửa sổ cho 4 đoạn với 4, 4, 4, 7 cửa sổ,
+do gộp phần dư vào đoạn cuối. Mô hình học từ đoạn, dự đoán trên đặc
+trưng trung bình toàn phiên. Đúng 50% thì xếp lớp KSS thấp như V2.
+KSS là điểm tự báo mức buồn ngủ, cao từ 6 và thấp đến 5.
+
+  none    dùng nhãn KSS của phiên cho tất cả các đoạn.
+  smooth  dùng xác suất lớp cao 0,1 hoặc 0,9, không dùng thầy.
+  camera  hai nhánh thầy đều nhận đặc trưng khuôn mặt.
+  pvt     khuôn mặt + PVT, và khuôn mặt.
+  eeg     khuôn mặt, và khuôn mặt + EEG.
+  both    khuôn mặt + PVT, và khuôn mặt + EEG.
+
+PVT là bài đo thời gian phản ứng; EEG là điện não đồ. Hai nhánh thầy
+đều thuộc hàm Teacher của V2 và được lấy trung bình với trọng số 1/2.
+Ở chế độ kss_split, lấy sai lệch của dự đoán điểm từng đoạn so với
+trung bình các đoạn cùng phiên, rồi cộng sai lệch đó vào KSS của phiên.
+Làm tròn và đổi sang nhãn cao/thấp theo V2. Nhãn trò học là 50% nhãn
+thầy tạo + 50% nhãn phiên. Nguồn bổ sung chỉ dùng khi tạo nhãn tập học.
+
+Với mỗi người giữ ngoài, chia người còn lại thành 3 nhóm theo quy tắc
+groupkfold3_count_desc_subject_desc_lightest_fold_first_v1 của Route A.
+Xếp người theo số phiên giảm dần, hòa thì xếp mã người giảm dần.
+Đưa toàn bộ phiên của người kế tiếp vào nhóm đang có ít phiên nhất,
+hòa thì lấy nhóm có số thứ tự nhỏ nhất. Quy tắc xác định này tái tạo
+cách chia GroupKFold trong lượt Windows cho dữ liệu hiện tại. Danh
+sách người và chỉ số phiên nằm trong ../route_a/SPLIT_MANIFEST.json.
+Thử C=0,1; 0,3; 1. Chọn theo độ đúng cân bằng trên toàn bộ
+phiên giữ lại của ba nhóm, C nhỏ hơn thắng khi hòa. Độ đúng cân bằng
+là trung bình tỷ lệ nhận đúng hai lớp KSS. Thầy học từ người trong
+tập học của lượt đang xét, bỏ thêm người nhận nhãn. Một người có ba
+phiên thì bỏ cả ba phiên. Các tập người được ghi trong splits.json
+và teacher_convergence.json. Cùng tập học và nguồn sẽ dùng lại thầy
+và nhãn qua các C, độ rộng mạng và nhóm cột.
+
+3. TRỌNG SỐ, MỨC PHẠT VÀ HỘI TỤ
+
+Chuẩn hóa cột bằng trung bình và độ lệch chuẩn cộng 10⁻⁶ của các đoạn
+trong tập học. Với n phiên, n_y phiên cùng lớp và k đoạn của phiên,
+trọng số đoạn trước hệ số chung là n/(2 × n_y × k). Một phiên thuộc
+lớp ít gặp có trọng số tổng lớn hơn. Cả hai kiểu trò nhân trọng số
+này thêm n, kế thừa V2. Logistic dùng chính student_fit của V2, nhân
+trọng số theo hai xác suất nhãn, giữ quy tắc bỏ trọng số dưới ngưỡng
+và cộng 10⁻⁹ của V2. Mạng dùng trực tiếp xác suất nhãn trong tổng
+sai số xác suất dạng log (cross-entropy). Mức phạt mạng là tổng bình
+phương của trọng số hai lớp chia 2C, không phạt các hệ số chặn.
+C cùng lưới giữ số cơ hội chọn như nhau giữa các họ mô hình. Các mô
+hình có tham số khác nhau nên cùng C không có nghĩa là cùng độ phức
+tạp hay mức phạt hữu hiệu.
+
+Mỗi mạng có ba khởi tạo giả ngẫu nhiên (seed) 11, 29, 47. Dự đoán là
+trung bình xác suất từ ba mô hình đã hội tụ. Bộ tối ưu L-BFGS-B dùng
+các mức tối đa 500, 2.000, 8.000 bước cho mỗi lần gọi; tiếp tục từ bộ
+tham số hữu hạn lần trước nếu lần đó chưa đạt. Mỗi seed có tối đa
+10.500 bước. Mọi ứng viên dùng chung ngưỡng dừng ftol=10⁻⁹ và
+gtol=10⁻⁶. Nhật ký ghi trạng thái bộ tối ưu và độ lớn đạo hàm. Điều
+kiện dừng đạt theo bộ tối ưu không bảo đảm nghiệm tốt nhất toàn cục.
+LR sử dụng tối đa 3.000 bước như V2 và bắt cảnh báo chưa hội tụ của
+cả trò và thầy. Ridge của thầy dùng nguyên bộ giải V2.
+
+Nếu một seed vẫn thất bại, hoặc thầy/trò LR phát cảnh báo hội tụ,
+lượt học liên quan thất bại. Nếu một ứng viên C thiếu kết quả ở bất
+kỳ nhóm bên trong, toàn bộ nhánh của người đó dừng trước lúc học
+cuối. Nếu học cuối thất bại, không có dự đoán chấm của người đó.
+Chỉ khi đủ 14 người hợp lệ mới chấm điểm nhánh. Dự đoán từ các người
+đã chạy trong một nhánh thất bại có cờ branch_eligible=False và chỉ
+phục vụ truy vết. Lỗi ngoài trường hợp hội tụ dừng lệnh, để điều tra
+và chạy tiếp từ tệp đã khóa theo dấu vân tay.
+
+Tối đa 4.620 lượt học trò cho 33 nhánh, gồm 9 lượt bên trong và một
+lượt cuối mỗi nhánh/người. Trong đó có 5.040 lượt khởi tạo mạng trước
+khi tính lần thử lại. Đo thời gian thật với smoke và nguồn phần cứng
+được phép; con số này không phải ước lượng số phút.
+
+4. BẢNG BÀN GIAO
+
+- completion.json và branch_status.json ghi người đã thử, nhánh đủ
+  điều kiện, và nhánh/người gặp lỗi.
+- predictions.csv ghi hai xác suất, nhãn thật, dự đoán, C và khoảng
+  cách đến mốc 50%, theo phiên, người và nhánh.
+- selected_configs.csv và splits.json ghi lựa chọn C, điểm của các
+  ứng viên và các tập người/phiên. folds/ giữ nhật ký theo người/nhánh.
+- student_convergence.json và teacher_convergence.json ghi lần học,
+  trạng thái và các lượt thử lại. target_cache/ giữ nhãn tập học và
+  dấu vân tay tập học/nguồn.
+- metrics.json chỉ chứa nhánh đủ người. Độ đúng cân bằng là điểm
+  chính. Điểm phụ gồm AUC (xếp hạng cao/thấp), log-loss và Brier
+  (độ sai của xác suất), cùng số phiên sai, bỏ sót cao và báo nhầm thấp.
+- comparisons.json gồm lợi ích của từng nguồn so với none của chính
+  mô hình, mức chênh giữa hai lợi ích, và phép bỏ/thêm nhóm cột.
+  Ví dụ, LR có lợi +4 điểm và tanh4 có lợi +1 điểm thì chênh lệch lợi
+  ích là +3 điểm phần trăm. Lấy mẫu lại 2.000 lần theo người, dùng cùng
+  mẫu người cho mọi nhánh và giữ các xác suất đã chấm ngoài. Khoảng
+  95% chứa 0 thì chưa xác nhận cải thiện. Có nhiều phép so sánh thăm
+  dò, không hiệu chỉnh mức tin cậy. session_changes.csv ghi phiên đổi
+  xác suất, phiên sửa đúng hoặc đổi thành sai, C và cờ sát mốc 50%
+  (nằm trong khoảng 45–55%) cho các phép so trực tiếp.
+- v2_lr_reference_check.json ghi đối chiếu lịch sử. Theo thứ tự
+  none, smooth, camera, pvt, eeg,
+  both lần lượt là 86,875%, 86,875%, 81,25%, 86,875%, 89,375%, 83,75%.
+  Chênh điểm với Kaggle không làm mất hiệu lực của nhánh. Dùng bản
+  chạy lại study.py trên cùng máy, cách chia và C từng người để giải
+  thích chênh lệch khi so với Kaggle.
+
+5. GIỚI HẠN VÀ TRẠNG THÁI KIỂM TRA
+
+Dữ liệu đã qua normalize(enroll), trừ nền lấy từ ba cửa sổ đầu của
+phiên sớm nhất của chính người đó, kể cả người giữ ngoài. Kết quả áp
+dụng cho điều kiện có đoạn nền cá nhân và có toàn bộ phiên để gom
+đặc trưng. 36 phiên từng được dùng trước đây, nên đây là thăm dò trên
+DROZY. Cần tập người độc lập để xác nhận hiệu quả. KSS gán cho cả
+phiên; chất lượng nhãn từng đoạn hoặc từng lần gật chưa được đo.
+
+Đã kiểm tra tệp thật chỉ đọc: 36 phiên, 14 người, 33 cột; các lượt
+chia ngoài tách người như dự kiến. Bộ kiểm tra nhân tạo so đạo hàm
+giải tích với sai phân, kiểm tra loại người học/nhận nhãn, dùng lại
+nhãn, ép lỗi cả ở bước chọn C và bước cuối, và kiểm tra bảng điểm
+chỉ dùng nhánh đủ người. Chưa chạy Route B đủ 14 người lúc viết.
+
+Lệnh kiểm tra tại D:\test_cam:
+
+  & "$root/venv/Scripts/python.exe" -B -m pytest -q -p no:cacheprovider "$plan/route_b/test_route_b.py"

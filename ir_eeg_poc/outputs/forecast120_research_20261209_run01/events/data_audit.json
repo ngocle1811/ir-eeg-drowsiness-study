@@ -1,0 +1,676 @@
+{
+  "n": 10918,
+  "people": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "counts": {
+    "-2": 1777,
+    "0": 8130,
+    "1": 337,
+    "-3": 512,
+    "-1": 162
+  },
+  "causal_checks": [
+    {
+      "key": "10-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "t": 120,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "t": 240,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "t": 480,
+      "exact": true,
+      "truncation": true,
+      "future_poison": true
+    }
+  ],
+  "proxy_negative_hours": 2.2583333333333333,
+  "source_hashes": {
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\10-1.npz": "17a671817a270d1b268aba3f43c9d2b202aaa4249fbfb447165009f5ad54ecff",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\10-3.npz": "fa50d53e76aeeadeaf50e570fecb0307c1c6134cc22e3f1588b93c804a22d2fd",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\11-1.npz": "60082789d5fc492e476b5bac99a91432692c256ee6c8c4be712b0a47d54c3ebf",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\11-2.npz": "03f1d5220f325b91b7233766fd07499229e5cb29cc49f248971f24d060245d35",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\11-3.npz": "d0d6e716c448ae92c17763d2366daf9eb7c7ee820b7cfcc51106a72a368a34fd",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\12-1.npz": "1839608d6ec8bc6174eea9a337bba7fe2517c80487e989fb17bdc7942b7abc29",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\13-1.npz": "115a42809e1fa3fc419bdfb1d8ce12cf66ba83a19b459226696171c9a5606079",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\13-2.npz": "792a8789387dbaccd82c676937a24961bbd62950daf4381d5fdeac80b7a33a20",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\14-1.npz": "e382e99cd58d12274ad3105695fa7050224622f1a4a0a54f44319b35161947c8",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\14-2.npz": "8b88e83f0bb302e0853b69201e8fad9861f66d702805a249953f984c0aa5c5b8",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\14-3.npz": "76d06e5ea6835ea0f4bbfef32ae6b9ecf876aeb55e9a5fcf889ff25d0e9ed168",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\2-1.npz": "75987374321e13e86f9b5e6395539afd40b1937b452a6d657879b4396aadb752",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\2-2.npz": "ee8b2cfe116bdb8b7c1454b3c75751adca08ba20ce3e9fe6d27356799614689c",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\2-3.npz": "b9ffe533b6ee7295ec27ecc6a6d37f9e34955c4e9e5e24a34874b478f82a8f28",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\3-1.npz": "4010face3bdc0cb4b606c1ded6262999b5cefdd04f102b3c72f7c7a74fc76c47",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\3-2.npz": "ec50eeb6e8dc6551725fce70b538b510ef860cddd6d536a3349b6e4af20b43d2",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\3-3.npz": "983b922012c4528a35690dc9de8f380e109bb6946935b2f925a756ed3539351c",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\4-1.npz": "66cb1d00a59d8685de61ded9f2dc6712b38be3c225aaa70c4352b6d8dcd1ef2d",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\4-3.npz": "abf5679683710d86c3cf3b199092bb017feb37adbfe3454c1df1a35fcf904a02",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\5-1.npz": "694520c80c89cebd0a3154099e2d7a2eab27a54a2ccb0db71ac587380567f78c",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\5-2.npz": "66434245745602d60b8501031c443c68d85a4e49e1312de5bafb42bb224ba566",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\6-1.npz": "030ab474bb3cb934a3dedc822cf8c9196539be72799c8d7f14549996b9def9a5",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\6-2.npz": "b78a8730afd1fd307f700732e72aa29d2184e7c1b0a6d88d6d486dd7eab659b0",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\7-2.npz": "d11d3bf96bac162d89cbf853a4d04229a2bcff2f487cf14b85c71149f00cd587",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\7-3.npz": "dcc28a636e313a4b61d1bde3f2405935e0f99e586c1ae6885d2c84d60e0d21c0",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\8-1.npz": "ea8194d4394185f0c66f511e00fcafa890ed8150e829481b3b461af63ec2fdfa",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\8-3.npz": "77547d49ff12c430872df9718eb42bda3737c4192dc01d9f87c7de2bb1ba0d02",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\9-2.npz": "34bf8dec95b2fde5a0c39367e690a2777bef074528157a3a771bc73580da59ff",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\raw\\9-3.npz": "838483348932c50551c7198850073b21c863b0d99ad8993f842e43dead4cd187",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\machine_event_forecast_20261207_run01\\features.npz": "aeaea2c16b3a052f8631acbc9c34747d659ac2bb5bf6419694d7febec83f26f2",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\machine_event_forecast_20261207_run01\\rows.json": "b3c8be8c2a0fa7e2c2f7b0cc93234d1cac9ba4f48655e17717f40449b8c0d0f5",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\machine_event_forecast_20261207_run01\\machine_events.json": "3ca9b22a1a1788efad928872909ec42d8da3010f8667d1e4da7f566d8a223b1e",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\machine_event_forecast_20261207_run02\\features_ecg_v2.npz": "06ccf0f5c92c3c4883ac8e4b288adbf302148be8440f346e18549ebbd19fdd7f",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\kss_rolling_runtime_20261209_run01\\references.json": "141bfc5ee2fb0f7ab4a6bf0c4b02162301e1e8cc2f4f46ce649d209df5326750",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\prepare_events.py": "67d47fcd1df2e56a838b9c086b82af95e5e6f05cdedf4a34f1938e78465ac132"
+  },
+  "dataset_sha": "590120657828e919162961cdca8ffee8183388d62f671e7c0a5d5f4da4b18033",
+  "notes": "Exact cached feature functions checked against prefix and poisoned future; EEG no Fz. ECG remains heuristic. Human unobserved regions are never promoted to human negatives."
+}

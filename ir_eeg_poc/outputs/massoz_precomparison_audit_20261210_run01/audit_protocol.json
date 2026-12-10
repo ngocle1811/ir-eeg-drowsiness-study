@@ -1,0 +1,15 @@
+{
+  "scope": "No training; reuse predictions, inspect raw evidence, prepare future comparison",
+  "threshold_rule": "Choose among distinct inner scores plus above-maximum: highest sensitivity subject to FPR <= 0.20; ties lowest FPR then highest cut. Use strict-sync inner validation rows shared by A and B; no held-person labels.",
+  "A": "All original training rows; reuse saved CAM36_LR scores",
+  "B": "Drop non-strict-sync training rows; reuse saved CAM36_LR scores",
+  "C": "Keep all non-strict-sync training rows; remove only strict rows selected within each training scope. No fit in this audit.",
+  "C_selection": "First search whole-session subsets matching removed sample count, positive count and session count; prefer matching per-person class counts. If none, construct a class-count-only row subset, first within same person/class, then other people ordered by fixed SHA256. If class counts cannot match, no candidate is authorized. Save imbalances; never claim causal isolation.",
+  "C_scope": "Separate outer training and each inner training scope; selection sees only that scope, never held-person or inner-validation labels.",
+  "visual_selection": "Select 16 original CAM36_LR cases: 4 each TP/FN/FP/TN, at least one each from 5-2,7-3,8-3,9-3, at least four sensitive labels, max three per person. Minimize deterministic SHA256 rank. If infeasible, max four per person then lower each confusion quota to at least three. Lock IDs before viewing images.",
+  "visual_frames": "For each chosen past-60s window select cached valid eye sample at minimum, median-rank and maximum p_pair; inspect original full frame and eye-region zoom matched by frame index AND true source timestamp. This intentionally diagnostic selection cannot estimate general accuracy or blink duration.",
+  "checks": "Recalculate future RT membership from raw PVT file, compare camera timestamps, nearest Cam-Sync and PVT edges in EDF, compare cached eye summaries and ordered camera features. No labels changed.",
+  "reviewer_type": "machine",
+  "human_review_complete": false,
+  "registered_before_new_selection_and_image_view": true
+}

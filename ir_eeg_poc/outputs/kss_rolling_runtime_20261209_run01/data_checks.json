@@ -1,0 +1,1041 @@
+{
+  "status": "passed",
+  "records": 612,
+  "available": 582,
+  "first120_exact_matches": 35,
+  "first120_legacy_formula_matches": 36,
+  "quality": {
+    "edge_tolerance_s": 0.25,
+    "maximum_sample_gap_s": 1.0,
+    "minimum_observed_per_60s": 360,
+    "minimum_valid_fraction": 0.5
+  },
+  "causal_checks": [
+    {
+      "key": "1-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-3",
+      "t": 300,
+      "available": false,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "1-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "2-3",
+      "t": 600,
+      "available": false,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "3-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "t": 120,
+      "available": false,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "t": 150,
+      "available": false,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-1",
+      "t": 600,
+      "available": false,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "4-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-2",
+      "t": 600,
+      "available": false,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "5-3",
+      "t": 600,
+      "available": false,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "6-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-2",
+      "t": 600,
+      "available": false,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "7-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "8-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "9-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "10-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "11-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "12-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "13-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-1",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-2",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "t": 120,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "t": 150,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "t": 300,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    },
+    {
+      "key": "14-3",
+      "t": 600,
+      "available": true,
+      "truncation": true,
+      "future_poison": true
+    }
+  ],
+  "dataset_sha": "6585afb309e1b9bbf5119ab3d54804c057ce551fe8422cbf34beb182bdf883de",
+  "source_hashes": {
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\app.py": "6484215ac7a07824030d632e54cc4a77cb9bcbc9d9f547c19e3f1de32afbaede",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\build_report.py": "6594f2abbba768ed093ef6887ab1ac9f8007ef35159bef9b00ba3f75ed0bfdd6",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\build_rolling.py": "93eb13ece21e67b172c1fc64f902bd10662f67eac2f0647653915ee431b1098f",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\common_runtime.py": "ad9652109938a9781a2c6f19035c3383c99e5ea4450618ada3b1a41903cc141b",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\evaluate.py": "198ffa8d97c5b1a69b090462f05cd4fcab6e27be14a7289863c783f8613d7add",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\export_replay.py": "fb81e7b4507b54d311458c7dbf3cc24608e02f868346dcfd7a7d68cf8f54a795",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\feature_engine.py": "e8a423d7c86921f45b0468fa550e3688150a6a8339993ce6682256f143891f90",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\finish_pipeline.py": "bfea9810818fee1656e0c061b3ecb75251d56d7450c02aaef318cca9f1278af9",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\live_runtime.py": "fc432e2e735974d5b67dc2cccda826e62afb285215221adb9dd16559e08092da",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\plot_results.py": "51108cc7ff94fc6c305d9e876ea03ad98b35f100f3190e6820c575c16dd829e6",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\prepare.py": "c17a7301037972a569731d1df77049e9dca9728ea133c6a2903fa4b22c245dc7",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\smoke_runtime.py": "279e13b17ba97b6d09cca07c70f8908da6c155e6dd710340ecf45b996f76c0ee",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\test_control.py": "0012efd0c9504777ecb41a587f88fed0fc78866a303a6a8d068c1c9b7183360e",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\verify.py": "3c75fa6be58156c491c3ed58f3c9c14bf03c0d17666613ac4f5656e14d340878",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\kss_rolling_runtime\\verify_ui.py": "318a7b05b44ed2e2ec88cf3a42f932d4262d3368edd14e24dbf54438d5e11257"
+  }
+}

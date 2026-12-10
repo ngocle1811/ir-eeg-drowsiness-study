@@ -1,0 +1,82 @@
+ĐÃ CHẠY XONG LƯỢT SO SÁNH RÚT GỌN — 06/12/2026
+
+Kết luận trước: thêm mắt có ích; mạng chuỗi đã thử chưa giúp giảm bỏ sót; thầy dùng bài đo phản ứng PVT cho sự cân bằng tốt nhất trong lượt này. Tuy nhiên, phương án đó vẫn bỏ sót 27/51 đoạn phản ứng chậm. Chưa đạt mục tiêu bỏ sót ít, và chưa chứng minh dự báo được lúc bắt đầu buồn ngủ.
+
+VIỆC ĐÃ LÀM
+
+Tái dùng đặc trưng lông mày, miệng, dữ liệu điện não EEG và thời gian phản ứng đã lưu. Bộ đọc mắt ResNet18 đã có được giữ nguyên trọng số, chỉ dùng để đọc ảnh mắt trong các đoạn cần thiết. Không huấn luyện mạng ảnh mới, không thử lưới tham số lớn, không thêm tín hiệu đầu.
+
+Chấm cùng 248 cửa sổ của 13 người DROZY: 51 cửa sổ dương, 197 âm. Mỗi lần giữ riêng một người để chấm, học và chọn ngưỡng từ những người còn lại. Những người này đã xuất hiện trong quá trình nghiên cứu trước; đây là phát triển phương pháp, không phải xác nhận trên một bộ người mới độc lập.
+
+Đầu vào là 60 giây trước mốc dự đoán t. Dương nghĩa là thời gian phản ứng trung bình từ 450 mili giây trở lên trong [t+30,t+60), có ít nhất ba phản ứng hợp lệ. Ví dụ, nhìn dữ liệu từ giây 60 đến trước giây 120 để dự báo phản ứng trong giây 150–180. Mốc 450 mili giây là định nghĩa bài thử này; không tự đồng nhất nó với khởi phát buồn ngủ. Đầu vào camera, PVT và EEG đều kết thúc trước t.
+
+BẢNG KẾT QUẢ CHÍNH
+
+Phương án                         Bỏ sót /51   Báo nhầm /197   Đúng cân bằng theo người
+R0: lông mày + miệng                34          37              51,07%
+R1: thêm mắt, mô hình đơn giản      27          42              55,99%
+R2: cùng nhóm tín hiệu, mạng chuỗi  34          32              51,09%
+Trò đối chứng để so thầy            28          45              53,89%
+R3: trò + thầy camera/PVT           27          36              57,35%
+R4: trò + thầy camera/EEG           29          34              55,00%
+
+Số bỏ sót và báo nhầm là số cửa sổ, không phải số người hay số cơn buồn ngủ. Đúng cân bằng theo người: tính tỷ lệ bắt đúng riêng cho từng người có cửa sổ dương và tỷ lệ nhận đúng âm riêng cho từng người có cửa sổ âm, rồi lấy trung bình hai phần. Người 12 và 13 không có cửa sổ dương nên không tính được tỷ lệ bắt đúng dương của họ; không tự gán là 0 hay 100%.
+
+Nếu gộp mọi cửa sổ trước khi tính, độ đúng cân bằng lần lượt là 57,28%; 62,87%; 58,54%; 61,13%; 64,39%; 62,94%. Hai cách tính khác nhau vì số đoạn dương không đều giữa người. Chọn mô hình/ngưỡng trong lượt này dùng cách theo người, không chọn theo bảng gộp sau khi xem kết quả.
+
+Vì sao trò đối chứng không bằng R1? Trong mỗi lượt, nhóm phát triển chọn một trong R0/R1/R2 trước khi chấm người giữ ngoài. Quy tắc đó chọn R1 ở 12 lượt và R2 ở lượt chấm người 4. R3/R4 phải dùng đúng lựa chọn này. Không thay lại R2 bằng R1 sau khi biết đáp án của người 4. Do đó, tác dụng riêng của thầy phải so với hàng “Trò đối chứng”.
+
+Ngưỡng được chọn để tỷ lệ báo nhầm trung bình theo người không quá 20% trong nhóm phát triển. Đây không phải bảo đảm cho người giữ ngoài: tỷ lệ thực tế lần lượt là 17,92%; 20,05%; 17,32%; 23,35%; 17,34%; 18,75%.
+
+ĐIỀU RÚT RA TỪ CÁC ĐOẠN SAI
+
+1. Mắt giúp thêm, nhưng không giúp đều mọi người.
+R1 sửa 10 đoạn dương mà R0 bỏ sót, đồng thời làm sai thêm 3 đoạn: lợi ròng 7. Nó sửa 14 báo nhầm nhưng phát sinh 19: tăng ròng 5. Riêng người 2 có 10 báo nhầm mới, trong đó phiên 2-2 báo nhầm cả 9 cửa sổ. Bộ đọc ghi nhận nhiều nhắm mắt, trong khi phản ứng tương lai vẫn dưới 450 mili giây. Chưa xem ảnh kiểm mí mắt, nên chưa phân biệt được bộ đọc nhận sai hay dấu hiệu mắt thật không trùng với đích PVT.
+
+Người 13 bị báo nhầm 16/18 ngay ở R0 và 18/18 ở R1. Vì lỗi đã có trước khi thêm mắt, không quy toàn bộ cho mắt. Hai người 2 và 13 chiếm 28/42 báo nhầm của R1. Đây là chỗ tập trung thử cải thiện, không phải lý do loại hai người khỏi bảng chấm.
+
+2. Mạng chuỗi này chưa có lợi cho ưu tiên giảm bỏ sót.
+So với R1, R2 không cứu thêm đoạn dương nào và làm sai thêm 7 đoạn. Báo nhầm giảm ròng 10. Vì R2 vừa đổi kiến trúc vừa đổi cách biểu diễn dữ liệu theo thời gian, chưa thể nói diễn tiến thời gian nói chung là vô ích. Chỉ kết luận cấu hình đã thử chưa tốt hơn cho mục tiêu hiện tại. Không tăng mạng hoặc quét thêm tham số ở bước kế.
+
+3. Thầy PVT giúp chủ yếu ở báo nhầm; thầy EEG chưa giúp giảm bỏ sót.
+So đúng trò đối chứng, R3 giảm bỏ sót 28→27 và báo nhầm 45→36. R4 tăng bỏ sót 28→29, dù báo nhầm giảm 45→34. Đây là hai thầy cụ thể, cùng mức hướng dẫn 50%, không phải kết luận mọi mô hình điện não đều kém.
+
+“Nghe thầy 50%” nghĩa là mục tiêu học của trò bằng một nửa nhãn thật cộng một nửa điểm dự đoán của thầy. Thầy luôn dự đoán mẫu của người mà nó không được học; người chấm ngoài cũng không xuất hiện trong việc tạo lời dạy. Lúc dùng trò để dự đoán, trò chỉ nhận camera.
+
+Trong các nhóm huấn luyện được chấm chéo, lấy trung bình đều qua các lượt thì điểm thầy trên mẫu dương khoảng 0,629 với PVT, nhưng chỉ 0,361 với EEG. Với nhãn thật bằng 1, mục tiêu sau trộn trung bình thành khoảng 0,815 và 0,680. Thầy EEG trong cấu hình này thường kéo lời dạy của mẫu dương xuống nhiều hơn. Đây là mô tả cơ chế học và dấu hiệu để điều tra, chưa chứng minh nguyên nhân duy nhất của sai số. Các nhóm huấn luyện chồng lặp người; không coi các điểm này là mẫu kiểm tra độc lập.
+
+Lượt này chưa có đối chứng chỉ làm mềm nhãn mà không thêm thông tin thầy. Vì vậy chưa tách được lợi ích của PVT khỏi tác dụng làm việc học bớt cực đoan. Không tuyên bố thông tin PVT tự nó gây ra toàn bộ phần cải thiện.
+
+ĐỘ CHẮC CHẮN VÀ GIỚI HẠN
+
+Đã lấy mẫu lại cả người 2.000 lần để ước lượng độ dao động của chênh lệch trên các dự đoán đã lưu. Mắt tăng tỷ lệ bắt đúng trung bình theo người 11,96 điểm phần trăm; khoảng 95% từ +0,22 đến +24,66. R2 so R1 giảm 12,53 điểm; khoảng từ -26,50 đến -2,67. Thầy PVT so đúng đối chứng tăng bắt đúng 0,91 điểm, khoảng từ 0 đến +2,73, và giảm báo nhầm 6,01 điểm, khoảng từ -13,31 đến -0,55.
+
+Các khoảng này mô tả biến động trên 13 người phát triển và dự đoán đã cố định. Chúng không tính toàn bộ bất định do chọn hướng qua nhiều lượt nghiên cứu, nên không dùng làm lời khẳng định đã tổng quát tốt trên người mới.
+
+Không so trực tiếp các phần trăm này với bảng khoảng 89% trước kia: bảng cũ chấm nhãn buồn ngủ KSS theo phiên; bảng này chấm phản ứng ở một khoảng tương lai, theo cửa sổ và có giới hạn báo nhầm. KSS là điểm buồn ngủ do người tham gia tự báo. UTA còn dùng nhãn video khác nữa. Ba đích phải được trình bày riêng trong báo cáo.
+
+Kiểm độc lập đã đối chiếu thứ tự mẫu, cách chia người và số đếm từ tệp dự đoán. Từ 251 mẫu có EEG lưu sẵn còn 248 vì ba cửa sổ không đủ độ phủ camera: 3-3 tại t=300; 5-2 tại t=480; 7-3 tại t=120. Danh sách loại trong dataset_checks.json có thêm 10 cửa sổ vốn không nằm trong 251 mẫu EEG, không được gọi cả danh sách đó là ba mẫu.
+
+Mã chấm chuỗi được bổ sung khả năng nhận nhãn mềm sau khi tiến trình R2 bắt đầu. Bản trước bổ sung đã được khôi phục và mã băm khớp chính xác bản khóa trước chạy; phần mở rộng giữ nguyên nhánh không thầy. sequence_provenance_addendum.json ghi rõ việc này và giới hạn: báo cáo R2 gốc không lưu mã băm của chính tệp chấm ngay trong tiến trình.
+
+BƯỚC TIẾP THEO ĐỀ XUẤT — CHƯA CHẠY
+
+Chỉ thử một thay đổi trên R1: giữ các số đo hiện có, thêm độ thay đổi so với 60 giây đầu cùng phiên. Ví dụ, không chỉ hỏi “mắt đang nhắm bao nhiêu”, mà thêm “mức này tăng bao nhiêu so với đầu phiên”. Giữ cả giá trị tuyệt đối vì đầu phiên cũng có thể đã buồn ngủ; không gọi đầu phiên là trạng thái tỉnh chuẩn.
+
+Dùng lại đặc trưng đã lưu, không đọc lại toàn bộ video. Mọi thông tin nền phải đã có trước lúc dự đoán; cùng người, cùng cửa sổ đủ nền, cùng cách chia và trần báo nhầm như hiện tại. Giữ mô hình đơn giản và tham số đã cố định. Chưa thêm mạng mới hoặc đổi trọng số nghe thầy.
+
+Đi tiếp nếu giảm bỏ sót mà không tăng báo nhầm so với R1. Nếu chỉ giảm báo nhầm nhưng vẫn giữ được các đoạn dương đã bắt, ghi nhận là sửa báo nhầm chứ không gọi là cải thiện phát hiện. Nếu phải đổi nhiều báo nhầm để cứu rất ít đoạn dương, trình bày đúng đánh đổi và chưa thay mô hình chính. Không loại người 2/13 hay sửa ngưỡng theo đáp án của họ.
+
+Sau phép thử nhỏ này, nếu bỏ sót vẫn nhiều, xem trực tiếp một nhóm đoạn dương bị bỏ sót chung và đối chiếu thời điểm phản ứng. Chỉ khi có bằng chứng từ các đoạn đó mới quyết định đổi đích dự báo, bổ sung loại tín hiệu, hoặc thu nhãn khởi phát thật. Chưa ưu tiên tối ưu phần cứng. Đích báo trước khởi phát buồn ngủ vẫn cần nhãn thời điểm riêng, không lấy nhãn cả video/phiên làm sự kiện giả.
+
+TỆP ĐỂ VIẾT BÁO CÁO VÀ CHẠY LẠI
+
+ket_qua_so_sanh.png: hình số bỏ sót/báo nhầm.
+results_summary.json: chỉ số gộp, theo người, khoảng dao động và mã các đoạn đổi đúng/sai.
+camera/, sequence/, teachers/: dự đoán và báo cáo từng bước.
+camera_error_review.txt, teachers/teacher_error_review.txt: chẩn đoán từ kết quả đã lưu.
+verification_camera.json, verification_sequence.json, verification_teachers.json: kiểm độc lập.
+locked_protocol.json, dataset_signature.json, sequence_provenance_addendum.json: dữ liệu, quy tắc và nguồn mã.
+code/: bộ chuẩn bị, học, chấm và tổng hợp. Dùng môi trường ir_eeg_poc/.venv đã có.
+
+Ghi chú phạm vi: không tắt máy và không khởi chạy thêm công việc Kaggle trong lượt này.

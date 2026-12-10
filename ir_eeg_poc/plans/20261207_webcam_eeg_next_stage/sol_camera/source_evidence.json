@@ -1,0 +1,135 @@
+{
+  "verified_on": "2026-12-07",
+  "sources": [
+    {
+      "id": "pi_hardware",
+      "author": "Raspberry Pi",
+      "title": "Camera Module hardware",
+      "url": "https://www.raspberrypi.com/documentation/accessories/camera.html",
+      "locator": "Legacy Camera Modules",
+      "supports": "Pi Camera Module 1 5 MP có biến thể thường và NoIR nhận ánh sáng thấy được cùng hồng ngoại."
+    },
+    {
+      "id": "pi_v1_history",
+      "author": "Raspberry Pi",
+      "title": "New product: Raspberry Pi High Quality Camera",
+      "url": "https://www.raspberrypi.com/news/new-product-raspberry-pi-high-quality-camera-on-sale-now-at-50/",
+      "locator": "The OG Raspberry Pi camera module",
+      "supports": "Cảm biến OV5647 của thế hệ Pi Camera Module 1, đi cùng thế hệ Pi NoIR nguyên bản."
+    },
+    {
+      "id": "pi_noir_filter",
+      "author": "Raspberry Pi",
+      "title": "Pi NoIR – the first photo",
+      "url": "https://www.raspberrypi.com/news/pi-noir-the-first-photo-eben-at-gigaom/",
+      "supports": "Bản Pi NoIR nguyên bản bỏ bộ lọc hồng ngoại."
+    },
+    {
+      "id": "ov5647_vendor",
+      "author": "OMNIVISION",
+      "title": "OMNIVISION Introduces 1/4-inch, 5-Megapixel RAW Sensor for High-Performance Mobile Applications",
+      "url": "https://www.ovt.com/press-releases/omnivision-introduces-1-4-inch-5-megapixel-raw-sensor-for-high-performance-mobile-applications/",
+      "supports": "OV5647 cảm biến RAW RGB 5 MP, khả năng 1080p/30 và 720p/60 ở cấp cảm biến.",
+      "limitation": "Không phải cam kết về tốc độ ghi trên module đích hoặc cấu hình ống kính, IR-cut và đèn."
+    },
+    {
+      "id": "ov5647_rolling",
+      "author": "OMNIVISION",
+      "title": "OV5647 preliminary specification v1.0 (2009, bản nhà sản xuất được lưu trên Core Electronics)",
+      "url": "https://core-electronics.com.au/attachments/localcontent/OV5647_DS_26301236bec.pdf#page=5",
+      "supports": "Bảng tính năng liệt kê rolling shutter, các hàng có thể được đọc ở thời điểm khác nhau.",
+      "limitation": "Các chế độ đặc biệt và cấu hình của module cụ thể cần kiểm thực tế."
+    },
+    {
+      "id": "pi_camera_sw",
+      "author": "Raspberry Pi",
+      "title": "Camera Module software and installation",
+      "url": "https://www.raspberrypi.com/documentation/accessories/camera-software.html",
+      "locator": "Tuning files, shutter, list-cameras",
+      "supports": "Cảm biến và module có thể cần tuning riêng. Thời gian phơi sáng bị giới hạn bởi tốc độ khung. Kiểm các chế độ mà trình điều khiển thực sự báo."
+    },
+    {
+      "id": "pi_sensor_timing",
+      "author": "Raspberry Pi",
+      "title": "The Picamera2 Library Guide",
+      "url": "https://datasheets.raspberrypi.com/camera/picamera2-manual.pdf",
+      "locator": "§6.4.1 và Appendix C, SensorTimestamp",
+      "supports": "Mốc theo đồng hồ từ lúc hệ thống khởi động, ở thời điểm bắt đầu đọc hàng đầu khung. Có thể trừ ExposureTime để ước lượng mốc bắt đầu phơi sáng pixel đầu.",
+      "limitation": "Áp dụng cho Picamera2. Cần xác minh lại nếu OV5647 dùng API/board khác."
+    },
+    {
+      "id": "nir_example_wavelength",
+      "author": "OMNIVISION",
+      "title": "OMNIVISION Unveils Nyxel 2 Technology",
+      "url": "https://www.ovt.com/press-releases/omnivision-unveils-nyxel-2-technology-extends-lead-in-no-light-near-infrared-cmos-image-sensing-performance-for-machine-and-night-vision",
+      "supports": "850 nm và 940 nm là ví dụ bước sóng NIR trong tài liệu hãng.",
+      "limitation": "Tài liệu nói về Nyxel 2. Không lấy số hiệu suất lượng tử từ tài liệu này áp cho OV5647."
+    },
+    {
+      "id": "pvt_standard",
+      "author": "Mathias Basner và David F. Dinges",
+      "title": "Maximizing Sensitivity of the Psychomotor Vigilance Test to Sleep Loss",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3079937/",
+      "doi": "10.1093/sleep/34.5.581",
+      "locator": "Methods và bảng tiêu chí PVT 10 phút",
+      "supports": "PVT tham khảo 10 phút với khoảng kích thích 2–10 giây. Bài nghiên cứu có thiết bị và giao thức riêng.",
+      "limitation": "Không xác thực phép đo OpenCV/Tkinter, cũng không định nghĩa nhãn trung bình tương lai ≥450 ms của dự án."
+    },
+    {
+      "id": "pvt_hardware_latency",
+      "author": "Mathias Basner và cộng sự",
+      "title": "Response speed measurements on the psychomotor vigilance test: how precise is precise enough?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32556295/",
+      "supports": "Sai lệch cố định và độ biến thiên thời gian đo ảnh hưởng đến kết quả PVT. Nên kiểm cấu hình vật lý trước khi dùng ngưỡng tuyệt đối."
+    },
+    {
+      "id": "kss",
+      "author": "Kosuke Kaida và cộng sự",
+      "title": "Validation of the Karolinska sleepiness scale against performance and EEG variables",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16679057/",
+      "doi": "10.1016/j.clinph.2006.03.011",
+      "supports": "KSS đánh giá mức buồn ngủ chủ quan theo thang 1–9. Nghiên cứu đối chiếu với PVT và các biến EEG.",
+      "limitation": "Một điểm tự báo tại một mốc không sinh đáp án từng khung."
+    },
+    {
+      "id": "local_vs_browser_timing",
+      "author": "David Bridges và cộng sự",
+      "title": "The timing mega-study: comparing a range of experiment generators, both lab-based and online",
+      "url": "https://peerj.com/articles/9414/",
+      "doi": "10.7717/peerj.9414",
+      "supports": "Đo độ chính xác và độ biến thiên kích thích/phản ứng bằng thiết bị ngoài. Kết quả phụ thuộc phần mềm, hệ điều hành và thiết bị.",
+      "limitation": "Không đo chính máy của người dùng hay bộ thu thử Tkinter."
+    }
+  ],
+  "local_evidence": [
+    {
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/extract_resnet_eyes.py",
+      "supports": "Checkpoint IR96 seed11, lưới 5 Hz theo mốc nguồn, trạng thái trace 0/1, hai crop, BGR sang xám, phép remap tuyến tính, chuẩn hóa, p_pair và cờ valid."
+    },
+    {
+      "path": "ir_eeg_poc/outputs/comparison_audit_20261130/downloaded_results/mrl96_outputs/resnet18_ir96_seed11/preprocess.json",
+      "supports": "Đầu vào 96x96 một kênh, norm_mean 0.449, norm_std 0.226. Phép crop ở lần chạy dùng mã extract_resnet_eyes.py."
+    },
+    {
+      "path": "ir_eeg_poc/outputs/brow_mouth_eye_forecast_20261206_run01/code/build_dataset.py",
+      "supports": "Ngưỡng và quy tắc chọn phản ứng, 10 đặc trưng mắt/lông mày/miệng, độ phủ camera/mắt từng nửa 30 giây."
+    },
+    {
+      "path": "ir_eeg_poc/outputs/recall_ba_20261206_run02/code/build_context_features.py",
+      "supports": "4 khối Context40, mốc 60 giây đầu của cùng phiên, lịch sử 60 giây."
+    },
+    {
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/external/DOC_TRUOC.txt",
+      "supports": "Bộ nhận đặc trưng đã khóa, yêu cầu đầu vào và quy trình lưu dự đoán trước khi ghép đáp án."
+    },
+    {
+      "path": "ir_eeg_poc/outputs/eeg_teacher_external_20261206_run04/KE_HOACH_NGUOI_MOI.txt",
+      "supports": "Quy tắc tách người, cách đọc PVT tương lai và điều kiện bằng chứng cho EEG."
+    }
+  ],
+  "limits": [
+    "Người dùng đã xác nhận tên OV5647 NoIR. Chưa kiểm phần cứng cụ thể, webcam, ống kính, bộ lọc và đèn thực tế.",
+    "Chưa thấy trong các nguồn hãng đã đọc đường đáp ứng phổ đủ để chọn bước sóng cho module OV5647 NoIR của dự án.",
+    "Khoảng cách, góc và các ngưỡng lọc kỹ thuật mới trong kịch bản là đề xuất của dự án."
+  ]
+}

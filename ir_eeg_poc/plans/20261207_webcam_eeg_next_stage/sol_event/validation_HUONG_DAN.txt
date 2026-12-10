@@ -1,0 +1,115 @@
+KIỂM, NHẬP VÀ ĐỐI CHIẾU PHIẾU CHẤM — SOL A
+Ngày 07/12/2026, theo giờ Asia/Bangkok
+
+VIỆC LÀM TRƯỚC
+
+Main dùng hàm validate_sheet để kiểm toàn bộ phiếu trước mỗi lần lưu. Khi nhận hai phiếu đã chốt, điều phối lưu nguyên bản từng phiếu bằng lệnh import, rồi dùng compare với hai thư mục bản lưu. Không đưa kết quả đổi đồng hồ, báo cáo so sánh hoặc khóa riêng vào giao diện người chấm.
+
+Đã hoàn thành mã tại ir_eeg_poc/tools/event_label_audit/audit.py. Không cần sửa schema, mẫu phiếu hoặc khóa riêng. Chưa nhập phiếu người thật; có 0 nhãn người thật được xác nhận và 0 giờ âm được xác nhận. Buổi 08/12 người dùng đã xác nhận là tự quay kiểm kỹ thuật bằng webcam ánh sáng thường; camera đích sau này là OV5647 NoIR. Bộ công cụ này chưa mở camera và chưa xử lý dữ liệu buổi đó.
+
+KẾT QUẢ ĐÃ CHẠY
+
+1. Biên dịch Python bằng py_compile: đạt. Đã sửa đủ 5 chỗ ký tự xuống dòng bị chèn sai ở bản đang làm ban đầu.
+2. validation_checks.json: 26/26 ca thử đạt. Chỉ dùng phiếu và bảng thời gian tự tạo, đọc schema thật. Không ghi nhãn lên 33 đoạn thật. Các tệp giả lập nằm trong thư mục tạm của công cụ và được xóa sau kiểm.
+3. validation_package_audit.json: 2 mẫu trống hợp lệ; 33/33 đoạn, 27.512/27.512 khung đổi hai chiều và qua chính hàm đổi mốc đều khớp. Có 18 phiên, 13 người nguồn, 18 đường video khác nhau; tất cả đường video còn tồn tại. Đã bật bộ chặn mọi lần mở video hoặc EDF trong lượt kiểm này. Kiểm đường dẫn và bảng khung không chứng minh hình nhìn rõ.
+4. Có 14/33 đoạn chứa ít nhất một khoảng cách khung nguồn trên 0,20 giây hoặc khoảng mất quan sát tương ứng trong bảng đã lưu. Chỉ phần liên quan bị loại; sự kiện qua hoặc sát khoảng này giữ unknown. Không kết luận cả 14 đoạn là hỏng.
+5. Đối chiếu SHA-256 lúc đầu/cuối: 6/6 tệp gốc không đổi, gồm phieu_A.json, phieu_B.json, schema_nhan.json, danh_sach.json, khoa_ghep_nhan_cu.json và chi_muc_media_da_kiem.json. SHA-256 là mã kiểm tra nội dung: thay đổi nội dung sẽ làm mã khác. Các mã nguồn và mã tệp đã đọc nằm trong hai báo cáo JSON.
+
+API DÀNH CHO MAIN
+
+Khi ir_eeg_poc/tools đã ở sys.path:
+
+    from pathlib import Path
+    from event_label_audit.audit import validate_sheet, normalize_sheet
+    errors = validate_sheet(sheet, package_dir)
+
+Chữ ký:
+    validate_sheet(sheet: dict, package_dir: Path) -> list[str]
+    normalize_sheet(sheet: dict, package_dir: Path, *, mapping=None) -> dict
+    load_mapping(package_dir: Path, *, coordinator_dir=None, source_root=None)
+    import_sheet(sheet_path: Path, package_dir: Path, store_dir: Path) -> dict
+    verify_snapshot(snapshot_dir: Path, package_dir: Path) -> (sheet, receipt)
+    compare_sheets(sheet_a: dict, sheet_b: dict, package_dir: Path, *, mapping=None) -> dict
+    compare_snapshots(snapshot_a: Path, snapshot_b: Path, package_dir: Path, output_dir: Path) -> dict
+
+package_dir hiện là:
+    D:/test_cam/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/cham_mu
+
+validate_sheet trả [] khi hợp lệ, hoặc danh sách lỗi. Hàm này chỉ đọc schema_nhan.json và danh_sach.json trong gói công khai; không đọc khóa điều phối. Có thể chấm dở nhưng luôn phải gửi đủ đúng mỗi mã đoạn một lần. Số mã lấy từ danh_sach.json: gói thật là 33, gói kiểm 2 mã vẫn dùng được. Không bắt thứ tự các mã giống mẫu.
+
+nguoi_cham được để trống chỉ khi mọi đoạn còn pending. Mã người chấm cần được UI giữ cố định theo lượt. Main đã có quy tắc yêu cầu tên khi lưu. pending là chưa chấm xong; done là đã xem đủ; unknown là chưa phân biệt được; exclude là phần bị loại. Ba trạng thái pending/unknown/exclude không sinh thời gian âm.
+
+Kiểm thêm ngoài JSON Schema: mã thiếu/thừa/lặp; số hữu hạn; không nhận true/false, NaN hoặc vô cực làm thời gian; mốc đầu phải trước mốc hết; mốc nằm trong khoảng được xem; biên thấy rõ cần số, biên không rõ hoặc bị cắt cần null. Biên rõ chạm mép đoạn phải đổi thành vuot_mep_doan và null. Không nhận sự kiện trùng loại và hai biên. Lý do unknown/exclude không được chỉ có dấu cách.
+
+Sai số 0,000001 giây chỉ dùng khi so giới hạn đã lưu đến 6 chữ số thập phân. Sai số 0,000000001 giây dùng để xử lý sai số phép tính trên máy, không nới ngưỡng 1,0/1,2/0,20/0,50 giây. Không thêm dung sai 0,01 giây để làm một sự kiện ngắn thành dài.
+
+normalize_sheet tạo bản mới, không sửa sheet. Phiếu không hợp lệ gây SheetValidationError, có thuộc tính errors. Việc đọc bảng ghép hoặc quy tắc không khớp gây AuditError. Kết quả có mã phiên/người nguồn nên chỉ dành cho điều phối. Hàm mặc định đọc chi_dieu_phoi cạnh cham_mu và các bảng thời gian dưới ir_eeg_poc; có thể truyền MappingBundle đã đọc để dùng lại. API này không đọc EEG, EOG, PVT hoặc dự đoán.
+
+ĐỔI ĐỒNG HỒ VÀ PHÂN LOẠI
+
+Người chấm ghi giây trên trình phát. Công cụ tra từng khung đã lưu để lấy giây nguồn, rồi mới tính thời lượng. Không dùng đồng hồ chữ in trên ảnh.
+
+Với bản có bảng player_pts: chọn khung có thời gian trình phát gần nhất; nếu đúng giữa hai khung thì lấy khung trước. Với bản xuất 15 khung/giây: round(15 * giây trình phát), cùng cách làm tròn về số chẵn ở điểm giữa như kiểm kê cũ, sau đó tra dãy chỉ số khung nguồn. Bốn bản chạy nhanh khoảng gấp đôi phải dùng phép tra này. Thời gian 0,53 giây trên trình phát có thể đại diện hơn 1 giây nguồn. Không nhân một hệ số gần đúng cho cả video.
+
+Mỗi mốc trả player_nhap_s, player_khung_s, nguon_s, khung_phat_0base, khung_nguon_0base, sai lệch làm tròn và cờ sát mép. Chỉ số bắt đầu từ 0. Với bảng player_pts, khung nguồn là decoded_id của bảng đã kiểm; với bản CFR 15Hz, đó là hàng nguồn trong dãy riêng. Không suy thêm thời gian ngoài khung đã quan sát.
+
+Khoảng unknown/exclude được mở rộng tới hai khung kề để không vô tình thu hẹp phần chưa rõ. Sự kiện thiếu một biên, nằm sát mép quan sát, hai mốc rơi vào cùng khung, đi qua/sát gap nguồn trên 0,20 giây hoặc vùng chưa rõ liên quan sẽ có kết luận unknown ở cả hai ngưỡng. Việc hợp lệ về biểu mẫu không làm sự kiện tự trở thành đủ điều kiện.
+
+Đích chính: nhắm hai mắt liên tục ít nhất 1,0 giây NGUỒN. Phân tích độ nhạy đã định trước: 1,2 giây NGUỒN. Không chọn lại ngưỡng sau khi xem kết quả. Khóa loại hành vi nham_mat_hai_ben; không gọi đây là khởi phát ngủ. Kết quả mỗi sự kiện chứa ket_luan.chinh_1_0 và ket_luan.do_nhay_1_2, nhận co_su_kien, duoi_nguong, unknown hoặc khong_ap_dung.
+
+Bộ công cụ này chưa tạo hàng đích cảnh báo tại từng t. Nếu mở bước đó, điều kiện đã khóa vẫn là 0 < onset - t <= 10 giây nguồn; sự kiện đã bắt đầu tại t phải tách riêng. Không lấy O2 theo đoạn làm onset.
+
+NHẬP PHIẾU VÀ BẢN LƯU
+
+Lệnh import lưu đúng byte của phiếu gốc cùng schema/danh_sach, mã SHA-256 của mã chương trình và biên nhận trong một thư mục tên theo mã nội dung. Không đổi thứ tự, không sửa khoảng trắng của phiếu gốc. Gọi lại với đúng nội dung và cùng mã chương trình trả cùng bản lưu; không ghi đè.
+
+verify_snapshot kiểm lại phiếu, gói, mã chương trình và mã thư mục. Nếu phiếu/gói/mã khác bản đã khóa, công cụ dừng. Nếu phiên bản chương trình phải thay đổi sau này, giữ phiên bản cũ để kiểm bản lưu cũ và mở một lần nhập mới rõ ràng; không tự nâng phiên bản âm thầm.
+
+Bất biến ở mức công cụ nghĩa là API chỉ tạo mới và phát hiện sửa đổi. Đây không phải khóa quyền hệ điều hành hoặc chữ ký điện tử. Người có quyền sửa toàn bộ ổ đĩa vẫn có thể sửa tệp. Biên nhận chưa chứng minh hai người thực sự chấm độc lập.
+
+import không đọc khóa kín. compare kiểm cả hai bản lưu, đúng A/B và hai mã người khác nhau trước khi mở bảng ghép. Hai lượt cùng mã người sau khi bỏ dấu cách đầu/cuối và không phân biệt hoa thường bị từ chối. Không đổi tên cùng một người để tạo vẻ độc lập.
+
+SO HAI NGƯỜI
+
+Chỉ ghép sự kiện cùng loại, đủ hai biên, nằm trong vùng cả hai cùng quan sát rõ. Chênh mốc đầu tối đa 0,50 giây nguồn. Giải bài ghép một-một để số cặp lớn nhất trước, rồi tổng lệch đầu nhỏ nhất; không dùng cách chọn cặp gần nhất lần lượt có thể bỏ mất cặp.
+
+Báo từng loại, cùng hai ngưỡng nhắm mắt: số sự kiện A/B, số cặp, F1, độ lệch tuyệt đối trung vị và phân vị 90 ở đầu/cuối. F1 = 2 lần số cặp / tổng số sự kiện A+B. Nếu cả hai không có sự kiện đủ điều kiện, F1 là null, không phải 100%.
+
+Cặp ghép chỉ để đo khác biệt. Không lấy trung bình hai mốc để tự tạo đồng thuận. Khác mốc, khác loại/độ dài, sự kiện chỉ một người thấy, phần chưa rõ hoặc khác khoảng loại đều được đưa vào can_hoa_giai_thu_cong. Người điều phối quyết định cách chuyển cho người thứ ba; không đưa EEG/điểm máy cho người hòa giải ở bước này.
+
+Báo cáo có nhom_theo_nguoi_nguon: số người, số phiên, số đoạn, số đoạn cùng done và giây nguồn/giây cùng rõ theo từng người. Nhiều đoạn của một người vẫn là một nhóm. Các người cũ trong gói không phải nhóm mới độc lập.
+
+Các chỉ số F1 hiện tính trên lượt sự kiện trong từng đoạn chấm. Nếu các đoạn giao nhau, báo cáo liệt kê doan_trung_thoi_gian; không gọi tổng lượt này là số đợt sinh lý duy nhất. Cần xử lý thủ công các đợt trùng trước khi dùng cổng số đợt EEG. Thời lượng nguồn và giờ âm ứng viên đã gộp hợp khoảng theo phiên, nên không cộng trùng.
+
+VÙNG ÂM
+
+vung_am_ung_vien chỉ là ứng viên để điều phối kiểm. Lấy phần cả hai cùng done và rõ ở mắt, trừ unknown/exclude, khoảng nguồn mất quan sát, sự kiện có thể đủ ngưỡng và vùng bảo vệ 10 giây hai bên. Bỏ 10 giây ở hai mép mỗi đoạn vì chưa biết sự kiện ngoài khoảng xem. Khi đoạn giao nhau, một đoạn done không được lấp phần mà đoạn khác vẫn pending/unknown/exclude. Loại theo hợp các phần chưa rõ và các sự kiện trong mọi đoạn trùng.
+
+Thời lượng được gộp theo phiên trước, rồi cộng theo người. Báo riêng ngưỡng 1,0 và 1,2 giây. gio_am_da_xac_nhan trong báo so sánh để null vì công cụ không tự xác nhận. Bộ kiểm gói hiện ghi 0 giờ được xác nhận: mới có mẫu trống. Chưa kiểm đồng bộ sinh lý từng sự kiện; kết quả này chưa đủ để mở thử EEG hoặc công bố hiệu năng.
+
+LỆNH CHẠY
+
+Chạy từ D:/test_cam bằng PowerShell. Ví dụ đặt:
+    $pythonAudit = "D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe"
+    $maAudit = "D:/test_cam/ir_eeg_poc/tools/event_label_audit/audit.py"
+    $goiCham = "D:/test_cam/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_event/cham_mu"
+
+Kiểm biểu mẫu:
+    & $pythonAudit -X utf8 -B $maAudit validate --package-dir $goiCham --sheet <phieu.json>
+
+Lưu từng phiếu thật sau khi đã nhận, vào thư mục điều phối riêng được cấp:
+    & $pythonAudit -X utf8 -B $maAudit import --package-dir $goiCham --sheet <phieu_A_da_chot.json> --store-dir <thu_muc_ban_luu>
+    & $pythonAudit -X utf8 -B $maAudit import --package-dir $goiCham --sheet <phieu_B_da_chot.json> --store-dir <thu_muc_ban_luu>
+
+Đối chiếu bằng hai đường snapshot mà lệnh import trả:
+    & $pythonAudit -X utf8 -B $maAudit compare --package-dir $goiCham --a <snapshot_A> --b <snapshot_B> --output-dir <thu_muc_moi_cho_dieu_phoi>
+
+Các dấu <...> là chỗ thay đường thật, không chạy nguyên ví dụ. Thư mục so sánh phải chưa tồn tại. Đầu ra gồm doi_chieu.json, phieu_A_nguon.json, phieu_B_nguon.json, bang_doi_dong_ho.json và provenance.json. provenance.json ghi các mã kiểm của đầu vào/mã/đầu ra. Không gửi những tệp này cho người đang chấm.
+
+Chạy lại kiểm gói, dùng TÊN BÁO CÁO MỚI:
+    & $pythonAudit -X utf8 -B $maAudit verify-package --package-dir $goiCham --output <validation_package_audit_lan_moi.json>
+
+Chạy 26 ca thử tự tạo:
+    & $pythonAudit -X utf8 -B ir_eeg_poc/tools/event_label_audit/test_audit.py --report <validation_checks_lan_moi.json>
+
+Không cần chạy thêm để bàn giao lượt hiện tại: hai báo cáo đã có đều đạt. Mọi phép so nhãn thật hoặc mở thử EEG là bước sau do Main điều phối.

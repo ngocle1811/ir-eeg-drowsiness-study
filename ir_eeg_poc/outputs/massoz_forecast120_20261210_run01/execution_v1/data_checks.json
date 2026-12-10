@@ -1,0 +1,14 @@
+{
+  "total": 217,
+  "eligible": 215,
+  "excluded": 2,
+  "people": 13,
+  "positive": 47,
+  "new_slow": 18,
+  "physical_prefix_checks": 217,
+  "original_timestamp_mapping_verified": true,
+  "raw_video_extractor_is_frame_local": "Reconstructed LockedFace.read; existing 15-frame equality verification",
+  "author_sequence_time_convention": "row j (zero based) is assumed to be (j+1)/30 seconds, as public loader",
+  "author_sequence_raw_frame_mapping_verified": false,
+  "human_eyelid_labels_created": false
+}

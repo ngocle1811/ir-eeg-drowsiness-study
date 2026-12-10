@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "files": 1097,
+  "bytes": 41657039,
+  "python_syntax": 369,
+  "json_parse": 535,
+  "local_links": 63,
+  "metric_tables_checked": 9,
+  "result_methods_checked": 231,
+  "base_commit": "b81b244431e19bcab7d873d021897e9fcfd9ea3d",
+  "snapshot_captured_at": "2026-12-10T17:25:33+07:00",
+  "errors": [],
+  "warnings": [],
+  "metric_check_scope": "Arithmetic and reported count consistency only; no prediction regeneration or AUC recomputation.",
+  "secret_scan_scope": "Common token/private-key patterns in selected text only; not a guarantee of detecting every secret.",
+  "new_model_training": false,
+  "independent_research_review": false
+}

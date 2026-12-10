@@ -1,0 +1,763 @@
+{
+  "passed": true,
+  "split_scopes": 39,
+  "scopes": [
+    {
+      "held_out": 2,
+      "train_people": [
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 2,
+      "train_people": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        4,
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "held_out": 2,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        5,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 3,
+      "train_people": [
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 3,
+      "train_people": [
+        2,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        4,
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "held_out": 3,
+      "train_people": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        5,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 4,
+      "train_people": [
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 4,
+      "train_people": [
+        2,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        3,
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "held_out": 4,
+      "train_people": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        5,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 5,
+      "train_people": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 5,
+      "train_people": [
+        2,
+        4,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        3,
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "held_out": 5,
+      "train_people": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        4,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 6,
+      "train_people": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        5,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 6,
+      "train_people": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        3,
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "held_out": 6,
+      "train_people": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        4,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 7,
+      "train_people": [
+        3,
+        4,
+        6,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        5,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 7,
+      "train_people": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        3,
+        6,
+        10,
+        13
+      ]
+    },
+    {
+      "held_out": 7,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        4,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 8,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        5,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 8,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        9,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        3,
+        6,
+        10,
+        13
+      ]
+    },
+    {
+      "held_out": 8,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        4,
+        7,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 9,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        5,
+        8,
+        12
+      ]
+    },
+    {
+      "held_out": 9,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        3,
+        6,
+        10,
+        13
+      ]
+    },
+    {
+      "held_out": 9,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        4,
+        7,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 10,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        5,
+        8,
+        12
+      ]
+    },
+    {
+      "held_out": 10,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "validation_people": [
+        3,
+        6,
+        9,
+        13
+      ]
+    },
+    {
+      "held_out": 10,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        12,
+        13
+      ],
+      "validation_people": [
+        4,
+        7,
+        11,
+        14
+      ]
+    },
+    {
+      "held_out": 11,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        5,
+        8,
+        12
+      ]
+    },
+    {
+      "held_out": 11,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        12,
+        14
+      ],
+      "validation_people": [
+        3,
+        6,
+        9,
+        13
+      ]
+    },
+    {
+      "held_out": 11,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        12,
+        13
+      ],
+      "validation_people": [
+        4,
+        7,
+        10,
+        14
+      ]
+    },
+    {
+      "held_out": 12,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        13,
+        14
+      ],
+      "validation_people": [
+        2,
+        5,
+        8,
+        11
+      ]
+    },
+    {
+      "held_out": 12,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        14
+      ],
+      "validation_people": [
+        3,
+        6,
+        9,
+        13
+      ]
+    },
+    {
+      "held_out": 12,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        13
+      ],
+      "validation_people": [
+        4,
+        7,
+        10,
+        14
+      ]
+    },
+    {
+      "held_out": 13,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        14
+      ],
+      "validation_people": [
+        2,
+        5,
+        8,
+        11
+      ]
+    },
+    {
+      "held_out": 13,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        14
+      ],
+      "validation_people": [
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 13,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "validation_people": [
+        4,
+        7,
+        10,
+        14
+      ]
+    },
+    {
+      "held_out": 14,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "validation_people": [
+        2,
+        5,
+        8,
+        11
+      ]
+    },
+    {
+      "held_out": 14,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13
+      ],
+      "validation_people": [
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "held_out": 14,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "validation_people": [
+        4,
+        7,
+        10,
+        13
+      ]
+    }
+  ],
+  "evaluation_input_change_does_not_change_training": true,
+  "evaluation_input_change_does_not_change_other_predictions": true,
+  "synthetic_one_epoch_numeric_checks": 2,
+  "real_dataset_training_started": false,
+  "primary_geometry_has_timestamp_checks": true,
+  "author_sequence_is_supplementary": true,
+  "code_hashes": {
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\massoz_forecast120_20261210_run01\\execution_v1\\data.py": "9be4593327615f4a493bed07f9e01e6daacfe6f17a5cb97a44ce32583fc9b81c",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\massoz_forecast120_20261210_run01\\execution_v1\\train.py": "bf37aaaa3e6e4addd4f070ddd331b91a5b2c5e8b48ddc861539c4a6b74c01fd6",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\massoz_forecast120_20261210_run01\\execution_v1\\check_inputs.py": "0926cac355b9e9736d1391505f2b2cf75f7283d32529e8ec3335fd000138e1f8",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\massoz_forecast120_20261210_run01\\execution_v1\\preflight.py": "48ab943a987531672afef58cc3fa235231a96971cef287d254aeae2df97cbb5e",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\massoz_forecast120_20261210_run01\\execution_v1\\protocol.json": "a6cc3ef42558cf9426a6b46513a5c5180d0451b016d69832ee7bc55244ea421e",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\massoz_forecast120_20261210_run01\\massoz_models.py": "5a773b66e756634261f63ce0fd66b5df4b8aaa53eacace6640fcb85e0482b98c",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast36_diagnosis\\engine.py": "1a89351de87706bbd139a12247f4502755eb62fbaf9c76cd842bc92df98f244c",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\massoz_forecast120_20261210_run01\\execution_v1\\dataset.npz": "0fb6f4317aeebf0d8342fd01eb7ee9bfa6f0e20ce027626a82c2c6a84f9011ad"
+  }
+}

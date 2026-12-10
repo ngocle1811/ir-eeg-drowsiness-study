@@ -1,0 +1,111 @@
+ROUTE A — NGUỒN TÍN HIỆU VÀ MỨC NGHE THẦY
+
+1. CHẠY VÀ KIỂM TRA
+
+Chạy từ D:\test_cam bằng PowerShell. Chọn thư mục kết quả riêng cho mỗi chế độ.
+Dùng lại đúng thư mục nếu tiếp tục một lượt có cùng mã, dữ liệu, thư viện và cấu hình.
+
+    $v3 = 'ir_eeg_poc/plans/20261205_phong_fair_comparison_v3'
+    $v2 = 'ir_eeg_poc/plans/20261203_phong_kaggle_full_v2'
+    $run = 'ir_eeg_poc/outputs/phong_fair_comparison_v3_20261205'
+    $py = "$run/venv/Scripts/python.exe"
+    & $py -B "$v3/route_a/route_a.py" --bags "$run/input/study_bags.pkl" --source-v2 $v2 --out "$run/route_a_final" --profile full --jobs 2
+
+Tùy chọn --jobs là số tiến trình học song song. Dùng --profile smoke cùng một thư
+mục riêng để kiểm tra luồng chạy với hai người đầu. Smoke vẫn xét toàn bộ lưới
+bên trong mỗi lượt và đánh dấu complete=false trong completion.json. Chỉ đọc
+điểm nghiên cứu từ lượt full có complete=true và đủ 36 phiên của 14 người.
+
+Kiểm thử bằng dữ liệu tự tạo, lưu tạm dưới route_a và dọn sau khi kết thúc.
+
+    & $py -B -m pytest -q -p no:cacheprovider "$v3/route_a/test_route_a.py"
+
+Chương trình dùng tệp nguồn V2 đã đối chiếu mã băm, một dấu nhận dạng dựa trên
+nội dung tệp. Đầu vào phải có study_bags.provenance.json đúng INPUT_CONTRACT.json.
+Nếu lượt chạy dừng giữa chừng, dùng lại lệnh và thư mục đó để nạp phần đã xong.
+Nếu danh tính lượt chạy đổi, dùng thư mục mới. Cảnh báo mô hình chưa hội tụ làm
+dừng lượt chạy. Chỉ đánh dấu hoàn tất sau khi xuất toàn bộ kết quả theo chế độ.
+
+2. THAO TÁC HỌC VÀ CHỌN CẤU HÌNH
+
+Đơn vị chấm là một phiên. KSS là điểm tự đánh giá buồn ngủ cả phiên, nhóm thấp
+có KSS <= 5 và nhóm cao có KSS >= 6. Mô hình trò là hồi quy logistic (LR), dùng
+đúng 10 đặc trưng camera dynamic mô tả dao động và sự kiện như gật đầu, há miệng.
+Dự đoán phiên dùng đặc trưng trung bình của toàn bộ cửa sổ trong phiên.
+
+Mỗi thầy luôn có hai nhánh với trọng số 1/2. Nhánh lặp camera vẫn được tính riêng.
+PVT là bài kiểm tra thời gian phản ứng. EEG là điện não đồ.
+
+    camera    [face, face]
+    pvt       [pvt+face, face]
+    eeg       [face, eeg+face]
+    both      [pvt+face, eeg+face]
+
+K = 2 hoặc 4 là số cửa sổ liên tiếp gom vào một đoạn theo hàm chunks của V2.
+Với 19 cửa sổ, K = 2 tạo 9 đoạn và K = 4 tạo 4 đoạn vì phần dư nhập vào đoạn cuối.
+V2 dùng hồi quy Ridge để ước tính KSS cho đoạn. Với kss_split, lấy chênh lệch giữa
+ước tính đoạn và trung bình các đoạn, cộng vào KSS phiên, làm tròn và chia lớp.
+Nhãn trò là (1 - beta) × nhãn phiên + beta × nhãn đoạn do thầy suy ra.
+Beta = 0,25 / 0,50 / 0,75 / 1,00 tương ứng 25 / 50 / 75 / 100% nhãn từ thầy.
+Tham số alpha trong mã gốc bằng 1 - beta. Hai đối chứng ở từng K là none (nhãn
+phiên với beta = 0) và smooth (xác suất lớp cao 0,1 nếu KSS thấp và 0,9 nếu cao).
+C = 0,1 / 0,3 / 1 điều chỉnh mức phạt của hồi quy logistic. C nhỏ hơn phạt mạnh hơn.
+Trọng số giữ theo V2. Mỗi phiên chia đều trọng số theo số đoạn. Nhóm KSS ít phiên
+hơn có trọng số lớn hơn theo tần suất nhóm trong phần huấn luyện.
+
+Mỗi lượt ngoài giữ riêng toàn bộ phiên của một người. Bên trong, cách chia
+theo người kiểu GroupKFold(3) xếp người theo số phiên giảm dần, rồi mã người
+giảm dần nếu số phiên bằng nhau. Người tiếp theo vào nhóm có ít phiên nhất.
+Nếu các nhóm bằng nhau, chọn nhóm có số thứ tự nhỏ nhất. Mỗi lần luyện trên
+hai nhóm và dự đoán nhóm còn lại. Quy tắc này cho đúng cả 42 nhóm bên trong
+của lượt Windows đầu tiên. SPLIT_MANIFEST.json lưu các nhóm đã kiểm chứng để
+đối chiếu A/B. Chỉ số phiên bắt đầu từ 0 và theo thứ tự trong study_bags.pkl.
+Khi tạo nhãn cho một người luyện, thầy học từ các phiên luyện của những người
+khác. Mã lưu đệm thầy và nhãn gốc để dùng lại giữa các cấu hình. Chấm cấu hình
+bằng độ đúng cân bằng trên toàn bộ dự đoán giữ ngoài của ba nhóm bên trong.
+Độ đúng cân bằng là trung bình tỷ lệ nhận đúng KSS thấp và KSS cao. Khi bằng
+điểm, lấy ứng viên xuất hiện trước theo thứ tự cố định trong mã. Thứ tự ưu tiên
+none trước các nguồn thầy, beta nhỏ trước, sau đó camera, pvt, eeg, both, K nhỏ
+và C nhỏ. Ngưỡng chấm ngoài là 50%, trường hợp đúng 50% chọn lớp thấp.
+
+A1 giữ K, beta và nguồn cố định trong từng dòng, chọn C bên trong. Có 36 dòng,
+gồm 2 K × 4 nguồn × 4 mức beta và 4 dòng đối chứng. Mỗi nhánh thầy có so sánh
+với none và smooth cùng K. Các cặp nguồn trực tiếp giữ cùng K và beta.
+A2 chọn K, beta, C và nguồn bằng điểm bên trong, với none là một ứng viên.
+Smooth là đối chứng của A1. Hai quy trình đối chiếu A2 chỉ chọn trong nhóm
+none hoặc camera. Mỗi lượt ngoài chấm cấu hình đã chọn một lần và dùng lại
+dự đoán nếu cấu hình trùng dòng A1. A2 chỉ đánh giá quy trình chọn trong lưới
+kss_split đã định, với trò LR dynamic 10 đặc trưng.
+A3 là cầu nối Phong do Astra chạy riêng bằng legacy_ablation.py, giữ lưới và
+cách chọn gốc. Phép bỏ nguồn ở A3 và phép thay nguồn ở A1 có thể cho mức chênh
+khác nhau vì chúng thay đổi cách đưa thông tin vào thầy khác nhau.
+
+3. ĐỌC KẾT QUẢ LƯỢT FULL
+
+    predictions.csv           Mỗi dòng là dự đoán một phiên của một quy trình.
+    selected_configs.csv      Cấu hình đã chọn và điểm bên trong theo người.
+    selection_frequencies.csv Số và tỷ lệ người chọn từng cấu hình.
+    splits.json               Quy tắc chia người và danh sách phiên từng nhóm.
+    selection_trace.json      Danh sách người, phiên, ứng viên và dự đoán bên trong.
+    label_diagnostics.json    Nhãn đoạn suy ra trong phần luyện và người thầy đã học.
+    metrics.json              Độ đúng cân bằng, tỷ lệ nhận đúng mỗi lớp, số phiên
+                              sai, số báo nhầm, số bỏ sót, AUC, log loss và Brier.
+    comparisons.json          Chênh lệch a trừ b, số phiên sửa đúng hoặc làm sai
+                              và số người có C khác giữa hai nhánh.
+    paired_bootstrap.json     Chênh lệch độ đúng cân bằng và khoảng ước lượng 95%.
+    session_changes.csv       Các phiên đổi lớp dự đoán hoặc đổi xác suất đáng kể,
+                              kèm hai mức C và cờ sát ngưỡng (trong 5 điểm %).
+
+AUC đo khả năng xếp phiên KSS cao trên phiên KSS thấp. Log loss và Brier đo sai
+số xác suất, càng thấp càng tốt. Khoảng 95% dùng 2.000 lượt lấy mẫu lại theo
+người, cùng lượt lấy mẫu cho mọi nhánh và giữ nguyên dự đoán đã có. Khoảng này
+chưa tính biến động do huấn luyện lại hoặc do xét nhiều phép so sánh.
+
+Đầu vào kế thừa hiệu chỉnh enroll. Mỗi người, kể cả người được giữ ngoài, dùng
+trung vị ba cửa sổ đầu của phiên sớm nhất của chính mình để trừ nền. Kết quả chỉ
+áp dụng trong điều kiện có đoạn nền, với dự đoán từ cả phiên. Đây là phân tích
+thăm dò trên 36 phiên DROZY đã xem trước đây. Một thay đổi nhãn đoạn chỉ mô tả
+hướng dẫn của thầy. Cần nhãn theo thời gian để biết thầy có nhận đúng một lần
+gật đầu cụ thể hay không.
+
+Xem RESULTS_A.txt để đọc kết quả lượt đầu và kiểm tra chênh lệch với Kaggle.

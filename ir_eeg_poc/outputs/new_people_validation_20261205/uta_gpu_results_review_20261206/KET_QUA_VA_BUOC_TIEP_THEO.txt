@@ -1,0 +1,80 @@
+KẾT QUẢ GPU UTA — ĐỌC SAU KHI CHẠY XONG, 06/12/2026
+
+KẾT LUẬN TRƯỚC MẮT
+Đã có kết quả so sánh thật trên19người,57video. Mô hình có thầy M1 đạt69,74% độ đúng cân bằng, nhỉnh hơn M0 không thầy68,42%. Chưa đủ bằng chứng để khẳng định thầy giúp tốt hơn trên người mới. M1 giảm báo nhầm nhưng bỏ sót nhiều video giảm tỉnh táo/buồn ngủ. GPU chạy thật và đã qua kiểm tra độ khớp với CPU trên ba đoạn dùng kiểm tra kỹ thuật.
+
+1. ĐÃ CHẤM ĐƯỢC BAO NHIÊU?
+Kế hoạch20người,60video; chấm được19người,57video:95% số người dự kiến.
+Người11 bị loại cả ba phiên vì video11/0.mp4 không vượt qua kiểm tra thời điểm khung hình: Missing/nonmonotone decoded PTS. Nghĩa là công cụ đọc được một thời điểm không hợp lệ hoặc không tăng theo khung hình; chưa chứng minh video bị hỏng.
+Video tỉnh táo này cần để lấy mốc riêng cho người11, nên không dùng hai video còn lại để chấm người đó.
+Đã trích được59video; chỉ57video của19người có đủ ba phiên được đưa vào bảng chung. Không thay người11 bằng người khác sau khi xem điểm.
+
+Mỗi người có ba nhóm nhãn UTA:
+- 0: tỉnh táo,19video.
+- 5: giảm tỉnh táo,19video.
+- 10: buồn ngủ,19video.
+Phép chấm nhị phân gộp5+10 thành nhóm cần phát hiện, tổng38video, so với19video tỉnh táo. Đây là nhãn nhóm UTA; không phải từng điểm KSS đo được và không thay thế phép chấm trên DROZY.
+
+2. BẢNG KẾT QUẢ
+Mô hình | Độ đúng cân bằng | Tỉnh táo nhận đúng/19 | Giảm tỉnh táo+buồn ngủ phát hiện đúng/38 | Tổng số video sai/57
+M0:10đặc trưng,không thầy |68,42%|17|18|22
+M1:10đặc trưng,có thầy |69,74%|18|17|22
+M2:10đặc trưng,không thầy,học theo4đoạn |65,79%|15|20|22
+M3:4đặc trưng miệng+lông mày,không thầy,học theo4đoạn |63,16%|15|18|24
+
+Độ đúng cân bằng (balanced accuracy) cho nhóm tỉnh táo và nhóm còn lại trọng số ngang nhau. Ví dụ M1=(18/19+17/38)/2=69,74%. Nó không phải số video đúng chia tổng số video.
+M0,M1,M2 đều đúng35/57video, tức61,40% nếu tính tỷ lệ đúng thông thường. Độ đúng cân bằng khác nhau vì lỗi rơi vào các nhóm khác nhau. Nhóm tỉnh táo chỉ có19video, bằng nửa nhóm5+10.
+
+Tách nhãn gốc, số phát hiện đúng:
+Mô hình | Nhóm0/19 | Nhóm5/19 | Nhóm10/19
+M0 |17|9|9
+M1 |18|7|10
+M2 |15|9|11
+M3 |15|9|9
+M1 báo nhầm buồn ngủ ở1/19video tỉnh táo, nhưng bỏ sót21/38video nhóm5+10. M2 phát hiện được nhiều video nhóm5+10 nhất trong bốn mô hình lần này,20/38, đổi lại báo nhầm4/19video tỉnh táo. Chưa có mô hình nào đồng thời đạt kết quả cao ở cả hai phía.
+
+3. THẦY ĐÃ GIÚP GÌ?
+M1 hơn M0 khoảng1,32điểm phần trăm độ đúng cân bằng.
+Từ M0 sang M1 có bốn quyết định đổi:
+- Sửa đúng1/10: người1,video buồn ngủ.
+- Sửa đúng7/0: người7,video tỉnh táo.
+- Làm sai5/5 và10/5: hai video giảm tỉnh táo trước đó M0 nhận đúng.
+Như vậy sửa đúng hai video và làm sai hai video; tổng số lỗi vẫn22.
+Khi ước lượng độ không chắc chắn bằng cách lấy mẫu lại theo từng người5.000lần, khoảng95% của chênh lệch M1-M0 là từ-5,26đến+9,21điểm phần trăm. Khoảng này chứa0và cả giá trị âm, nên dữ liệu hiện tại chưa cho phép kết luận chắc thầy tốt hơn.
+M1 của lần này là nhánh F_pvt: thầy dùng camera+PVT khi huấn luyện; PVT là bài đo thời gian phản ứng. Đây không phải nhánh thầy có EEG (điện não). Khi chấm người mới, cả bốn trò chỉ dùng đặc trưng camera.
+Kết luận này áp dụng cho bốn tệp mô hình đã khóa. Không đại diện mọi loại thầy hoặc trực tiếp kiểm chứng lại con số89,375% của một phép thử DROZY trước đây.
+
+4. BỎ ĐẶC TRƯNG ĐẦU CÓ TỐT HƠN KHÔNG?
+So M3 với M2 vì hai mô hình cùng cách học theo4đoạn: giữ miệng+lông mày và bỏ nhóm đầu/chuyển động làm điểm giảm2,63điểm phần trăm trong mẫu này. M3 thêm hai lỗi tổng cộng.
+Khoảng95% của M3-M2 là-11,84đến+6,58điểm phần trăm; vẫn chứa0. Chỉ có thể nói nhóm đầu/chuyển động có lợi trong kết quả quan sát lần này, chưa chứng minh lợi ích ổn định.
+Không suy ra riêng lông mày hay miệng là tín hiệu tốt nhất: lần này chưa có phép bỏ riêng từng nhóm đó trên UTA.
+
+5. GPU CÓ CHẠY ĐÚNG VÀ NHANH HƠN KHÔNG?
+Có90sự kiện tính toán CUDA được ghi nhận trong kiểm tra. CUDA là cơ chế chạy phép tính trên GPU NVIDIA. Các bản ghi của59video trích thành công đều có CUDAExecutionProvider.
+Ba người kiểm tra17,31,45 không thuộc nhóm19người chấm cuối. Với120giây video tỉnh táo mỗi người:
+- Tổng thời gian CPU:138,74giây.
+- Tổng thời gian GPU:107,73giây.
+- CPU/GPU=1,288: nhanh khoảng1,29lần, giảm khoảng22,35% thời gian trên ba đoạn này.
+Đây không phải số đo tốc độ của toàn bộ57video.
+Sai khác điểm mặt lớn nhất khoảng0,000042pixel; sai khác xác suất lớn nhất khoảng0,00000222. Cả bốn quyết định trên các đoạn kiểm tra giữ nguyên. Không có bằng chứng trong kiểm tra này cho rằng GPU làm giảm chất lượng dự đoán.
+Đọc video,tìm vùng mặt YuNet,cắt ảnh và tính đặc trưng vẫn dùng CPU; GPU xử lý PFLD tìm điểm khuôn mặt theo nhóm32ảnh. Bản này dùng GPU0, chưa chia việc sang GPU1 dù Kaggle cấp T4x2.
+
+6. GIỚI HẠN CẦN GIỮ KHI BÁO CÁO
+- Có19người đủ điều kiện, không phải20người hay60video đã chấm.
+- Mỗi người dùng mốc tỉnh táo: trung vị ba cửa sổ60giây bắt đầu tại0,30,60giây của video0. Mốc này phủ hai phút đầu. Không giả định video0 được quay trước các video khác. Đây là thử nghiệm có mốc tỉnh táo đã biết, chưa phải nhận biết người lạ ngay lập tức hoặc cảnh báo sớm.
+- Các video trích được có13đến19cửa sổ hợp lệ; thời lượng sử dụng khoảng430đến600giây. Độ phủ mặt theo công cụ rất cao,99,58%-100%, nhưng điều đó không tự chứng minh điểm mặt hay tín hiệu hành vi luôn chính xác.
+- Dữ liệu UTA khác DROZY về nguồn quay,nhiệm vụ và định nghĩa nhãn. Không so trực tiếp điểm UTA với bảng DROZY rồi quy chênh lệch cho GPU hoặc cho riêng việc có thầy.
+- Bốn mô hình được huấn luyện/chọn từ DROZY. Dự án có lịch sử tải UTA trước đây; chưa có kiểm toán đầy đủ để gọi đây là một bộ kiểm tra hoàn toàn chưa từng được tiếp xúc trong mọi công việc trước.
+
+7. BƯỚC TIẾP THEO ĐỀ XUẤT
+Trước mắt kiểm tra thời điểm khung hình của11/0 bằng bộ giải mã khác có đọc thời điểm gốc. Nếu sửa được cách đọc hợp lệ, chạy bổ sung với cùng trọng số,cùng ngưỡng0,5,cùng cách lấy mốc và công bố bảng20người như lần cập nhật có ghi rõ thay đổi. Giữ nguyên bảng19người này để đối chiếu. Không tự tạo thời gian bằng số khung hình chia tốc độ danh nghĩa nếu chưa xác minh video.
+Sau đó kiểm tra một số đoạn mà mô hình bỏ sót, tập trung việc mặt được đo đúng không và biểu hiện quan sát có phù hợp nhãn cả video không. Đây là tìm nguyên nhân; chưa kết luận nguyên nhân từ tên đặc trưng hay từ hệ số mô hình.
+Nếu phát triển tiếp bằng19người đã xem kết quả, phải gọi họ là nhóm phát triển. Mọi thay đổi mô hình/ngưỡng cần được chấm trên nhóm người khác được chọn trước khi xem điểm. Không chỉnh nhiều lần trên19người rồi gọi điểm tốt nhất là kiểm chứng độc lập.
+Với kết quả hiện có, chưa đủ cơ sở chọn M1 chỉ vì69,74% cao nhất. Cần xác định yêu cầu phát hiện buồn ngủ và báo nhầm, rồi kiểm chứng yêu cầu đó trên nhóm mới.
+
+8. ĐÃ ĐỐI CHIẾU NHỮNG GÌ?
+Gói nguồn:C:\Users\ADMIN\Downloads\results (2).zip.
+Đã kiểm tra CRC(cách phát hiện tệp lỗi) của223mục trong ZIP; không thấy lỗi.
+Đã đối chiếu dấu kiểm tra nội dung của dự đoán,đặc trưng,bốn mô hình và báo cáo GPU. Bốn mô hình khớp tệp đã khóa cục bộ.
+Tính lại228dự đoán=57video x4mô hình từ các hệ số đã khóa: sai khác số học tối đa khoảng2,22x10^-16. Tính lại ma trận nhầm lẫn,độ đúng cân bằng và hai khoảng chênh lệch5.000lần: khớp báo cáo.
+Tệp audit.json lưu kết quả đối chiếu. UTA_GPU_RESULTS_SMALL.zip là gói cần giữ/gửi tiếp,khoảng207KB; không cần gửi lại toàn bộ gói321MB.

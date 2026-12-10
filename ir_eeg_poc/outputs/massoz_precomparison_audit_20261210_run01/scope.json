@@ -1,0 +1,11 @@
+{
+  "purpose": "Bổ sung kiểm chứng A/B và thiết kế so sánh Massoz 2018 với camera 36 số",
+  "client_date": "2026-12-10",
+  "training_authorized": false,
+  "training_executed": false,
+  "source_write_authorized": false,
+  "reviewer_type": "machine",
+  "human_label_changes": false,
+  "original_run": "../forecast36_diagnosis_20261210_run01",
+  "output_is_exploratory_audit": true
+}

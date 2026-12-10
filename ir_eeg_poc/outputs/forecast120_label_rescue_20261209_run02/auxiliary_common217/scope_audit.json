@@ -1,0 +1,1055 @@
+[
+  {
+    "outer": 2,
+    "phase": "inner",
+    "train_people": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      3,
+      6,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 2,
+    "phase": "inner",
+    "train_people": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      4,
+      7,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 2,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      5,
+      8,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 2,
+    "phase": "final",
+    "train_people": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      2
+    ]
+  },
+  {
+    "outer": 3,
+    "phase": "inner",
+    "train_people": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      6,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 3,
+    "phase": "inner",
+    "train_people": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      4,
+      7,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 3,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      5,
+      8,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 3,
+    "phase": "final",
+    "train_people": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      3
+    ]
+  },
+  {
+    "outer": 4,
+    "phase": "inner",
+    "train_people": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      6,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 4,
+    "phase": "inner",
+    "train_people": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      3,
+      7,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 4,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      5,
+      8,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 4,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      4
+    ]
+  },
+  {
+    "outer": 5,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      6,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 5,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      3,
+      7,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 5,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      4,
+      8,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 5,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      5
+    ]
+  },
+  {
+    "outer": 6,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      5,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 6,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      3,
+      7,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 6,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      4,
+      8,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 6,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      6
+    ]
+  },
+  {
+    "outer": 7,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      5,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 7,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      3,
+      6,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 7,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      4,
+      8,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 7,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      7
+    ]
+  },
+  {
+    "outer": 8,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      5,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 8,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      3,
+      6,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 8,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      4,
+      7,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 8,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      8
+    ]
+  },
+  {
+    "outer": 9,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      5,
+      8,
+      12
+    ]
+  },
+  {
+    "outer": 9,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      3,
+      6,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 9,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      4,
+      7,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 9,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      9
+    ]
+  },
+  {
+    "outer": 10,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      5,
+      8,
+      12
+    ]
+  },
+  {
+    "outer": 10,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      3,
+      6,
+      9,
+      13
+    ]
+  },
+  {
+    "outer": 10,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "eval_people": [
+      4,
+      7,
+      11,
+      14
+    ]
+  },
+  {
+    "outer": 10,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      10
+    ]
+  },
+  {
+    "outer": 11,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      5,
+      8,
+      12
+    ]
+  },
+  {
+    "outer": 11,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14
+    ],
+    "eval_people": [
+      3,
+      6,
+      9,
+      13
+    ]
+  },
+  {
+    "outer": 11,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13
+    ],
+    "eval_people": [
+      4,
+      7,
+      10,
+      14
+    ]
+  },
+  {
+    "outer": 11,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "eval_people": [
+      11
+    ]
+  },
+  {
+    "outer": 12,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "eval_people": [
+      2,
+      5,
+      8,
+      11
+    ]
+  },
+  {
+    "outer": 12,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "eval_people": [
+      3,
+      6,
+      9,
+      13
+    ]
+  },
+  {
+    "outer": 12,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      13
+    ],
+    "eval_people": [
+      4,
+      7,
+      10,
+      14
+    ]
+  },
+  {
+    "outer": 12,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "eval_people": [
+      12
+    ]
+  },
+  {
+    "outer": 13,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "eval_people": [
+      2,
+      5,
+      8,
+      11
+    ]
+  },
+  {
+    "outer": 13,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "eval_people": [
+      3,
+      6,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 13,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "eval_people": [
+      4,
+      7,
+      10,
+      14
+    ]
+  },
+  {
+    "outer": 13,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "eval_people": [
+      13
+    ]
+  },
+  {
+    "outer": 14,
+    "phase": "inner",
+    "train_people": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "eval_people": [
+      2,
+      5,
+      8,
+      11
+    ]
+  },
+  {
+    "outer": 14,
+    "phase": "inner",
+    "train_people": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "eval_people": [
+      3,
+      6,
+      9,
+      12
+    ]
+  },
+  {
+    "outer": 14,
+    "phase": "inner",
+    "train_people": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "eval_people": [
+      4,
+      7,
+      10,
+      13
+    ]
+  },
+  {
+    "outer": 14,
+    "phase": "final",
+    "train_people": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "eval_people": [
+      14
+    ]
+  }
+]

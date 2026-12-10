@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "outer_folds": 196,
+  "inner_split_replays": 588,
+  "threshold_replays": 196,
+  "metric_replays": 28,
+  "raw_prefix_causal_checks": 72,
+  "formula_checks": 180,
+  "independent_10s_vs_180s_extraction_same": true,
+  "protected_files_unchanged": 138,
+  "raw_output_hashes": 36,
+  "records": 72,
+  "fits": 784,
+  "eye_probabilities_fabricated": false,
+  "no_external_validation": true
+}

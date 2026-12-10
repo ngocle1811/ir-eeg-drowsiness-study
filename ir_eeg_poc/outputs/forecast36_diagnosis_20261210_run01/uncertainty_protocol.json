@@ -1,0 +1,11 @@
+{
+  "resamples": 20000,
+  "unit": "whole person, paired across methods",
+  "method": "percentile cluster bootstrap, conditional on already fitted held-person predictions",
+  "primary_family": "four original LR teachers at alpha .25 vs same LR camera36; BA family intervals use Bonferroni 98.75% each",
+  "caveats": [
+    "13 exposed development people; no independent confirmatory test",
+    "other intervals are unadjusted exploratory comparisons; no winner selected from test scores",
+    "bootstrap does not retrain models and cannot capture all model-selection uncertainty"
+  ]
+}

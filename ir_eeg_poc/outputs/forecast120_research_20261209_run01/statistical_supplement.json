@@ -1,0 +1,1562 @@
+{
+  "comparisons": {
+    "pvt": {
+      "S_CAMERA_vs_CAM10": {
+        "delta": -0.004755944931163955,
+        "conditional_two_sided_p": 0.75,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAMERA_vs_SMOOTH": {
+        "delta": 0.0011264080100125157,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAMERA_vs_SH_CAMERA": {
+        "delta": 0.004755944931163955,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_CAM10": {
+        "delta": 0.011326658322903629,
+        "conditional_two_sided_p": 0.75,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_SMOOTH": {
+        "delta": 0.0172090112640801,
+        "conditional_two_sided_p": 0.625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_SH_EEG": {
+        "delta": 0.0011264080100125157,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_CAM10": {
+        "delta": -0.004067584480600751,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_SMOOTH": {
+        "delta": 0.0018147684605757195,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_SH_EOG": {
+        "delta": -0.008823529411764706,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_CAM10": {
+        "delta": -0.011764705882352941,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SMOOTH": {
+        "delta": -0.0058823529411764705,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SH_PVT": {
+        "delta": 0.018335419274092615,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_CAM10": {
+        "delta": -0.011764705882352943,
+        "conditional_two_sided_p": 0.625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_SMOOTH": {
+        "delta": -0.005882352941176472,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_SH_EMG": {
+        "delta": 0.0029411764705882353,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_CAM10": {
+        "delta": -0.03667083854818523,
+        "conditional_two_sided_p": 0.375,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_SMOOTH": {
+        "delta": -0.03078848560700876,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_SH_ECG": {
+        "delta": -0.014267834793491863,
+        "conditional_two_sided_p": 0.875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_CAM10": {
+        "delta": -0.037797246558197745,
+        "conditional_two_sided_p": 0.125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_SMOOTH": {
+        "delta": -0.031914893617021274,
+        "conditional_two_sided_p": 0.25,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_SH_ECG_QUALITY": {
+        "delta": -0.018335419274092615,
+        "conditional_two_sided_p": 0.75,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_CAM10": {
+        "delta": 0.008823529411764706,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SMOOTH": {
+        "delta": 0.014705882352941176,
+        "conditional_two_sided_p": 0.75,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SH_KSS": {
+        "delta": 0.024217772215269086,
+        "conditional_two_sided_p": 0.1875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_CAM10": {
+        "delta": -0.0029411764705882353,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SMOOTH": {
+        "delta": 0.0029411764705882353,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SH_NUISANCE": {
+        "delta": 0.010638297872340425,
+        "conditional_two_sided_p": 0.75,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_CAM10": {
+        "delta": -0.0011264080100125157,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_SMOOTH": {
+        "delta": 0.004755944931163955,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_SH_EEG_PVT": {
+        "delta": 0.0018147684605757195,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_CAM10": {
+        "delta": 0.011764705882352941,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_SMOOTH": {
+        "delta": 0.01764705882352941,
+        "conditional_two_sided_p": 0.25,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_SH_CAM_EEG": {
+        "delta": -0.0018147684605757195,
+        "conditional_two_sided_p": 0.984375,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_CAM10": {
+        "delta": 0.008385481852315394,
+        "conditional_two_sided_p": 0.8125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_SMOOTH": {
+        "delta": 0.014267834793491864,
+        "conditional_two_sided_p": 0.5625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_SH_EEG_EOG_EMG": {
+        "delta": 0.00951188986232791,
+        "conditional_two_sided_p": 0.8125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      }
+    },
+    "pvt_nonlinear": {
+      "S_CAMERA_vs_CAM10": {
+        "delta": 0.016520650813516898,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAMERA_vs_SMOOTH": {
+        "delta": 0.0058823529411764705,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAMERA_vs_SH_CAMERA": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_CAM10": {
+        "delta": 0.03191489361702128,
+        "conditional_two_sided_p": 0.3125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_SMOOTH": {
+        "delta": 0.02127659574468085,
+        "conditional_two_sided_p": 0.625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_SH_EEG": {
+        "delta": 0.035982478097622034,
+        "conditional_two_sided_p": 0.03125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_CAM10": {
+        "delta": -0.014705882352941176,
+        "conditional_two_sided_p": 0.53125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_SMOOTH": {
+        "delta": -0.025344180225281603,
+        "conditional_two_sided_p": 0.25,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_SH_EOG": {
+        "delta": 0.0018147684605757195,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_CAM10": {
+        "delta": 0.00769712140175219,
+        "conditional_two_sided_p": 0.875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SMOOTH": {
+        "delta": -0.0029411764705882353,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SH_PVT": {
+        "delta": -0.022403003754693365,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_CAM10": {
+        "delta": 0.01357947434292866,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_SMOOTH": {
+        "delta": 0.0029411764705882353,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_SH_EMG": {
+        "delta": 0.016520650813516898,
+        "conditional_two_sided_p": 0.25,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_CAM10": {
+        "delta": -0.012453066332916145,
+        "conditional_two_sided_p": 0.890625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_SMOOTH": {
+        "delta": -0.023091364205256572,
+        "conditional_two_sided_p": 0.453125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_SH_ECG": {
+        "delta": -0.010638297872340424,
+        "conditional_two_sided_p": 0.75,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_CAM10": {
+        "delta": -0.0018147684605757195,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_SMOOTH": {
+        "delta": -0.012453066332916145,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_SH_ECG_QUALITY": {
+        "delta": 0.01946182728410513,
+        "conditional_two_sided_p": 0.28125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_CAM10": {
+        "delta": 0.008823529411764704,
+        "conditional_two_sided_p": 0.75,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SMOOTH": {
+        "delta": -0.0018147684605757195,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SH_KSS": {
+        "delta": -0.0011264080100125157,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_CAM10": {
+        "delta": -0.0018147684605757195,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SMOOTH": {
+        "delta": -0.012453066332916145,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SH_NUISANCE": {
+        "delta": -0.012453066332916145,
+        "conditional_two_sided_p": 0.625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_CAM10": {
+        "delta": 0.02715894868585732,
+        "conditional_two_sided_p": 0.1875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_SMOOTH": {
+        "delta": 0.016520650813516898,
+        "conditional_two_sided_p": 0.375,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_SH_EEG_PVT": {
+        "delta": 0.0058823529411764705,
+        "conditional_two_sided_p": 0.8125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_CAM10": {
+        "delta": 0.024217772215269086,
+        "conditional_two_sided_p": 0.25,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_SMOOTH": {
+        "delta": 0.01357947434292866,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_SH_CAM_EEG": {
+        "delta": 0.010638297872340425,
+        "conditional_two_sided_p": 0.6328125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_CAM10": {
+        "delta": 0.03554443053817272,
+        "conditional_two_sided_p": 0.1640625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_SMOOTH": {
+        "delta": 0.024906132665832286,
+        "conditional_two_sided_p": 0.296875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_SH_EEG_EOG_EMG": {
+        "delta": 0.03372966207759699,
+        "conditional_two_sided_p": 0.109375,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      }
+    },
+    "pvt_first120": {
+      "S_CAMERA_vs_CAM10": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAMERA_vs_SMOOTH": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAMERA_vs_SH_CAMERA": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_CAM10": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_SMOOTH": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_SH_EEG": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_CAM10": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_SMOOTH": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_SH_EOG": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_CAM10": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SMOOTH": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SH_PVT": {
+        "delta": -0.043478260869565216,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_CAM10": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_SMOOTH": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EMG_vs_SH_EMG": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_CAM10": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_SMOOTH": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_vs_SH_ECG": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_CAM10": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_SMOOTH": {
+        "delta": 0.043478260869565216,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_ECG_QUALITY_vs_SH_ECG_QUALITY": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_CAM10": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SMOOTH": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SH_KSS": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_CAM10": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SMOOTH": {
+        "delta": 0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SH_NUISANCE": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_CAM10": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_SMOOTH": {
+        "delta": 0.0,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_PVT_vs_SH_EEG_PVT": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_CAM10": {
+        "delta": -0.043478260869565216,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_SMOOTH": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_CAM_EEG_vs_SH_CAM_EEG": {
+        "delta": -0.1467391304347826,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_CAM10": {
+        "delta": -0.043478260869565216,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_SMOOTH": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_EOG_EMG_vs_SH_EEG_EOG_EMG": {
+        "delta": -0.021739130434782608,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      }
+    },
+    "pvt_expanded": {
+      "S_PVT_vs_CAM10": {
+        "delta": -0.006116207951070337,
+        "conditional_two_sided_p": 0.6875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SMOOTH": {
+        "delta": -0.003058103975535168,
+        "conditional_two_sided_p": 0.90625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SH_PVT": {
+        "delta": 0.019700627716079187,
+        "conditional_two_sided_p": 0.283203125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_CAM10": {
+        "delta": 0.0015290519877675841,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SMOOTH": {
+        "delta": 0.0045871559633027525,
+        "conditional_two_sided_p": 0.5625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SH_KSS": {
+        "delta": 0.01529051987767584,
+        "conditional_two_sided_p": 0.0703125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 0.6328125
+      },
+      "S_NUISANCE_vs_CAM10": {
+        "delta": -0.003734105906969258,
+        "conditional_two_sided_p": 0.71875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SMOOTH": {
+        "delta": -0.0006760019314340901,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SH_NUISANCE": {
+        "delta": 0.014614517946241752,
+        "conditional_two_sided_p": 0.2890625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      }
+    },
+    "pvt_expanded_tree": {
+      "S_PVT_vs_CAM10": {
+        "delta": -0.01340737164010945,
+        "conditional_two_sided_p": 0.4765625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SMOOTH": {
+        "delta": -0.0028810558506357628,
+        "conditional_two_sided_p": 0.97265625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SH_PVT": {
+        "delta": 0.003911154031868662,
+        "conditional_two_sided_p": 0.59375,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_CAM10": {
+        "delta": -0.0089972638017061,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SMOOTH": {
+        "delta": 0.0015290519877675843,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SH_KSS": {
+        "delta": 0.013584419765008853,
+        "conditional_two_sided_p": 0.4091796875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_CAM10": {
+        "delta": -0.00832126187027201,
+        "conditional_two_sided_p": 0.5,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SMOOTH": {
+        "delta": 0.0022050539192016733,
+        "conditional_two_sided_p": 0.8125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_NUISANCE_vs_SH_NUISANCE": {
+        "delta": 0.0013520038628681787,
+        "conditional_two_sided_p": 0.96875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      }
+    },
+    "pvt_rich36": {
+      "S_EEG_vs_CAM10": {
+        "delta": 0.009511889862327911,
+        "conditional_two_sided_p": 0.75,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_SMOOTH": {
+        "delta": 0.02784730913642052,
+        "conditional_two_sided_p": 0.40625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EEG_vs_SH_EEG": {
+        "delta": 0.013579474342928662,
+        "conditional_two_sided_p": 0.515625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_CAM10": {
+        "delta": -0.03122653316645807,
+        "conditional_two_sided_p": 0.1875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_SMOOTH": {
+        "delta": -0.012891113892365457,
+        "conditional_two_sided_p": 0.5078125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_EOG_vs_SH_EOG": {
+        "delta": 0.0047559449311639565,
+        "conditional_two_sided_p": 0.875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_CAM10": {
+        "delta": -0.008823529411764706,
+        "conditional_two_sided_p": 0.6875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SMOOTH": {
+        "delta": 0.00951188986232791,
+        "conditional_two_sided_p": 0.6875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_PVT_vs_SH_PVT": {
+        "delta": 0.057259073842302874,
+        "conditional_two_sided_p": 0.09375,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_CAM10": {
+        "delta": -0.0029411764705882353,
+        "conditional_two_sided_p": 1.0,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SMOOTH": {
+        "delta": 0.01539424280350438,
+        "conditional_two_sided_p": 0.453125,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "S_KSS_vs_SH_KSS": {
+        "delta": 0.027158948685857325,
+        "conditional_two_sided_p": 0.40625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      }
+    },
+    "representation": {
+      "ordered30_LR": {
+        "delta": 0.014267834793491863,
+        "conditional_two_sided_p": 0.681640625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "ordered30_TREE": {
+        "delta": 0.020588235294117647,
+        "conditional_two_sided_p": 0.5546875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "mean10_eye6_LR": {
+        "delta": 0.0058823529411764705,
+        "conditional_two_sided_p": 0.9375,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "mean10_eye6_TREE": {
+        "delta": -0.02490613266583229,
+        "conditional_two_sided_p": 0.4765625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      },
+      "ordered30_eye6_LR": {
+        "delta": 0.08848560700876094,
+        "conditional_two_sided_p": 0.015625,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 0.09375
+      },
+      "ordered30_eye6_TREE": {
+        "delta": -0.020150187734668333,
+        "conditional_two_sided_p": 0.51171875,
+        "people": 13,
+        "enumerated_sign_patterns": 8192,
+        "holm_p": 1.0
+      }
+    }
+  },
+  "success_person_sensitivity": {
+    "events": {
+      "CAM10": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SMOOTH": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_EYE": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_EYE": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_EYE": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_EEG": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_EEG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_EEG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_EOG": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_EOG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_EOG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_EMG": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_EMG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_EMG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_ECG": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_ECG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_ECG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_PVT": {
+        "success_people": [
+          7
+        ],
+        "remove_success_person": {
+          "7": {
+            "hits": 0,
+            "events": 49,
+            "false_per_hour": 0.9135896459840123,
+            "refit": false
+          }
+        }
+      },
+      "S_PVT": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 1.4452027298273786,
+            "refit": false
+          }
+        }
+      },
+      "SH_PVT": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_PHYSIO": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_PHYSIO": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_PHYSIO": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 66,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      }
+    },
+    "events_lead1": {
+      "CAM10": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SMOOTH": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_EYE": {
+        "success_people": [
+          14
+        ],
+        "remove_success_person": {
+          "14": {
+            "hits": 0,
+            "events": 53,
+            "false_per_hour": 0.0,
+            "refit": false
+          }
+        }
+      },
+      "S_EYE": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_EYE": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_EEG": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_EEG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.9634684865515858,
+            "refit": false
+          }
+        }
+      },
+      "SH_EEG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_EOG": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_EOG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_EOG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_EMG": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_EMG": {
+        "success_people": [
+          9,
+          11
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 1,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          },
+          "11": {
+            "hits": 1,
+            "events": 86,
+            "false_per_hour": 3.948450781464217,
+            "refit": false
+          }
+        }
+      },
+      "SH_EMG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_ECG": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_ECG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "SH_ECG": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 1.4452027298273786,
+            "refit": false
+          }
+        }
+      },
+      "T_PVT": {
+        "success_people": [
+          7,
+          9
+        ],
+        "remove_success_person": {
+          "7": {
+            "hits": 1,
+            "events": 57,
+            "false_per_hour": 5.93833269889608,
+            "refit": false
+          },
+          "9": {
+            "hits": 1,
+            "events": 89,
+            "false_per_hour": 5.7808109193095145,
+            "refit": false
+          }
+        }
+      },
+      "S_PVT": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 1.4452027298273786,
+            "refit": false
+          }
+        }
+      },
+      "SH_PVT": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      },
+      "T_PHYSIO": {
+        "success_people": [],
+        "remove_success_person": {}
+      },
+      "S_PHYSIO": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.9634684865515858,
+            "refit": false
+          }
+        }
+      },
+      "SH_PHYSIO": {
+        "success_people": [
+          9
+        ],
+        "remove_success_person": {
+          "9": {
+            "hits": 0,
+            "events": 89,
+            "false_per_hour": 0.4817342432757929,
+            "refit": false
+          }
+        }
+      }
+    }
+  },
+  "single_class_scopes": {
+    "pvt": {
+      "student_scopes_one_class": 0,
+      "teacher_fits_one_class": 0
+    },
+    "pvt_first120": {
+      "student_scopes_one_class": 0,
+      "teacher_fits_one_class": 12
+    },
+    "events": {
+      "student_scopes_one_class": 0,
+      "teacher_fits_one_class": 0
+    }
+  },
+  "representation_predictions_reproduced_exact": true,
+  "method": "Enumerate person-level sign flips of fixed paired prediction contributions, then Holm within each reported family",
+  "limitation": "Conditional descriptive sensitivity: overlapping fitted models, adaptive followups and prior cohort reuse are not resolved by these p values. Not confirmatory inference."
+}

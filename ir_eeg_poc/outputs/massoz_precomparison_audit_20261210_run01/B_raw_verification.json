@@ -1,0 +1,13 @@
+{
+  "cases": 16,
+  "people": 10,
+  "frames": 48,
+  "responses": 69,
+  "all_raw_labels_match": true,
+  "all_eye6_match": true,
+  "source_frame_timestamp_exact": true,
+  "existing_camera30_prefix_checks_reused": 217,
+  "training_executed": false,
+  "visual_review_pending": false,
+  "visual_review_scope": "48 sparse frames plus 3 PVT waveforms and one existing diagnostic sheet"
+}

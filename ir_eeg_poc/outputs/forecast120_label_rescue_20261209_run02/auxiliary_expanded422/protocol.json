@@ -1,0 +1,20 @@
+{
+  "status": "locked_before_fit",
+  "target": "unchanged future PVT",
+  "auxiliary_sources": [
+    "current human O>=1",
+    "current human O2",
+    "weak note impression"
+  ],
+  "mechanism": "Predict each auxiliary label from camera10, add cross-fitted scores as derived features; no label semantic mixing.",
+  "no_runtime_extra_sensor": true,
+  "student_raw_camera_inputs": 10,
+  "derived_inputs": 3,
+  "controls": [
+    "same camera10 LR/TREE",
+    "auxiliary models trained with shuffled labels"
+  ],
+  "split": "outer person heldout; helper models re-cross-fitted inside each threshold-training scope",
+  "class_threshold": "inner FPR<=20%",
+  "independent_confirmation": false
+}

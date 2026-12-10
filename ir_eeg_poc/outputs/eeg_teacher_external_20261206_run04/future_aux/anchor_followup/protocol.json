@@ -1,0 +1,123 @@
+{
+  "status": "snapshot_before_any_anchor_A_fit",
+  "created_utc": "2026-12-06T16:45:25.831624+00:00",
+  "registered_protocol_sha256": "a96a35b5a4b24bea4e38e9a935be73bde7fe4b1122dcf22f74bb2dd43392bf77",
+  "normalized_registered_protocol": {
+    "status": "registered_after_phase1_before_any_normalized_followup_fit",
+    "client_date": "2026-12-06",
+    "reason": "Phase1 raw EEG teachers were weak, and future EEG auxiliary error exceeded a training-mean predictor. Roughly80% of log-power variance is between people on the exposed development cohort; this does not prove artifact, but motivates one fixed within-session reference subtraction.",
+    "single_change": "Replace each EEG24 feature by its difference from the same-session cached EEG24 in camera interval[30,60). Apply the same reference subtraction to EOG controls. No assumption that this reference is alert.",
+    "reference_source": "fc_eeg_m0 and fc_eog_m0 at M1a_forecast_<key>_m060_120; these entries actually observe[30,60). All29 cohort sessions have the cached reference. Verify metadata and end<=t before fitting.",
+    "data": "All248 rows unchanged; future auxiliary mask still243. Reference EEG/EOG used only to build training teacher/auxiliary information. Camera-only inference has no reference-EEG input.",
+    "family_A": {
+      "owner": "Sol A",
+      "scope": "future_aux/anchor_followup/",
+      "arms": [
+        "A_FUTURE_EEG24_DELTA",
+        "A_FUTURE_EEG24_DELTA_SHUFFLED",
+        "A_FUTURE_EOG17_DELTA"
+      ],
+      "recipe": "Exact phase1 MLP/core initialization, optimization, weights, splits, thresholds and donor mappings. Use delta future targets instead of absolute targets. Reuse cached A_HARD/A_SMOOTH30 and all phase1 results; do not refit controls.",
+      "controls": "A_HARD, A_SMOOTH30, new matched EEG-delta shuffle, new EOG-delta; also compare absolute EEG."
+    },
+    "family_B": {
+      "owner": "Sol B",
+      "scope": "past_distill/anchor_followup/",
+      "teacher_sources": [
+        "EEG24_DELTA",
+        "EEG24_DELTA_SHUFFLED",
+        "PVT4_EEG24_DELTA",
+        "PVT4_EEG24_DELTA_SHUFFLED",
+        "PVT4_EOG17_DELTA"
+      ],
+      "recipe": "Exact phase1 C=.3 teachers and nested crossfit, beta=.30 camera student, original10 and optional fixed50/50 C_tree fusion. Reuse hard camera, smoothing and PVT-only scores. EEG/EOG delta computed before applying existing training-only donor permutations. PVT unchanged.",
+      "controls": "Corresponding hard camera, smoothing, matched delta shuffle, PVT-only and EOG-delta; also compare original absolute EEG."
+    },
+    "selection": "Use the unchanged staged_protocol.json screen, all arms and both already registered threshold policies. This is an adaptive development follow-up, never independent confirmation.",
+    "stop_rule": "No parameter search or additional representation variants in this round. If these do not establish a promising EEG contribution, report the limitation and move to the documented data/endpoint decision. Hardware stays secondary.",
+    "scientific_limit": "Reference subtraction can remove real stable vigilance differences as well as nuisance amplitude. Testing the hypothesis does not establish why a model changes."
+  },
+  "staged_screen": {
+    "meaning": "Project screening thresholds for further independent evaluation, not literature standards or proof.",
+    "absolute": "Person BA >=.65; person false-positive rate <=.45; FN<=18/51 (at most three more than observed F_MEAN).",
+    "matched_improvement": "Versus same-family hard camera: person BA improves >=.02 without extra FN, OR at least3 fewer FN with nondecreasing person BA.",
+    "EEG_specificity_screen": "EEG candidate must not lose person BA or add FN versus corresponding smoothing and EEG-shuffled controls. Combined teacher must also be compared with PVT-only; EOG parity limits a brain-specific claim.",
+    "uncertainty": "Report fixed2000 whole-person paired bootstrap draws, seed2026, changes by participant and all arms. Intervals are conditional on adapted development data, not confirmatory.",
+    "if_promising": "One fixed sensitivity check using seeds2027 and2028 for A, or outer-heldout EEG channel/teacher-error audit for B; no new parameter grid. Freeze candidate before independent testing.",
+    "if_no_candidate_passes": "Do not force an EEG win. Diagnose direct-teacher quality versus transfer failure; choose only a reasoned follow-up or move to compatible new data/another separately registered endpoint."
+  },
+  "source_hashes_sha256_relative_to_outputs": {
+    "eeg_teacher_external_20261206_run04/staged_protocol.json": "9204d39c7b537c44853735afda50ae30a52061fa5b8edf79d102d838f3331f47",
+    "eeg_teacher_external_20261206_run04/future_aux/run_family_a.py": "b991c39d5382318c7c5af674de3dd52c8ac3c7ea240c82a90918d60c1b534322",
+    "eeg_teacher_external_20261206_run04/future_aux/targets.npz": "c5ff4b42732be5aaf711b905a140920a7f4567750794ff0b063e1f302d5bef80",
+    "eeg_teacher_external_20261206_run04/future_aux/target_audit.json": "32813f32ade97599887b1655a435f5abd525c68f13d3a76e18dd22d7aa8bae97",
+    "eeg_teacher_external_20261206_run04/future_aux/prepare_targets.py": "0691cee6b9aaf3d1c32fd358c00e8cfd3f344fbb528d9cb0b381fa22eef417a8",
+    "recall_ba_20261206_run02/context_dataset.npz": "2b4e80009f01f8620798715d03384b679a8cd30871f7f43f4805465652d66d6c",
+    "brow_mouth_eye_forecast_20261206_run01/split.json": "e449686ac2683bdb3b8fdd9052b90f54b5302490b929b5b530a6034f0c3c329d",
+    "brow_mouth_eye_forecast_20261206_run01/dataset.npz": "bebf4057516ba3d48d21e74678669d43575d2de1551dabb48ec916fc7ee4d23c",
+    "brow_mouth_eye_forecast_20261206_run01/code/evaluate_tabular.py": "f1eb26e288bd50148e696682450d1bebc88d1c7238b3dd316f8608458f19f9e1",
+    "recall_ba_20261206_run02/code/run_new_candidates.py": "cc2694a6d8a029a9ba8f1daaa4220c5ed652e44578ada15b044b501077cdfd20",
+    "recall_ba_20261206_run02/code/threshold_rules.py": "7b087fe48e87c04a9420975dbe38626ae9e73e2f8a2f61be78d35d52ce801ca8",
+    "early_warning_recall_20261206_run03/report/consolidate_results.py": "db864e1d0198ab64e2c9ca8870e2b4f5bf0ba30213077eda9ca8435d2de2b336",
+    "eeg_teacher_external_20261206_run04/future_aux/anchor_followup/run_anchor_followup.py": "4dff8e0993fdfbe908d5c0383193ae8781b913bdb181510868a838e33f53d522",
+    "eeg_teacher_external_20261206_run04/normalized_followup/protocol.json": "a96a35b5a4b24bea4e38e9a935be73bde7fe4b1122dcf22f74bb2dd43392bf77",
+    "eeg_teacher_external_20261206_run04/normalized_followup/prepared_inputs.npz": "674c09cad672007ff1d08e997bea8eee2d9be04655498c46a053c3fc22dbd549",
+    "eeg_teacher_external_20261206_run04/normalized_followup/preparation_audit.json": "3d9632bddd6be249d5bb1293b87f194143b147e3038165d3e291d73a665ab026",
+    "eeg_teacher_external_20261206_run04/normalized_followup/prepare_reference_deltas.py": "8319f738b15e74c7574618f411c02615ed671f768423e743590cd8ffa2319116",
+    "eeg_teacher_external_20261206_run04/future_aux/protocol.json": "56e6a0e613792799f9f3ecb1ac8455fa197c7455c0af31c13ba90f5bb75c515c",
+    "eeg_teacher_external_20261206_run04/future_aux/scores.npz": "52b7a7736c79e2e9383bbd92470fe8b0be597b9879ed611aa4302b633f428d6c",
+    "eeg_teacher_external_20261206_run04/future_aux/result.json": "80eef36369b780600613a9e2da139449654383fcd37e7838a2d6cb0d9f9c1fd8"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.13.0+cpu",
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0",
+    "device": "cpu"
+  },
+  "n_registered_arms": 3,
+  "n_scopes_each": 52,
+  "fixed_donor_matrix_sha256": "64d050c7409d7e84b8dad06d262454ee82796878d1f42c0c8b6aec9a1a5e4d6a",
+  "prepared_reference_audit": {
+    "status": "passed_no_model_fit",
+    "rows": 248,
+    "sessions": 29,
+    "future_rows": 243,
+    "reference_interval_camera_seconds": [
+      30,
+      60
+    ],
+    "reference_not_assumed_alert": true,
+    "reference_end_le_all_prediction_cutoffs": true,
+    "prediction_time_camera_inputs_unchanged": true,
+    "between_person_diagnostics": {
+      "past_absolute": {
+        "mean_feature_between_person_fraction": 0.7859871684147676,
+        "sum_between_person_fraction": 0.8257143119247973
+      },
+      "past_reference_delta": {
+        "mean_feature_between_person_fraction": 0.2998322566257779,
+        "sum_between_person_fraction": 0.31095744708558287
+      },
+      "future_absolute": {
+        "mean_feature_between_person_fraction": 0.7954756970640462,
+        "sum_between_person_fraction": 0.8357805581180938
+      },
+      "future_reference_delta": {
+        "mean_feature_between_person_fraction": 0.32114250738234285,
+        "sum_between_person_fraction": 0.3322038424737332
+      }
+    },
+    "source_sha256": {
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\eeg_teacher_external_20261206_run04\\normalized_followup\\prepare_reference_deltas.py": "8319f738b15e74c7574618f411c02615ed671f768423e743590cd8ffa2319116",
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\eeg_teacher_external_20261206_run04\\normalized_followup\\protocol.json": "a96a35b5a4b24bea4e38e9a935be73bde7fe4b1122dcf22f74bb2dd43392bf77",
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\fullface_eeg_distill_v2_20261126_run01\\p3_eeg_teacher\\drozy_m1a_eeg_psg_v2.npz": "b1c58323607e106baed0e2d3eb0b7cc05dee731db097803c4164c4348283b9b1",
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\v3_2_pc_first_20261128\\v2_ref_snapshot\\sample_manifest_v2.csv": "e3426bcede6c0d974dd96fdf9b67ae6c6f4b0241c7e257e2226e73eb33d8eb54",
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\eeg_teacher_external_20261206_run04\\eeg_audit\\aligned_past.npz": "d5b0c85657c63542ed2b771e8941fdf7bc7829747e58d6ac33cf841ac559e047",
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\eeg_teacher_external_20261206_run04\\future_aux\\targets.npz": "c5ff4b42732be5aaf711b905a140920a7f4567750794ff0b063e1f302d5bef80",
+      "D:\\test_cam\\ir_eeg_poc\\outputs\\eeg_teacher_external_20261206_run04\\normalized_followup\\prepared_inputs.npz": "674c09cad672007ff1d08e997bea8eee2d9be04655498c46a053c3fc22dbd549"
+    }
+  },
+  "fixed_recipe": "Reuse phase1 scope_setup, fit_core, initialization, weights, operating rules, and exact donor arrays. Only auxiliary target arrays change. All phase1 score arrays are copied and controls are not refit."
+}

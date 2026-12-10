@@ -1,0 +1,188 @@
+[
+  {
+    "tag": "outer4_inner0",
+    "train_people": [
+      11
+    ],
+    "eval_people": [
+      7
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [],
+        "recipient": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer4_inner1",
+    "train_people": [
+      7
+    ],
+    "eval_people": [
+      11
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer4_final",
+    "train_people": [
+      7,
+      11
+    ],
+    "eval_people": [
+      4
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          11
+        ],
+        "recipient": [
+          7
+        ]
+      },
+      {
+        "train": [
+          7
+        ],
+        "recipient": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer7_inner0",
+    "train_people": [
+      11
+    ],
+    "eval_people": [
+      4
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [],
+        "recipient": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer7_inner1",
+    "train_people": [
+      4
+    ],
+    "eval_people": [
+      11
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [],
+        "recipient": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer7_final",
+    "train_people": [
+      4,
+      11
+    ],
+    "eval_people": [
+      7
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          11
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          4
+        ],
+        "recipient": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer11_inner0",
+    "train_people": [
+      7
+    ],
+    "eval_people": [
+      4
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer11_inner1",
+    "train_people": [
+      4
+    ],
+    "eval_people": [
+      7
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [],
+        "recipient": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer11_final",
+    "train_people": [
+      4,
+      7
+    ],
+    "eval_people": [
+      11
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          7
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          4
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  }
+]

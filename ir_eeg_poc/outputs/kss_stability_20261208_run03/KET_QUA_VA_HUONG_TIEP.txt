@@ -1,0 +1,103 @@
+KẾT QUẢ KIỂM ĐỘ ỔN ĐỊNH KSS — 08/12/2026 — RUN 03
+
+VIỆC CẦN LÀM TIẾP
+Giữ mô hình tham chiếu, chưa thay bằng nhánh 20 hoặc 18 đầu vào. Dừng loạt thử này sau đúng một phương án sửa đã đăng ký. Việc cần ưu tiên là có người mới với video và điểm KSS được hỏi đúng mốc; chốt cách chấm trước khi xem kết quả của họ. Không cần người dùng duyệt thêm nhãn khép mắt để thực hiện nhánh KSS này.
+
+Đã hoàn thành phần 1–2 của kế hoạch: tách tác động thay đầu vào, học lại mô hình và đổi ngưỡng; so sánh trừ nền với giữ số đo gốc dưới cùng quy tắc chọn ngưỡng. Đã thử thêm đúng một phương án bỏ dấu hiệu há miệng sau khi tìm thấy cơ chế số học cụ thể. Phần kiểm chứng người mới chưa thực hiện; phần ghép KSS với dự báo phản ứng chậm tương lai chưa mở lại.
+
+1. ĐANG ĐO ĐIỀU GÌ?
+KSS là điểm buồn ngủ do người tham gia tự báo. Bài này dùng hai lớp: KSS≤5 và KSS≥6. Không cần phân biệt riêng 6 với 8–9 để làm bài phân loại này.
+Có 36 phiên của 14 người: 20 phiên KSS cao và 16 phiên KSS thấp. Mỗi phiên có một quyết định ở từng mốc quan sát; không phải 36 người và không phải 36 sự kiện ngủ.
+KSS trong DROZY được hỏi trước phiên. Điểm camera ở 120 hoặc 180 giây đang được so với cùng điểm tự báo trước phiên. Vì vậy không được nói KSS thật đã thay đổi trong phút 2–3, cũng không gọi 120 giây là thời gian báo trước ngủ.
+Nhãn của bài này không phải nhãn khép mắt do máy gợi ý, không phải ngáp xác nhận, và không phải đáp án phản ứng chậm tương lai trong bài PVT — bài bấm nút khi thấy kích thích.
+
+2. KẾT QUẢ Ở PHÚT 2
+Cấu hình | Nhận ra KSS cao | Báo nhầm KSS thấp | Tỷ lệ báo nhầm | BA
+10 số đo đã trừ nền; ngưỡng cũ | 12/20 | 1/16 | 6.25% | 76.875%
+10 số đo đã trừ nền; quy tắc giới hạn báo nhầm | 14/20 | 3/16 | 18.75% | 75.625%
+Giữ thêm số đo gốc: 20 đầu vào; cùng quy tắc | 15/20 | 4/16 | 25.00% | 75.000%
+Bỏ hai cột há miệng: 18 đầu vào; cùng quy tắc | 15/20 | 3/16 | 18.75% | 78.125%
+
+BA là độ chính xác cân bằng: trung bình của tỷ lệ nhận ra phiên cao và tỷ lệ nhận ra phiên thấp. Ví dụ 18 đầu vào: (15/20 + 13/16)/2 = 78,125%.
+Tỷ lệ báo nhầm ở đây tính trên 16 phiên thấp, không phải số báo mỗi giờ. Trong 16 phiên, 3 báo nhầm là 18,75%;4 là 25%.
+Quy tắc mới chọn ngưỡng bằng dữ liệu học để tối đa tỷ lệ bắt phiên cao, với tỷ lệ báo nhầm trên phần chọn ngưỡng≤20%. Con số 20% là mức so sánh kỹ thuật tạm thời, không phải ngưỡng an toàn. Nó không bảo đảm tỷ lệ trên người bị giữ ngoài cũng≤20%.
+Ngưỡng cũ chọn BA cao nhất. Không đổi nghĩa nhãn KSS≥6: ngưỡng KSS tạo đáp án, còn ngưỡng điểm mô hình quyết định có phát cảnh báo hay không.
+Mô hình học là hồi quy logistic với mức điều chuẩn C=0,3 cố định. Mỗi lượt giữ toàn bộ một người ngoài việc học, chuẩn hóa số đo và chọn ngưỡng. Các lượt chia bên trong cũng tách theo người.
+
+3. ĐỘ GIẢM GIỮA PHÚT 2 VÀ PHÚT 3 ĐẾN TỪ ĐÂU?
+Đã tái tạo 84 mô hình ngoài của ba nhánh ở hai mốc. Quyết định ở các ô tái tạo khớp hoàn toàn lượt run02; sai khác điểm lớn nhất dưới 3×10^-16.
+Với 10 đầu vào, lần lượt thay đúng một thành phần theo thứ tự:
+A. Mô hình phút 2 + ảnh đến phút 2 + ngưỡng phút 2: bắt 12/20, báo nhầm 1/16.
+B. Giữ mô hình/ngưỡng, chỉ dùng ảnh đến phút 3: bắt 12/20, báo nhầm 3/16.
+C. Đổi sang mô hình học ở phút 3, vẫn dùng ngưỡng phút 2: bắt 11/20, báo nhầm 2/16.
+D. Đổi tiếp sang ngưỡng phút 3: bắt 10/20, báo nhầm 2/16.
+Với 20 đầu vào, chuỗi tương ứng là 15/20 và 3/16 →12/20 và 4/16 →13/20 và 4/16 →12/20 và 6/16.
+Như vậy thay đầu vào đã làm kết quả giảm trước khi đổi ngưỡng; học lại và chọn ngưỡng cũng góp phần. Chỉ sửa ngưỡng không giải quyết toàn bộ vấn đề.
+Đây là phân rã điểm theo một thứ tự cố định. Đổi thứ tự có thể đổi phần được quy cho mỗi bước. Không dùng nó để suy nguyên nhân sinh lý hoặc khẳng định người đó thực sự tỉnh hơn.
+
+4. DẤU HIỆU HÁ MIỆNG CÓ PHẢI THỦ PHẠM?
+yawn_frac trong mã là tỷ lệ mẫu có độ mở miệng lớn hơn mức nền miệng+0,15. Mức nền miệng lấy từ 720 mẫu hợp lệ đầu phiên. Đây là dấu hiệu camera, chưa phải nhãn ngáp được xác nhận.
+Ở phiên 4-3, khi giữ mô hình 20 đầu vào, hai cột há miệng đóng góp khoảng -4,77 vào thay đổi tổng -4,80 của khoảng cách điểm so với ngưỡng trên thang toán học của mô hình. Ở 1-3, chúng cũng đóng góp mạnh. Có lý do để thử bỏ cả hai cột, nhưng chưa đủ để kết luận mọi sai lệch đều do miệng.
+Đã ghi riêng remedy_protocol.json trước khi học nhánh 18 đầu vào. Học lại đúng 112 mô hình cần thiết, cùng người, cùng chia nhóm, cùng quy tắc ngưỡng; không tìm thêm nhiều cấu hình.
+Ở 120 giây, nhánh 18 đạt 15/20 và 3/16, hơn nhánh 10 theo quy tắc giới hạn báo nhầm một phiên cao, không tăng số báo nhầm.
+Tuy nhiên phần tăng vẫn đến từ người 9: nhánh 18 bắt thêm hai phiên của người 9 nhưng mất một phiên của người 2. Bỏ người 9, nhánh 18 chỉ bắt 13/18 phiên cao, còn nhánh 10 bắt 14/18; cả hai báo nhầm 3/16 phiên thấp.
+Giữ nguyên mô hình 18/ngưỡng từ phút 2 rồi dùng ảnh đến phút 3: chỉ còn 13/20 và 5/16, tức 31,25% phiên thấp bị báo nhầm. Nhánh 20 theo cùng cách cũng 13/20 và 5/16.
+Nhánh 18 không qua hai điều kiện đã ghi trước: lợi thế phải còn khi bỏ người đóng góp nhiều nhất và báo nhầm ở phút 3 phải≤20%. Chênh BA ở phút 2 là +2,5 điểm phần trăm; khoảng bất định 95% lấy mẫu lại theo người khoảng -12,65 đến +20,98 điểm, gồm cả 0. Đây chỉ là khoảng có điều kiện trên dự đoán cố định, không học lại từng lần và không sửa cho việc đã thử nhiều hướng.
+Kết luận: bỏ dấu hiệu há miệng có ích nhỏ ở một mốc, nhưng chưa sửa được độ bất ổn theo thời gian và giữa người. Không chọn nhánh 18 làm bản thay thế.
+
+5. NHỮNG GIỚI HẠN CÒN LẠI
+Các số đo gốc là số đo camera trước khi trừ nền cá nhân, không phải thước đo sinh lý tuyệt đối. 10 đầu vào đã trừ nền được tạo từ các cửa sổ 60 giây cách nhau 30 giây; nền cá nhân là trung vị ba cửa sổ hợp lệ đầu của phiên sớm nhất có dữ liệu.
+Nền cá nhân không được đảm bảo tỉnh: 9-2 và 13-1 bắt đầu ởKSS 6. Giữ số đo gốc có thể phục hồi thông tin bị trừ, đồng thời cũng giữ đặc điểm riêng của người/camera. Chỉ hai trường hợp nền cao không đủ chứng minh nguyên nhân duy nhất.
+14 người này đã xuất hiện trong quá trình phát triển trước đây. Giữ người ngoài trong mỗi lượt học vẫn có ích, nhưng không biến nhóm đã thử nhiều lần thành nhóm xác nhận độc lập.
+Chưa biết độ chính xác ở người mới, độ trễ cảnh báo khi chạy liên tục, hay số giây trước một chuyển trạng thái thật. Không đổi KSS phiên thành nhãn liên tục từng giây.
+
+6. KIỂM CHỨNG VÀ BẢO TOÀN
+Tổng 196 lượt học trong run03: 84 lượt tái tạo và 112 lượt của phương án duy nhất bổ sung. Đã phát lại 308 lần dự đoán từ tham số lưu, kiểm 196 bộ chuẩn hóa chỉ dùng người học, 336 lần chia nhóm bên trong, 224 phép chọn ngưỡng và 32 ô kết quả.
+Đã kiểm 108 trường hợp phân rã điểm và 8 tình huống chọn ngưỡng, gồm điểm bằng nhau, mức không cho báo nhầm và dữ liệu đầu vào không hợp lệ.
+214 tệp nguồn/kết quả được bảo vệ vẫn khớp mã băm khi kiểm. Việc bảo toàn được kiểm lại khi chốt thư mục.
+Không có agent độc lập tham gia. Không đổi dữ liệu gốc, nhãn, dự báo lịch sử hoặc bật mô hình cảnh báo mới.
+
+7. TỆP ĐỂ KIỂM LẠI
+protocol.json: kế hoạch ban đầu đã ghi trước tính kết quả.
+results.json, scores.npz, models_and_folds.json: kết quả, điểm và mô hình 84 lượt.
+margin_decomposition.json, diagnostics.json: chi tiết theo phiên và đóng góp đầu vào.
+remedy_protocol.json, remedy_results.json, remedy_scores.npz, remedy_models_and_folds.json: phương án 18 đầu vào.
+verification.json, remedy_verification.json: các phép kiểm đã đạt.
+BUOC_TIEP_THEO.txt, next_data_contract.json: dữ liệu và điều kiện đi tiếp.
+code/: bản chụp mã nguồn của lượt này. Các đầu vào lớn được dẫn bằng đường dẫn và mã băm, không sao chép lần nữa.
+
+PHỤ LỤC: TẤT CẢ CÁC Ô SO SÁNH
+Mô hình / mốc học / mốc đọc / quy tắc | Bắt phiên cao | Báo nhầm | Tỷ lệ báo nhầm | BA
+original: quy tắc ngưỡng BA cũ. budget 20: quy tắc giới hạn báo nhầm 20% trong dữ liệu chọn ngưỡng.
+9 số đo đã trừ nền, bỏ há miệng; học 120 s / đọc 120 s / original | 12/20 | 2/16 | 12.50% | 73.750%
+9 số đo đã trừ nền, bỏ há miệng; học 120 s / đọc 120 s / budget 20 | 12/20 | 2/16 | 12.50% | 73.750%
+9 số đo đã trừ nền, bỏ há miệng; học 120 s / đọc 180 s / original | 12/20 | 4/16 | 25.00% | 67.500%
+9 số đo đã trừ nền, bỏ há miệng; học 120 s / đọc 180 s / budget 20 | 12/20 | 5/16 | 31.25% | 64.375%
+9 số đo đã trừ nền, bỏ há miệng; học 180 s / đọc 120 s / original | 11/20 | 1/16 | 6.25% | 74.375%
+9 số đo đã trừ nền, bỏ há miệng; học 180 s / đọc 120 s / budget 20 | 12/20 | 1/16 | 6.25% | 76.875%
+9 số đo đã trừ nền, bỏ há miệng; học 180 s / đọc 180 s / original | 13/20 | 2/16 | 12.50% | 76.250%
+9 số đo đã trừ nền, bỏ há miệng; học 180 s / đọc 180 s / budget 20 | 13/20 | 3/16 | 18.75% | 73.125%
+10 số đo đã trừ nền; học 120 s / đọc 120 s / original | 12/20 | 1/16 | 6.25% | 76.875%
+10 số đo đã trừ nền; học 120 s / đọc 120 s / budget 20 | 14/20 | 3/16 | 18.75% | 75.625%
+10 số đo đã trừ nền; học 120 s / đọc 180 s / original | 12/20 | 3/16 | 18.75% | 70.625%
+10 số đo đã trừ nền; học 120 s / đọc 180 s / budget 20 | 13/20 | 5/16 | 31.25% | 66.875%
+10 số đo đã trừ nền; học 180 s / đọc 120 s / original | 10/20 | 2/16 | 12.50% | 68.750%
+10 số đo đã trừ nền; học 180 s / đọc 120 s / budget 20 | 13/20 | 3/16 | 18.75% | 73.125%
+10 số đo đã trừ nền; học 180 s / đọc 180 s / original | 10/20 | 2/16 | 12.50% | 68.750%
+10 số đo đã trừ nền; học 180 s / đọc 180 s / budget 20 | 10/20 | 3/16 | 18.75% | 65.625%
+20 số đo gốc + đã trừ nền; học 120 s / đọc 120 s / original | 15/20 | 3/16 | 18.75% | 78.125%
+20 số đo gốc + đã trừ nền; học 120 s / đọc 120 s / budget 20 | 15/20 | 4/16 | 25.00% | 75.000%
+20 số đo gốc + đã trừ nền; học 120 s / đọc 180 s / original | 12/20 | 4/16 | 25.00% | 67.500%
+20 số đo gốc + đã trừ nền; học 120 s / đọc 180 s / budget 20 | 13/20 | 5/16 | 31.25% | 66.875%
+20 số đo gốc + đã trừ nền; học 180 s / đọc 120 s / original | 12/20 | 4/16 | 25.00% | 67.500%
+20 số đo gốc + đã trừ nền; học 180 s / đọc 120 s / budget 20 | 11/20 | 4/16 | 25.00% | 65.000%
+20 số đo gốc + đã trừ nền; học 180 s / đọc 180 s / original | 12/20 | 6/16 | 37.50% | 61.250%
+20 số đo gốc + đã trừ nền; học 180 s / đọc 180 s / budget 20 | 12/20 | 4/16 | 25.00% | 67.500%
+18 đầu vào; học 120 s / đọc 120 s / original | 14/20 | 3/16 | 18.75% | 75.625%
+18 đầu vào; học 120 s / đọc 120 s / budget 20 | 15/20 | 3/16 | 18.75% | 78.125%
+18 đầu vào; học 120 s / đọc 180 s / original | 12/20 | 4/16 | 25.00% | 67.500%
+18 đầu vào; học 120 s / đọc 180 s / budget 20 | 13/20 | 5/16 | 31.25% | 66.875%
+18 đầu vào; học 180 s / đọc 120 s / original | 15/20 | 3/16 | 18.75% | 78.125%
+18 đầu vào; học 180 s / đọc 120 s / budget 20 | 11/20 | 3/16 | 18.75% | 68.125%
+18 đầu vào; học 180 s / đọc 180 s / original | 13/20 | 6/16 | 37.50% | 63.750%
+18 đầu vào; học 180 s / đọc 180 s / budget 20 | 13/20 | 4/16 | 25.00% | 70.000%

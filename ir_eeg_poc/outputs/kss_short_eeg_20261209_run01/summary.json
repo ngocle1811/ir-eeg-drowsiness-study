@@ -1,0 +1,301 @@
+{
+  "status": "complete_verified",
+  "date_local": "2026-12-09",
+  "promoted": false,
+  "primary_cohort": {
+    "sessions": 29,
+    "people": 13,
+    "high": 14,
+    "low": 15
+  },
+  "primary": {
+    "HARD": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 6,
+      "fn": 8,
+      "fp": 3,
+      "tn": 12,
+      "person_recall": 0.35,
+      "person_fpr": 0.20833333333333334,
+      "person_ba": 0.5708333333333334,
+      "pooled_ba": 0.6142857142857143
+    },
+    "SMOOTH": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 6,
+      "fn": 8,
+      "fp": 3,
+      "tn": 12,
+      "person_recall": 0.35,
+      "person_fpr": 0.20833333333333334,
+      "person_ba": 0.5708333333333334,
+      "pooled_ba": 0.6142857142857143
+    },
+    "CAM": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 6,
+      "fn": 8,
+      "fp": 8,
+      "tn": 7,
+      "person_recall": 0.35,
+      "person_fpr": 0.4583333333333333,
+      "person_ba": 0.4458333333333334,
+      "pooled_ba": 0.4476190476190476
+    },
+    "CAM_EEG3": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 6,
+      "fn": 8,
+      "fp": 6,
+      "tn": 9,
+      "person_recall": 0.4,
+      "person_fpr": 0.34722222222222215,
+      "person_ba": 0.5263888888888889,
+      "pooled_ba": 0.5142857142857142
+    },
+    "CAM_SHUFFLE3": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 8,
+      "fn": 6,
+      "fp": 4,
+      "tn": 11,
+      "person_recall": 0.55,
+      "person_fpr": 0.2916666666666667,
+      "person_ba": 0.6291666666666667,
+      "pooled_ba": 0.6523809523809523
+    },
+    "CAM_EOG3": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 6,
+      "fn": 8,
+      "fp": 5,
+      "tn": 10,
+      "person_recall": 0.35,
+      "person_fpr": 0.3194444444444444,
+      "person_ba": 0.5152777777777778,
+      "pooled_ba": 0.5476190476190476
+    }
+  },
+  "direct": {
+    "CAM": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 6,
+      "fn": 8,
+      "fp": 3,
+      "tn": 12,
+      "person_recall": 0.35,
+      "person_fpr": 0.20833333333333334,
+      "person_ba": 0.5708333333333334,
+      "pooled_ba": 0.6142857142857143
+    },
+    "CAM_EEG3": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 9,
+      "fn": 5,
+      "fp": 5,
+      "tn": 10,
+      "person_recall": 0.6,
+      "person_fpr": 0.3194444444444444,
+      "person_ba": 0.6402777777777778,
+      "pooled_ba": 0.6547619047619048
+    },
+    "CAM_SHUFFLE3": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 7,
+      "fn": 7,
+      "fp": 6,
+      "tn": 9,
+      "person_recall": 0.5,
+      "person_fpr": 0.4583333333333333,
+      "person_ba": 0.5208333333333334,
+      "pooled_ba": 0.55
+    },
+    "CAM_EOG3": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 5,
+      "fn": 9,
+      "fp": 8,
+      "tn": 7,
+      "person_recall": 0.25,
+      "person_fpr": 0.4583333333333333,
+      "person_ba": 0.39583333333333337,
+      "pooled_ba": 0.4119047619047619
+    },
+    "EEG3": {
+      "n": 29,
+      "positive": 14,
+      "negative": 15,
+      "tp": 5,
+      "fn": 9,
+      "fp": 8,
+      "tn": 7,
+      "person_recall": 0.4,
+      "person_fpr": 0.4166666666666667,
+      "person_ba": 0.4916666666666666,
+      "pooled_ba": 0.4119047619047619
+    }
+  },
+  "all36": [
+    {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 7,
+      "fn": 13,
+      "fp": 2,
+      "tn": 14,
+      "person_recall": 0.3333333333333333,
+      "person_fpr": 0.15384615384615385,
+      "person_ba": 0.5897435897435896,
+      "pooled_ba": 0.6125
+    },
+    {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 12,
+      "fn": 8,
+      "fp": 6,
+      "tn": 10,
+      "person_recall": 0.625,
+      "person_fpr": 0.38461538461538464,
+      "person_ba": 0.6201923076923077,
+      "pooled_ba": 0.6125
+    },
+    {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 10,
+      "fn": 10,
+      "fp": 5,
+      "tn": 11,
+      "person_recall": 0.5,
+      "person_fpr": 0.34615384615384615,
+      "person_ba": 0.5769230769230769,
+      "pooled_ba": 0.59375
+    }
+  ],
+  "advancement": {
+    "passed": false,
+    "checks": {
+      "gain_5pp": false,
+      "no_extra_fn": true,
+      "no_extra_fp": false,
+      "no_loss_vs_CAM": true,
+      "no_loss_vs_SMOOTH": false,
+      "no_loss_vs_CAM_SHUFFLE3": false,
+      "gain_after_removing_each_person": false,
+      "rolling_no_extra_fp": false
+    },
+    "leave_one_person": [
+      {
+        "removed_person": 2,
+        "delta_ba": -0.1071428571428571
+      },
+      {
+        "removed_person": 3,
+        "delta_ba": -0.04166666666666674
+      },
+      {
+        "removed_person": 4,
+        "delta_ba": -0.14560439560439564
+      },
+      {
+        "removed_person": 5,
+        "delta_ba": -0.1071428571428572
+      },
+      {
+        "removed_person": 6,
+        "delta_ba": -0.11538461538461531
+      },
+      {
+        "removed_person": 7,
+        "delta_ba": -0.1071428571428572
+      },
+      {
+        "removed_person": 8,
+        "delta_ba": -0.10989010989010983
+      },
+      {
+        "removed_person": 9,
+        "delta_ba": -0.09999999999999998
+      },
+      {
+        "removed_person": 10,
+        "delta_ba": -0.1071428571428572
+      },
+      {
+        "removed_person": 11,
+        "delta_ba": -0.06547619047619047
+      },
+      {
+        "removed_person": 12,
+        "delta_ba": -0.1071428571428571
+      },
+      {
+        "removed_person": 13,
+        "delta_ba": -0.06868131868131866
+      },
+      {
+        "removed_person": 14,
+        "delta_ba": -0.1071428571428571
+      }
+    ]
+  },
+  "direct_eeg_gain": {
+    "delta": 0.04047619047619044,
+    "ci95": [
+      -0.061406882591092976,
+      0.18406593406593408
+    ],
+    "valid_resamples": 5000,
+    "unit": "person; conditional on saved predictions, no refitting or multiple-search correction"
+  },
+  "student_eeg_gain": {
+    "delta": -0.10000000000000009,
+    "ci95": [
+      -0.25100395927601815,
+      0.05833333333333335
+    ],
+    "valid_resamples": 5000,
+    "unit": "person; conditional on saved predictions, no refitting or multiple-search correction"
+  },
+  "model_fits": 1833,
+  "independent_agents": false,
+  "runtime_proposal": {
+    "status": "proposed_not_validated_online",
+    "first_decision_s": 120,
+    "rolling_window_s": 120,
+    "update_interval_s": 30,
+    "baseline": "Initial observation and personal-reference acquisition overlap; never assume confirmed alert baseline",
+    "current_evidence": "Only initial120s KSS benchmark; minute3 stability concerns. New60s baseline-free variant insufficient.",
+    "limitations": [
+      "No per-time KSS truth",
+      "No current webcam inference implementation",
+      "No external confirmation"
+    ],
+    "operational_gate": "Insufficient coverage or missing reference => insufficient data, not low risk",
+    "next": "Evaluate matched rolling-window model before presenting repeated alerts as validated"
+  }
+}

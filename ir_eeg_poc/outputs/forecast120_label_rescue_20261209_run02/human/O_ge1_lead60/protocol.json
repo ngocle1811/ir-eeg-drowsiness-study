@@ -1,0 +1,25 @@
+{
+  "dataset": "O_ge1_lead60",
+  "teachers": [
+    "EYE",
+    "EEG",
+    "EOG",
+    "EMG",
+    "ECG",
+    "PVT",
+    "KSS",
+    "PHYSIO",
+    "NUISANCE"
+  ],
+  "student_raw_inputs": 10,
+  "extra_baselines": [
+    "CAM10_TREE",
+    "CAM43_LR",
+    "CAM43_TREE"
+  ],
+  "fixed_models": "logistic C=.3, ExtraTrees256 depth4 leaf6",
+  "threshold": "inner3-person-group FPR<=20%",
+  "status": "locked_before_fit",
+  "weak_interpreted_labels": false,
+  "independent_confirmation": false
+}

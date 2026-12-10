@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "status": "locked_before_fit",
+  "scope": "DROZY deployment only; no grid, resplitting, external evaluation, future PVT or event training",
+  "endpoint": "Session KSS reported before PVT; <=5 low, >=6 high; threshold 0.5 with exact ties low",
+  "cohort": {
+    "people": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sessions": 36,
+    "class_counts_low_high": [
+      16,
+      20
+    ]
+  },
+  "student": {
+    "C": 0.3,
+    "C_source": "outputs/new_people_validation_20261205/models/M2.json",
+    "C_rationale": "Reuse the already exported hard-label K4 C for every arm. Historical Route A selected C per fold and arm.",
+    "windows_per_chunk": 4,
+    "window_seconds": 60,
+    "stride_seconds": 30,
+    "tail_policy": "Original chunks() merges remainder into prior chunk; missing windows may exist",
+    "features": [
+      "mar_p95",
+      "yawn_frac",
+      "pitch_std",
+      "nod_rate",
+      "yaw_std",
+      "roll_std",
+      "motion",
+      "scale_std",
+      "brow_std",
+      "brow_p95"
+    ],
+    "fit": "Original distill2.student_fit with scaled chunks, class weighting and equal total session weight within each class",
+    "inference": "Original mean of every retained window after personal enrollment subtraction; then scale and predict once per session",
+    "enrollment": "Input already normalize(enroll): subtract median of first three windows of the earliest available session of the SAME person. Applies to held-out people too; requires personal calibration, not uncalibrated or causal early-warning evaluation.",
+    "smoothing_high_target": "0.8 * hard + 0.1"
+  },
+  "teacher": {
+    "C": 0.3,
+    "fit": "Original distill2.Teacher per recipient; train on cached sessions from all other people, equal two-branch KSS regressions",
+    "target": "Original make_labels(kss_split): center predicted chunk KSS on recorded session KSS, round/clip to 1–9, threshold at 6, mix 50% with session class"
+  },
+  "arms": {
+    "K4_hard": {
+      "teacher_groups": [],
+      "teacher_weight": 0.0,
+      "historical_analysis": "fixed__K4__none__b0",
+      "historical_selected_C_0_3_count": 3
+    },
+    "K4_smooth": {
+      "teacher_groups": [],
+      "teacher_weight": 0.0,
+      "historical_analysis": "fixed__K4__smooth__b0",
+      "historical_selected_C_0_3_count": 2
+    },
+    "K4_camera": {
+      "teacher_groups": [
+        "face",
+        "face"
+      ],
+      "teacher_weight": 0.5,
+      "historical_analysis": "fixed__K4__camera__b0.5",
+      "historical_selected_C_0_3_count": 1
+    },
+    "K4_camera_eeg": {
+      "teacher_groups": [
+        "face",
+        "eeg+face"
+      ],
+      "teacher_weight": 0.5,
+      "historical_analysis": "fixed__K4__eeg__b0.5",
+      "historical_selected_C_0_3_count": 4
+    },
+    "K4_camera_pvt": {
+      "teacher_groups": [
+        "pvt+face",
+        "face"
+      ],
+      "teacher_weight": 0.5,
+      "historical_analysis": "fixed__K4__pvt__b0.5",
+      "historical_selected_C_0_3_count": 5
+    },
+    "K4_camera_eeg_pvt": {
+      "teacher_groups": [
+        "pvt+face",
+        "eeg+face"
+      ],
+      "teacher_weight": 0.5,
+      "historical_analysis": "fixed__K4__both__b0.5",
+      "historical_selected_C_0_3_count": 2
+    },
+    "K4_camera_eeg_shuffled": {
+      "teacher_groups": [
+        "face",
+        "eeg+face"
+      ],
+      "teacher_weight": 0.5,
+      "historical_analysis": null
+    },
+    "K4_camera_eog": {
+      "teacher_groups": [
+        "face",
+        "eog+face"
+      ],
+      "teacher_weight": 0.5,
+      "historical_analysis": null
+    }
+  },
+  "additional_controls": {
+    "K4_camera_eeg_shuffled": {
+      "seed": 20261207,
+      "generator": "numpy PCG64(SeedSequence([seed, subject, session]))",
+      "rule": "Permute the five enrolled EEG columns jointly across windows within each recipient session before chunking. Same trained teacher as aligned EEG; camera and all other columns remain in place.",
+      "scope": "Temporal alignment control. Preserves session EEG distribution and can retain some temporal association."
+    },
+    "K4_camera_eog": {
+      "rule": "Use the six cached EOG columns in place of the five EEG columns, each followed by the same face columns in the second teacher branch."
+    }
+  },
+  "replay": {
+    "cached_sessions": 36,
+    "synthetic_vectors": 50,
+    "seed": 20261205,
+    "max_abs_error_limit": 1e-12
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0"
+  },
+  "historical_route_a_runtime": {
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.2"
+  },
+  "source_sha256": {
+    "plans/20261207_webcam_eeg_next_stage/sol_models/export_locked.py": "80c00e9a5286ae6c1a20224b4b91c983bee0f842b4afb89771b54dd22e6b71e8",
+    "plans/20261207_webcam_eeg_next_stage/sol_kss/KSS_EVIDENCE.json": "22f31b137fac27056036afb87e0d91284fe332d81917e2eaa5bc5c9f782f18f0",
+    "plans/20261207_webcam_eeg_next_stage/sol_kss/audit_cached_kss.py": "a0ed818df8cb15ab24c85beb5232ec605c14c3835b62ea013a533e8db4488f7c",
+    "plans/20261207_webcam_eeg_next_stage/sol_kss/KSS_REVIEW.txt": "0153741d4201ec4dace26d1c49d840cd2061b4b99f83ce1facfb9d61e1860504",
+    "plans/20261205_phong_fair_comparison_v3/route_a/route_a.py": "68d21c30f4c4f1b3e50da48ae7ba8ff5f41bdf8f252aab524cb27bbf5e7a0c60",
+    "outputs/phong_fair_comparison_v3_20261205/input/study_bags.pkl": "7c44d5f258567335406725e8884e3351ff09898224e7b7eff53d05d64559136a",
+    "outputs/phong_fair_comparison_v3_20261205/input/study_bags.provenance.json": "f717f3598b924f10d1b98ea6b07d76893d6ea259fb3f33ac64752769e796a372",
+    "plans/20261203_phong_kaggle_full_v2/source_manifest.json": "fa25d42c5f780adeec52a02c6342d9774cfe29349a97001d234420dc4529444e",
+    "outputs/phong_fair_comparison_v3_20261205/route_a_final/run_identity.json": "b2b453ff1416babd26f9076581e07c9971c08c0c42a7e58981ed0822105ef309",
+    "outputs/phong_fair_comparison_v3_20261205/route_a_final/completion.json": "919d0c516bc9224b4d06f1b10966ee1433914ef1f7a3b5ebbd26ff17c2397a31",
+    "outputs/phong_fair_comparison_v3_20261205/route_a_final/selected_configs.csv": "09a39fdee3d3a8d0a97a32426f763ef6d7735907fe96254f331d94e80cd2d92f",
+    "outputs/phong_fair_comparison_v3_20261205/route_a_final/predictions.csv": "c900dd5e8f22823b4125b858189fa432de5d71da9a417eadaf4d884dee7f9fcf",
+    "outputs/new_people_validation_20261205/models/training_identity.json": "c91d1b52723616c5872d4df51a5d8dfd5894ba50b90ca1bc5b6b38e8c0b0f780",
+    "outputs/new_people_validation_20261205/models/model_registry.json": "197ec03cbcba18fadfb950add278b1fdf1f307ea56d91e30e4daf6bb435fc3de",
+    "outputs/new_people_validation_20261205/models/M2.json": "f222e5f1e23597d8efe3ca3fba207d3399ecf889e01942533371eda5cfddcdd3",
+    "outputs/new_people_validation_20261205/execution_status.json": "9bab0bf9852751a38b66c93ab85dbec9f1a450c476932a7229fb111b2151fb54",
+    "plans/20261205_new_people_validation/prepare_models.py": "2a1bf9af5c931e0d2769b33b9c570bf6c8b48bbca55737d27497494500982d3c",
+    "plans/20261205_new_people_validation/predict_features.py": "ec54e959213c425d485e24615e3c877e8dcf73f0c712f9c6a84c7c9ee94ac0fb",
+    "plans/20261203_phong_kaggle_full_v2/original/distill.py": "d26a3ca914a45d44a15b04eb86260ce49e47eb20b382b979e440abfd7fea1227",
+    "plans/20261203_phong_kaggle_full_v2/original/distill2.py": "49c6498e839644275ed9fa31cac2d74416b77813bfd5981799e0fd1be5f0730c",
+    "plans/20261203_phong_kaggle_full_v2/original/extract.py": "8be2d17718d8b798030ae6ef981c69fe52f0b2a4ccad532e990772e49e0cf8f5",
+    "plans/20261203_phong_kaggle_full_v2/original/features.py": "054f08abdd4884652015beed2c8b8599f1ac8c61275dfeef96b36857a476db76",
+    "plans/20261203_phong_kaggle_full_v2/original/privileged.py": "e3a687586f0ab74c7231acbbfa0fecee0494dd90f90762af41b5cdc3898809aa",
+    "plans/20261203_phong_kaggle_full_v2/original/train.py": "811cae8fbb5a3322d16721ec03cc56b57b4ef21d073d8bab6709a48b397b3a99",
+    "plans/20261203_phong_kaggle_full_v2/original/verify.py": "648a4df116e62a7e50b9a9f7edbd4876bb38528324d6744ca1c3d48a299b9824",
+    "plans/20261203_phong_kaggle_full_v2/runtime.py": "66d18159efcb6c84272b78c5761cfe0a14d18b642a8bfc36cf56dc465f802efe",
+    "plans/20261203_phong_kaggle_full_v2/accelerated.py": "3c42d82e3a34fcc8b1d65ece3cd4ae4e62ab49e5cc18bd12daf11f5e6681e905",
+    "plans/20261203_phong_kaggle_full_v2/study.py": "e45a35d233d37b8cb901164a2294ab5fb2f5bbb8d352b0177768f1c15ee0c194",
+    "plans/20261203_phong_kaggle_full_v2/legacy_runner.py": "012303b849ecb7348730530a09414f36fa75b9a45e20487bf33bfcff6427b9d6",
+    "plans/20261203_phong_kaggle_full_v2/launch.py": "223ad3d3c727219ccec1f8803c7f82c8f61ed949e510e7ef684c178b8427eb2a"
+  }
+}

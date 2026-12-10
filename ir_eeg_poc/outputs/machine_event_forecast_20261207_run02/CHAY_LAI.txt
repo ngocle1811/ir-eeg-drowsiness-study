@@ -1,0 +1,4 @@
+Chạy từ D:\test_cam với ir_eeg_poc\.venv\Scripts\python.exe -X utf8 -B. Các script nằm trong ir_eeg_poc\tools\machine_event_forecast_followup.
+Thứ tự: audit.py; build_features.py; run_experiment.py; revised_targets.py; run_revised.py; plot_diagnostics.py; ecg_v2.py; run_ecg_corrected.py; run_ecg_corrected.py --no-ecg; finalize_metrics.py; verify.py; build_report.py.
+Các script nghiên cứu và kiểm tra trực quan bổ sung có kết quả lưu riêng. Các lệnh thí nghiệm ghi lại đầu ra của lượt run02; không chạy lại vào cùng thư mục nếu muốn bảo toàn toàn bộ kết quả run02. Đổi RUN trong common.py sang thư mục mới trước khi chạy lại. Giữ nguồn run01 và dữ liệu gốc.
+Các tệp results.json/revised_results.json là thử ban đầu; đọc final_results.json/final_revised_results.json cho kết quả được tổng hợp cuối.

@@ -1,0 +1,39 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.4",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.0",
+  "pyedflib": "0.1.42",
+  "seed": 20261209,
+  "alpha": 0.25,
+  "code_sha256": {
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\camera.py": "5551d397d0ac9f19b3e3facc6a221f21eaf773b4d161fa92bd94f4bb1d7e0339",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\common.py": "8c6ea79cb60074413d1dc2c32fc9029ab8488f490e0928bd158e886884e40404",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\event_metrics.py": "2d91bdc30739d56e11f88bbe78aa43e1201f0b3856d6a733cc8af6e25014d8dc",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\prepare_events.py": "67d47fcd1df2e56a838b9c086b82af95e5e6f05cdedf4a34f1938e78465ac132",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\prepare_expanded.py": "6376d4f051d3b3bd1847e1d858f03db24846d78c0fef7e9d207387568cf565d8",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\prepare_pvt.py": "53e6c3707b7c3ae00866e9987e8457881cf958b5a8b9e5321615688cb75f6ecc",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\report_tail.txt": "423ada29e8db7d98965975c7dab383f9c7ba7d2cec71dadd40b52107b2f049a4",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\run_events.py": "17257fd165f006a13e8284cddc4fe191e39dfda5fa72bb3a224444f0fe8fc85f",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\run_extensions.py": "8279c66de1edb4d4473dd21b0ca7f9c7e93e4b0e38e9fbdab75b9bb6945db81e",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\run_pvt.py": "bf43dd7210c7adb72c7ee443765ab42d6c1dd124c70b5fbab0c5bdb26400b236",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\run_representation.py": "5324ff9e8eb3c4ca9ef4a970a9a6140de6cb0139e4c4fcd6b9940129bd3e4268",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\supplement.py": "c69da495e72bae61345dc697d2261fec7dd4fd4dae32b795eeacd79c370e55c9",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\verify.py": "80684638643c629bc6c184f198a74c119b43c94006545f7f343744103c0d47ef",
+    "D:\\test_cam\\ir_eeg_poc\\tools\\forecast120_research\\write_report.py": "a35311348faddd980a34f3aaba870cb70a5067b8457d6f98a49013ed3f1ab52b"
+  },
+  "result_sha256": {
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\pvt\\results.json": "5e8d3f68eec9d5d2f9ec215f01e59190afab6688ad6346ebf1f0a114c5be7112",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\pvt_nonlinear\\results.json": "abce88da732702f29d8c3fed04aebea9a5f6f40f7ae02e1cc146d4253522b315",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\pvt_first120\\results.json": "fd0432d4c48b512386b4a4979eb833647551e7063a8841b92c5721fc5be99655",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\pvt_expanded\\results.json": "f212356db84ed2463ea092fb17eba61a56c74c7d98ac3adf42e7394256721470",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\pvt_expanded_tree\\results.json": "1ebd855e743a5069e94c386ff445695cb378792caab1292c97f46bf4fa0aa234",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\pvt_rich36\\results.json": "9ecd4d6067168e3a3346375c821eb62aae956721501ae80227073496679e2314",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\representation\\results.json": "e20b11bbc62a82e5c497cddd4ed33b524a1d655314ff33cd9e1a65df4b278305",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\events\\results.json": "74966e12b9ad60aa9f5c52239d443cb84876901b49c78c6ac0acf2d356ad2384",
+    "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\events_lead1\\results.json": "7fc83d5e76dcd67a750f916b62361586d5f3fd581a5c039378d29c2992427cf0"
+  },
+  "comparison_rows": 205,
+  "note": "Final source bundle. Followups registered after primary results; this does not claim all hypotheses were preregistered before any observation."
+}

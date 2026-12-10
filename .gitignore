@@ -73,3 +73,15 @@ ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/*
 !ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/*.json
 !ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/*.csv
 !ir_eeg_poc/outputs/fullface_eeg_distill_v2_*/p6_final/figures/
+
+# Local credentials, review stores and temporary exports
+.env
+.env.*
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+tmp/
+tmp_kss_audit_*/
+.validation*/

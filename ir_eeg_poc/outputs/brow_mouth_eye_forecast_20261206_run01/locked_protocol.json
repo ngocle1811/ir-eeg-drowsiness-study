@@ -1,0 +1,35 @@
+{
+  "locked_at_utc": "2026-12-06T10:34:58.492010+00:00",
+  "scope": "Exploratory development on previously used DROZY participants 2-14",
+  "target": "Past camera [t-60,t) predicts mean valid RT >=450ms in [t+30,t+60); not an observed drowsiness onset",
+  "cohort": {
+    "windows": 248,
+    "positive": 51,
+    "negative": 197,
+    "participants": 13
+  },
+  "split": "13 outer person holdouts; 3 disjoint inner person folds each",
+  "threshold": "Maximize inner person-mean recall with inner person-mean FPR <=0.20; lower FPR then higher threshold break ties. No outer tuning.",
+  "stages": {
+    "R0": "4 eyebrow/mouth summaries, fixed logistic C=0.3",
+    "R1": "R0 plus 6 frozen eye summaries, same logistic C=0.3",
+    "R2": "One existing causal TCN-GRU, 30 epochs, seeds 11/29/47; inspect R0/R1 changed cases first if eyes do not help",
+    "R3": "Selected camera student, camera+past-PVT teacher, beta=0.5",
+    "R4": "Same student, camera+past-EEG teacher, beta=0.5"
+  },
+  "teacher_selection": "Choose camera using only inner person-held-out scores per outer fold; match no-teacher baseline. If R2 is run, integrate it into that selection before teacher scoring.",
+  "report": "Pooled confusion counts and person-mean recall/FPR/BACC, paired bootstrap by participant, observed outer FPR even if above cap",
+  "limits": [
+    "No new-eye training",
+    "No head inputs",
+    "No hyperparameter grid",
+    "No claim of independent new-person validation",
+    "No shutdown"
+  ],
+  "sha256": {
+    "dataset.npz": "bebf4057516ba3d48d21e74678669d43575d2de1551dabb48ec916fc7ee4d23c",
+    "split.json": "e449686ac2683bdb3b8fdd9052b90f54b5302490b929b5b530a6034f0c3c329d",
+    "code/evaluate_tabular.py": "f1eb26e288bd50148e696682450d1bebc88d1c7238b3dd316f8608458f19f9e1",
+    "code/evaluate_sequence.py": "d582f7c304380e01d21a44319cd79362ed26334c28fdda4fdf9b6f24b8c8b93a"
+  }
+}

@@ -1,0 +1,2711 @@
+{
+  "status": "complete",
+  "recipe": "C_lapse_fraction",
+  "scope": [
+    "Adaptive development on reused people.",
+    "30-second lapse fraction is not a validated clinical PVT test.",
+    "Interval performance is not sleep onset.",
+    "No classifier evaluated against any-lapse labels."
+  ],
+  "cohort": {
+    "n": 248,
+    "positive": 51,
+    "negative": 197,
+    "subjects": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "training_target": "fraction of selected completed future responses with local_rt>=.5 seconds",
+  "evaluation_target_unchanged": "original y: mean future RT>=.450 seconds",
+  "score_layout": {
+    "sample_axis": "Same original 248 sample IDs and order.",
+    "inner_fold_axis": "Rows in fold_ids order, heldout_subjects names held-out people.",
+    "missing": "Heldout person: inner_score NaN; inner predictions and inner_fold -1.",
+    "score": "Estimated lapse fraction, not class probability."
+  },
+  "evaluations": {
+    "ba": {
+      "metrics": {
+        "pooled": {
+          "n": 248,
+          "n_pos": 51,
+          "confusion": [
+            [
+              145,
+              52
+            ],
+            [
+              14,
+              37
+            ]
+          ],
+          "tn": 145,
+          "fp": 52,
+          "fn": 14,
+          "tp": 37,
+          "recall": 0.7254901960784313,
+          "fpr": 0.2639593908629442,
+          "auc": 0.7267841146610929,
+          "ba": 0.7307654026077437
+        },
+        "person_recall": 0.5056998556998556,
+        "person_fpr": 0.306389552476509,
+        "person_ba": 0.5996551516116734,
+        "within_person_auc_mean": 0.6350634485971229,
+        "per_person": [
+          {
+            "subject": 2,
+            "n": 24,
+            "n_pos": 1,
+            "confusion": [
+              [
+                15,
+                8
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "tn": 15,
+            "fp": 8,
+            "fn": 1,
+            "tp": 0,
+            "recall": 0.0,
+            "fpr": 0.34782608695652173,
+            "auc": 0.6086956521739131,
+            "ba": 0.32608695652173914
+          },
+          {
+            "subject": 3,
+            "n": 25,
+            "n_pos": 1,
+            "confusion": [
+              [
+                24,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "tn": 24,
+            "fp": 0,
+            "fn": 1,
+            "tp": 0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "auc": 0.16666666666666663,
+            "ba": 0.5
+          },
+          {
+            "subject": 4,
+            "n": 17,
+            "n_pos": 10,
+            "confusion": [
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            "tn": 1,
+            "fp": 6,
+            "fn": 1,
+            "tp": 9,
+            "recall": 0.9,
+            "fpr": 0.8571428571428571,
+            "auc": 0.6571428571428571,
+            "ba": 0.5214285714285714
+          },
+          {
+            "subject": 5,
+            "n": 15,
+            "n_pos": 6,
+            "confusion": [
+              [
+                9,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "tn": 9,
+            "fp": 0,
+            "fn": 3,
+            "tp": 3,
+            "recall": 0.5,
+            "fpr": 0.0,
+            "auc": 0.5,
+            "ba": 0.75
+          },
+          {
+            "subject": 6,
+            "n": 18,
+            "n_pos": 4,
+            "confusion": [
+              [
+                12,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "tn": 12,
+            "fp": 2,
+            "fn": 1,
+            "tp": 3,
+            "recall": 0.75,
+            "fpr": 0.14285714285714285,
+            "auc": 0.7321428571428572,
+            "ba": 0.8035714285714286
+          },
+          {
+            "subject": 7,
+            "n": 14,
+            "n_pos": 7,
+            "confusion": [
+              [
+                4,
+                3
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "tn": 4,
+            "fp": 3,
+            "fn": 1,
+            "tp": 6,
+            "recall": 0.8571428571428571,
+            "fpr": 0.42857142857142855,
+            "auc": 0.8571428571428571,
+            "ba": 0.7142857142857143
+          },
+          {
+            "subject": 8,
+            "n": 18,
+            "n_pos": 4,
+            "confusion": [
+              [
+                10,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "tn": 10,
+            "fp": 4,
+            "fn": 0,
+            "tp": 4,
+            "recall": 1.0,
+            "fpr": 0.2857142857142857,
+            "auc": 0.9285714285714286,
+            "ba": 0.8571428571428572
+          },
+          {
+            "subject": 9,
+            "n": 18,
+            "n_pos": 9,
+            "confusion": [
+              [
+                2,
+                7
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            "tn": 2,
+            "fp": 7,
+            "fn": 1,
+            "tp": 8,
+            "recall": 0.8888888888888888,
+            "fpr": 0.7777777777777778,
+            "auc": 0.691358024691358,
+            "ba": 0.5555555555555556
+          },
+          {
+            "subject": 10,
+            "n": 18,
+            "n_pos": 1,
+            "confusion": [
+              [
+                17,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "tn": 17,
+            "fp": 0,
+            "fn": 1,
+            "tp": 0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "auc": 0.7058823529411764,
+            "ba": 0.5
+          },
+          {
+            "subject": 11,
+            "n": 27,
+            "n_pos": 2,
+            "confusion": [
+              [
+                24,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "tn": 24,
+            "fp": 1,
+            "fn": 2,
+            "tp": 0,
+            "recall": 0.0,
+            "fpr": 0.04,
+            "auc": 0.39999999999999997,
+            "ba": 0.48
+          },
+          {
+            "subject": 12,
+            "n": 9,
+            "n_pos": 0,
+            "confusion": [
+              [
+                9,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tn": 9,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0,
+            "recall": null,
+            "fpr": 0.0,
+            "auc": null,
+            "ba": null
+          },
+          {
+            "subject": 13,
+            "n": 18,
+            "n_pos": 0,
+            "confusion": [
+              [
+                5,
+                13
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tn": 5,
+            "fp": 13,
+            "fn": 0,
+            "tp": 0,
+            "recall": null,
+            "fpr": 0.7222222222222222,
+            "auc": null,
+            "ba": null
+          },
+          {
+            "subject": 14,
+            "n": 27,
+            "n_pos": 6,
+            "confusion": [
+              [
+                13,
+                8
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "tn": 13,
+            "fp": 8,
+            "fn": 2,
+            "tp": 4,
+            "recall": 0.6666666666666666,
+            "fpr": 0.38095238095238093,
+            "auc": 0.7380952380952381,
+            "ba": 0.6428571428571428
+          }
+        ],
+        "pooled_ba": 0.7307654026077437
+      },
+      "folds": [
+        {
+          "outer_fold": 0,
+          "heldout_subject": 2,
+          "inner_point": {
+            "threshold": 0.26190994579246213,
+            "person_recall": 0.2734920634920635,
+            "person_fpr": 0.07804232804232804,
+            "person_ba": 0.5977248677248677,
+            "best_ba": 0.5977248677248677
+          }
+        },
+        {
+          "outer_fold": 1,
+          "heldout_subject": 3,
+          "inner_point": {
+            "threshold": 0.2190902582443506,
+            "person_recall": 0.3512698412698413,
+            "person_fpr": 0.12891074304117778,
+            "person_ba": 0.6111795491143317,
+            "best_ba": 0.6111795491143317
+          }
+        },
+        {
+          "outer_fold": 2,
+          "heldout_subject": 4,
+          "inner_point": {
+            "threshold": 0.18592945742515757,
+            "person_recall": 0.5357142857142858,
+            "person_fpr": 0.21696486082355637,
+            "person_ba": 0.6593747124453647,
+            "best_ba": 0.6593747124453647
+          }
+        },
+        {
+          "outer_fold": 3,
+          "heldout_subject": 5,
+          "inner_point": {
+            "threshold": 0.17877072064913607,
+            "person_recall": 0.6151587301587303,
+            "person_fpr": 0.27097626490209614,
+            "person_ba": 0.6720912326283172,
+            "best_ba": 0.6720912326283172
+          }
+        },
+        {
+          "outer_fold": 4,
+          "heldout_subject": 6,
+          "inner_point": {
+            "threshold": 0.18139162354242236,
+            "person_recall": 0.47904761904761906,
+            "person_fpr": 0.23388200449261812,
+            "person_ba": 0.6225828072775004,
+            "best_ba": 0.6225828072775004
+          }
+        },
+        {
+          "outer_fold": 5,
+          "heldout_subject": 7,
+          "inner_point": {
+            "threshold": 0.17484271425803447,
+            "person_recall": 0.6961111111111112,
+            "person_fpr": 0.3864579865762728,
+            "person_ba": 0.6548265622674192,
+            "best_ba": 0.6548265622674192
+          }
+        },
+        {
+          "outer_fold": 6,
+          "heldout_subject": 8,
+          "inner_point": {
+            "threshold": 0.17754825204568514,
+            "person_recall": 0.6951587301587303,
+            "person_fpr": 0.3680595982354293,
+            "person_ba": 0.6635495659616505,
+            "best_ba": 0.6635495659616505
+          }
+        },
+        {
+          "outer_fold": 7,
+          "heldout_subject": 9,
+          "inner_point": {
+            "threshold": 0.17676221716450655,
+            "person_recall": 0.7073809523809527,
+            "person_fpr": 0.35482978457083303,
+            "person_ba": 0.6762755839050598,
+            "best_ba": 0.6762755839050598
+          }
+        },
+        {
+          "outer_fold": 8,
+          "heldout_subject": 10,
+          "inner_point": {
+            "threshold": 0.2662099291050463,
+            "person_recall": 0.25126984126984125,
+            "person_fpr": 0.0693869335173683,
+            "person_ba": 0.5909414538762365,
+            "best_ba": 0.5909414538762365
+          }
+        },
+        {
+          "outer_fold": 9,
+          "heldout_subject": 11,
+          "inner_point": {
+            "threshold": 0.2225726068284346,
+            "person_recall": 0.5123809523809525,
+            "person_fpr": 0.15763745111571192,
+            "person_ba": 0.6773717506326203,
+            "best_ba": 0.6773717506326203
+          }
+        },
+        {
+          "outer_fold": 10,
+          "heldout_subject": 12,
+          "inner_point": {
+            "threshold": 0.22373840023893127,
+            "person_recall": 0.3496392496392497,
+            "person_fpr": 0.1371900161030596,
+            "person_ba": 0.6062246167680951,
+            "best_ba": 0.6062246167680951
+          }
+        },
+        {
+          "outer_fold": 11,
+          "heldout_subject": 13,
+          "inner_point": {
+            "threshold": 0.1866279197775251,
+            "person_recall": 0.4521645021645022,
+            "person_fpr": 0.17804293698155588,
+            "person_ba": 0.6370607825914731,
+            "best_ba": 0.6370607825914731
+          }
+        },
+        {
+          "outer_fold": 12,
+          "heldout_subject": 14,
+          "inner_point": {
+            "threshold": 0.180974747142931,
+            "person_recall": 0.6684920634920637,
+            "person_fpr": 0.3307281052517624,
+            "person_ba": 0.6688819791201507,
+            "best_ba": 0.6688819791201507
+          }
+        }
+      ]
+    },
+    "recall_near_ba": {
+      "metrics": {
+        "pooled": {
+          "n": 248,
+          "n_pos": 51,
+          "confusion": [
+            [
+              115,
+              82
+            ],
+            [
+              14,
+              37
+            ]
+          ],
+          "tn": 115,
+          "fp": 82,
+          "fn": 14,
+          "tp": 37,
+          "recall": 0.7254901960784313,
+          "fpr": 0.41624365482233505,
+          "auc": 0.7267841146610929,
+          "ba": 0.6546232706280481
+        },
+        "person_recall": 0.5056998556998556,
+        "person_fpr": 0.41962414397197006,
+        "person_ba": 0.5430378558639428,
+        "within_person_auc_mean": 0.6350634485971229,
+        "per_person": [
+          {
+            "subject": 2,
+            "n": 24,
+            "n_pos": 1,
+            "confusion": [
+              [
+                14,
+                9
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "tn": 14,
+            "fp": 9,
+            "fn": 1,
+            "tp": 0,
+            "recall": 0.0,
+            "fpr": 0.391304347826087,
+            "auc": 0.6086956521739131,
+            "ba": 0.30434782608695654
+          },
+          {
+            "subject": 3,
+            "n": 25,
+            "n_pos": 1,
+            "confusion": [
+              [
+                4,
+                20
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "tn": 4,
+            "fp": 20,
+            "fn": 1,
+            "tp": 0,
+            "recall": 0.0,
+            "fpr": 0.8333333333333334,
+            "auc": 0.16666666666666663,
+            "ba": 0.08333333333333331
+          },
+          {
+            "subject": 4,
+            "n": 17,
+            "n_pos": 10,
+            "confusion": [
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            "tn": 1,
+            "fp": 6,
+            "fn": 1,
+            "tp": 9,
+            "recall": 0.9,
+            "fpr": 0.8571428571428571,
+            "auc": 0.6571428571428571,
+            "ba": 0.5214285714285714
+          },
+          {
+            "subject": 5,
+            "n": 15,
+            "n_pos": 6,
+            "confusion": [
+              [
+                9,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "tn": 9,
+            "fp": 0,
+            "fn": 3,
+            "tp": 3,
+            "recall": 0.5,
+            "fpr": 0.0,
+            "auc": 0.5,
+            "ba": 0.75
+          },
+          {
+            "subject": 6,
+            "n": 18,
+            "n_pos": 4,
+            "confusion": [
+              [
+                7,
+                7
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "tn": 7,
+            "fp": 7,
+            "fn": 1,
+            "tp": 3,
+            "recall": 0.75,
+            "fpr": 0.5,
+            "auc": 0.7321428571428572,
+            "ba": 0.625
+          },
+          {
+            "subject": 7,
+            "n": 14,
+            "n_pos": 7,
+            "confusion": [
+              [
+                4,
+                3
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "tn": 4,
+            "fp": 3,
+            "fn": 1,
+            "tp": 6,
+            "recall": 0.8571428571428571,
+            "fpr": 0.42857142857142855,
+            "auc": 0.8571428571428571,
+            "ba": 0.7142857142857143
+          },
+          {
+            "subject": 8,
+            "n": 18,
+            "n_pos": 4,
+            "confusion": [
+              [
+                9,
+                5
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "tn": 9,
+            "fp": 5,
+            "fn": 0,
+            "tp": 4,
+            "recall": 1.0,
+            "fpr": 0.35714285714285715,
+            "auc": 0.9285714285714286,
+            "ba": 0.8214285714285714
+          },
+          {
+            "subject": 9,
+            "n": 18,
+            "n_pos": 9,
+            "confusion": [
+              [
+                2,
+                7
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            "tn": 2,
+            "fp": 7,
+            "fn": 1,
+            "tp": 8,
+            "recall": 0.8888888888888888,
+            "fpr": 0.7777777777777778,
+            "auc": 0.691358024691358,
+            "ba": 0.5555555555555556
+          },
+          {
+            "subject": 10,
+            "n": 18,
+            "n_pos": 1,
+            "confusion": [
+              [
+                17,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "tn": 17,
+            "fp": 0,
+            "fn": 1,
+            "tp": 0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "auc": 0.7058823529411764,
+            "ba": 0.5
+          },
+          {
+            "subject": 11,
+            "n": 27,
+            "n_pos": 2,
+            "confusion": [
+              [
+                24,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "tn": 24,
+            "fp": 1,
+            "fn": 2,
+            "tp": 0,
+            "recall": 0.0,
+            "fpr": 0.04,
+            "auc": 0.39999999999999997,
+            "ba": 0.48
+          },
+          {
+            "subject": 12,
+            "n": 9,
+            "n_pos": 0,
+            "confusion": [
+              [
+                9,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tn": 9,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0,
+            "recall": null,
+            "fpr": 0.0,
+            "auc": null,
+            "ba": null
+          },
+          {
+            "subject": 13,
+            "n": 18,
+            "n_pos": 0,
+            "confusion": [
+              [
+                2,
+                16
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tn": 2,
+            "fp": 16,
+            "fn": 0,
+            "tp": 0,
+            "recall": null,
+            "fpr": 0.8888888888888888,
+            "auc": null,
+            "ba": null
+          },
+          {
+            "subject": 14,
+            "n": 27,
+            "n_pos": 6,
+            "confusion": [
+              [
+                13,
+                8
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "tn": 13,
+            "fp": 8,
+            "fn": 2,
+            "tp": 4,
+            "recall": 0.6666666666666666,
+            "fpr": 0.38095238095238093,
+            "auc": 0.7380952380952381,
+            "ba": 0.6428571428571428
+          }
+        ],
+        "pooled_ba": 0.6546232706280481
+      },
+      "folds": [
+        {
+          "outer_fold": 0,
+          "heldout_subject": 2,
+          "inner_point": {
+            "threshold": 0.2508044752697271,
+            "person_recall": 0.28460317460317464,
+            "person_fpr": 0.0992063492063492,
+            "person_ba": 0.5926984126984127,
+            "best_ba": 0.5977248677248677
+          }
+        },
+        {
+          "outer_fold": 1,
+          "heldout_subject": 3,
+          "inner_point": {
+            "threshold": 0.16371996263128874,
+            "person_recall": 0.6707142857142859,
+            "person_fpr": 0.48215672742526955,
+            "person_ba": 0.5942787791445081,
+            "best_ba": 0.6111795491143317
+          }
+        },
+        {
+          "outer_fold": 2,
+          "heldout_subject": 4,
+          "inner_point": {
+            "threshold": 0.16514263682849248,
+            "person_recall": 0.6107142857142859,
+            "person_fpr": 0.3225997983734555,
+            "person_ba": 0.6440572436704152,
+            "best_ba": 0.6593747124453647
+          }
+        },
+        {
+          "outer_fold": 3,
+          "heldout_subject": 5,
+          "inner_point": {
+            "threshold": 0.17465661105646452,
+            "person_recall": 0.6318253968253971,
+            "person_fpr": 0.31323157282236563,
+            "person_ba": 0.6592969120015157,
+            "best_ba": 0.6720912326283172
+          }
+        },
+        {
+          "outer_fold": 4,
+          "heldout_subject": 6,
+          "inner_point": {
+            "threshold": 0.17707719240889702,
+            "person_recall": 0.4901587301587302,
+            "person_fpr": 0.27273552416135516,
+            "person_ba": 0.6087116029986875,
+            "best_ba": 0.6225828072775004
+          }
+        },
+        {
+          "outer_fold": 5,
+          "heldout_subject": 7,
+          "inner_point": {
+            "threshold": 0.1598190709519465,
+            "person_recall": 0.8405555555555557,
+            "person_fpr": 0.5483748426906991,
+            "person_ba": 0.6460903564324283,
+            "best_ba": 0.6548265622674192
+          }
+        },
+        {
+          "outer_fold": 6,
+          "heldout_subject": 8,
+          "inner_point": {
+            "threshold": 0.1726057164456863,
+            "person_recall": 0.736825396825397,
+            "person_fpr": 0.42979358651673205,
+            "person_ba": 0.6535159051543324,
+            "best_ba": 0.6635495659616505
+          }
+        },
+        {
+          "outer_fold": 7,
+          "heldout_subject": 9,
+          "inner_point": {
+            "threshold": 0.17303931144732462,
+            "person_recall": 0.7173809523809527,
+            "person_fpr": 0.3967104257161799,
+            "person_ba": 0.6603352633323863,
+            "best_ba": 0.6762755839050598
+          }
+        },
+        {
+          "outer_fold": 8,
+          "heldout_subject": 10,
+          "inner_point": {
+            "threshold": 0.23714302883532826,
+            "person_recall": 0.29015873015873017,
+            "person_fpr": 0.1342017483321831,
+            "person_ba": 0.5779784909132736,
+            "best_ba": 0.5909414538762365
+          }
+        },
+        {
+          "outer_fold": 9,
+          "heldout_subject": 11,
+          "inner_point": {
+            "threshold": 0.1952640437606567,
+            "person_recall": 0.5740476190476193,
+            "person_fpr": 0.2358451230733839,
+            "person_ba": 0.6691012479871177,
+            "best_ba": 0.6773717506326203
+          }
+        },
+        {
+          "outer_fold": 10,
+          "heldout_subject": 12,
+          "inner_point": {
+            "threshold": 0.20590854156706806,
+            "person_recall": 0.36479076479076483,
+            "person_fpr": 0.16329997699562918,
+            "person_ba": 0.6007453938975679,
+            "best_ba": 0.6062246167680951
+          }
+        },
+        {
+          "outer_fold": 11,
+          "heldout_subject": 13,
+          "inner_point": {
+            "threshold": 0.16698354476784816,
+            "person_recall": 0.6567099567099567,
+            "person_fpr": 0.38560481197309815,
+            "person_ba": 0.6355525723684293,
+            "best_ba": 0.6370607825914731
+          }
+        },
+        {
+          "outer_fold": 12,
+          "heldout_subject": 14,
+          "inner_point": {
+            "threshold": 0.180974747142931,
+            "person_recall": 0.6684920634920637,
+            "person_fpr": 0.3307281052517624,
+            "person_ba": 0.6688819791201507,
+            "best_ba": 0.6688819791201507
+          }
+        }
+      ]
+    }
+  },
+  "comparators_without_refit": {
+    "F_MEAN_ba": {
+      "pooled": {
+        "n": 248,
+        "n_pos": 51,
+        "confusion": [
+          [
+            140,
+            57
+          ],
+          [
+            15,
+            36
+          ]
+        ],
+        "tn": 140,
+        "fp": 57,
+        "fn": 15,
+        "tp": 36,
+        "recall": 0.7058823529411765,
+        "fpr": 0.2893401015228426,
+        "auc": 0.7004080820145316,
+        "ba": 0.708271125709167
+      },
+      "person_recall": 0.6844877344877345,
+      "person_fpr": 0.2834279531210478,
+      "person_ba": 0.7005298906833434,
+      "within_person_auc_mean": 0.7025485351511414,
+      "per_person": [
+        {
+          "subject": 2,
+          "n": 24,
+          "n_pos": 1,
+          "confusion": [
+            [
+              12,
+              11
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tn": 12,
+          "fp": 11,
+          "fn": 0,
+          "tp": 1,
+          "recall": 1.0,
+          "fpr": 0.4782608695652174,
+          "auc": 0.6521739130434783,
+          "ba": 0.7608695652173914
+        },
+        {
+          "subject": 3,
+          "n": 25,
+          "n_pos": 1,
+          "confusion": [
+            [
+              22,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tn": 22,
+          "fp": 2,
+          "fn": 1,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.08333333333333333,
+          "auc": 0.16666666666666663,
+          "ba": 0.4583333333333333
+        },
+        {
+          "subject": 4,
+          "n": 17,
+          "n_pos": 10,
+          "confusion": [
+            [
+              6,
+              1
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "tn": 6,
+          "fp": 1,
+          "fn": 3,
+          "tp": 7,
+          "recall": 0.7,
+          "fpr": 0.14285714285714285,
+          "auc": 0.7714285714285714,
+          "ba": 0.7785714285714286
+        },
+        {
+          "subject": 5,
+          "n": 15,
+          "n_pos": 6,
+          "confusion": [
+            [
+              9,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "tn": 9,
+          "fp": 0,
+          "fn": 4,
+          "tp": 2,
+          "recall": 0.3333333333333333,
+          "fpr": 0.0,
+          "auc": 0.5,
+          "ba": 0.6666666666666666
+        },
+        {
+          "subject": 6,
+          "n": 18,
+          "n_pos": 4,
+          "confusion": [
+            [
+              12,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tn": 12,
+          "fp": 2,
+          "fn": 1,
+          "tp": 3,
+          "recall": 0.75,
+          "fpr": 0.14285714285714285,
+          "auc": 0.8571428571428571,
+          "ba": 0.8035714285714286
+        },
+        {
+          "subject": 7,
+          "n": 14,
+          "n_pos": 7,
+          "confusion": [
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "tn": 4,
+          "fp": 3,
+          "fn": 1,
+          "tp": 6,
+          "recall": 0.8571428571428571,
+          "fpr": 0.42857142857142855,
+          "auc": 0.8775510204081632,
+          "ba": 0.7142857142857143
+        },
+        {
+          "subject": 8,
+          "n": 18,
+          "n_pos": 4,
+          "confusion": [
+            [
+              12,
+              2
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "tn": 12,
+          "fp": 2,
+          "fn": 0,
+          "tp": 4,
+          "recall": 1.0,
+          "fpr": 0.14285714285714285,
+          "auc": 0.9285714285714286,
+          "ba": 0.9285714285714286
+        },
+        {
+          "subject": 9,
+          "n": 18,
+          "n_pos": 9,
+          "confusion": [
+            [
+              3,
+              6
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "tn": 3,
+          "fp": 6,
+          "fn": 1,
+          "tp": 8,
+          "recall": 0.8888888888888888,
+          "fpr": 0.6666666666666666,
+          "auc": 0.7160493827160495,
+          "ba": 0.6111111111111112
+        },
+        {
+          "subject": 10,
+          "n": 18,
+          "n_pos": 1,
+          "confusion": [
+            [
+              9,
+              8
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tn": 9,
+          "fp": 8,
+          "fn": 0,
+          "tp": 1,
+          "recall": 1.0,
+          "fpr": 0.47058823529411764,
+          "auc": 0.8235294117647058,
+          "ba": 0.7647058823529411
+        },
+        {
+          "subject": 11,
+          "n": 27,
+          "n_pos": 2,
+          "confusion": [
+            [
+              20,
+              5
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "tn": 20,
+          "fp": 5,
+          "fn": 1,
+          "tp": 1,
+          "recall": 0.5,
+          "fpr": 0.2,
+          "auc": 0.7999999999999999,
+          "ba": 0.65
+        },
+        {
+          "subject": 12,
+          "n": 9,
+          "n_pos": 0,
+          "confusion": [
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "tn": 9,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0,
+          "recall": null,
+          "fpr": 0.0,
+          "auc": null,
+          "ba": null
+        },
+        {
+          "subject": 13,
+          "n": 18,
+          "n_pos": 0,
+          "confusion": [
+            [
+              3,
+              15
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "tn": 3,
+          "fp": 15,
+          "fn": 0,
+          "tp": 0,
+          "recall": null,
+          "fpr": 0.8333333333333334,
+          "auc": null,
+          "ba": null
+        },
+        {
+          "subject": 14,
+          "n": 27,
+          "n_pos": 6,
+          "confusion": [
+            [
+              19,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "tn": 19,
+          "fp": 2,
+          "fn": 3,
+          "tp": 3,
+          "recall": 0.5,
+          "fpr": 0.09523809523809523,
+          "auc": 0.6349206349206349,
+          "ba": 0.7023809523809523
+        }
+      ],
+      "pooled_ba": 0.708271125709167
+    },
+    "stage1_regression_ba": {
+      "pooled": {
+        "n": 248,
+        "n_pos": 51,
+        "confusion": [
+          [
+            122,
+            75
+          ],
+          [
+            15,
+            36
+          ]
+        ],
+        "tn": 122,
+        "fp": 75,
+        "fn": 15,
+        "tp": 36,
+        "recall": 0.7058823529411765,
+        "fpr": 0.38071065989847713,
+        "auc": 0.7227032945157759,
+        "ba": 0.6625858465213498
+      },
+      "person_recall": 0.4314574314574315,
+      "person_fpr": 0.4800923713967193,
+      "person_ba": 0.4756825300303561,
+      "within_person_auc_mean": 0.6772014673238641,
+      "per_person": [
+        {
+          "subject": 2,
+          "n": 24,
+          "n_pos": 1,
+          "confusion": [
+            [
+              18,
+              5
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tn": 18,
+          "fp": 5,
+          "fn": 1,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.21739130434782608,
+          "auc": 0.4782608695652174,
+          "ba": 0.391304347826087
+        },
+        {
+          "subject": 3,
+          "n": 25,
+          "n_pos": 1,
+          "confusion": [
+            [
+              24,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tn": 24,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "auc": 0.5,
+          "ba": 0.5
+        },
+        {
+          "subject": 4,
+          "n": 17,
+          "n_pos": 10,
+          "confusion": [
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "tn": 0,
+          "fp": 7,
+          "fn": 0,
+          "tp": 10,
+          "recall": 1.0,
+          "fpr": 1.0,
+          "auc": 0.7857142857142858,
+          "ba": 0.5
+        },
+        {
+          "subject": 5,
+          "n": 15,
+          "n_pos": 6,
+          "confusion": [
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "tn": 0,
+          "fp": 9,
+          "fn": 0,
+          "tp": 6,
+          "recall": 1.0,
+          "fpr": 1.0,
+          "auc": 0.537037037037037,
+          "ba": 0.5
+        },
+        {
+          "subject": 6,
+          "n": 18,
+          "n_pos": 4,
+          "confusion": [
+            [
+              14,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "tn": 14,
+          "fp": 0,
+          "fn": 4,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "auc": 0.6428571428571428,
+          "ba": 0.5
+        },
+        {
+          "subject": 7,
+          "n": 14,
+          "n_pos": 7,
+          "confusion": [
+            [
+              5,
+              2
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "tn": 5,
+          "fp": 2,
+          "fn": 1,
+          "tp": 6,
+          "recall": 0.8571428571428571,
+          "fpr": 0.2857142857142857,
+          "auc": 0.9183673469387754,
+          "ba": 0.7857142857142858
+        },
+        {
+          "subject": 8,
+          "n": 18,
+          "n_pos": 4,
+          "confusion": [
+            [
+              13,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "tn": 13,
+          "fp": 1,
+          "fn": 4,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.07142857142857142,
+          "auc": 0.9107142857142858,
+          "ba": 0.4642857142857143
+        },
+        {
+          "subject": 9,
+          "n": 18,
+          "n_pos": 9,
+          "confusion": [
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "tn": 0,
+          "fp": 9,
+          "fn": 1,
+          "tp": 8,
+          "recall": 0.8888888888888888,
+          "fpr": 1.0,
+          "auc": 0.6666666666666666,
+          "ba": 0.4444444444444444
+        },
+        {
+          "subject": 10,
+          "n": 18,
+          "n_pos": 1,
+          "confusion": [
+            [
+              17,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tn": 17,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "auc": 0.6470588235294117,
+          "ba": 0.5
+        },
+        {
+          "subject": 11,
+          "n": 27,
+          "n_pos": 2,
+          "confusion": [
+            [
+              25,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "tn": 25,
+          "fp": 0,
+          "fn": 2,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "auc": 0.6799999999999999,
+          "ba": 0.5
+        },
+        {
+          "subject": 12,
+          "n": 9,
+          "n_pos": 0,
+          "confusion": [
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "tn": 0,
+          "fp": 9,
+          "fn": 0,
+          "tp": 0,
+          "recall": null,
+          "fpr": 1.0,
+          "auc": null,
+          "ba": null
+        },
+        {
+          "subject": 13,
+          "n": 18,
+          "n_pos": 0,
+          "confusion": [
+            [
+              6,
+              12
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "tn": 6,
+          "fp": 12,
+          "fn": 0,
+          "tp": 0,
+          "recall": null,
+          "fpr": 0.6666666666666666,
+          "auc": null,
+          "ba": null
+        },
+        {
+          "subject": 14,
+          "n": 27,
+          "n_pos": 6,
+          "confusion": [
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "tn": 0,
+          "fp": 21,
+          "fn": 0,
+          "tp": 6,
+          "recall": 1.0,
+          "fpr": 1.0,
+          "auc": 0.6825396825396824,
+          "ba": 0.5
+        }
+      ],
+      "pooled_ba": 0.6625858465213498
+    },
+    "F_MEAN_recall_near_ba": {
+      "pooled": {
+        "n": 248,
+        "n_pos": 51,
+        "confusion": [
+          [
+            135,
+            62
+          ],
+          [
+            15,
+            36
+          ]
+        ],
+        "tn": 135,
+        "fp": 62,
+        "fn": 15,
+        "tp": 36,
+        "recall": 0.7058823529411765,
+        "fpr": 0.3147208121827411,
+        "auc": 0.7004080820145316,
+        "ba": 0.6955807703792177
+      },
+      "person_recall": 0.6844877344877345,
+      "person_fpr": 0.31151098120407583,
+      "person_ba": 0.6864883766418293,
+      "within_person_auc_mean": 0.7025485351511414,
+      "per_person": [
+        {
+          "subject": 2,
+          "n": 24,
+          "n_pos": 1,
+          "confusion": [
+            [
+              12,
+              11
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tn": 12,
+          "fp": 11,
+          "fn": 0,
+          "tp": 1,
+          "recall": 1.0,
+          "fpr": 0.4782608695652174,
+          "auc": 0.6521739130434783,
+          "ba": 0.7608695652173914
+        },
+        {
+          "subject": 3,
+          "n": 25,
+          "n_pos": 1,
+          "confusion": [
+            [
+              22,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tn": 22,
+          "fp": 2,
+          "fn": 1,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.08333333333333333,
+          "auc": 0.16666666666666663,
+          "ba": 0.4583333333333333
+        },
+        {
+          "subject": 4,
+          "n": 17,
+          "n_pos": 10,
+          "confusion": [
+            [
+              6,
+              1
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "tn": 6,
+          "fp": 1,
+          "fn": 3,
+          "tp": 7,
+          "recall": 0.7,
+          "fpr": 0.14285714285714285,
+          "auc": 0.7714285714285714,
+          "ba": 0.7785714285714286
+        },
+        {
+          "subject": 5,
+          "n": 15,
+          "n_pos": 6,
+          "confusion": [
+            [
+              9,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "tn": 9,
+          "fp": 0,
+          "fn": 4,
+          "tp": 2,
+          "recall": 0.3333333333333333,
+          "fpr": 0.0,
+          "auc": 0.5,
+          "ba": 0.6666666666666666
+        },
+        {
+          "subject": 6,
+          "n": 18,
+          "n_pos": 4,
+          "confusion": [
+            [
+              12,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tn": 12,
+          "fp": 2,
+          "fn": 1,
+          "tp": 3,
+          "recall": 0.75,
+          "fpr": 0.14285714285714285,
+          "auc": 0.8571428571428571,
+          "ba": 0.8035714285714286
+        },
+        {
+          "subject": 7,
+          "n": 14,
+          "n_pos": 7,
+          "confusion": [
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "tn": 4,
+          "fp": 3,
+          "fn": 1,
+          "tp": 6,
+          "recall": 0.8571428571428571,
+          "fpr": 0.42857142857142855,
+          "auc": 0.8775510204081632,
+          "ba": 0.7142857142857143
+        },
+        {
+          "subject": 8,
+          "n": 18,
+          "n_pos": 4,
+          "confusion": [
+            [
+              10,
+              4
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "tn": 10,
+          "fp": 4,
+          "fn": 0,
+          "tp": 4,
+          "recall": 1.0,
+          "fpr": 0.2857142857142857,
+          "auc": 0.9285714285714286,
+          "ba": 0.8571428571428572
+        },
+        {
+          "subject": 9,
+          "n": 18,
+          "n_pos": 9,
+          "confusion": [
+            [
+              3,
+              6
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "tn": 3,
+          "fp": 6,
+          "fn": 1,
+          "tp": 8,
+          "recall": 0.8888888888888888,
+          "fpr": 0.6666666666666666,
+          "auc": 0.7160493827160495,
+          "ba": 0.6111111111111112
+        },
+        {
+          "subject": 10,
+          "n": 18,
+          "n_pos": 1,
+          "confusion": [
+            [
+              9,
+              8
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tn": 9,
+          "fp": 8,
+          "fn": 0,
+          "tp": 1,
+          "recall": 1.0,
+          "fpr": 0.47058823529411764,
+          "auc": 0.8235294117647058,
+          "ba": 0.7647058823529411
+        },
+        {
+          "subject": 11,
+          "n": 27,
+          "n_pos": 2,
+          "confusion": [
+            [
+              20,
+              5
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "tn": 20,
+          "fp": 5,
+          "fn": 1,
+          "tp": 1,
+          "recall": 0.5,
+          "fpr": 0.2,
+          "auc": 0.7999999999999999,
+          "ba": 0.65
+        },
+        {
+          "subject": 12,
+          "n": 9,
+          "n_pos": 0,
+          "confusion": [
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "tn": 8,
+          "fp": 1,
+          "fn": 0,
+          "tp": 0,
+          "recall": null,
+          "fpr": 0.1111111111111111,
+          "auc": null,
+          "ba": null
+        },
+        {
+          "subject": 13,
+          "n": 18,
+          "n_pos": 0,
+          "confusion": [
+            [
+              1,
+              17
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "tn": 1,
+          "fp": 17,
+          "fn": 0,
+          "tp": 0,
+          "recall": null,
+          "fpr": 0.9444444444444444,
+          "auc": null,
+          "ba": null
+        },
+        {
+          "subject": 14,
+          "n": 27,
+          "n_pos": 6,
+          "confusion": [
+            [
+              19,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "tn": 19,
+          "fp": 2,
+          "fn": 3,
+          "tp": 3,
+          "recall": 0.5,
+          "fpr": 0.09523809523809523,
+          "auc": 0.6349206349206349,
+          "ba": 0.7023809523809523
+        }
+      ],
+      "pooled_ba": 0.6955807703792177
+    },
+    "stage1_regression_recall_near_ba": {
+      "pooled": {
+        "n": 248,
+        "n_pos": 51,
+        "confusion": [
+          [
+            77,
+            120
+          ],
+          [
+            7,
+            44
+          ]
+        ],
+        "tn": 77,
+        "fp": 120,
+        "fn": 7,
+        "tp": 44,
+        "recall": 0.8627450980392157,
+        "fpr": 0.6091370558375635,
+        "auc": 0.7227032945157759,
+        "ba": 0.6268040211008261
+      },
+      "person_recall": 0.6688311688311689,
+      "person_fpr": 0.6610882836969794,
+      "person_ba": 0.5038714425670948,
+      "within_person_auc_mean": 0.6772014673238641,
+      "per_person": [
+        {
+          "subject": 2,
+          "n": 24,
+          "n_pos": 1,
+          "confusion": [
+            [
+              13,
+              10
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tn": 13,
+          "fp": 10,
+          "fn": 1,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.43478260869565216,
+          "auc": 0.4782608695652174,
+          "ba": 0.28260869565217395
+        },
+        {
+          "subject": 3,
+          "n": 25,
+          "n_pos": 1,
+          "confusion": [
+            [
+              0,
+              24
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tn": 0,
+          "fp": 24,
+          "fn": 0,
+          "tp": 1,
+          "recall": 1.0,
+          "fpr": 1.0,
+          "auc": 0.5,
+          "ba": 0.5
+        },
+        {
+          "subject": 4,
+          "n": 17,
+          "n_pos": 10,
+          "confusion": [
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "tn": 0,
+          "fp": 7,
+          "fn": 0,
+          "tp": 10,
+          "recall": 1.0,
+          "fpr": 1.0,
+          "auc": 0.7857142857142858,
+          "ba": 0.5
+        },
+        {
+          "subject": 5,
+          "n": 15,
+          "n_pos": 6,
+          "confusion": [
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "tn": 0,
+          "fp": 9,
+          "fn": 0,
+          "tp": 6,
+          "recall": 1.0,
+          "fpr": 1.0,
+          "auc": 0.537037037037037,
+          "ba": 0.5
+        },
+        {
+          "subject": 6,
+          "n": 18,
+          "n_pos": 4,
+          "confusion": [
+            [
+              2,
+              12
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "tn": 2,
+          "fp": 12,
+          "fn": 0,
+          "tp": 4,
+          "recall": 1.0,
+          "fpr": 0.8571428571428571,
+          "auc": 0.6428571428571428,
+          "ba": 0.5714285714285714
+        },
+        {
+          "subject": 7,
+          "n": 14,
+          "n_pos": 7,
+          "confusion": [
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "tn": 4,
+          "fp": 3,
+          "fn": 1,
+          "tp": 6,
+          "recall": 0.8571428571428571,
+          "fpr": 0.42857142857142855,
+          "auc": 0.9183673469387754,
+          "ba": 0.7142857142857143
+        },
+        {
+          "subject": 8,
+          "n": 18,
+          "n_pos": 4,
+          "confusion": [
+            [
+              13,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "tn": 13,
+          "fp": 1,
+          "fn": 2,
+          "tp": 2,
+          "recall": 0.5,
+          "fpr": 0.07142857142857142,
+          "auc": 0.9107142857142858,
+          "ba": 0.7142857142857143
+        },
+        {
+          "subject": 9,
+          "n": 18,
+          "n_pos": 9,
+          "confusion": [
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              9
+            ]
+          ],
+          "tn": 0,
+          "fp": 9,
+          "fn": 0,
+          "tp": 9,
+          "recall": 1.0,
+          "fpr": 1.0,
+          "auc": 0.6666666666666666,
+          "ba": 0.5
+        },
+        {
+          "subject": 10,
+          "n": 18,
+          "n_pos": 1,
+          "confusion": [
+            [
+              17,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tn": 17,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "auc": 0.6470588235294117,
+          "ba": 0.5
+        },
+        {
+          "subject": 11,
+          "n": 27,
+          "n_pos": 2,
+          "confusion": [
+            [
+              23,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "tn": 23,
+          "fp": 2,
+          "fn": 2,
+          "tp": 0,
+          "recall": 0.0,
+          "fpr": 0.08,
+          "auc": 0.6799999999999999,
+          "ba": 0.46
+        },
+        {
+          "subject": 12,
+          "n": 9,
+          "n_pos": 0,
+          "confusion": [
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "tn": 0,
+          "fp": 9,
+          "fn": 0,
+          "tp": 0,
+          "recall": null,
+          "fpr": 1.0,
+          "auc": null,
+          "ba": null
+        },
+        {
+          "subject": 13,
+          "n": 18,
+          "n_pos": 0,
+          "confusion": [
+            [
+              5,
+              13
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "tn": 5,
+          "fp": 13,
+          "fn": 0,
+          "tp": 0,
+          "recall": null,
+          "fpr": 0.7222222222222222,
+          "auc": null,
+          "ba": null
+        },
+        {
+          "subject": 14,
+          "n": 27,
+          "n_pos": 6,
+          "confusion": [
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "tn": 0,
+          "fp": 21,
+          "fn": 0,
+          "tp": 6,
+          "recall": 1.0,
+          "fpr": 1.0,
+          "auc": 0.6825396825396824,
+          "ba": 0.5
+        }
+      ],
+      "pooled_ba": 0.6268040211008261
+    }
+  },
+  "paired_changes": {
+    "ba_minus_F_MEAN_ba": {
+      "recovered_misses": {
+        "n": 4,
+        "sample_ids": [
+          "F30_4-1_t420",
+          "F30_4-1_t480",
+          "F30_5-2_t240",
+          "F30_14-3_t360"
+        ]
+      },
+      "new_misses": {
+        "n": 3,
+        "sample_ids": [
+          "F30_2-3_t360",
+          "F30_10-3_t540",
+          "F30_11-1_t360"
+        ]
+      },
+      "removed_false_alarms": {
+        "n": 20,
+        "sample_ids": [
+          "F30_2-2_t540",
+          "F30_2-3_t120",
+          "F30_2-3_t300",
+          "F30_3-2_t240",
+          "F30_3-2_t360",
+          "F30_10-1_t060",
+          "F30_10-1_t240",
+          "F30_10-1_t360",
+          "F30_10-1_t480",
+          "F30_10-3_t060",
+          "F30_10-3_t240",
+          "F30_10-3_t420",
+          "F30_10-3_t480",
+          "F30_11-1_t060",
+          "F30_11-1_t120",
+          "F30_11-1_t480",
+          "F30_11-2_t060",
+          "F30_13-2_t300",
+          "F30_13-2_t420",
+          "F30_13-2_t480"
+        ]
+      },
+      "new_false_alarms": {
+        "n": 15,
+        "sample_ids": [
+          "F30_4-1_t120",
+          "F30_4-1_t180",
+          "F30_4-1_t240",
+          "F30_4-1_t300",
+          "F30_4-1_t360",
+          "F30_8-1_t240",
+          "F30_8-3_t240",
+          "F30_9-2_t120",
+          "F30_13-2_t060",
+          "F30_14-1_t240",
+          "F30_14-1_t360",
+          "F30_14-1_t480",
+          "F30_14-1_t540",
+          "F30_14-2_t480",
+          "F30_14-3_t180"
+        ]
+      }
+    },
+    "ba_minus_stage1_regression_ba": {
+      "recovered_misses": {
+        "n": 7,
+        "sample_ids": [
+          "F30_6-2_t120",
+          "F30_6-2_t240",
+          "F30_6-2_t540",
+          "F30_8-3_t120",
+          "F30_8-3_t180",
+          "F30_8-3_t360",
+          "F30_8-3_t540"
+        ]
+      },
+      "new_misses": {
+        "n": 6,
+        "sample_ids": [
+          "F30_4-3_t060",
+          "F30_5-2_t060",
+          "F30_5-2_t120",
+          "F30_5-2_t180",
+          "F30_14-2_t180",
+          "F30_14-2_t360"
+        ]
+      },
+      "removed_false_alarms": {
+        "n": 34,
+        "sample_ids": [
+          "F30_4-1_t060",
+          "F30_5-1_t060",
+          "F30_5-1_t120",
+          "F30_5-1_t180",
+          "F30_5-1_t240",
+          "F30_5-1_t300",
+          "F30_5-1_t360",
+          "F30_5-1_t420",
+          "F30_5-1_t480",
+          "F30_5-1_t540",
+          "F30_9-2_t060",
+          "F30_9-2_t180",
+          "F30_12-1_t060",
+          "F30_12-1_t120",
+          "F30_12-1_t180",
+          "F30_12-1_t240",
+          "F30_12-1_t300",
+          "F30_12-1_t360",
+          "F30_12-1_t420",
+          "F30_12-1_t480",
+          "F30_12-1_t540",
+          "F30_14-1_t060",
+          "F30_14-1_t120",
+          "F30_14-1_t180",
+          "F30_14-1_t300",
+          "F30_14-1_t420",
+          "F30_14-2_t060",
+          "F30_14-2_t120",
+          "F30_14-2_t240",
+          "F30_14-2_t300",
+          "F30_14-2_t540",
+          "F30_14-3_t060",
+          "F30_14-3_t120",
+          "F30_14-3_t300"
+        ]
+      },
+      "new_false_alarms": {
+        "n": 11,
+        "sample_ids": [
+          "F30_2-2_t120",
+          "F30_2-2_t180",
+          "F30_2-3_t180",
+          "F30_6-1_t180",
+          "F30_6-2_t180",
+          "F30_7-2_t060",
+          "F30_8-1_t060",
+          "F30_8-1_t240",
+          "F30_8-3_t240",
+          "F30_11-3_t420",
+          "F30_13-2_t060"
+        ]
+      }
+    },
+    "recall_near_ba_minus_F_MEAN_ba": {
+      "recovered_misses": {
+        "n": 4,
+        "sample_ids": [
+          "F30_4-1_t420",
+          "F30_4-1_t480",
+          "F30_5-2_t240",
+          "F30_14-3_t360"
+        ]
+      },
+      "new_misses": {
+        "n": 3,
+        "sample_ids": [
+          "F30_2-3_t360",
+          "F30_10-3_t540",
+          "F30_11-1_t360"
+        ]
+      },
+      "removed_false_alarms": {
+        "n": 15,
+        "sample_ids": [
+          "F30_2-3_t120",
+          "F30_2-3_t300",
+          "F30_10-1_t060",
+          "F30_10-1_t240",
+          "F30_10-1_t360",
+          "F30_10-1_t480",
+          "F30_10-3_t060",
+          "F30_10-3_t240",
+          "F30_10-3_t420",
+          "F30_10-3_t480",
+          "F30_11-1_t060",
+          "F30_11-1_t120",
+          "F30_11-1_t480",
+          "F30_11-2_t060",
+          "F30_13-2_t300"
+        ]
+      },
+      "new_false_alarms": {
+        "n": 40,
+        "sample_ids": [
+          "F30_3-1_t060",
+          "F30_3-1_t120",
+          "F30_3-1_t180",
+          "F30_3-1_t240",
+          "F30_3-1_t300",
+          "F30_3-1_t360",
+          "F30_3-1_t420",
+          "F30_3-1_t480",
+          "F30_3-1_t540",
+          "F30_3-2_t060",
+          "F30_3-2_t120",
+          "F30_3-2_t180",
+          "F30_3-2_t300",
+          "F30_3-2_t480",
+          "F30_3-2_t540",
+          "F30_3-3_t060",
+          "F30_3-3_t120",
+          "F30_3-3_t180",
+          "F30_4-1_t120",
+          "F30_4-1_t180",
+          "F30_4-1_t240",
+          "F30_4-1_t300",
+          "F30_4-1_t360",
+          "F30_6-1_t060",
+          "F30_6-1_t120",
+          "F30_6-1_t480",
+          "F30_6-1_t540",
+          "F30_6-2_t060",
+          "F30_8-1_t240",
+          "F30_8-3_t060",
+          "F30_8-3_t240",
+          "F30_9-2_t120",
+          "F30_13-1_t060",
+          "F30_13-2_t060",
+          "F30_14-1_t240",
+          "F30_14-1_t360",
+          "F30_14-1_t480",
+          "F30_14-1_t540",
+          "F30_14-2_t480",
+          "F30_14-3_t180"
+        ]
+      }
+    },
+    "recall_near_ba_minus_stage1_regression_ba": {
+      "recovered_misses": {
+        "n": 7,
+        "sample_ids": [
+          "F30_6-2_t120",
+          "F30_6-2_t240",
+          "F30_6-2_t540",
+          "F30_8-3_t120",
+          "F30_8-3_t180",
+          "F30_8-3_t360",
+          "F30_8-3_t540"
+        ]
+      },
+      "new_misses": {
+        "n": 6,
+        "sample_ids": [
+          "F30_4-3_t060",
+          "F30_5-2_t060",
+          "F30_5-2_t120",
+          "F30_5-2_t180",
+          "F30_14-2_t180",
+          "F30_14-2_t360"
+        ]
+      },
+      "removed_false_alarms": {
+        "n": 34,
+        "sample_ids": [
+          "F30_4-1_t060",
+          "F30_5-1_t060",
+          "F30_5-1_t120",
+          "F30_5-1_t180",
+          "F30_5-1_t240",
+          "F30_5-1_t300",
+          "F30_5-1_t360",
+          "F30_5-1_t420",
+          "F30_5-1_t480",
+          "F30_5-1_t540",
+          "F30_9-2_t060",
+          "F30_9-2_t180",
+          "F30_12-1_t060",
+          "F30_12-1_t120",
+          "F30_12-1_t180",
+          "F30_12-1_t240",
+          "F30_12-1_t300",
+          "F30_12-1_t360",
+          "F30_12-1_t420",
+          "F30_12-1_t480",
+          "F30_12-1_t540",
+          "F30_14-1_t060",
+          "F30_14-1_t120",
+          "F30_14-1_t180",
+          "F30_14-1_t300",
+          "F30_14-1_t420",
+          "F30_14-2_t060",
+          "F30_14-2_t120",
+          "F30_14-2_t240",
+          "F30_14-2_t300",
+          "F30_14-2_t540",
+          "F30_14-3_t060",
+          "F30_14-3_t120",
+          "F30_14-3_t300"
+        ]
+      },
+      "new_false_alarms": {
+        "n": 41,
+        "sample_ids": [
+          "F30_2-2_t120",
+          "F30_2-2_t180",
+          "F30_2-2_t540",
+          "F30_2-3_t180",
+          "F30_3-1_t060",
+          "F30_3-1_t120",
+          "F30_3-1_t180",
+          "F30_3-1_t240",
+          "F30_3-1_t300",
+          "F30_3-1_t360",
+          "F30_3-1_t420",
+          "F30_3-1_t480",
+          "F30_3-1_t540",
+          "F30_3-2_t060",
+          "F30_3-2_t120",
+          "F30_3-2_t180",
+          "F30_3-2_t240",
+          "F30_3-2_t300",
+          "F30_3-2_t360",
+          "F30_3-2_t480",
+          "F30_3-2_t540",
+          "F30_3-3_t060",
+          "F30_3-3_t120",
+          "F30_3-3_t180",
+          "F30_6-1_t060",
+          "F30_6-1_t120",
+          "F30_6-1_t180",
+          "F30_6-1_t480",
+          "F30_6-1_t540",
+          "F30_6-2_t060",
+          "F30_6-2_t180",
+          "F30_7-2_t060",
+          "F30_8-1_t060",
+          "F30_8-1_t240",
+          "F30_8-3_t060",
+          "F30_8-3_t240",
+          "F30_11-3_t420",
+          "F30_13-1_t060",
+          "F30_13-2_t060",
+          "F30_13-2_t420",
+          "F30_13-2_t480"
+        ]
+      }
+    }
+  },
+  "original_y_vs_any_lapse": {
+    "matrix": [
+      [
+        157,
+        40
+      ],
+      [
+        1,
+        50
+      ]
+    ],
+    "rows": "original meanRT>=450ms: 0,1",
+    "columns": "any future RT>=500ms: 0,1",
+    "same_label_count": 207,
+    "any_lapse_n": 90,
+    "original_positive_n": 51,
+    "no_any_lapse_classifier_evaluated": true
+  },
+  "fit_counts": {
+    "inner": 39,
+    "outer": 13,
+    "total_started": 52,
+    "total_completed": 52
+  },
+  "wall_seconds": 13.500228299999435,
+  "protocol_sha256": "b959eb209158b5952b4589e71bf1878d3f84f86a8cb6d192f184c175ad210000",
+  "scores_sha256": "c74f4146d706d5b6e0f158e7b26281664105e67e8eab1b708dae2962ee6ca0b0",
+  "source_sha256": {
+    "early_warning_recall_20261206_run03/stage3_protocol.json": "ec5c3e96aabfaba07da0128832b2d0437e3693b69f3dc7f07d0aa89d453324a2",
+    "early_warning_recall_20261206_run03/regression/protocol.json": "c6ad0502917d388b79a6910dc635bf1210817f068c69dea24f3f4800832d2bd6",
+    "early_warning_recall_20261206_run03/regression/results.json": "8ad372464ea1e1e8d7bbe42dbbf29310b6f30a8d8e37be2764c66f3c211dff84",
+    "early_warning_recall_20261206_run03/regression/scores.npz": "f427d510dc1c01fe1f6124a99b8ec491915ad04451dc94944a6625924d7d8a54",
+    "brow_mouth_eye_forecast_20261206_run01/dataset.npz": "bebf4057516ba3d48d21e74678669d43575d2de1551dabb48ec916fc7ee4d23c",
+    "brow_mouth_eye_forecast_20261206_run01/sample_manifest.json": "4eb0aea244c8175cdddc9ad97da288aabbfba3a9add80f9bd8b0baf97896b01a",
+    "brow_mouth_eye_forecast_20261206_run01/split.json": "e449686ac2683bdb3b8fdd9052b90f54b5302490b929b5b530a6034f0c3c329d",
+    "recall_ba_20261206_run02/context_dataset.npz": "2b4e80009f01f8620798715d03384b679a8cd30871f7f43f4805465652d66d6c",
+    "recall_ba_20261206_run02/followup_scores.npz": "188d25a1cbd70f963149b7aee74e68281fb54a26d38e3b3d1de7b91e8fdefbf2",
+    "recall_ba_20261206_run02/code/run_new_candidates.py": "cc2694a6d8a029a9ba8f1daaa4220c5ed652e44578ada15b044b501077cdfd20",
+    "recall_ba_20261206_run02/code/threshold_rules.py": "7b087fe48e87c04a9420975dbe38626ae9e73e2f8a2f61be78d35d52ce801ca8",
+    "brow_mouth_eye_forecast_20261206_run01/code/evaluate_tabular.py": "f1eb26e288bd50148e696682450d1bebc88d1c7238b3dd316f8608458f19f9e1",
+    "camera_eeg_target_study_20261125_run01/s0_dev_rt_events.csv": "3907898f0f9b922a05343b93848d63c346e6da1cc63afba3b947639a2a4eccfa",
+    "early_warning_recall_20261206_run03/lapse/run_lapse_fraction.py": "aa3c319ae569a841d32b56522156b254f967a460405e23f0f0c54c4cc751a36b"
+  },
+  "verification": {
+    "original_cohort_exact": true,
+    "all_event_counts_and_means_verified": true,
+    "original_y_used_for_weights_thresholds_metrics": true,
+    "all_52_preprocessing_and_weight_sums_match_stage1": true,
+    "person_partitions_disjoint": true,
+    "inner_thresholds_only": true,
+    "no_score_fusion": true,
+    "any_lapse_used_only_for_overlap": true,
+    "policy_files_unchanged": true,
+    "npz_readback_exact": true
+  }
+}

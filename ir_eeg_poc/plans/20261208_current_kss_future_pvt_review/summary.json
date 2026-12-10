@@ -1,0 +1,48 @@
+{
+  "status": "research_and_method_plan_complete",
+  "date_local": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "new_training_runs": 0,
+  "new_combination_performance_available": false,
+  "independent_agents_used": 0,
+  "priority": "causal_KSS_availability_then_paired_KSS_F_MEAN_combination_before_additional_eye_event_teachers",
+  "historical_files_rechecked_unchanged": {
+    "kss": true,
+    "kss_review": true,
+    "features": true,
+    "normalization": true,
+    "student": true,
+    "export": true,
+    "pvt_results": true,
+    "pvt_transition_definitions": true
+  },
+  "verified_research_records": {
+    "kaida_2006": [
+      {
+        "id": "16679057",
+        "title": "Validation of the Karolinska sleepiness scale against performance and EEG variables.",
+        "doi": "10.1016/j.clinph.2006.03.011",
+        "pubYear": "2006"
+      }
+    ],
+    "doran_2001": [
+      {
+        "id": "11330205",
+        "title": "Sustained attention performance during sleep deprivation: evidence of state instability.",
+        "doi": null,
+        "pubYear": "2001"
+      }
+    ],
+    "akerstedt_2014": [
+      {
+        "id": "24750198",
+        "title": "Subjective sleepiness is a sensitive indicator of insufficient sleep and impaired waking function.",
+        "doi": "10.1111/jsr.12158",
+        "pubYear": "2014"
+      }
+    ]
+  },
+  "report": "KE_HOACH_VA_KET_LUAN.txt",
+  "evidence": "EVIDENCE.json",
+  "next_experiments_status": "proposed_not_run"
+}

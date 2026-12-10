@@ -1,0 +1,19 @@
+CẬP NHẬT THỰC HIỆN NGÀY 09/12/2026
+
+Mốc thời hạn 3–7 ngày vẫn tính từ yêu cầu ngày 08/12; đây không phải khởi động lại thời hạn.
+
+Đã thực hiện riêng phép kiểm cửa sổ camera 120 giây, cập nhật mỗi 30 giây, trên 36 phiên DROZY. Đã xuất mô hình cho thử nghiệm, nối chế độ phát lại video/PVT và viết chế độ webcam chỉ mở khi người dùng bấm bắt đầu. PVT trong demo dùng dự đoán đã lưu; chưa có suy luận PVT trực tiếp trên webcam.
+
+Kết quả kiểm mới thay đổi cách diễn giải kế hoạch: không đưa mô hình KSS chạy trượt lên thành cảnh báo liên tục đã được kiểm chứng. Mô hình mốc tại 120 giây nhận ra 14/20 phiên cao, báo ở 3/15 phiên thấp đủ dữ liệu; một phiên thấp thiếu dữ liệu. Nếu dùng mô hình đó xuyên suốt giây 120–600, 14/16 phiên thấp có ít nhất một lần báo cao. Ứng viên học cửa sổ trượt giảm số này xuống 1/16 và nhận ra 16/20 phiên cao vào ít nhất một mốc, nhưng ngay giây 120 chỉ nhận ra 4/20. Vì vậy ứng viên không đạt điều kiện bắt ít nhất 12/20 ở mốc đầu đã đặt trước.
+
+Giữ phân tích KSS tại 120 giây và dự báo PVT tương lai làm hai kết quả có mục tiêu khác nhau. Dùng bản phát lại để giải thích lúc xuất dự báo và lúc đáp án được biết. Không suy từ việc có đầu ra mỗi 30 giây thành đã xác nhận buồn ngủ thay đổi đúng theo từng phút. PVT có thời gian phản ứng và thời điểm tương ứng, nên vẫn kiểm được dự báo tương lai trên dữ liệu sẵn có.
+
+PVT trong bản demo là kho 248 khoảng: bắt 36/51 khoảng chậm, báo chậm ở 57/197 khoảng dưới ngưỡng. Bảng 235 khoảng trong kế hoạch cũ đã học lại để so các nhánh trên cùng tập dữ liệu, có kết quả 35/51 và 64/184. Không so hai bảng đó như một cải thiện mới.
+
+Phần hoàn thiện tiếp theo nếu dùng webcam là kiểm kỹ thuật camera thật: đủ mẫu, lịch 120/150/180, thời gian xử lý và tệp nhật ký. Chưa gọi đó là kiểm độ chính xác; cần người và đáp án phù hợp cho mục tiêu này. Trong lượt hiện tại chỉ kiểm khung hình đã ghi và đồng hồ/thiết bị giả lập; không tự bật camera, không yêu cầu chấm thêm nhãn mắt.
+
+Mở: D:/test_cam/MO_DEMO_CANH_BAO.cmd
+Báo cáo, cách dùng và các giới hạn: D:/test_cam/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/KET_QUA_VA_CACH_DUNG.md
+Hồ sơ kết quả: D:/test_cam/ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/summary.json
+
+Các kết quả Phong/EEG trước đây vẫn giữ nguyên trong tài liệu nghiên cứu theo phiên. Lượt hoàn thiện này không thử thầy EEG mới và không có agent độc lập tham gia. Dữ liệu nguồn và dự đoán cũ được giữ nguyên.

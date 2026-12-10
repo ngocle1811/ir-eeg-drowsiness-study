@@ -1,0 +1,279 @@
+ĐỒ ÁN CAMERA – EEG · 06/12/2026 · VÒNG 04
+EEG đã giúp camera
+đến mức nào?
+
+Đã thử xong hai hướng và phép cải tiến theo mốc đầu phiên. Chưa có phương án vừa đủ tốt, vừa chứng minh được lợi ích ổn định của EEG.
+
+248
+đoạn từ 13 người
+29 phiên ghi
+51
+đoạn phản ứng chậm
+197 đoạn còn lại
+0
+người mới được chấm
+trong vòng này
+Cách học	BA theo người	Bỏ sót	Báo nhầm
+Camera không thầy, mốc F_MEAN	70,05%	15/51	57/197
+Camera học thầy EEG	69,20%	17/51	49/197
+Camera học thầy EEG + PVT quá khứ	68,97%	18/51	49/197
+Camera học EEG đã trừ mốc đầu phiên	69,43%	15/51	61/197
+
+BA là độ chính xác cân bằng: coi trọng cả việc bắt được đoạn phản ứng chậm và không báo nhầm đoạn còn lại. Bảng dùng BA trung bình theo người; mỗi người có ảnh hưởng tương đương trong từng lớp.
+
+Điểm sáng có giới hạn: một mạng camera nhỏ học thêm EEG đã tăng BA từ 55,91% lên 60,37%. Tuy nhiên, nó vẫn bỏ sót 29/51 đoạn dương, và khoảng bất định của mức tăng còn chứa 0. Có thể báo là dấu hiệu thăm dò, chưa đủ gọi là phương pháp EEG hữu ích đã được xác nhận.
+
+Quyết định hiện tại: giữ F_MEAN đã khóa làm mốc kiểm trên người mới. Giữ các nhánh EEG làm bằng chứng nghiên cứu, chưa chọn làm bản triển khai. F_MEAN là lựa chọn đang giữ theo ưu tiên bỏ sót; nó không có BA cao nhất tuyệt đối trong mọi đối chứng.
+
+Bước tiếp theo: giải quyết dữ liệu người mới và nhãn theo thời gian; kiểm vai trò EEG trên một đích phù hợp đã đăng ký riêng. Kết quả này chưa đạt mong muốn “EEG giúp ở chất lượng đủ tốt” của đồ án.
+
+Đã hoàn thành: hai Sol thực hiện, Astra kiểm độc lập và tổng hợp. Các bảng sau tách rõ kết quả đã đo với đề xuất chưa chạy.
+KẾT QUẢ PHÁT TRIỂN · VÒNG 04
+Quy trình đang dùng và ý nghĩa “báo sớm”
+
+Hệ thống đang dự báo phản ứng PVT trung bình chậm. PVT là bài bấm nút khi thấy kích thích. Dương nghĩa là trung bình các phản ứng hợp lệ đã hoàn tất đạt từ 450 mili giây, với ít nhất ba phản ứng trong khoảng chấm.
+
+60–120 giây
+camera đã quan sát
+120–150
+khoảng cách
+150–180
+đáp án PVT
+
+Ví dụ xuất điểm ở giây 120. Khoảng chấm bắt đầu sau 30 giây và kết thúc trước giây 180. “Báo trước 30 giây” ở đây là khoảng cách đến đầu cửa sổ chấm, chưa phải báo trước một cơn ngủ 30 giây.
+
+Khi sử dụng: chỉ có camera
+Video mặt
+mắt, miệng, lông mày
+→
+10 đặc trưng gốc
+40 giá trị có ngữ cảnh
+→
+Hai bộ tính điểm
+lấy trung bình 50/50
+→
+Ngưỡng đã khóa
+phát cảnh báo
+
+F_MEAN: một bộ hồi quy logistic tính điểm từ 10 đặc trưng; một bộ ExtraTrees gồm nhiều cây quyết định dùng 40 giá trị. Ngữ cảnh gồm thay đổi so với phút đầu đã quan sát, 10 giây gần nhất và chênh lệch so với 50 giây trước đó. Phần mắt dùng mạng ảnh IR96 đã học sẵn; vòng này không học lại mạng mắt. Không đưa chuyển động đầu vào bộ dự báo này.
+
+Khi huấn luyện: hai cách thử EEG
+Hướng Sol A: thêm bài học phụ	Hướng Sol B: học điểm của thầy
+Camera học đáp án PVT, đồng thời cố dự đoán 24 đặc trưng EEG của khoảng tương lai. EEG tương lai chỉ là đáp án phụ khi học; bỏ đầu ra phụ khi sử dụng.	Thầy xem EEG trong 30 giây vừa qua, hoặc EEG cộng PVT đã hoàn tất trong 60 giây vừa qua. Trò camera học 70% đáp án thật và 30% điểm thầy.
+
+Ba con số khác nhau: 30% là mức nghe thầy khi học; 50/50 là cách ghép hai bộ tính điểm camera; 450 ms là mốc định nghĩa phản ứng chậm. Chúng không phải cùng một “ngưỡng”.
+
+Mỗi lượt giữ nguyên một người ngoài để chấm. Trong phần còn lại, chia theo người để chọn ngưỡng. Khi tạo lời dạy cho người A, thầy cũng chưa từng học người A. EEG, PVT tương lai và cờ thiếu EEG không đi vào đầu vào trò khi chạy.
+
+Căn cứ phương pháp: Lopez-Paz và cộng sự (2016) về học từ thông tin chỉ có lúc huấn luyện; Karlsson và cộng sự (2022) về dùng chuỗi thông tin muộn khi học. Các bài không bảo đảm cấu hình EEG–camera của đồ án sẽ tăng chất lượng.
+
+KẾT QUẢ PHÁT TRIỂN · VÒNG 04
+Thầy EEG và thầy EEG + PVT: kết quả chính
+
+Các dòng dưới giữ cùng trò camera và cùng cách ghép 50/50 với bộ cây. Chỉ thay cách dạy. Mọi dòng chấm cùng 248 đoạn, bằng ngưỡng chọn trong phần học.
+
+Cách học	BA theo người	Bỏ sót	Báo nhầm
+Không thầy — F_MEAN	70,05%	15/51	57/197
+Làm mềm nhãn, không có EEG	70,59%	16/51	56/197
+Thầy EEG	69,20%	17/51	49/197
+Thầy PVT quá khứ	68,90%	17/51	52/197
+Thầy EEG + PVT quá khứ	68,97%	18/51	49/197
+Thầy điện mắt EOG + PVT	69,67%	16/51	52/197
+Thầy EEG sau trừ mốc	69,43%	15/51	61/197
+Thầy EEG sau trừ mốc, đã xáo	71,41%	14/51	57/197
+Thầy EEG + PVT sau trừ mốc	68,47%	15/51	58/197
+
+Làm mềm nhãn nghĩa là giảm mức chắc chắn của đáp án khi học, không bổ sung EEG. Xáo EEG nghĩa là ghép lại tín hiệu giữa những người trong phần học để phá quan hệ đúng người/đúng đoạn, nhưng giữ thứ tự buổi. Đây là đối chứng xem cải thiện có thực sự cần thông tin EEG đúng hay không. EOG là tín hiệu điện do mắt; so với EOG giúp kiểm khả năng lợi ích chỉ đến từ mắt.
+
+Điểm khá chưa đồng nghĩa EEG đã giúp
+
+Bản EEG 69,20% giảm ròng 8 báo nhầm so với F_MEAN, nhưng thêm 2 bỏ sót: một ở người 9 và một ở người 11. Nó không cứu được đoạn dương nào mà F_MEAN bỏ sót. Vì ưu tiên của bạn là giảm bỏ sót, đổi chác này chưa thuận lợi.
+
+Bản EEG trừ mốc đạt 69,43%, giữ 15 bỏ sót nhưng tăng 4 báo nhầm. Bản xáo đạt 71,41% không chứng minh EEG thật có ích. Bản làm mềm đạt 70,59% nhưng thêm một bỏ sót so với F_MEAN; vì vậy không lấy riêng BA cao hơn để tự động đổi mốc.
+
+Thầy kết hợp chưa khai thác tốt EEG. So EEG + PVT với chỉ PVT, BA tăng rất nhỏ: +0,07 điểm; khoảng 95%: -1,29 đến +1,07. Đồng thời thêm một bỏ sót. Chưa quy được lợi ích cho phần EEG.
+
+Ngưỡng phụ ưu tiên bắt đoạn dương cũng đã chấm toàn bộ. Không nhánh EEG nào qua tiêu chí đã đăng ký. Bảng đầy đủ của cả hai cách chọn ngưỡng nằm ở phụ lục.
+
+KẾT QUẢ PHÁT TRIỂN · VÒNG 04
+Học phụ EEG: có dấu hiệu, chất lượng còn thấp
+
+Hướng này dùng mạng nhỏ gồm 40 đầu vào, hai lớp 16 và 8 nút, rồi xuất điểm. Mọi bản có cùng cách khởi tạo và ngân sách học. Đối chứng đúng là mạng này không EEG, không phải chỉ so với F_MEAN khác cấu trúc.
+
+Cách học	BA theo người	Bỏ sót	Báo nhầm
+Mạng nhỏ học đáp án thật	55,91%	30/51	22/197
+Mạng nhỏ làm mềm nhãn	49,20%	30/51	56/197
+Học thêm EEG tương lai	55,23%	34/51	29/197
+Học thêm EOG tương lai	56,70%	29/51	43/197
+Học thêm EEG tương lai đã xáo	56,16%	28/51	25/197
+Học thêm EEG tương lai sau trừ mốc	60,37%	29/51	28/197
+Học thêm EEG sau trừ mốc, đã xáo	56,73%	31/51	34/197
+Học thêm EOG tương lai sau trừ mốc	58,01%	30/51	38/197
+Vì sao đã thử trừ mốc đầu phiên?
+
+Trước phép này, phần biến thiên công suất EEG giữa người chiếm khoảng 83% tổng biến thiên. Dùng mức EEG hiện tại trừ mức ở giây 30–60 của cùng phiên làm tỷ lệ này còn khoảng 31–33%. Đây là lý do thử tín hiệu “thay đổi so với chính mình”. Mốc đầu phiên không được giả định là tỉnh táo.
+
+Kết quả: EEG đã trừ mốc tăng 4,46 điểm BA so với mạng không thầy. Nó cứu được 9 đoạn dương nhưng lại bỏ sót mới 8 đoạn khác, nên chỉ giảm ròng một bỏ sót. Người 5 được cứu 5 đoạn; người 7 mất 5 đoạn. Lợi ích chưa đồng đều.
+
+Sai số dự đoán EEG trên người giữ ngoài vẫn là 1,48, trong khi chỉ đoán trung bình của phần học có sai số 1,13. Đây là sai số bình phương trên thang đã chuẩn hóa; thấp hơn tốt hơn. Mạng chưa học được tín hiệu EEG tổng quát đủ tốt.
+
+Tiêu chí đã khóa yêu cầu BA ít nhất 65%, bỏ sót tối đa 18/51 và còn phải hơn đối chứng. Nhánh này đạt 60,37%, bỏ sót 29/51 nên dừng ở mức thăm dò. Ở ngưỡng phụ, BA 57,90% và bỏ sót 22/51: đổi ngưỡng cũng chưa giải quyết được.
+
+243 đoạn có EEG tương lai; năm đoạn thiếu vẫn được học bằng đáp án PVT và vẫn tính khi chấm. Trừ mốc có thể xóa cả khác biệt sinh lý thật, không chỉ nhiễu. Bộ EEG24 dùng sáu dải công suất ở Cz/C3/C4/Pz, bỏ Fz; như vậy vẫn chưa bảo đảm loại sạch tín hiệu do mắt.
+
+KẾT QUẢ PHÁT TRIỂN · VÒNG 04
+Astra tổng hợp: nguyên nhân và quyết định
+
+Mỗi chấm là chênh lệch đã đo; đoạn ngang là khoảng 95% khi lấy mẫu lại nguyên người 2.000 lần. Đường dọc 0 nghĩa là không cải thiện. Khoảng này chỉ mô tả các dự đoán đã có; không tính hết việc thử nhiều mô hình trên cùng dữ liệu.
+
+Điều đã đo được
+
+1. Bản thân thầy còn yếu với đích tương lai. Thầy EEG đạt BA 56,10%, PVT đạt 62,34%, EEG + PVT đạt 62,10%. Sai số xác suất Brier — trung bình bình phương xác suất trừ đáp án 0/1 — lần lượt khoảng 0,259; 0,179; 0,199. Thêm EEG chưa thắng lịch sử PVT.
+
+2. Trò khó học phần EEG. Sai số đầu phụ còn thua cách đoán trung bình phần học. Trừ mốc giúp một số kết quả, nhưng chưa đủ nâng chất lượng hay làm lợi ích đồng đều theo người.
+
+3. Dữ liệu phát triển nhỏ và đã dùng nhiều lần. Có 13 người, trong đó chỉ 11 có đoạn dương. Các đoạn của một người có liên quan với nhau. Chia người trong từng lượt ngăn học trực tiếp đáp án người kiểm, nhưng không biến cả bộ thành một phép xác nhận độc lập mới.
+
+Giả thuyết hợp lý, chưa phải kết luận cơ chế
+
+EEG có thể thể hiện trạng thái chậm thay đổi nhưng không dự báo được từng dao động PVT sau 30 giây bằng bộ đặc trưng này. Việc camera nhìn thấy mắt/miệng cũng không có nghĩa nó suy ra được mọi thành phần EEG. Nghiên cứu EEG trước kích thích của Tramonti Fantozzi và cộng sự (2022) có liên hệ với suy giảm sau thiếu ngủ, nhưng chưa tìm được đặc trưng dự đoán từng lượt phản ứng; do đó không thể lấy bài đó làm bảo đảm cho mục tiêu hiện tại.
+
+Quyết định: dừng thêm biến thể trên nhóm cũ ở vòng này. Giữ mốc camera; tiếp tục hướng EEG bằng việc xác định đúng đích và dữ liệu có thể xác nhận. Không chạy thêm hai lần khởi tạo ngẫu nhiên đã dự kiến vì không nhánh nào qua vòng sàng lọc.
+KẾT QUẢ PHÁT TRIỂN · VÒNG 04
+Kế hoạch tiếp theo cho đồ án EEG
+
+Giữ riêng hai câu hỏi: “EEG giúp nhận biết trạng thái nào?” và “camera có báo trước đúng lúc không?”. Mỗi câu hỏi cần đáp án và phép kiểm riêng.
+
+Hướng ưu tiên	Việc làm và điều kiện đi tiếp
+1. EEG và KSS theo phiên
+Sol B phụ trách	KSS là mức buồn ngủ người tham gia tự báo. Tận dụng dự đoán Phong đã lưu; giữ camera không thầy, làm mềm, thầy camera và thầy camera + EEG. Kết quả so công bằng hiện đều 86,875%; phép bỏ EEG của quy trình Phong chỉ đổi phiên 9-2. Chỉ mở phép xác nhận mới khi có người ngoài và đủ đối chứng EEG xáo/EOG. Không cần chạy lại lưới cũ.
+2. EEG quanh sự kiện
+Sol A phụ trách	Kiểm khả năng đặt mốc sự kiện từ dữ liệu đã ghi. Cần người chấm hành vi độc lập, chưa xem EEG hoặc dự đoán máy; đối chiếu EEG riêng sau khi khóa nhãn. Dữ liệu O2 cũ tập trung vào rất ít người nên chỉ đủ kiểm cách chấm. Nếu EEG có thông tin bổ sung và mốc đáng tin, mới đăng ký phép học mới.
+3. Cảnh báo trước sự kiện
+Astra duyệt sau hai hướng	Cần biết lúc nhắm kéo dài bắt đầu và có đủ thời gian âm được chấm. Thử một mốc chính 10 giây đã khóa; đo số sự kiện bắt được, số giây báo trước và báo nhầm mỗi giờ. Giữ báo nguy cơ sớm và báo nhắm kéo dài đang diễn ra thành hai đầu ra riêng.
+
+Hướng 1 cho phép theo đuổi chất lượng tuyệt đối khá ngay cả khi không là mô hình tốt nhất, nhưng vẫn phải hơn cùng trò không EEG mới chứng minh lợi ích EEG. Hiệu quả Phong 89,375% so với 86,875% trong phép bỏ nguồn là tín hiệu hẹp: chỉ một phiên thay đổi, khoảng bất định chạm 0. Các số đó là KSS theo phiên, không được đưa chung vào bảng PVT tương lai.
+
+Hướng 2 là kiểm giá trị thông tin và chất lượng nhãn; nó chưa chứng minh truyền kiến thức. Nếu nhãn được tạo từ EEG rồi mô hình EEG được chấm lại trên chính nhãn ấy, kết quả không còn là kiểm độc lập. Cần giữ rõ nguồn nhãn và ca bất đồng.
+
+Makowski và cộng sự (2024) dự báo dấu hiệu nhắm liên tục ít nhất một giây trong 10 giây tới. Đây là mốc nghiên cứu tham khảo cho nhãn hành vi, không phải thời gian an toàn chung hay xác nhận ngủ bằng EEG. Không dùng KSS hoặc PVT thay cho mốc khởi phát.
+
+Trạng thái: hai Sol đã hoàn tất các phép thử vòng 04; Sol B đã phản biện các hướng trên. Các hướng tiếp theo ở trang này chưa huấn luyện. Cần dữ liệu/nhãn phù hợp trước khi phân công thực nghiệm tiếp; mọi kết quả đã có được giữ nguyên để tránh lặp lại.
+
+KẾT QUẢ PHÁT TRIỂN · VÒNG 04
+Thử trên người mới: tốt thì sao, chưa tốt thì sao?
+
+Điều kiện mở phép kiểm: người chưa tham gia chọn mô hình trong dự án; có video đúng kiểu đầu vào, PVT từng phản ứng và đồng hồ đồng bộ. Khóa mô hình, cách trích đặc trưng, ngưỡng, xử lý mất tín hiệu và tiêu chí trước khi ghép đáp án. Tất cả người DROZY 1–14 đã có lịch sử sử dụng; không còn ai là người kiểm mới nguyên vẹn.
+
+Kết quả trên người mới	Hành động sau đó
+Chất lượng đạt và EEG có lợi riêng	Giữ nguyên bản đã khóa, xác nhận ở nhóm/điều kiện khác. Sau đó đo toàn bộ quy trình trên phần cứng. Với thầy EEG + PVT, yêu cầu so thêm bản bỏ EEG để biết phần tăng có đến từ EEG không.
+Cả có thầy lẫn không thầy cùng giảm	Kiểm nhìn rõ mắt, ánh sáng, đồng hồ và cách trích. Sửa lỗi được chứng minh. Nếu dùng lô này để chọn lại cấu hình/ngưỡng, gọi nó là dữ liệu phát triển và để dành lô mới khác cho xác nhận.
+Thầy tốt nhưng trò không hưởng lợi	Kiểm phần thông tin thầy có thể quan sát qua camera. Chỉ thử một thay đổi truyền kiến thức có giả thuyết rõ, giữ đối chứng làm mềm và EEG xáo. Không tăng mức nghe thầy chỉ để tìm điểm đẹp.
+Thầy vẫn yếu hoặc chỉ PVT có ích	Ưu tiên đích EEG phù hợp hơn, cách đo/nhãn hoặc dữ liệu bổ sung. Giữ mô hình camera thực dụng. Nếu EEG + PVT không hơn PVT, báo đúng rằng EEG chưa có đóng góp đã chứng minh.
+EEG có dấu hiệu giúp nhưng chất lượng thấp	Giữ làm kết quả thăm dò; bổ sung dữ liệu trước khi chuyển sang tối ưu bo mạch. Khoảng bất định rộng cũng cần nhiều người hơn, không chỉ nhiều đoạn của cùng người.
+Hiện thiếu dữ liệu gì?
+
+UTA: nhãn cả video không đủ chấm PVT tương lai. Potsdam: có tín hiệu mắt dẫn xuất; chưa xác minh được video mặt gốc và từng phản ứng phù hợp. EPOC: danh mục có 97 bản EEG/PVT, không có video; chưa rõ ánh xạ điện cực và vài điểm đồng bộ. Đã kiểm mô tả dữ liệu, chưa tải EEG thô và chưa chấm mô hình trên đó. UL-DD: cần duyệt, phù hợp xem xét bài KSS riêng khi được cấp. Xem Potsdam, EPOC, UL-DD.
+
+Phần cứng đứng sau chất lượng
+
+Đã có bộ chấm camera đóng gói và 12 nhóm kiểm kỹ thuật đạt. Phần tính điểm cuối trên CPU máy này mất khoảng 7,27–8,46 ms/mẫu tùy bản; chưa gồm đọc video, tìm mặt, mạng mắt và chưa đo trên bo mạch. Sau khi chất lượng đạt, đo toàn bộ độ trễ, bộ nhớ, điện năng và số khung bị bỏ.
+
+KẾT QUẢ PHÁT TRIỂN · VÒNG 04
+Cách dùng kết quả trong báo cáo đồ án
+
+Kết luận có thể viết: đã xây dựng và kiểm hai cách dùng EEG chỉ trong huấn luyện để tạo mô hình chạy bằng camera. Các nhánh có EEG đạt khoảng 69% BA theo người ở bài PVT tương lai, nhưng chưa cho thấy lợi ích ổn định hơn đối chứng. Học phụ EEG sau trừ mốc có dấu hiệu tăng trên mạng nhỏ, chất lượng tuyệt đối chưa đạt. Khả năng EEG giúp thực tế còn cần phép kiểm khác được khóa trước và người mới.
+
+Mạch trình bày đề xuất
+Nhu cầu: bắt được nguy cơ sớm bằng camera, ưu tiên giảm bỏ sót.
+Phân biệt ba đáp án: tự báo KSS, phản ứng PVT và sự kiện nhắm/ngủ; giải thích vì sao không đổi lẫn.
+Lịch sử thử nghiệm và mốc camera có mắt/miệng/lông mày; chọn F_MEAN làm mốc đang giữ.
+Hai phương pháp EEG, đối chứng và cách chia người; trình bày cả kết quả âm.
+Phân tích thầy yếu, khó truyền thông tin và giới hạn dữ liệu; tách điều đo được với giả thuyết.
+Kế hoạch xác nhận trên người mới và phần cứng, có điều kiện đi tiếp rõ ràng.
+Đã kiểm gì để tin bảng số?
+
+Kiểm độc lập 46 nhánh, 92 điểm vận hành, 1.196 lần chọn ngưỡng, 5.148 đối chiếu người nhận lời dạy và 104 phạm vi học mạng. Tính lại điểm từ dự đoán đã lưu, kiểm nguồn gốc mục tiêu thầy, mã kiểm tệp, cùng mẫu và cùng đối chứng. Không học lại mô hình để tạo báo cáo.
+
+BA theo người = trung bình của tỷ lệ bắt dương ở 11 người có dương và tỷ lệ nhận đúng âm ở 13 người có âm. Ví dụ F_MEAN có hai tỷ lệ 68,45% và 71,66%, cho BA 70,05%. Nếu gộp toàn bộ đoạn trước khi tính, BA là 70,83%. Hai cách cân trọng số khác nhau nên số khác nhau.
+
+Tiêu chí sàng lọc vòng này là lựa chọn dự án: BA ≥65%, tỷ lệ báo nhầm theo người ≤45%, bỏ sót ≤18/51; thêm điều kiện cải thiện đúng cặp và đối chứng EEG. Không phải chuẩn học thuật chung. Trước phép xác nhận ngoài, chọn một mục tiêu chính: tăng BA ít nhất 2 điểm mà không giảm tỷ lệ bắt, hoặc tăng tỷ lệ bắt ít nhất 5 điểm mà BA không giảm; không chọn cái đẹp hơn sau khi xem kết quả.
+
+Tệp gốc để tra cứu
+
+final_analysis.json: bảng điểm, chênh lệch, khoảng bất định và kiểm độc lập.
+KE_HOACH_NGUOI_MOI.txt: quy trình người mới và điều kiện dừng.
+research/sources.json: 14 nguồn học thuật/dữ liệu, giới hạn từng nguồn.
+external/DOC_TRUOC.txt: cách chạy bộ chấm đã khóa.
+research/NEXT_STEP_REVIEW.txt: phản biện của Sol B.
+
+Giới hạn cuối cùng: chưa có phép chấm người ngoài độc lập trong vòng 04. Không dùng “đã chạy được bằng camera” hoặc “EEG có BA khá” thay cho bằng chứng EEG cải thiện độ đúng. Cũng không dùng kết quả âm ở một giao thức để kết luận EEG vô ích trong mọi bài toán.
+PHỤ LỤC KIỂM CHỨNG
+Toàn bộ bảng điểm · 1/2
+
+Đủ 46 nhánh, gồm đối chứng và thầy chấm trực tiếp. Mỗi dòng có hai chính sách ngưỡng được đặt trước; cả hai chọn ngưỡng chỉ trong phần học. Mọi BA ở bảng là theo người.
+
+Mã nhánh trong tệp	BA chính	FN	FP	BA phụ	FN	FP
+A_HARD	55,91%	30	22	60,04%	27	34
+A_SMOOTH30	49,20%	30	56	47,31%	14	105
+A_FUTURE_EEG24	55,23%	34	29	51,97%	33	44
+A_FUTURE_EOG17	56,70%	29	43	56,18%	24	63
+A_FUTURE_EEG24_SHUFFLED	56,16%	28	25	55,48%	23	42
+B_SMOOTH30	65,03%	23	57	67,46%	17	70
+B_EEG24	65,13%	21	65	60,14%	20	85
+B_PVT4	67,51%	20	59	65,90%	16	78
+B_PVT4_EEG24	67,91%	19	63	67,92%	17	67
+B_PVT4_EOG17	68,65%	18	62	67,79%	16	71
+B_PVT4_EEG24_SHUFFLED	65,62%	24	49	61,41%	22	70
+T_EEG24	56,10%	37	46	59,35%	30	55
+T_PVT4	62,34%	15	44	63,20%	11	56
+T_PVT4_EEG24	62,10%	22	26	63,06%	20	26
+T_PVT4_EOG17	61,81%	14	66	63,72%	11	83
+T_PVT4_EEG24_SHUFFLED	55,31%	30	18	56,54%	25	46
+C_weighted	68,23%	19	63	67,62%	18	68
+C_tree	64,45%	16	55	60,81%	16	65
+F_MEAN	70,05%	15	57	68,65%	15	62
+B_SMOOTH30_FUSED	70,59%	16	56	67,97%	15	66
+B_EEG24_FUSED	69,20%	17	49	69,69%	15	60
+B_PVT4_FUSED	68,90%	17	52	68,73%	14	66
+B_PVT4_EEG24_FUSED	68,97%	18	49	68,33%	15	65
+
+FN: số bỏ sót trên 51 đoạn dương. FP: số báo nhầm trên 197 đoạn âm.
+A_: mạng nhỏ học phụ. B_: trò logistic học thầy. T_: bản thân thầy, cần EEG/PVT khi chấm, không phải trò camera triển khai.
+FUSED: ghép điểm trò 50/50 với cây camera. DELTA: trừ EEG/EOG mốc giây 30–60 cùng phiên. SHUFFLED: tín hiệu đã xáo trong phần học. SMOOTH30: làm mềm nhãn với mức 30%.
+Chính (ba): chọn ngưỡng tốt nhất về BA. Phụ (recall_near_ba): ưu tiên tỷ lệ bắt trong các ngưỡng có BA cách mức tốt nhất không quá 2 điểm ở phần học. Nó không bảo đảm giữ BA trên người kiểm.
+
+PHỤ LỤC KIỂM CHỨNG
+Toàn bộ bảng điểm · 2/2
+
+Đủ 46 nhánh, gồm đối chứng và thầy chấm trực tiếp. Mỗi dòng có hai chính sách ngưỡng được đặt trước; cả hai chọn ngưỡng chỉ trong phần học. Mọi BA ở bảng là theo người.
+
+Mã nhánh trong tệp	BA chính	FN	FP	BA phụ	FN	FP
+B_PVT4_EOG17_FUSED	69,67%	16	52	67,07%	15	62
+B_PVT4_EEG24_SHUFFLED_FUSED	66,00%	18	44	69,02%	15	55
+T_EEG24_SHUFFLED	53,77%	35	34	57,48%	29	78
+B_EEG24_SHUFFLED	63,31%	24	58	65,83%	20	66
+B_EEG24_SHUFFLED_FUSED	68,22%	17	54	66,44%	15	68
+A_FUTURE_EEG24_DELTA	60,37%	29	28	57,90%	22	56
+A_FUTURE_EEG24_DELTA_SHUFFLED	56,73%	31	34	51,55%	20	63
+A_FUTURE_EOG17_DELTA	58,01%	30	38	50,96%	21	90
+T_EEG24_DELTA	55,70%	24	110	52,44%	21	129
+B_EEG24_DELTA	64,41%	20	72	64,95%	17	83
+T_EEG24_DELTA_SHUFFLED	54,11%	23	78	50,15%	18	118
+B_EEG24_DELTA_SHUFFLED	66,11%	22	56	65,39%	22	59
+T_PVT4_EEG24_DELTA	49,90%	20	60	51,91%	12	101
+B_PVT4_EEG24_DELTA	65,22%	19	71	63,65%	18	79
+T_PVT4_EEG24_DELTA_SHUFFLED	64,22%	23	28	59,65%	20	46
+B_PVT4_EEG24_DELTA_SHUFFLED	66,67%	21	55	64,68%	20	66
+T_PVT4_EOG17_DELTA	58,57%	23	44	62,71%	15	59
+B_PVT4_EOG17_DELTA	63,63%	19	63	67,50%	17	70
+B_EEG24_DELTA_FUSED	69,43%	15	61	66,83%	15	71
+B_EEG24_DELTA_SHUFFLED_FUSED	71,41%	14	57	64,36%	14	80
+B_PVT4_EEG24_DELTA_FUSED	68,47%	15	58	68,20%	14	69
+B_PVT4_EEG24_DELTA_SHUFFLED_FUSED	69,37%	16	52	69,33%	14	64
+B_PVT4_EOG17_DELTA_FUSED	68,67%	15	57	67,03%	14	73
+
+FN: số bỏ sót trên 51 đoạn dương. FP: số báo nhầm trên 197 đoạn âm.
+A_: mạng nhỏ học phụ. B_: trò logistic học thầy. T_: bản thân thầy, cần EEG/PVT khi chấm, không phải trò camera triển khai.
+FUSED: ghép điểm trò 50/50 với cây camera. DELTA: trừ EEG/EOG mốc giây 30–60 cùng phiên. SHUFFLED: tín hiệu đã xáo trong phần học. SMOOTH30: làm mềm nhãn với mức 30%.
+Chính (ba): chọn ngưỡng tốt nhất về BA. Phụ (recall_near_ba): ưu tiên tỷ lệ bắt trong các ngưỡng có BA cách mức tốt nhất không quá 2 điểm ở phần học. Nó không bảo đảm giữ BA trên người kiểm.

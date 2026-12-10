@@ -1,0 +1,21 @@
+{
+  "status": "locked_before_fit",
+  "sources": "all latest completed O labels plus separately interpreted notes",
+  "targets": [
+    "O>=1 in a labeled future5s interval",
+    "O2 in a labeled future5s interval",
+    "visible drowsiness impression in a reviewed future note scope"
+  ],
+  "leads_seconds": [
+    30,
+    60
+  ],
+  "history_seconds": 120,
+  "person1": "excluded",
+  "practice_person5": "excluded",
+  "previous_flags": "preserved; forecast_training_eligible=false was a collection/export status, not proof of future inputs. These are new explicit exploratory pairs.",
+  "causality": "feature_end=t<=target_start-lead; O means visible signs, not confirmed sleep or precise event onset",
+  "notes": "weak assistant interpretation of verbatim user notes; mixed scopes excluded; never promoted to O or confirmed events",
+  "selection": "sparse targeted observations, not a random population sample",
+  "evaluation": "outer whole-person; inner3 person groups; fixed recipes; exploratory reuse of development people"
+}

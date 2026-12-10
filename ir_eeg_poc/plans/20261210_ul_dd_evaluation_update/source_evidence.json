@@ -1,0 +1,217 @@
+{
+  "client_date": "2026-12-10",
+  "timezone": "Asia/Bangkok",
+  "scope": "Narrow the UL-DD documentation to one selected thesis improvement, minimal necessary comparators and a fair Massoz comparison; no training or dataset scoring.",
+  "protected_sources": [
+    {
+      "path": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/KET_QUA_VA_CACH_DUNG.md",
+      "sha256": "74b5e5917b8cf9f7097d1a8c92cae9b6b59e5182468e98e4df295da019eeb681",
+      "bytes": 12557
+    },
+    {
+      "path": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/exports/frozen120.json",
+      "sha256": "f0e3a1e6a5e91907afdc15d31931dafdebcd34696bf96f0a0b104dc9c0a7affe",
+      "bytes": 2646
+    },
+    {
+      "path": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/exports/rolling120.json",
+      "sha256": "4e5fffea0ae89075ca5568b443e0f7dd4c32d3f534a7594ffa59ef8ee4f1bc69",
+      "bytes": 9126
+    },
+    {
+      "path": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/quality_specification.json",
+      "sha256": "e8dfb6e1b4de8b5a5a1082928bc1525d0ac7b85c404a6a6bd9cb5119e159cedc",
+      "bytes": 326
+    },
+    {
+      "path": "ir_eeg_poc/outputs/kss_stability_20261208_run03/KET_QUA_VA_HUONG_TIEP.txt",
+      "sha256": "5ba9a31fe984e4f3b47350e8f2a35e582ecef904600c44f5db7e38bd26cc667f",
+      "bytes": 13540
+    },
+    {
+      "path": "ir_eeg_poc/outputs/kss_short_eeg_20261209_run01/KET_QUA_VA_GIAI_PHAP.txt",
+      "sha256": "35edca8d4cb8eec3d587ff54388c18326fb311f00d86e426c0ead8146096e74a",
+      "bytes": 13733
+    },
+    {
+      "path": "ir_eeg_poc/outputs/phong_long_context_20261209_side01/BAO_CAO_KET_QUA.md",
+      "sha256": "08b57b7a64f448daba7b34e5f52ed8d8393d4221d74e8955b133494c4cb7930c",
+      "bytes": 10934
+    },
+    {
+      "path": "ir_eeg_poc/outputs/phong_long_context_20261209_side01/KET_LUAN_DE_XUAT.md",
+      "sha256": "e9540d71abefe477bf1bef72782cdf10953deb7709df8971a5b9b51b5f36ba26",
+      "bytes": 8800
+    },
+    {
+      "path": "ir_eeg_poc/outputs/phong_long_context_20261209_side01/protocol.json",
+      "sha256": "cc6d2fefc0623693331e9d08f0cfc1372ab73475ac59549da304f70c9f54a277",
+      "bytes": 1800
+    },
+    {
+      "path": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/BAO_CAO_CAN_CU.md",
+      "sha256": "99bf94d0219c663874187f9f356edf77b2d9fe67ecb6890c12af6b8cd46e088c",
+      "bytes": 36201
+    },
+    {
+      "path": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/main/protocol.json",
+      "sha256": "6fb0de5e10dd2ad74ddccf5b05effb7cfc263c225b45c617b79d0a6afa513cd3",
+      "bytes": 19452
+    },
+    {
+      "path": "ir_eeg_poc/outputs/forecast120_research_20261209_run01/BAO_CAO_KIEM_CHUNG.txt",
+      "sha256": "1a1a5635318e3b7a53f5a0a67bf7480e74fd9dced8a700c3a440988e3b593b70",
+      "bytes": 22815
+    },
+    {
+      "path": "ir_eeg_poc/outputs/forecast120_label_rescue_20261209_run02/BAO_CAO_KET_QUA.md",
+      "sha256": "fdc7cc8a1fe1fbaf4418de2d105d75d987276dc1ace4e5336a034d699b8f42cf",
+      "bytes": 34336
+    },
+    {
+      "path": "ir_eeg_poc/outputs/kss_future_combination_20261208_run01/KET_QUA_VA_HUONG_TIEP.txt",
+      "sha256": "9973ed8be592343946a399569bb12e3fa35ab89b03ad4e3f3aa99b13f7935ac8",
+      "bytes": 15066
+    },
+    {
+      "path": "ir_eeg_poc/outputs/new_people_validation_20261205/models/model_registry.json",
+      "sha256": "197ec03cbcba18fadfb950add278b1fdf1f307ea56d91e30e4daf6bb435fc3de",
+      "bytes": 3291
+    },
+    {
+      "path": "ir_eeg_poc/plans/20261205_new_people_validation/protocol_draft.json",
+      "sha256": "81421d06e757089dff5f9bce2d72709369ddc5361174c88fd62bcd096a733776",
+      "bytes": 2214
+    },
+    {
+      "path": "ir_eeg_poc/tools/forecast36_diagnosis/engine.py",
+      "sha256": "1a89351de87706bbd139a12247f4502755eb62fbaf9c76cd842bc92df98f244c",
+      "bytes": 15359
+    }
+  ],
+  "preservation_scope": "The listed source reports, protocols, code and existing exported models; historical PLAN.txt receives only a navigation notice.",
+  "public_source_snapshot": "public_source_snapshot.json",
+  "training_executed": false,
+  "ul_dd_inference_executed": false,
+  "ul_dd_scoring_executed": false,
+  "authorized_ul_dd_package_inspected": false,
+  "validation_status": "passed_document_and_source_checks_after_scope_narrowing",
+  "validation": {
+    "status": "passed",
+    "json_files_parsed": 3,
+    "local_links_checked": 13,
+    "protected_sources_unchanged": 17,
+    "document_scope_checks": {
+      "schema_v3": true,
+      "protocol_unlocked": true,
+      "selection_still_pending": true,
+      "one_improvement_scope": true,
+      "minimal_roles_unassigned": true,
+      "all_endpoints_disabled": true,
+      "no_training_or_inference": true,
+      "KSS_not_primary": true,
+      "KSS_future_not_trained_or_scheduled": true,
+      "O_future_distinct": true,
+      "no_KSS_fallback": true,
+      "no_new_data_selection": true,
+      "historical_models_not_scheduled": true,
+      "exact_PVT_interval": true,
+      "PVT_rules_preserved": true,
+      "package_not_claimed_inspected": true,
+      "public_snapshot_not_claimed_new_inspection": true,
+      "execution_outputs_absent": true,
+      "historical_notice_updated": true,
+      "historical_PLAN_body_preserved": true
+    },
+    "future_execution_outputs_present": false,
+    "no_project_training_or_inference_modules_imported": true,
+    "plan_lines": 160,
+    "scope_note": "Documentation consistency, references and source preservation only; no model-quality validation on UL-DD.",
+    "errors": []
+  },
+  "clarification": "One main improvement remains unselected. KSS state, O future and untrained future KSS are distinct and no longer scheduled by default. A PVT forecast requires matching PVT labels for external validation.",
+  "schema_version": 2,
+  "previous_revision_validation": {
+    "status": "historical_validation_before_scope_narrowing",
+    "results": {
+      "status": "passed",
+      "json_files_parsed": 3,
+      "local_links_checked": 24,
+      "protected_sources_unchanged": 17,
+      "existing_kss_export_configs_checked": 2,
+      "pvt_source_arms_checked": 6,
+      "future_execution_outputs_present": false,
+      "no_project_training_or_inference_modules_imported": true,
+      "plan_lines": 250,
+      "scope_note": "Checks validate the written plan, source references and preservation; they do not validate any UL-DD model performance.",
+      "errors": [],
+      "O_future_vs_KSS_future_status_checked": true
+    }
+  },
+  "revision": {
+    "client_date": "2026-12-10",
+    "reason": "User clarified that only one worthwhile improvement should enter the thesis and new-data evaluation; earlier broad KSS/Phong/multiple-future-endpoint plan exceeded that scope.",
+    "superseded_default_comparisons": [
+      "K1 vs K0",
+      "K2 vs K1",
+      "K3 vs K2",
+      "all conditional PVT/O/eye branches as an evaluation menu"
+    ],
+    "selected_method": null,
+    "selection_pending": true,
+    "files_before": [
+      {
+        "path": "ir_eeg_poc/plans/20261210_ul_dd_evaluation_update/KE_HOACH_DANH_GIA_UL_DD.md",
+        "sha256": "9e13504ded6a78105d090bf5bbb461a68f6610f88b6bd132c34d43cc6f72ca70"
+      },
+      {
+        "path": "ir_eeg_poc/plans/20261210_ul_dd_evaluation_update/protocol_draft.json",
+        "sha256": "52f53d1ebec181c4cc3046ac2e493b0dc8e470913194bf7c54befd09ea173b7b"
+      },
+      {
+        "path": "ir_eeg_poc/plans/20261210_ul_dd_evaluation_update/source_evidence.json",
+        "sha256": "ffb3063aeb69ab3730f241afe366fb0aba9719bd738a892195ed85f9a3643190"
+      },
+      {
+        "path": "ir_eeg_poc/plans/20261205_new_people_validation/PLAN.txt",
+        "sha256": "7c90991fac5fb6e9646cafdde5153a887579026be6df784d22c2a1b3a300e8cb"
+      }
+    ],
+    "previous_historical_PLAN_body_preserved": true,
+    "active_audit_files_read_only": [
+      {
+        "path": "ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/scope.json",
+        "sha256": "af7ba93815f88f4252ea09c34023cdad07f8d3ae3784e6f45f3adc1b5c6548e6",
+        "bytes": 397
+      },
+      {
+        "path": "ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/massoz_source_version.json",
+        "sha256": "e34bc2dc235c569d67197cfa20c5ac82d1c7736ab0bfeb037021921b461173cf",
+        "bytes": 301
+      },
+      {
+        "path": "ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/A_verification.json",
+        "sha256": "488a929b4a81bdb9a6fbfb4824b9993e60e5107144560209d01f0a468a94c025",
+        "bytes": 192
+      }
+    ]
+  },
+  "chat_review": {
+    "title": "Đánh giá hướng dự báo buồn ngủ",
+    "thread_id": "01a25be3-ed2a-7841-9f72-e61635fa0e13",
+    "host_id": "local",
+    "observed_status": "in_progress",
+    "observation_client_date": "2026-12-10",
+    "final_massoz_comparison_conclusion_observed": false,
+    "note": "Read status and public work items; did not send messages or change the other chat's files."
+  },
+  "public_source_retrieval_this_revision": {
+    "attempted_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165048/",
+      "https://zenodo.org/records/17978727"
+    ],
+    "result": "web tool returned route_not_found",
+    "existing_public_snapshot_reused": true,
+    "new_fulltext_claims_added": false
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "arms": [
+    {
+      "name": "CAM36_LR",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_EEG_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_EEG_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "DIRECT_CAM36_EEG_LR",
+      "model": "LR",
+      "feature": "X36+EEG",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_PVT_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_PVT_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "DIRECT_CAM36_PVT_LR",
+      "model": "LR",
+      "feature": "X36+PVT",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    }
+  ],
+  "n": 217,
+  "positive": 25,
+  "people": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "train_filter": false
+}

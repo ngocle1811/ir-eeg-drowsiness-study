@@ -1,0 +1,437 @@
+[
+  {
+    "key": "10-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "10-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "10-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "10-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "10-3",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "10-3",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-2",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-2",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-3",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "11-3",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "12-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "12-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "12-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "13-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "13-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "13-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "13-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "13-2",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "13-2",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-2",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-2",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-3",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "14-3",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-2",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-2",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-3",
+    "t": 270.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "2-3",
+    "t": 480.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-2",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-2",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-3",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "3-3",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "4-1",
+    "t": 180.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "4-1",
+    "t": 360.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "4-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "4-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "4-3",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "4-3",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "5-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "5-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "5-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "5-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "5-2",
+    "t": 300.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "5-2",
+    "t": 450.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "6-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "6-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "6-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "6-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "6-2",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "6-2",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "7-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "7-2",
+    "t": 300.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "7-2",
+    "t": 450.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "7-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "7-3",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "7-3",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "8-1",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "8-1",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "8-1",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "8-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "8-3",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "8-3",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "9-2",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "9-2",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "9-2",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "9-3",
+    "t": 120.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "9-3",
+    "t": 330.0,
+    "camera_and_eye_prefix_equal": true
+  },
+  {
+    "key": "9-3",
+    "t": 540.0,
+    "camera_and_eye_prefix_equal": true
+  }
+]

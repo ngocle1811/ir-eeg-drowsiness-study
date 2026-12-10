@@ -1,0 +1,10 @@
+{
+  "missing_input_diagnostic": true,
+  "nested_zip_extraction": true,
+  "cached_restart": true,
+  "expanded_directory": true,
+  "explicit_root": true,
+  "incomplete_zip_rejected": true,
+  "notebook_bytes": 19025,
+  "gpu_verified_by_user_log": "Both PFLD and YuNet CUDAExecutionProvider in latest Kaggle smoke log; full training not run"
+}

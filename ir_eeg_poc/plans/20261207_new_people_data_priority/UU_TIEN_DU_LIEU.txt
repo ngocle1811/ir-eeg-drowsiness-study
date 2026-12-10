@@ -1,0 +1,44 @@
+THỨ TỰ ƯU TIÊN: DỮ LIỆU NGƯỜI MỚI VÀ HƯỚNG EEG
+Cập nhật ngày 07/12/2026. Bổ sung cho kế hoạch vòng04; không sửa giao thức hoặc kết quả đã khóa.
+
+QUYẾT ĐỊNH TRƯỚC MẮT
+Ưu tiên số1 là xác định đường lấy dữ liệu người mới phù hợp. Bắt đầu việc xin/chuẩn bị dữ liệu ngay vì đây là phần phụ thuộc bên ngoài. Trong lúc chờ, chỉ tiếp tục phân tích EEG có mục tiêu bằng dữ liệu phát triển đã có. Phép chấm cuối trên người mới diễn ra sau khi chốt mô hình và tiêu chí.
+Kiểm người mới tăng độ tin cậy về khả năng dùng cho người chưa gặp, không bảo đảm đúng tuyệt đối. Các lượt giữ người ngoài trong DROZY vẫn có giá trị; nhưng toàn bộ nhóm đã được dùng nhiều lần để phát triển nên cần một nhóm độc lập cho xác nhận.
+
+1. CHỌN ĐÚNG ĐÁP ÁN CẦN XIN
+Giữ mục tiêu PVT hiện tại làm nhánh chính đang có bộ chấm: PVT là bài bấm nút khi thấy kích thích. Ví dụ camera dừng ở giây120, đáp án là phản ứng trung bình trong giây150 đến trước180, từ450ms được gọi dương, ít nhất3 phản ứng hợp lệ đã hoàn tất. Giữ nguyên cách lọc và chọn phản ứng của hợp đồng hiện có.
+Cần video mặt gốc, thời điểm từng khung hoặc ánh xạ thời gian đáng tin cậy, từng kích thích và lần bấm PVT, mã người/phiên và mô tả đồng bộ. Chỉ có điểm trung bình cả video không đủ dựng lại đáp án này.
+KSS là điểm buồn ngủ tự báo; dùng cho một bài riêng theo mốc hỏi. Muốn báo trước nhắm kéo dài cần mốc bắt đầu/kết thúc được chấm, gồm cả thời gian không có sự kiện. Không đổi KSS hoặc nhãn cả video thành đáp án PVT tương lai.
+
+2. ĐƯỜNG LẤY DỮ LIỆU THEO ƯU TIÊN
+A. Hỏi nhóm Potsdam về phần dữ liệu phù hợp chưa xác minh được quyền tải.
+Bài Makowski và cộng sự có ghi video mặt hồng ngoại và PVT. Kho công khai đã kiểm ở vòng04 có tín hiệu mắt dẫn xuất; chưa xác minh được video mặt gốc và bảng kích thích/bấm từng lượt đủ cho mô hình hiện tại. Hỏi tác giả xem có thể cấp riêng các phần này cho nghiên cứu không. Đề nghị mô tả cấu trúc và một phiên mẫu để kiểm kỹ thuật trước khi tải lớn. Không gọi là đã có dữ liệu hoặc chắc chắn sẽ được cấp.
+Nguồn: https://proceedings.mlr.press/v226/makowski24a/makowski24a.pdf
+Kho tác giả dẫn: https://osf.io/hmyc4/
+
+B. Chuẩn bị tự ghi video + PVT nếu nguồn ngoài không cung cấp đủ.
+Thống nhất với giảng viên việc thu tại bàn, người tham gia đồng ý, lưu dữ liệu theo mã người. Ghi mặt nhìn rõ mắt/miệng/lông mày bằng loại camera dự định dùng. Phần mềm PVT lưu từng lần xuất kích thích và từng lần bấm; camera và PVT có mốc đồng bộ được kiểm chứng. Cần kiểm độ trễ thiết bị và mất khung, không chỉ bấm hai nút bắt đầu gần nhau rồi coi là đồng bộ.
+Thử kỹ thuật trên một nhóm nhỏ riêng để sửa cách ghi. Nhóm này thuộc phát triển. Chốt cách ghi và bộ trích trước khi thu/chấm nhóm xác nhận khác. Cỡ mẫu xác nhận cần tính từ độ biến thiên giữa người và mức cải thiện muốn phát hiện; không xem nhiều đoạn của một người là nhiều người mới. Cần đủ cả đáp án dương và âm; một nhóm chỉ có phản ứng nhanh chưa đo được tỷ lệ bỏ sót.
+Đây là đề xuất thu tại chỗ với trạng thái tự nhiên; chưa phải giao thức gây thiếu ngủ. Việc xác nhận PVT không tự xác nhận cảnh báo ngủ trong lái xe.
+
+C. Tiếp tục UL-DD như nhánh KSS riêng.
+Trang chính thức hiện ghi quyền truy cập hạn chế, 19 người và KSS tự báo mỗi4phút. Dùng email trường và mô tả đề tài để xin video mặt, KSS gốc và tệp đồng bộ. Phải xác minh quyền đã được cấp và các tệp thực có trước khi chốt thí nghiệm. Bộ này không thay thế phép kiểm PVT tương lai hiện tại.
+Nguồn: https://zenodo.org/records/17978727
+UTA hiện có nhãn cả video nên không đủ chấm đích PVT này. EPOC không có video nên không ưu tiên cho bước kiểm trò camera.
+
+3. KHÔNG BẮT BUỘC EEG Ở NGƯỜI KIỂM MỚI
+Nếu câu hỏi là trò camera đã học EEG có tốt hơn trò camera không thầy hay không, có thể so hai mô hình đã khóa trên cùng video và đáp án của người mới. Không cần đeo EEG cho họ vì cả hai mô hình đều chạy bằng camera.
+EEG ở nhóm mới chỉ cần khi muốn kiểm riêng thầy, nghiên cứu dấu hiệu sinh lý hoặc huấn luyện thầy mới. Muốn quy phần tăng cho EEG vẫn cần các đối chứng được học/khóa từ trước: cùng trò không thầy, làm mềm, thầy chỉ camera nếu có, EEG xáo/EOG phù hợp, và chỉ PVT khi thầy ghép EEG+PVT.
+
+4. PHÂN CÔNG VÀ ĐIỂM DỪNG
+Sol A: kiểm đường dữ liệu và hợp đồng video–mốc thời gian–đáp án. Đầu ra trước khi chạy: danh mục tệp, quyền dùng, khả năng trích đúng đặc trưng, đồng bộ và lịch sử người. Chỉ tải mẫu kỹ thuật nhỏ khi đã có quyền; chưa tải toàn kho.
+Sol B: trong lúc chờ nguồn, phân tích đúng các bằng chứng KSS/sự kiện đã có để quyết định một hướng EEG có lý do. Không lặp lưới cũ. Các việc cần người chấm thật hoặc dữ liệu mới phải ghi đúng phần phụ thuộc.
+Astra: chốt một ứng viên EEG và các đối chứng, cùng tiêu chí trước khi mở đáp án nhóm xác nhận. Hiện chưa có ứng viên EEG qua đủ sàng lọc vòng04; không buộc phải mang mọi biến thể sang người mới.
+Chỉ chấm lô cuối sau khi khóa. Nếu dùng kết quả lô đó để sửa mô hình/ngưỡng, lô đó trở thành nhóm phát triển; cần một nhóm khác cho xác nhận tiếp.
+
+5. SAU KHI CHẤM
+Nếu chất lượng đủ và EEG hơn đúng đối chứng với độ bất định chấp nhận được: giữ mô hình, xác nhận thêm điều kiện khác rồi đo toàn quy trình trên phần cứng.
+Nếu cả hai mô hình cùng giảm: kiểm ảnh, cách trích và đồng bộ. Nếu chỉ có thầy kém hơn: xem lại chất lượng thầy/khả năng truyền thông tin. Nếu EEG chỉ giúp ở KSS, giới hạn kết luận ở KSS. Nếu chưa có bằng chứng giúp ở đích nào, giữ kết quả âm trung thực và điều chỉnh mục tiêu nghiên cứu với giảng viên.
+
+TRẠNG THÁI
+Đã kiểm lại kế hoạch, bài Potsdam và trang UL-DD; đã chốt thứ tự ưu tiên. Chưa gửi thư, chưa có quyền dữ liệu mới, chưa thu người mới và chưa chạy thêm mô hình trong lượt cập nhật này.

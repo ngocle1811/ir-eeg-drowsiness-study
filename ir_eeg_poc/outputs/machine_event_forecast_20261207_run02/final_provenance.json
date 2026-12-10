@@ -1,0 +1,7 @@
+{
+  "unchanged": "camera10, camera_long, hgb, eeg, eog, emg and camera_long_rank from initial run",
+  "fusion_and_students": "no_ecg_predictions.npz, physiological teachers EEG/EOG/EMG, ECG excluded after visual quality audit",
+  "ecg_diagnostic": "corrected_predictions.npz with ECG-v2, remains unvalidated and not used in final fusion/student",
+  "revised_fusion": "revised_no_ecg_fusion.npz; same 77-event target sensitivity",
+  "initial_ecg_dependent_results": "retained but superseded; not final evidence"
+}

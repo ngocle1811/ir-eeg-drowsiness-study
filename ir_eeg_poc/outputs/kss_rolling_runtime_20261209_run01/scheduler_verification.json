@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "simulated_device": true,
+  "physical_camera_opened": false,
+  "decision_times": [
+    120,
+    150,
+    180
+  ],
+  "profile_saved": true,
+  "publication_after_decision": true,
+  "logs_saved": true,
+  "limitation": "Verifies scheduling/control only; not real camera quality or latency."
+}

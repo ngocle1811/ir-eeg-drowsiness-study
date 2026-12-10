@@ -1,0 +1,65 @@
+KẾT QUẢ ROUTE B — ĐỘ PHỨC TẠP VÀ NHÓM ĐẶC TRƯNG
+
+Đã chấm đủ 33 nhánh, mỗi nhánh có 36 phiên giữ ngoài của 14 người.
+Cả 5.040 lượt khởi tạo mạng đều đạt điều kiện dừng của bộ tối ưu.
+Trong đó 376 lượt chạm giới hạn 500 bước và hội tụ ở lần thử 2.000
+bước. Sáu nhánh logistic trùng xác suất với Route A ở cả 36 phiên.
+Astra kiểm tra đạt 76 nhánh, 6 nhánh đối chiếu A/B và 101 phép so sánh
+trong báo cáo chung.
+
+1. CÙNG 10 ĐẶC TRƯNG, ĐỔI MÔ HÌNH HOẶC CÁCH HỌC
+
+Độ đúng cân bằng (%) là trung bình tỷ lệ nhận đúng nhóm KSS thấp và
+cao. KSS là điểm tự báo buồn ngủ cả phiên, cao từ 6 trở lên. Mỗi đoạn
+gom 4 cửa sổ liên tiếp. Khi có thầy, nhãn học trộn 50% nhãn do thầy
+suy ra và 50% nhãn phiên. PVT đo thời gian phản ứng, EEG là điện não
+đồ. Các thầy đều dùng đặc trưng từ camera. Cột làm mềm chỉ đổi nhãn
+phiên từ 0/1 thành 0,1/0,9.
+
+                    Không   Làm mềm   Camera     PVT       EEG     PVT+EEG
+  Logistic          86,875   86,875   83,750   86,875    86,875     86,875
+  Mạng tanh 4 nút   88,750   83,125   83,750   80,000    83,750     83,125
+  Mạng tanh 16 nút  82,500   86,250   80,625   80,625    85,625     83,125
+
+- Mạng 4 nút với PVT+EEG giảm 5,625 điểm phần trăm so với chính mạng
+  này khi không thầy (khoảng 95% từ −14,17 đến 0). Hai phiên đổi từ
+  đúng sang sai: 2-3 bị bỏ sót (xác suất KSS cao 54,85% → 24,55%) và
+  5-1 bị báo nhầm (40,47% → 55,04%). C, tham số điều chỉnh mức phạt,
+  đổi ở 6/14 người. Khả năng xếp hạng (AUC) và hai thước đo sai số
+  xác suất (log loss, Brier) đều xấu đi.
+- Mạng 16 nút với EEG tăng 3,125 điểm phần trăm so với chính mạng này
+  khi không thầy (khoảng 95% từ 0 đến 7,89). Phiên 3-1 hết bị báo
+  nhầm (53,996% → 18,264%). Số bỏ sót KSS cao vẫn là 2. C đổi ở 5/14
+  người. AUC, log loss và Brier đều cải thiện.
+- Với PVT+EEG, mức cải thiện của logistic cao hơn mạng 4 nút 5,625
+  điểm (khoảng 95% từ 0 đến 14,17). Với EEG, mức cải thiện của logistic
+  thấp hơn mạng 16 nút 3,125 điểm (từ −7,89 đến 0). Cả hai khoảng chứa
+  0. Các ví dụ cho thấy hướng thay đổi phụ thuộc mô hình và nguồn
+  thầy. Chưa có cơ sở kết luận trò phi tuyến luôn hưởng lợi ít hơn.
+
+2. BỎ NHÓM ĐẶC TRƯNG TRONG LOGISTIC
+
+- Bỏ đầu/chuyển động đạt 89,375% trong cả ba điều kiện không thầy,
+  EEG và PVT+EEG. Khi không thầy, mức tăng so với đủ 10 cột là 2,50
+  điểm (khoảng 95% từ −5,88 đến 11,82). Sửa đúng 3 phiên, làm sai 2
+  phiên, và C đổi ở 10/14 người.
+- Bỏ lông mày đạt 73,125% khi không thầy, giảm 13,75 điểm so với đủ
+  10 cột (khoảng 95% từ −26,67 đến −4,55). Năm phiên chuyển từ đúng
+  sang sai (2-2, 5-1, 9-3, 10-3, 12-1), ba phiên có xác suất mới
+  trong khoảng 45–55%. Bỏ sót KSS cao tăng từ 4 lên 7, báo nhầm từ 1
+  lên 3, và C đổi ở 2/14 người. Hai nhánh có EEG cùng đạt 76,25%,
+  thấp hơn các mốc đủ cột tương ứng 10,625 điểm. Đây là ba phép so
+  duy nhất trong 52 phép của Route B có khoảng 95% nằm ngoài 0.
+- Bỏ miệng giữ 86,875% khi không thầy hoặc có PVT+EEG, đạt 89,375%
+  với EEG. Hai tập mở rộng 13 và 19 cột đạt tối đa 86,875%. Thay số
+  cột làm thay thông tin đầu vào.
+
+Các khoảng 95% lấy mẫu lại 2.000 lần theo người trên dự đoán đã chấm,
+giữ nguyên mô hình và không hiệu chỉnh theo số phép so sánh. Mẫu 36
+phiên DROZY đã được xem trước đây và cần đoạn nền của chính người mới
+để hiệu chỉnh. Kết quả là thăm dò trên mẫu này. Chưa thể suy rộng ra
+dân số khác hoặc kết luận thầy nhận đúng từng đoạn buồn ngủ.
+
+Nguồn số liệu trong outputs/phong_fair_comparison_v3_20261205 gồm
+route_b/metrics.json, comparisons.json, session_changes.csv,
+student_convergence.json và astra_audit.json ở thư mục cấp trên.

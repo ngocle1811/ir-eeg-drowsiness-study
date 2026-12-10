@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "checked": {
+    "pvt": {
+      "arms": 39,
+      "student_scopes": 52,
+      "teacher_fits": 1092,
+      "split_disjoint": true,
+      "recount": true
+    },
+    "pvt_first120": {
+      "arms": 38,
+      "student_scopes": 52,
+      "teacher_fits": 1092,
+      "split_disjoint": true,
+      "recount": true
+    },
+    "pvt_nonlinear": {
+      "arms": 38,
+      "student_scopes": 52,
+      "teacher_fits": 1092,
+      "split_disjoint": true,
+      "recount": true
+    },
+    "pvt_expanded": {
+      "arms": 11,
+      "student_scopes": 52,
+      "teacher_fits": 273,
+      "split_disjoint": true,
+      "recount": true
+    },
+    "pvt_expanded_tree": {
+      "arms": 11,
+      "student_scopes": 52,
+      "teacher_fits": 273,
+      "split_disjoint": true,
+      "recount": true
+    },
+    "pvt_rich36": {
+      "arms": 14,
+      "student_scopes": 52,
+      "teacher_fits": 364,
+      "split_disjoint": true,
+      "recount": true
+    },
+    "events": {
+      "arms": 23,
+      "student_scopes": 52,
+      "teacher_fits": 637,
+      "split_disjoint": true,
+      "recount": true
+    },
+    "events_lead1": {
+      "arms": 23,
+      "student_scopes": 52,
+      "teacher_fits": 637,
+      "split_disjoint": true,
+      "recount": true
+    }
+  },
+  "source_hashes_rechecked": 70,
+  "source_changed": [],
+  "independently_run_by": "primary agent verification script; no independent agent review occurred",
+  "scope": "checks code and arithmetic, cannot validate machine labels as human truth"
+}

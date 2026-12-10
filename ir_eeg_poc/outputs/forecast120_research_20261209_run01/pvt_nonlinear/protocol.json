@@ -1,0 +1,25 @@
+{
+  "status": "locked_before_followup_fit",
+  "reason": "Primary same10 logistic is weak; test model capacity or first120 train/eval matching",
+  "exploratory_amendment": true,
+  "teachers": [
+    "CAMERA",
+    "EEG",
+    "EOG",
+    "PVT",
+    "EMG",
+    "ECG",
+    "ECG_QUALITY",
+    "KSS",
+    "NUISANCE",
+    "EEG_PVT",
+    "CAM_EEG",
+    "EEG_EOG_EMG"
+  ],
+  "student": "trees",
+  "tree": "ExtraTreesRegressor256 depth4 leaf6, same10, fixed recipe; soft targets same rows",
+  "policy": "same FPR<=.20 inner3; no new tuning",
+  "cohort": "same217",
+  "alpha": 0.25,
+  "limits": "Followup motivated by primary findings; repeated exploratory use, not confirmation"
+}

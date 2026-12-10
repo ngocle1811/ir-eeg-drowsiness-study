@@ -1,0 +1,22 @@
+BỔ SUNG KẾ HOẠCH SAU PHÉP THỬ EEG — 08/12/2026
+
+Yêu cầu mới của người dùng cho phép thử thêm thầy. Vì vậy điều tạm dừng thêm thầy trong kế hoạch trước đã được mở lại có giới hạn: một họ thầy EEG thêm quan hệ pha, ghi quy tắc trước khi chạy. Phép thử nay đã hoàn tất và không qua điều kiện thay thế; không mở tiếp nhiều cấu hình trong đợt 3–7 ngày.
+
+Giữ một hướng nghiên cứu: camera đánh giá nguy cơ buồn ngủ và kiểm khả năng dự báo suy giảm phản ứng. Dùng chung nguồn camera, thời gian và kiểm chất lượng; chấm KSS và PVT riêng. Không tuyên bố hai nhánh có cùng bộ đặc trưng hoặc đã được tích hợp phần mềm.
+
+Thứ tự trình bày:
+1. Phong: phương pháp KSS theo phiên và nghiên cứu thầy–trò; 60 giây là cửa sổ số đo, bảng cả phiên thường quan sát khoảng 600 giây. Có EEG lúc học ở một số cấu hình, không phải mọi bản xuất đều có EEG.
+2. KSS hai phút: ứng viên ra quyết định phòng ngừa sớm trong phiên, giữ 10 số đo, nhãn <=5/>=6. Không cần bật cả Phong cả phiên và bản hai phút thành hai cảnh báo trong demo.
+3. PVT tương lai: phần kiểm chứng mở rộng, dùng quá khứ trước t để dự đoán vùng t+30 đến t+60. Đây là câu hỏi khác KSS của phiên; không coi KSS cao là bằng chứng chắc chắn tương lai chậm.
+4. Vai trò EEG: bảng cùng cấu hình có/không thầy và các đối chứng; báo cả thử thành công lẫn thất bại. Không gắn kết luận có ích cho EEG chỉ vì một nhánh có điểm khá.
+
+Việc tiếp theo theo ưu tiên:
+- Khóa bản KSS 120 giây và cách trích/nền/ngưỡng đã chốt; chuẩn bị bản phát lại video có nhật ký và kiểm tái tạo trước khi tích hợp webcam.
+- Demo chỉ phát cảnh báo chính theo KSS 120 giây, khi có đủ dữ liệu. Mô hình đang ước lượng nhãn KSS đầu phiên, không đo được điểm KSS thật tức thời. Đầu ra thấp không khẳng định tỉnh táo.
+- Nếu minh họa nhánh tương lai, tách rõ điểm dự đoán ở t với đáp án chỉ mở khi kết thúc t+60. Không ghép hai điểm bằng điều kiện một trong hai báo thì báo: phép ghép trước đã làm tăng báo nhầm.
+- Hoàn thiện báo cáo từ các dự đoán đã lưu. Nếu còn thời gian và có dữ liệu mới phù hợp, kiểm kỹ thuật trên người chưa dùng phát triển với camera/PVT đồng bộ và KSS đúng mốc. Một người quay thử chưa xác nhận hiệu năng trên người mới.
+- Nếu demo chưa tái tạo đúng, sửa thời gian/đặc trưng/chất lượng trước; không đổi mô hình hoặc ngưỡng chỉ để màn hình có cảnh báo đẹp.
+
+Kết quả thầy mới: trò camera bắt 33/51, báo nhầm 52/197, BA theo người 65,39%; F_MEAN 36/51, 57/197, BA 70,05%. Đoạn mới chuyển chậm 11/20 so với 12/20. Không thay F_MEAN và không đưa thầy mới vào cảnh báo chính.
+
+Đã làm: thí nghiệm mới, kiểm và phân tích. Chưa làm trong lượt này: demo, xuất mô hình mới, tích hợp suy luận vào công cụ webcam. Kế hoạch cũ và các kết quả lịch sử được giữ nguyên để truy vết.

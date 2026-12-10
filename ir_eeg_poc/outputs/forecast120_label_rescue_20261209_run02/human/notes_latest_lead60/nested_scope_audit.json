@@ -1,0 +1,767 @@
+[
+  {
+    "tag": "outer2_inner0",
+    "train_people": [
+      6,
+      7
+    ],
+    "eval_people": [
+      4,
+      9
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          7
+        ],
+        "recipient": [
+          6
+        ]
+      },
+      {
+        "train": [
+          6
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer2_inner1",
+    "train_people": [
+      4,
+      7,
+      9
+    ],
+    "eval_people": [
+      6
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          7,
+          9
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          4,
+          9
+        ],
+        "recipient": [
+          7
+        ]
+      },
+      {
+        "train": [
+          4,
+          7
+        ],
+        "recipient": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer2_inner2",
+    "train_people": [
+      4,
+      6,
+      9
+    ],
+    "eval_people": [
+      7
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          6,
+          9
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          4,
+          9
+        ],
+        "recipient": [
+          6
+        ]
+      },
+      {
+        "train": [
+          4,
+          6
+        ],
+        "recipient": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer2_final",
+    "train_people": [
+      4,
+      6,
+      7,
+      9
+    ],
+    "eval_people": [
+      2
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          6,
+          7
+        ],
+        "recipient": [
+          4,
+          9
+        ]
+      },
+      {
+        "train": [
+          4,
+          7,
+          9
+        ],
+        "recipient": [
+          6
+        ]
+      },
+      {
+        "train": [
+          4,
+          6,
+          9
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer4_inner0",
+    "train_people": [
+      6,
+      7
+    ],
+    "eval_people": [
+      2,
+      9
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          7
+        ],
+        "recipient": [
+          6
+        ]
+      },
+      {
+        "train": [
+          6
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer4_inner1",
+    "train_people": [
+      2,
+      7,
+      9
+    ],
+    "eval_people": [
+      6
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          7,
+          9
+        ],
+        "recipient": [
+          2
+        ]
+      },
+      {
+        "train": [
+          2,
+          9
+        ],
+        "recipient": [
+          7
+        ]
+      },
+      {
+        "train": [
+          2,
+          7
+        ],
+        "recipient": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer4_inner2",
+    "train_people": [
+      2,
+      6,
+      9
+    ],
+    "eval_people": [
+      7
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          6,
+          9
+        ],
+        "recipient": [
+          2
+        ]
+      },
+      {
+        "train": [
+          2,
+          9
+        ],
+        "recipient": [
+          6
+        ]
+      },
+      {
+        "train": [
+          2,
+          6
+        ],
+        "recipient": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer4_final",
+    "train_people": [
+      2,
+      6,
+      7,
+      9
+    ],
+    "eval_people": [
+      4
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          6,
+          7
+        ],
+        "recipient": [
+          2,
+          9
+        ]
+      },
+      {
+        "train": [
+          2,
+          7,
+          9
+        ],
+        "recipient": [
+          6
+        ]
+      },
+      {
+        "train": [
+          2,
+          6,
+          9
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer6_inner0",
+    "train_people": [
+      4,
+      7
+    ],
+    "eval_people": [
+      2,
+      9
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          7
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          4
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer6_inner1",
+    "train_people": [
+      2,
+      7,
+      9
+    ],
+    "eval_people": [
+      4
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          7,
+          9
+        ],
+        "recipient": [
+          2
+        ]
+      },
+      {
+        "train": [
+          2,
+          9
+        ],
+        "recipient": [
+          7
+        ]
+      },
+      {
+        "train": [
+          2,
+          7
+        ],
+        "recipient": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer6_inner2",
+    "train_people": [
+      2,
+      4,
+      9
+    ],
+    "eval_people": [
+      7
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          4,
+          9
+        ],
+        "recipient": [
+          2
+        ]
+      },
+      {
+        "train": [
+          2,
+          9
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          2,
+          4
+        ],
+        "recipient": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer6_final",
+    "train_people": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "eval_people": [
+      6
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          4,
+          7
+        ],
+        "recipient": [
+          2,
+          9
+        ]
+      },
+      {
+        "train": [
+          2,
+          7,
+          9
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          2,
+          4,
+          9
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer7_inner0",
+    "train_people": [
+      4,
+      6
+    ],
+    "eval_people": [
+      2,
+      9
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          6
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          4
+        ],
+        "recipient": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer7_inner1",
+    "train_people": [
+      2,
+      6,
+      9
+    ],
+    "eval_people": [
+      4
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          6,
+          9
+        ],
+        "recipient": [
+          2
+        ]
+      },
+      {
+        "train": [
+          2,
+          9
+        ],
+        "recipient": [
+          6
+        ]
+      },
+      {
+        "train": [
+          2,
+          6
+        ],
+        "recipient": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer7_inner2",
+    "train_people": [
+      2,
+      4,
+      9
+    ],
+    "eval_people": [
+      6
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          4,
+          9
+        ],
+        "recipient": [
+          2
+        ]
+      },
+      {
+        "train": [
+          2,
+          9
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          2,
+          4
+        ],
+        "recipient": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer7_final",
+    "train_people": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "eval_people": [
+      7
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          4,
+          6
+        ],
+        "recipient": [
+          2,
+          9
+        ]
+      },
+      {
+        "train": [
+          2,
+          6,
+          9
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          2,
+          4,
+          9
+        ],
+        "recipient": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer9_inner0",
+    "train_people": [
+      4,
+      6
+    ],
+    "eval_people": [
+      2,
+      7
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          6
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          4
+        ],
+        "recipient": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer9_inner1",
+    "train_people": [
+      2,
+      6,
+      7
+    ],
+    "eval_people": [
+      4
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          6,
+          7
+        ],
+        "recipient": [
+          2
+        ]
+      },
+      {
+        "train": [
+          2,
+          7
+        ],
+        "recipient": [
+          6
+        ]
+      },
+      {
+        "train": [
+          2,
+          6
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer9_inner2",
+    "train_people": [
+      2,
+      4,
+      7
+    ],
+    "eval_people": [
+      6
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          4,
+          7
+        ],
+        "recipient": [
+          2
+        ]
+      },
+      {
+        "train": [
+          2,
+          7
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          2,
+          4
+        ],
+        "recipient": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "outer9_final",
+    "train_people": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "eval_people": [
+      9
+    ],
+    "teacher_crossfit": [
+      {
+        "train": [
+          4,
+          6
+        ],
+        "recipient": [
+          2,
+          7
+        ]
+      },
+      {
+        "train": [
+          2,
+          6,
+          7
+        ],
+        "recipient": [
+          4
+        ]
+      },
+      {
+        "train": [
+          2,
+          4,
+          7
+        ],
+        "recipient": [
+          6
+        ]
+      }
+    ]
+  }
+]

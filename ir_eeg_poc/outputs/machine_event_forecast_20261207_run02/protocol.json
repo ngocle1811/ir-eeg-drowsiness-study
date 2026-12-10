@@ -1,0 +1,36 @@
+{
+  "role": "second exploratory development; no independent human validation",
+  "target": "unchanged machine event >=1 s; onset strictly after t through t+10 s",
+  "rows": "exact same 12323 rows and 70 eligible events as run01",
+  "methods": [
+    "camera10_lr",
+    "camera_long_lr",
+    "camera_long_hgb",
+    "eeg_teacher",
+    "eog_teacher",
+    "ecg_teacher",
+    "emg_teacher",
+    "fusion_lr",
+    "late_fusion",
+    "camera_student",
+    "camera_student_shuffled"
+  ],
+  "rank_methods": [
+    "camera_long_lr",
+    "fusion_lr",
+    "camera_student"
+  ],
+  "splits": "13 whole-person outer folds; 3 inner person groups; student soft labels from additional 3 person groups inside each training pool",
+  "models": "fixed logistic C=1; one fixed shallow histogram gradient booster; no hyperparameter search",
+  "histories": "10-second inputs plus prior 20/60-second summaries; up to 70 s raw. ECG 60-second inputs, up to 120 s with summaries",
+  "teachers": "separate EEG excluding Fz, EOG, ECG, EMG; common future machine target",
+  "distillation": "camera-only student, .5 hard target + .5 mean out-of-person physiological-teacher score; shuffled-soft-target control",
+  "thresholds": "unchanged 201 quantile candidates, train-only budgets 1 and 5 proxy false alarms/hour",
+  "causal_rank": "additional prespecified score variant: rank current score against prior 120 s same-session scores; minimum 30 prior points; no labels",
+  "limits": [
+    "same development data reused; all improvements exploratory",
+    "ECG peak heuristic not independently verified",
+    "machine eye events are not verified sleep onset"
+  ],
+  "agent_execution": "native Sol subagent tools unavailable; executed sequentially by current assistant; no independent agent review"
+}

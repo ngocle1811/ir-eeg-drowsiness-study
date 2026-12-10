@@ -1,0 +1,46 @@
+VIỆC CẦN LÀM
+1. Mở notebook UTA trên Kaggle, bấm Edit.
+2. File > Import Notebook > chọn UTA_FROZEN_EVALUATION_GPU.ipynb trong thư mục này.
+3. Giữ hai Input đã gắn: UTA RLDD Full Dataset và UTA Landmark Models Frozen V2.
+4. Chọn một GPU NVIDIA ở Session options > Accelerator; bật Internet để cài thư viện.
+5. Save Version > Save & Run All. Không khởi chạy đồng thời bản CPU và GPU nếu không cần.
+6. Khi chạy xong, lấy UTA_GPU_RESULTS_SMALL.zip. Gói này không chứa video hoặc toàn bộ điểm mặt từng khung hình.
+
+VÌ SAO CHỌN GPU TRƯỚC ĐÂY KHÔNG GIÚP?
+Bản CPU ghi rõ CPUExecutionProvider và dùng thư viện onnxruntime bản CPU.
+Kaggle cấp GPU nhưng chương trình chưa yêu cầu GPU làm việc, giống như có thêm người hỗ trợ nhưng chưa giao việc.
+
+BẢN NÀY ĐÃ ĐỔI GÌ?
+- Dùng onnxruntime-gpu và môi trường Python3.11 riêng.
+- Thư viện GPU đặt ở thư mục tạm/tmp để không làm phình gói Output đã lưu.
+- Mô hình PFLD tìm 68 điểm trên mặt bằng GPU, gom 32 ảnh mỗi lượt thay vì 1 ảnh.
+- Giữ phép tính số thực FP32; không đổi các trọng số đã học của PFLD hoặc bốn mô hình M0..M3.
+- Ba phép đổi dạng bên trong PFLD được sửa để giữ riêng từng ảnh khi xử lý một nhóm; không trộn các ảnh.
+- Đọc/giải mã video, tìm vùng mặt YuNet, cắt ảnh và tính đặc trưng vẫn dùng CPU.
+- Bản này dùng GPU số0. Nếu chọn T4x2, chưa chia việc sang GPU số1.
+- Giữ 12 ảnh lấy mẫu/giây, cửa sổ60giây cách nhau30giây, ngưỡng quyết định0.5, nhãn và cách lấy mốc tỉnh táo.
+- Giữ bản sửa thư mục01 thành1 khi lưu kết quả, tránh bỏ nhầm người1..9.
+
+KIỂM TRA TRƯỚC KHI CHẤM 20 NGƯỜI
+Notebook chạy CPU và GPU trên120giây video tỉnh táo của ba người dùng kiểm tra17,31,45.
+Ba người này không nằm trong nhóm20người chấm cuối.
+Không dùng độ đúng trên UTA để chỉnh mô hình.
+Notebook kiểm tra có phép tính thực sự chạy bằng CUDA (cơ chế tính toán GPU NVIDIA).
+Thiếu GPU hoặc không khởi tạo được CUDA: dừng và báo lỗi, không âm thầm chạy CPU.
+Khung hình, thời điểm lấy mẫu, mặt phát hiện và cửa sổ phải khớp.
+Sai khác điểm mặt tối đa0.05pixel; sai khác đặc trưng tối đa0.02lần độ lệch chuẩn dùng khi huấn luyện;
+sai khác xác suất tối đa0.002; quyết định của cả bốn mô hình trên các đoạn kiểm tra phải giữ nguyên.
+Đây là kiểm tra số học trên ba đoạn kỹ thuật, không chứng minh mọi video đều bằng nhau tuyệt đối.
+Đạt thì mới chấm20người; không đạt thì dừng để xem nguyên nhân, không nới ngưỡng theo kết quả.
+
+TỐC ĐỘ
+gpu_validation.json ghi thời gian CPU, GPU và measured_speedup.
+Ví dụ measured_speedup=1.5 nghĩa là ba đoạn kiểm tra chạy GPU mất khoảng2/3thời gian CPU.
+Chưa có số đo GPU thực tế trên máy cục bộ này; các kiểm tra cục bộ dùng CPU.
+Không cam kết nhanh gấp mấy lần: còn thời gian đọc video, tìm vùng mặt và chuyển ảnh CPU/GPU.
+Nếu measured_speedup<1, GPU đang chậm hơn CPU trên ba đoạn kiểm tra này.
+
+GIỚI HẠN CỦA KẾT QUẢ NGHIÊN CỨU
+UTA là dữ liệu khác DROZY; nhãn0/5/10 là ba nhóm UTA, không phải từng điểm KSS đo được.
+Lần thử này dùng video tỉnh táo làm mốc riêng cho từng người; khi áp dụng cũng cần mốc tỉnh táo.
+Không đổi ngưỡng, chọn lại tham số hoặc huấn luyện bằng nhóm20người sau khi xem kết quả.

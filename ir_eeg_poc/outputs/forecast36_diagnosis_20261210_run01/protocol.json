@@ -1,0 +1,45 @@
+{
+  "status": "registered_before_new_fits",
+  "date": "2026-12-10",
+  "questions": [
+    "teacher strength",
+    "transfer rule and model capacity",
+    "camera input information",
+    "person sample size",
+    "reaction label sensitivity",
+    "sync and missing-data selection"
+  ],
+  "cohort": "13 development people already exposed; all results exploratory, not independent confirmation",
+  "split": "outer one person held out; three inner person groups; teacher crossfit inside every training scope",
+  "alpha_grid": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "models": [
+    "LR C=.3",
+    "ExtraTrees256 depth4 leaf6",
+    "RBF128 C=.3 diagnostic"
+  ],
+  "threshold": "inner FPR<=.20; sensitivity .10/.20/.30/.40; no threshold fit on test people",
+  "label_sensitivity": [
+    "mean>=400ms",
+    "mean>=500ms",
+    "median>=450ms"
+  ],
+  "extra_cohorts": [
+    "expanded camera+eye+PVT",
+    "strict synchronization"
+  ],
+  "learning_curve": {
+    "train_people": [
+      4,
+      8,
+      12
+    ],
+    "repeats_for_4_and_8": 3
+  },
+  "data_limits": "LOO reaction sensitivity is not proof of incorrect labels. Extra windows are not new people.",
+  "failure_interpretation": "A finite negative test does not prove absence of camera or physiological information.",
+  "web_lookup": "Attempt returned route_not_found; conclusions use local measured evidence."
+}

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "cohort": {
+    "sessions": 36,
+    "people": 14,
+    "high": 20,
+    "low": 16
+  },
+  "saved_model_replays": 168,
+  "training_only_scalers": 84,
+  "inner_splits_checked": 252,
+  "thresholds_checked": 168,
+  "metric_cells": 24,
+  "decomposition_cases": 108,
+  "budget_helper_cases": 8,
+  "historical_diagonals_identical_decisions": true,
+  "protected_files_unchanged": 214,
+  "primary_gate": false,
+  "independent_agents": false,
+  "external_validation": false,
+  "results_sha": "1c3d511f839d8ff230d7794ba266263543f3e255624b6ccf91b3ab90ea8dcb61",
+  "models_sha": "37ec71a2067358b30e1be3904cc5f315e38782b2a1453bee0712bcb384c49925",
+  "code_sha": "4e0a3729f4059bf2c9f7d63738675641817ebf12ffb8680a1812e0c896d3b9c3"
+}

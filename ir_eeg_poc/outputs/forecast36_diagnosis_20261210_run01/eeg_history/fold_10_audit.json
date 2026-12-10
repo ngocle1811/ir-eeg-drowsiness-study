@@ -1,0 +1,1416 @@
+{
+  "person": 10,
+  "scopes": [
+    {
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14
+      ],
+      "eval_people": [
+        2,
+        5,
+        8,
+        12
+      ],
+      "crossfit": [
+        {
+          "train_people": [
+            4,
+            6,
+            9,
+            11,
+            14
+          ],
+          "recipient_people": [
+            3,
+            7,
+            13
+          ]
+        },
+        {
+          "train_people": [
+            3,
+            6,
+            7,
+            11,
+            13
+          ],
+          "recipient_people": [
+            4,
+            9,
+            14
+          ]
+        },
+        {
+          "train_people": [
+            3,
+            4,
+            7,
+            9,
+            13,
+            14
+          ],
+          "recipient_people": [
+            6,
+            11
+          ]
+        }
+      ],
+      "training_rows": 144
+    },
+    {
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "eval_people": [
+        3,
+        6,
+        9,
+        13
+      ],
+      "crossfit": [
+        {
+          "train_people": [
+            4,
+            5,
+            8,
+            11,
+            14
+          ],
+          "recipient_people": [
+            2,
+            7,
+            12
+          ]
+        },
+        {
+          "train_people": [
+            2,
+            5,
+            7,
+            11,
+            12
+          ],
+          "recipient_people": [
+            4,
+            8,
+            14
+          ]
+        },
+        {
+          "train_people": [
+            2,
+            4,
+            7,
+            8,
+            12,
+            14
+          ],
+          "recipient_people": [
+            5,
+            11
+          ]
+        }
+      ],
+      "training_rows": 131
+    },
+    {
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        12,
+        13
+      ],
+      "eval_people": [
+        4,
+        7,
+        11,
+        14
+      ],
+      "crossfit": [
+        {
+          "train_people": [
+            3,
+            5,
+            8,
+            9,
+            13
+          ],
+          "recipient_people": [
+            2,
+            6,
+            12
+          ]
+        },
+        {
+          "train_people": [
+            2,
+            5,
+            6,
+            9,
+            12
+          ],
+          "recipient_people": [
+            3,
+            8,
+            13
+          ]
+        },
+        {
+          "train_people": [
+            2,
+            3,
+            6,
+            8,
+            12,
+            13
+          ],
+          "recipient_people": [
+            5,
+            9
+          ]
+        }
+      ],
+      "training_rows": 127
+    },
+    {
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "eval_people": [
+        10
+      ],
+      "crossfit": [
+        {
+          "train_people": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            11,
+            13,
+            14
+          ],
+          "recipient_people": [
+            2,
+            5,
+            8,
+            12
+          ]
+        },
+        {
+          "train_people": [
+            2,
+            4,
+            5,
+            7,
+            8,
+            11,
+            12,
+            14
+          ],
+          "recipient_people": [
+            3,
+            6,
+            9,
+            13
+          ]
+        },
+        {
+          "train_people": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            12,
+            13
+          ],
+          "recipient_people": [
+            4,
+            7,
+            11,
+            14
+          ]
+        }
+      ],
+      "training_rows": 201
+    }
+  ],
+  "teacher_audit": [
+    {
+      "teacher": "EEG",
+      "train_people": [
+        4,
+        6,
+        9,
+        11,
+        14
+      ],
+      "recipients": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        12,
+        13
+      ],
+      "train_rows": 94,
+      "train_positive": 29
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        4,
+        6,
+        9,
+        11,
+        14
+      ],
+      "recipients": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        12,
+        13
+      ],
+      "train_rows": 94,
+      "train_positive": 29
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        4,
+        6,
+        9,
+        11,
+        14
+      ],
+      "recipients": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        12,
+        13
+      ],
+      "train_rows": 94,
+      "train_positive": 29
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        4,
+        6,
+        9,
+        11,
+        14
+      ],
+      "recipients": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        12,
+        13
+      ],
+      "train_rows": 94,
+      "train_positive": 29
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        3,
+        6,
+        7,
+        11,
+        13
+      ],
+      "recipients": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "train_rows": 90,
+      "train_positive": 14
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        3,
+        6,
+        7,
+        11,
+        13
+      ],
+      "recipients": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "train_rows": 90,
+      "train_positive": 14
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        3,
+        6,
+        7,
+        11,
+        13
+      ],
+      "recipients": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "train_rows": 90,
+      "train_positive": 14
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        3,
+        6,
+        7,
+        11,
+        13
+      ],
+      "recipients": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "train_rows": 90,
+      "train_positive": 14
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        3,
+        4,
+        7,
+        9,
+        13,
+        14
+      ],
+      "recipients": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "train_rows": 104,
+      "train_positive": 31
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        3,
+        4,
+        7,
+        9,
+        13,
+        14
+      ],
+      "recipients": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "train_rows": 104,
+      "train_positive": 31
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        3,
+        4,
+        7,
+        9,
+        13,
+        14
+      ],
+      "recipients": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "train_rows": 104,
+      "train_positive": 31
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        3,
+        4,
+        7,
+        9,
+        13,
+        14
+      ],
+      "recipients": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "train_rows": 104,
+      "train_positive": 31
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14
+      ],
+      "recipients": [
+        2,
+        5,
+        8,
+        10,
+        12
+      ],
+      "train_rows": 144,
+      "train_positive": 37
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14
+      ],
+      "recipients": [
+        2,
+        5,
+        8,
+        10,
+        12
+      ],
+      "train_rows": 144,
+      "train_positive": 37
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14
+      ],
+      "recipients": [
+        2,
+        5,
+        8,
+        10,
+        12
+      ],
+      "train_rows": 144,
+      "train_positive": 37
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14
+      ],
+      "recipients": [
+        2,
+        5,
+        8,
+        10,
+        12
+      ],
+      "train_rows": 144,
+      "train_positive": 37
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        4,
+        5,
+        8,
+        11,
+        14
+      ],
+      "recipients": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "train_rows": 91,
+      "train_positive": 26
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        4,
+        5,
+        8,
+        11,
+        14
+      ],
+      "recipients": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "train_rows": 91,
+      "train_positive": 26
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        4,
+        5,
+        8,
+        11,
+        14
+      ],
+      "recipients": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "train_rows": 91,
+      "train_positive": 26
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        4,
+        5,
+        8,
+        11,
+        14
+      ],
+      "recipients": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "train_rows": 91,
+      "train_positive": 26
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        2,
+        5,
+        7,
+        11,
+        12
+      ],
+      "recipients": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        13,
+        14
+      ],
+      "train_rows": 77,
+      "train_positive": 14
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        2,
+        5,
+        7,
+        11,
+        12
+      ],
+      "recipients": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        13,
+        14
+      ],
+      "train_rows": 77,
+      "train_positive": 14
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        2,
+        5,
+        7,
+        11,
+        12
+      ],
+      "recipients": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        13,
+        14
+      ],
+      "train_rows": 77,
+      "train_positive": 14
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        2,
+        5,
+        7,
+        11,
+        12
+      ],
+      "recipients": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        13,
+        14
+      ],
+      "train_rows": 77,
+      "train_positive": 14
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        2,
+        4,
+        7,
+        8,
+        12,
+        14
+      ],
+      "recipients": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13
+      ],
+      "train_rows": 94,
+      "train_positive": 26
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        2,
+        4,
+        7,
+        8,
+        12,
+        14
+      ],
+      "recipients": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13
+      ],
+      "train_rows": 94,
+      "train_positive": 26
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        2,
+        4,
+        7,
+        8,
+        12,
+        14
+      ],
+      "recipients": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13
+      ],
+      "train_rows": 94,
+      "train_positive": 26
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        2,
+        4,
+        7,
+        8,
+        12,
+        14
+      ],
+      "recipients": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13
+      ],
+      "train_rows": 94,
+      "train_positive": 26
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "recipients": [
+        3,
+        6,
+        9,
+        10,
+        13
+      ],
+      "train_rows": 131,
+      "train_positive": 33
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "recipients": [
+        3,
+        6,
+        9,
+        10,
+        13
+      ],
+      "train_rows": 131,
+      "train_positive": 33
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "recipients": [
+        3,
+        6,
+        9,
+        10,
+        13
+      ],
+      "train_rows": 131,
+      "train_positive": 33
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "recipients": [
+        3,
+        6,
+        9,
+        10,
+        13
+      ],
+      "train_rows": 131,
+      "train_positive": 33
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        3,
+        5,
+        8,
+        9,
+        13
+      ],
+      "recipients": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 83,
+      "train_positive": 18
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        3,
+        5,
+        8,
+        9,
+        13
+      ],
+      "recipients": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 83,
+      "train_positive": 18
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        3,
+        5,
+        8,
+        9,
+        13
+      ],
+      "recipients": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 83,
+      "train_positive": 18
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        3,
+        5,
+        8,
+        9,
+        13
+      ],
+      "recipients": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14
+      ],
+      "train_rows": 83,
+      "train_positive": 18
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        2,
+        5,
+        6,
+        9,
+        12
+      ],
+      "recipients": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 73,
+      "train_positive": 17
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        2,
+        5,
+        6,
+        9,
+        12
+      ],
+      "recipients": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 73,
+      "train_positive": 17
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        2,
+        5,
+        6,
+        9,
+        12
+      ],
+      "recipients": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 73,
+      "train_positive": 17
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        2,
+        5,
+        6,
+        9,
+        12
+      ],
+      "recipients": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "train_rows": 73,
+      "train_positive": 17
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        2,
+        3,
+        6,
+        8,
+        12,
+        13
+      ],
+      "recipients": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 98,
+      "train_positive": 9
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        2,
+        3,
+        6,
+        8,
+        12,
+        13
+      ],
+      "recipients": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 98,
+      "train_positive": 9
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        2,
+        3,
+        6,
+        8,
+        12,
+        13
+      ],
+      "recipients": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 98,
+      "train_positive": 9
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        2,
+        3,
+        6,
+        8,
+        12,
+        13
+      ],
+      "recipients": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 98,
+      "train_positive": 9
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        12,
+        13
+      ],
+      "recipients": [
+        4,
+        7,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 127,
+      "train_positive": 22
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        12,
+        13
+      ],
+      "recipients": [
+        4,
+        7,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 127,
+      "train_positive": 22
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        12,
+        13
+      ],
+      "recipients": [
+        4,
+        7,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 127,
+      "train_positive": 22
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        12,
+        13
+      ],
+      "recipients": [
+        4,
+        7,
+        10,
+        11,
+        14
+      ],
+      "train_rows": 127,
+      "train_positive": 22
+    },
+    {
+      "teacher": "EEG",
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "recipients": [
+        10
+      ],
+      "train_rows": 201,
+      "train_positive": 46
+    },
+    {
+      "teacher": "EEG120_MEAN",
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "recipients": [
+        10
+      ],
+      "train_rows": 201,
+      "train_positive": 46
+    },
+    {
+      "teacher": "EEG120_ORDER",
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "recipients": [
+        10
+      ],
+      "train_rows": 201,
+      "train_positive": 46
+    },
+    {
+      "teacher": "EEG120_TREE",
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "recipients": [
+        10
+      ],
+      "train_rows": 201,
+      "train_positive": 46
+    }
+  ]
+}

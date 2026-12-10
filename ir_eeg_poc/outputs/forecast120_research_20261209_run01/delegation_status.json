@@ -1,0 +1,12 @@
+{
+  "requested_agents": 3,
+  "attempted_agents": [
+    "PVT",
+    "event forecasting",
+    "independent audit"
+  ],
+  "successful_agents": 0,
+  "error": "upstream_request_rejected",
+  "execution": "Primary agent directly implemented and ran experiments; code-based verification is not independent-agent review",
+  "logs": "ir_eeg_poc/plans/20261209_forecast120_execution/agent_[a,b,c].log"
+}

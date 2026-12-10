@@ -1,0 +1,19 @@
+{
+  "commit": "49b6bbe7af103aac383b3a7d609eb7e997941aec",
+  "repository": "https://github.com/Bui-Nguyen-Phong/driver-drowsiness-detection/tree/kss-training",
+  "files_sha256": {
+    "distill.py": "d26a3ca914a45d44a15b04eb86260ce49e47eb20b382b979e440abfd7fea1227",
+    "distill2.py": "49c6498e839644275ed9fa31cac2d74416b77813bfd5981799e0fd1be5f0730c",
+    "extract.py": "8be2d17718d8b798030ae6ef981c69fe52f0b2a4ccad532e990772e49e0cf8f5",
+    "features.py": "054f08abdd4884652015beed2c8b8599f1ac8c61275dfeef96b36857a476db76",
+    "privileged.py": "e3a687586f0ab74c7231acbbfa0fecee0494dd90f90762af41b5cdc3898809aa",
+    "train.py": "811cae8fbb5a3322d16721ec03cc56b57b4ef21d073d8bab6709a48b397b3a99",
+    "verify.py": "648a4df116e62a7e50b9a9f7edbd4876bb38528324d6744ca1c3d48a299b9824"
+  },
+  "models_sha256": {
+    "face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "open_closed_eye_logits.onnx": "5b955d35c26bfee839aa9ccc3cb90c2cda065130f40d4679a2c314daf486e739",
+    "pfld_supplied.onnx": "1dced238bd58395ab37b0a500338a33938ff0ec4e424752d4d86987e3b87b339"
+  },
+  "identity_note": "PFLD/eye weights not verified against original Phong run. Downloaded official YuNet 2023mar. GPU numeric differences possible."
+}

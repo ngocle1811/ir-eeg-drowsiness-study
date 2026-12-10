@@ -1,0 +1,346 @@
+{
+  "schema_version": 3,
+  "plan_id": "ul_dd_evaluation_update_20261210",
+  "client_date": "2026-12-10",
+  "timezone": "Asia/Bangkok",
+  "status": "scope_narrowed_pending_development_selection_and_package_compatibility",
+  "locked": false,
+  "supersedes_scope": "Replaces the broad UL-DD plan from earlier on 2026-12-10; preserves historical research results and the 2026-12-05 protocol.",
+  "execution_this_update": {
+    "scope": "documentation_revision_and_read_only_evidence_review",
+    "training_authorized": false,
+    "training_executed": false,
+    "threshold_fitting_executed": false,
+    "dataset_preparation_executed": false,
+    "ul_dd_inference_executed": false,
+    "ul_dd_scoring_executed": false,
+    "ul_dd_raw_files_downloaded": false,
+    "human_labels_modified": false,
+    "model_selection_executed": false,
+    "new_model_export_executed": false
+  },
+  "research_scope": {
+    "objective": "Validate one thesis improvement selected on development data, with its necessary baseline and a fair Massoz comparison.",
+    "current_development_target": "PVT_FUTURE",
+    "final_selected_endpoint": null,
+    "selected_method": null,
+    "selection_status": "pending_development_audit_and_fair_paper_comparison",
+    "maximum_selected_improvements": 1,
+    "selected_models": [],
+    "selected_auxiliary_controls": [],
+    "use_ULDD_results_to_choose_method": false,
+    "rerun_full_diagnostic_grid_on_ULDD": false,
+    "automatically_start_KSS_if_PVT_unavailable": false,
+    "automatically_add_future_KSS_or_O_tasks": false,
+    "no_suitable_improvement_action": "Keep selection pending; do not search UL-DD for a winning method.",
+    "next_steps_order": [
+      "finish_development_audit",
+      "select_one_method_and_fair_comparison_group",
+      "check_new_dataset_compatibility",
+      "technical_checks_and_lock",
+      "evaluate_locked_group_if_compatible"
+    ],
+    "metadata_inventory_may_precede_method_lock": true
+  },
+  "comparison_roles": [
+    {
+      "id": "selected_improvement",
+      "method": null,
+      "export": null,
+      "threshold": null,
+      "enabled_for_execution": false
+    },
+    {
+      "id": "before_improvement_baseline",
+      "method": null,
+      "export": null,
+      "threshold": null,
+      "enabled_for_execution": false
+    },
+    {
+      "id": "massoz_comparator",
+      "method": null,
+      "export": null,
+      "threshold": null,
+      "enabled_for_execution": false
+    }
+  ],
+  "comparison_policy": {
+    "roles_may_share_one_method": true,
+    "primary_contrast": [
+      "selected_improvement",
+      "before_improvement_baseline"
+    ],
+    "paper_contrast": [
+      "selected_improvement",
+      "massoz_comparator"
+    ],
+    "duplicate_contrasts_must_be_merged": true,
+    "exact_method_list_locked": false,
+    "auxiliary_controls_rule": "Keep only controls necessary for the selected claim and specify them before final evaluation.",
+    "claim_specific_examples_not_selected": {
+      "camera36_feature_claim": "Retain a six-eye-feature control if claiming additional features help.",
+      "EEG_teaching_claim": "Retain the same camera architecture without teaching and an appropriate shuffled-guidance control.",
+      "transition_forecasting_claim": "Report previously-not-slow cases and evidence addressing session-context effects."
+    },
+    "same_evaluation_people_and_target_times": true,
+    "same_target_label_contract": true,
+    "same_allowed_information_before_prediction": true,
+    "source_only_threshold_policy": true,
+    "report_common_valid_times_and_full_coverage": true,
+    "copied_paper_numbers_are_context_not_head_to_head_results": true
+  },
+  "massoz_comparison": {
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165048/",
+    "audit_folder": "ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01",
+    "source_commit_observed": "1b17171090311f7171d0ac37f9e9081700fb1d07",
+    "chat_title": "Đánh giá hướng dự báo buồn ngủ",
+    "chat_id": "01a25be3-ed2a-7841-9f72-e61635fa0e13",
+    "observed_chat_status": "in_progress",
+    "final_comparison_report_observed": false,
+    "adaptation_specification_locked": false,
+    "adaptation_fields_to_document": [
+      "input_representation",
+      "target_and_horizon",
+      "past_observation_duration",
+      "person_split",
+      "personal_reference",
+      "threshold_selection",
+      "metrics",
+      "quality_and_missingness"
+    ],
+    "adapted_method_must_be_labeled_as_adapted": true,
+    "method_selected_by_this_plan": false
+  },
+  "data_status": {
+    "access": "user_reported_granted",
+    "public_metadata_checked": true,
+    "package_root": null,
+    "package_inspected": false,
+    "available_participants": null,
+    "available_sessions": null,
+    "usable_kss_queries": null,
+    "pvt_stimulus_response_table_available": null,
+    "human_eye_events_available": null,
+    "reviewed_negative_hours": null,
+    "sync_tolerance_s": null,
+    "kss_question_reference_interval": null,
+    "human_observation_O_labels_available": null,
+    "chosen_target_compatibility": null
+  },
+  "endpoints": {
+    "PVT_FUTURE": {
+      "scope": "current_development_objective_pending_final_method_selection",
+      "enabled_for_execution": false,
+      "source_evidence": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/BAO_CAO_CAN_CU.md",
+      "target_interval": "[t+30, t+60)",
+      "input_cutoff": "strictly before t",
+      "source_camera36_history_s": 120,
+      "selected_history_s": null,
+      "selected_update_s": null,
+      "reaction_rule": {
+        "positive_mean_rt_ms_min": 450,
+        "minimum_valid_reactions": 3,
+        "minimum_reaction_ms": 100,
+        "stimulus_time": ">= t+30",
+        "response_completion_time": "< t+60"
+      },
+      "final_exports_verified": false,
+      "new_participant_pvt_required_for_labels": true,
+      "new_participant_eeg_required_for_camera_student": false,
+      "replace_pvt_with_kss_O_or_telemetry": false,
+      "compatibility_gate": "Verify actual PVT stimulus/response records, task comparability, timing, units and sufficient valid reactions.",
+      "if_incompatible": "Do not claim direct external validation of this endpoint on UL-DD; keep this evaluation unexecuted and document the need for a compatible independent source.",
+      "new_slow_analysis": "Past mean RT in [t-60,t) <450ms and future positive, with valid past responses under the locked contract; not physiological sleep onset."
+    },
+    "KSS_STATE": {
+      "scope": "reference_only_not_scheduled",
+      "enabled_for_execution": false,
+      "previously_trained_state_models_exist": true,
+      "requires": "Actual self-report values, query/response/reference timestamps and a model with an appropriate KSS target.",
+      "can_validate": "KSS class at measured queries, subject to timing and label-transfer limitations.",
+      "cannot_validate": "PVT future reactions or the exact onset of sleepiness.",
+      "automatically_selected_because_ULDD_has_KSS": false,
+      "primary_comparison": null
+    },
+    "OBSERVATION_O_FUTURE": {
+      "scope": "reference_only_not_scheduled",
+      "enabled_for_execution": false,
+      "trained_on_DROZY": true,
+      "source_evidence": "ir_eeg_poc/outputs/forecast120_label_rescue_20261209_run02/BAO_CAO_KET_QUA.md",
+      "targets_already_studied": [
+        "O>=1",
+        "O2"
+      ],
+      "target_video_cell_duration_s": 5,
+      "minimum_lead_s_already_studied": [
+        30,
+        60
+      ],
+      "requires": "Compatible human observer ratings for timed cells, with unreviewed/uncertain coverage preserved.",
+      "replace_O_with_KSS": false,
+      "auxiliary_O_for_PVT_note": "If O was auxiliary supervision for a PVT model, its evaluation target remains PVT."
+    },
+    "KSS_FUTURE_REPORT": {
+      "scope": "out_of_scope_not_trained",
+      "enabled_for_execution": false,
+      "future_specific_model_trained": false,
+      "future_specific_results_available": false,
+      "distinct_from_previously_trained_O_future": true,
+      "proposed_horizons_s": [],
+      "selected_models": [],
+      "automatically_start_new_training": false
+    },
+    "EYE_EVENT_FUTURE": {
+      "scope": "reference_only_not_scheduled",
+      "enabled_for_execution": false,
+      "requires": "Compatible human event annotations, timing and reviewed non-event intervals.",
+      "selected_models": [],
+      "physiological_sleep_claim_allowed": false
+    }
+  },
+  "participant_policy": {
+    "default_design": "frozen_transfer_of_selected_group_from_declared_development_data",
+    "technical_people_proposed": 2,
+    "technical_selection": "Sort canonical participant IDs by SHA256('ULDD-20261210-technical-v1|' + participant_id); take first two before model outcomes are viewed.",
+    "participant_manifest": null,
+    "final_people": null,
+    "all_sessions_views_clips_of_same_person_stay_together": true,
+    "label_based_selection_forbidden": true,
+    "prior_dataset_use_must_be_audited": true,
+    "calibration_on_final_people": "Only past camera-based personal reference under the selected method's prelocked formula; no labels or future sessions.",
+    "label_adaptation_on_ULDD_scheduled": false,
+    "sample_size_sufficiency_established": false
+  },
+  "quality_and_calibration": {
+    "selected_source_quality_file": null,
+    "source_feature_extractor": null,
+    "selected_camera_channel": null,
+    "selected_reference_formula": null,
+    "selected_missingness_rules": null,
+    "selected_sync_tolerance_s": null,
+    "status": "derive_and_verify_from_selected_method_before_lock",
+    "reuse_KSS_quality_rules_for_PVT_without_verification": false,
+    "changes_use_technical_people_only_before_final_lock": true,
+    "require_past_only_extraction_check": true,
+    "missing_prediction_class": null
+  },
+  "statistics": {
+    "status": "proposal_to_lock_before_final_evaluation",
+    "primary_metric_proposed": "person-balanced BA: mean per-person slow recall and mean per-person non-slow specificity, then average",
+    "single_class_people": "contribute to their observed class; report people and points per class",
+    "report_also": [
+      "TP",
+      "FN",
+      "FP",
+      "TN",
+      "pooled BA",
+      "AUC",
+      "new-slow cases",
+      "coverage by person/class/condition",
+      "paired common-time and full-availability denominators"
+    ],
+    "primary_contrast_count": 1,
+    "paper_contrast_deduplicated_if_same_as_primary": true,
+    "auxiliary_contrasts": [],
+    "multiple_inference_policy": "Lock the secondary contrast family and correction before making multiple inferential claims.",
+    "bootstrap_unit": "participant, retaining all sessions and target times",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261210,
+    "bootstrap_common_draws_across_models": true,
+    "bootstrap_confidence_level": 0.95,
+    "bootstrap_missing_class_draws": "report undefined two-class draws and insufficient evidence",
+    "source_search_uncertainty_not_fully_captured": true,
+    "recalibrate_on_final_labels": false,
+    "false_alarms_per_hour_from_sparse_KSS_or_window_FPR": false
+  },
+  "historical_reference_not_scheduled": {
+    "purpose": "Retain provenance of previously discussed branches; this is not an evaluation queue.",
+    "kss_models": [
+      {
+        "id": "K0",
+        "method": "fixed120 camera10, no teacher",
+        "history_s": 120,
+        "source_export": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/exports/frozen120.json",
+        "export_observed": true,
+        "threshold": 0.4285050938755263,
+        "decision": "score >= threshold",
+        "deployment_readiness": "pending extraction, package, timing and hash checks",
+        "status": "historical_reference_not_scheduled",
+        "enabled_for_execution": false,
+        "selected_for_current_plan": false
+      },
+      {
+        "id": "K1",
+        "method": "rolling-trained120 camera10, no teacher",
+        "history_s": 120,
+        "source_export": "ir_eeg_poc/outputs/kss_rolling_runtime_20261209_run01/exports/rolling120.json",
+        "export_observed": true,
+        "threshold": 0.6392967329024516,
+        "decision": "score >= threshold",
+        "not_promoted_by_previous_internal_gate": true,
+        "deployment_readiness": "pending extraction, package, timing and hash checks",
+        "status": "historical_reference_not_scheduled",
+        "enabled_for_execution": false,
+        "selected_for_current_plan": false
+      },
+      {
+        "id": "K2",
+        "method": "Phong K4 camera10, no teacher, trailing480s",
+        "history_s": 480,
+        "source_evidence": "ir_eeg_poc/outputs/phong_long_context_20261209_side01/KET_LUAN_DE_XUAT.md",
+        "source_export": null,
+        "final_export_verified": false,
+        "threshold": null,
+        "status": "historical_reference_not_scheduled",
+        "enabled_for_execution": false,
+        "selected_for_current_plan": false
+      },
+      {
+        "id": "K3",
+        "method": "Phong K4 camera10, teacher bundle, trailing480s",
+        "history_s": 480,
+        "teacher_sources_during_training": [
+          "camera+PVT",
+          "camera+EEG"
+        ],
+        "original_label_fraction": 0.5,
+        "source_evidence": "ir_eeg_poc/outputs/phong_long_context_20261209_side01/BAO_CAO_KET_QUA.md",
+        "source_export": null,
+        "final_export_verified": false,
+        "threshold": null,
+        "status": "historical_reference_not_scheduled",
+        "enabled_for_execution": false,
+        "selected_for_current_plan": false
+      }
+    ],
+    "other_branches": [
+      "Phong 8-minute comparison",
+      "all diagnostic teacher/RBF/weight/shuffle/EEG-history sweeps",
+      "direct O forecasting",
+      "eye-event forecasting",
+      "future KSS proposal"
+    ],
+    "automatic_promotion_to_execution": false
+  },
+  "gates_before_execution": [
+    "D0 development audit and fair Massoz design complete",
+    "D1 exactly one improvement and justified comparator group selected on development data",
+    "D2 authorized-package inventory confirms chosen label and timing compatibility",
+    "D3 technical participant split and causal extraction/quality checks complete",
+    "D4 final model exports, thresholds, code, samples, contrasts and metrics locked",
+    "Later instruction to execute; current authorization is documentation only"
+  ],
+  "future_outputs_not_created_this_turn": [
+    "method_selection.json",
+    "data_inventory.json",
+    "participant_split.json",
+    "label_contract.json",
+    "sample_index.jsonl",
+    "model_registry_locked.json",
+    "protocol_locked.json",
+    "predictions_locked.jsonl",
+    "metrics.json",
+    "BAO_CAO_UL_DD.md"
+  ]
+}

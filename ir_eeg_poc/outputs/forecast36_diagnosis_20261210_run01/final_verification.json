@@ -1,0 +1,87 @@
+{
+  "groups": [
+    {
+      "group": "main",
+      "rows": 217,
+      "methods": 129,
+      "folds": 13
+    },
+    {
+      "group": "label400",
+      "rows": 217,
+      "methods": 9,
+      "folds": 13
+    },
+    {
+      "group": "label500",
+      "rows": 217,
+      "methods": 9,
+      "folds": 13
+    },
+    {
+      "group": "median450",
+      "rows": 217,
+      "methods": 9,
+      "folds": 13
+    },
+    {
+      "group": "strict_sync",
+      "rows": 189,
+      "methods": 9,
+      "folds": 13
+    },
+    {
+      "group": "stable_train",
+      "rows": 217,
+      "methods": 9,
+      "folds": 13
+    },
+    {
+      "group": "expanded",
+      "rows": 419,
+      "methods": 16,
+      "folds": 13
+    },
+    {
+      "group": "shuffle_seeds",
+      "rows": 217,
+      "methods": 29,
+      "folds": 13
+    },
+    {
+      "group": "eeg_history",
+      "rows": 217,
+      "methods": 12,
+      "folds": 13
+    }
+  ],
+  "method_cohort_combinations": 231,
+  "disjointness_checks": 6474,
+  "metric_recalculation": true,
+  "bootstrap_matches_direct_metrics": true,
+  "sources_unchanged": true,
+  "learning12_exactly_matches_main": true,
+  "features": {
+    "ordered30_prefix_exact": 217,
+    "personal_references_reconstructed": 13,
+    "note": "Past personal reference available before decision; enrollment is required, not reference-free deployment."
+  },
+  "code_hashes": {
+    "analyze.py": "389d34b48be4d4f539f9fc6fad9e6dc769bf4bb3aa556d5b129d9e55da13030b",
+    "eeg_history.py": "5744b44b885a8f92b4ca4666146aeb77cd7c4977dc4c66b027cdd329bfe80b34",
+    "engine.py": "1a89351de87706bbd139a12247f4502755eb62fbaf9c76cd842bc92df98f244c",
+    "learning.py": "929d277c74bc0485ea07ec06382c574a60c13ae7d687ca98237abb80540fe17a",
+    "preflight.py": "dac19bdef3091a389f2a1896b4868e3d0a6b4d96051d4a215f53ba8de825d6d0",
+    "prepare.py": "4f2178cebef5c01180eff242a659a085ba79c9b1abf1c831a5034afea59b8111",
+    "report.py": "0d94f8e217d98db138b3e4dce3a3d18843beceff18e569c01b3caed04022d7fb",
+    "run.py": "266dc7bc66930b830874f544de7203d7139176a0ce376da22b6a8b86ae152a1b",
+    "supplement.py": "0f8cfee66c88a1c5c07fd8feb289a4113064ee3e5c8acce3c39b0d377b8bd1b2",
+    "verify.py": "3a3f779335d41496fb22f8267a3bfaf4b24a22e574fde90d04282be5e0a4eaa1"
+  },
+  "passed": true,
+  "report_local_links_checked": 32,
+  "charts_visually_reviewed": [
+    "teacher_effect.png",
+    "learning_curve.png"
+  ]
+}

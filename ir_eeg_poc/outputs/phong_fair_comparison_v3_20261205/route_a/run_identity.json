@@ -1,0 +1,151 @@
+{
+  "signature": "9263cd890b86ee751202e7318e8085e2ce23d7073623cf0c17ae3279b9ed96e6",
+  "identity": {
+    "version": "route-a-1.1",
+    "implementation_sha256": "6d8bad1b3b04115eff805d14dcbfd7e671c79b6195dfb2fc8867a3b911540919",
+    "bags_sha256": "7c44d5f258567335406725e8884e3351ff09898224e7b7eff53d05d64559136a",
+    "provenance": {
+      "schema_version": 1,
+      "bags_sha256": "7c44d5f258567335406725e8884e3351ff09898224e7b7eff53d05d64559136a",
+      "source_manifest_sha256": "fa25d42c5f780adeec52a02c6342d9774cfe29349a97001d234420dc4529444e",
+      "feature_names": [
+        "mar_p95",
+        "yawn_frac",
+        "pitch_mean",
+        "pitch_std",
+        "nod_rate",
+        "yaw_mean",
+        "yaw_std",
+        "roll_std",
+        "motion",
+        "scale_std",
+        "brow_mean",
+        "brow_std",
+        "brow_p95",
+        "perclos",
+        "p_mean",
+        "blink_rate",
+        "blink_dur_mean",
+        "blink_dur_p90",
+        "long_closure",
+        "eog_blink_rate",
+        "eog_blink_dur_mean",
+        "eog_blink_dur_p90",
+        "eog_blink_amp",
+        "eog_long_blink",
+        "eog_sem",
+        "eeg_theta",
+        "eeg_alpha",
+        "eeg_beta",
+        "eeg_log_ab",
+        "eeg_log_tab",
+        "pvt_rt_mean",
+        "pvt_speed",
+        "pvt_lapses"
+      ],
+      "loader": "distill.load(2)",
+      "normalization": "enroll",
+      "trusted_local": true,
+      "synthetic": false,
+      "provenance_note": "Downloaded through authenticated Kaggle UI, user-owned notebook, saved Version3 scriptVersionId377941390; source manifest matches unchanged local V2. No re-extraction or label edits. Attestation is not independent extraction validation.",
+      "source_url": "https://www.kaggle.com/code/b22dcvt377lminhngc/notebook37e9f1f912/output?scriptVersionId=377941390",
+      "download_bytes": 207359,
+      "subjects": 14,
+      "sessions": 36,
+      "classes": [
+        16,
+        20
+      ],
+      "evaluation_signature_matches": true,
+      "evaluation_signature_sha256": "84c6ec97d06a2f0577491341eb3fbe1eb9fdf0dc446b066ed80b4ee2d7483341"
+    },
+    "source_manifest": {
+      "version": "full-v2-pruned16-py311",
+      "commit": "49b6bbe7af103aac383b3a7d609eb7e997941aec",
+      "files_sha256": {
+        "distill.py": "d26a3ca914a45d44a15b04eb86260ce49e47eb20b382b979e440abfd7fea1227",
+        "distill2.py": "49c6498e839644275ed9fa31cac2d74416b77813bfd5981799e0fd1be5f0730c",
+        "extract.py": "8be2d17718d8b798030ae6ef981c69fe52f0b2a4ccad532e990772e49e0cf8f5",
+        "features.py": "054f08abdd4884652015beed2c8b8599f1ac8c61275dfeef96b36857a476db76",
+        "privileged.py": "e3a687586f0ab74c7231acbbfa0fecee0494dd90f90762af41b5cdc3898809aa",
+        "train.py": "811cae8fbb5a3322d16721ec03cc56b57b4ef21d073d8bab6709a48b397b3a99",
+        "verify.py": "648a4df116e62a7e50b9a9f7edbd4876bb38528324d6744ca1c3d48a299b9824"
+      },
+      "models_sha256": {
+        "face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+        "open_closed_eye_logits.onnx": "5b955d35c26bfee839aa9ccc3cb90c2cda065130f40d4679a2c314daf486e739",
+        "pfld_pruned16.onnx": "a392fc03fbdbef4cf9a77d3a8bc90a166baa2cba83b968494b38dcfefb5330af"
+      },
+      "wrapper_sha256": {
+        "runtime.py": "66d18159efcb6c84272b78c5761cfe0a14d18b642a8bfc36cf56dc465f802efe",
+        "accelerated.py": "3c42d82e3a34fcc8b1d65ece3cd4ae4e62ab49e5cc18bd12daf11f5e6681e905",
+        "study.py": "e45a35d233d37b8cb901164a2294ab5fb2f5bbb8d352b0177768f1c15ee0c194",
+        "legacy_runner.py": "012303b849ecb7348730530a09414f36fa75b9a45e20487bf33bfcff6427b9d6",
+        "launch.py": "223ad3d3c727219ccec1f8803c7f82c8f61ed949e510e7ef684c178b8427eb2a"
+      },
+      "pfld_origin": "friend supplied C:/Users/ADMIN/Downloads/pfld_pruned16.onnx",
+      "runtime": "Python3.11; no torch import: exact AST definitions of logistic helpers only",
+      "scope": "Original two-score replication plus 26 controlled branches. Does not rerun historical MRL CNN/ResNet image or PVT studies."
+    },
+    "source_manifest_sha256": "fa25d42c5f780adeec52a02c6342d9774cfe29349a97001d234420dc4529444e",
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.2",
+    "profile": "full",
+    "subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "grid": {
+      "windows_per_chunk": [
+        2,
+        4
+      ],
+      "beta_teacher": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "C": [
+        0.1,
+        0.3,
+        1.0
+      ]
+    },
+    "signals": {
+      "camera": [
+        "face",
+        "face"
+      ],
+      "pvt": [
+        "pvt+face",
+        "face"
+      ],
+      "eeg": [
+        "face",
+        "eeg+face"
+      ],
+      "both": [
+        "pvt+face",
+        "eeg+face"
+      ]
+    },
+    "calibration": "Input already normalize(enroll): subtract median of first three windows of the earliest available session of the SAME person. Applies to held-out people too; requires personal calibration, not uncalibrated or causal early-warning evaluation.",
+    "threshold": "argmax; exactly .5 chooses low",
+    "selection": "pooled inner3 session balanced accuracy; deterministic first candidate on exact tie"
+  }
+}

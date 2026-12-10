@@ -1,0 +1,3711 @@
+{
+  "methods": {
+    "CAM10": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 12,
+        "fn": 1,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.9230769230769231,
+        "fpr": 0.0,
+        "ba": 0.9615384615384616,
+        "person_ba": 0.9166666666666667,
+        "auc": 0.9285714285714286,
+        "average_precision": 0.9480715363068304,
+        "brier": 0.08344704375478491,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.08613865006719695,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0004991713495608629,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.07442482889211346,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.4510680552133807,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3599606723276822,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "SMOOTH": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.9175824175824175,
+        "average_precision": 0.9428904428904428,
+        "brier": 0.09733297723996778,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.13725177722569826,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.002508214071060561,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.1044441413900497,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.4256936261717231,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.30828686581458015,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_EYE": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 6,
+        "fn": 7,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.46153846153846156,
+        "fpr": 0.0,
+        "ba": 0.7307692307692308,
+        "person_ba": 0.75,
+        "auc": 0.5714285714285715,
+        "average_precision": 0.719016485878575,
+        "brier": 0.27565116103818443,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.17745846583927727,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 5,
+            "fn": 5,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.2262102086237991,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.3272943849773071,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 3.6068936655492324e-09,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.5239328129589423,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.23076923076923073,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_EYE": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8681318681318682,
+        "average_precision": 0.9246153846153844,
+        "brier": 0.14975323642026203,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.22043150520756605,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.006933111446065851,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.19719529812653153,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.5233816773548334,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.31009089825851976,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_EYE": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.9065934065934066,
+        "average_precision": 0.9377622377622377,
+        "brier": 0.10836100992076671,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.13202322107657735,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.002240538301786254,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.11929993927002819,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.5361545710427129,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3294091593000417,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_EEG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 7,
+        "fn": 6,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.5384615384615384,
+        "fpr": 0.0,
+        "ba": 0.7692307692307692,
+        "person_ba": 0.6166666666666667,
+        "auc": 0.6648351648351649,
+        "average_precision": 0.7465133094657981,
+        "brier": 0.31521523788915706,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.015979474139587772,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 7,
+            "fn": 3,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.7,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.23837087208621618,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.531875911332672,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.06520457406388383,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.08166234050151945,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.1923076923076924,
+        "ci95": [
+          -0.5,
+          -0.15000000000000002
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_EEG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8901098901098902,
+        "average_precision": 0.9323076923076921,
+        "brier": 0.14175126446666786,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.2554857126891405,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.002248253400142841,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.17893858103839577,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.40743580943448887,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.33129213383716977,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_EEG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8901098901098902,
+        "average_precision": 0.9323076923076921,
+        "brier": 0.1439307322216685,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.2037818214532037,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0005507461002085348,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.20263614433916521,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3648913935633278,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.33769393166460393,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_EOG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 0,
+        "fn": 13,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "ba": 0.5,
+        "person_ba": 0.5,
+        "auc": 0.11538461538461539,
+        "average_precision": 0.3394749484381592,
+        "brier": 0.4410860290393194,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.4933544463525957,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 0,
+            "fn": 10,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.5407067654785973,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.3264315914525334,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.7949122084966687,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.318266037871663,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.46153846153846156,
+        "ci95": [
+          -0.5,
+          -0.25
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_EOG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8681318681318682,
+        "average_precision": 0.9251489251489249,
+        "brier": 0.13044032006711964,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.20676670092468194,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.005979581707134081,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.1512519016090639,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.4517307943293425,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3631455049688992,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_EOG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 12,
+        "fn": 1,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.9230769230769231,
+        "fpr": 0.0,
+        "ba": 0.9615384615384616,
+        "person_ba": 0.9166666666666667,
+        "auc": 0.8956043956043956,
+        "average_precision": 0.9347368421052631,
+        "brier": 0.11093228752875682,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.13442141885674852,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.002387217614763286,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.11723793244400199,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.43488778790472216,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.4217651428849058,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_EMG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 0,
+        "fn": 13,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "ba": 0.5,
+        "person_ba": 0.5,
+        "auc": 0.2802197802197802,
+        "average_precision": 0.43647632467291914,
+        "brier": 0.3263493226635687,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 3.7772715154816444e-07,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 0,
+            "fn": 10,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.27224734528577754,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.5166886203181641,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0052720140732543585,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.20005514415203202,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.46153846153846156,
+        "ci95": [
+          -0.5,
+          -0.25
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_EMG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8791208791208791,
+        "average_precision": 0.9285714285714284,
+        "brier": 0.14387120422744454,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.24179816179525526,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0012860360149728055,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.1941516252528452,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3644885928584846,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3230555989828636,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_EMG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 12,
+        "fn": 1,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.9230769230769231,
+        "fpr": 0.0,
+        "ba": 0.9615384615384616,
+        "person_ba": 0.9166666666666667,
+        "auc": 0.9065934065934066,
+        "average_precision": 0.9377622377622377,
+        "brier": 0.10821398824272663,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.1856627628724418,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0022821813267813002,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.1198637174596051,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.40325029818429603,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.31010819521426436,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_ECG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 0,
+        "fn": 13,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "ba": 0.5,
+        "person_ba": 0.5,
+        "auc": 0.16483516483516483,
+        "average_precision": 0.359090802669398,
+        "brier": 0.5152417620607854,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.5210352990222821,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 0,
+            "fn": 10,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.5788219639457175,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.5206286715080993,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.2274094112469822,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.302938620640553,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.46153846153846156,
+        "ci95": [
+          -0.5,
+          -0.25
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_ECG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8901098901098902,
+        "average_precision": 0.9317765567765566,
+        "brier": 0.12546458645771258,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.2508666420383299,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0008137963980276094,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.14949344990077007,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.4028568699781408,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.28976056268818096,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": 0.0,
+        "ci95": [
+          -0.5,
+          0.050000000000000044
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_ECG": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.8999999999999999,
+        "auc": 0.9230769230769231,
+        "average_precision": 0.945054945054945,
+        "brier": 0.09296936843774309,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.17196174153906227,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 9,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.9,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.015023983917658698,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.06954960430689529,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.4334273547189307,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3227874409652554,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.050000000000000044,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_PVT": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 8,
+        "fn": 5,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.6153846153846154,
+        "fpr": 0.0,
+        "ba": 0.8076923076923077,
+        "person_ba": 0.8500000000000001,
+        "auc": 0.6868131868131868,
+        "average_precision": 0.717417198186429,
+        "brier": 0.22000320025838183,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.035635071949642,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 6,
+            "fn": 4,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.6,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3474730445304446,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.19091841352640843,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 1.6756687536300367e-05,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.12916572017245423,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.15384615384615385,
+        "ci95": [
+          -0.19999999999999996,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_PVT": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8681318681318682,
+        "average_precision": 0.9247491638795986,
+        "brier": 0.14871333499412864,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.24176904239590313,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0007146735860093353,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.19547331108503316,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.4841922071610638,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3242037763486207,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_PVT": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 12,
+        "fn": 1,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.9230769230769231,
+        "fpr": 0.0,
+        "ba": 0.9615384615384616,
+        "person_ba": 0.9166666666666667,
+        "auc": 0.8956043956043956,
+        "average_precision": 0.9347368421052631,
+        "brier": 0.11589441562640683,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.14578254645142935,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.003927657816375613,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.14048312505884847,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.38570115949027156,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.360754734628668,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_KSS": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 8,
+        "fn": 5,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.6153846153846154,
+        "fpr": 0.0,
+        "ba": 0.8076923076923077,
+        "person_ba": 0.7833333333333333,
+        "auc": 0.9505494505494505,
+        "average_precision": 0.9567307692307694,
+        "brier": 0.11162269257623016,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.10824481356157155,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 7,
+            "fn": 3,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.7,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.21904023120141164,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.031386379831988616,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.02193409029753808,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.06574583920498504,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.15384615384615385,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_KSS": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8791208791208791,
+        "average_precision": 0.9281118881118879,
+        "brier": 0.14067353447964198,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.24753745733120058,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0009245861464008083,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.1806288035938854,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.4710429757704581,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.29418369109476306,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_KSS": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.9010989010989011,
+        "average_precision": 0.9357859531772574,
+        "brier": 0.12324433435925253,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.1932956889794085,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.003804407552781732,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.1511158957023242,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.44309261328729405,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.30214920961045777,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_PHYSIO": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 4,
+        "fn": 9,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.3076923076923077,
+        "fpr": 0.0,
+        "ba": 0.6538461538461539,
+        "person_ba": 0.5666666666666667,
+        "auc": 0.6098901098901099,
+        "average_precision": 0.6766003628806108,
+        "brier": 0.32671206012511156,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 1.0815577279230497e-05,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 4,
+            "fn": 6,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.4,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.24217314604769288,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.5551640008636181,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.06144497741127544,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.11560636462908565,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.3076923076923077,
+        "ci95": [
+          -0.5,
+          -0.25
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_PHYSIO": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8846153846153846,
+        "average_precision": 0.9307692307692306,
+        "brier": 0.14039290500274923,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.256370392960141,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.002308759968163236,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.18073820343701455,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3444361955077988,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3329266115986072,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_PHYSIO": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 12,
+        "fn": 1,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.9230769230769231,
+        "fpr": 0.0,
+        "ba": 0.9615384615384616,
+        "person_ba": 0.9166666666666667,
+        "auc": 0.8956043956043956,
+        "average_precision": 0.9347368421052631,
+        "brier": 0.13806441498751665,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.18651694455225254,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0005708494758484134,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.19576586341886973,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3451494608170604,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.33195295891153986,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "T_NUISANCE": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 13,
+        "fn": 0,
+        "fp": 0,
+        "tn": 14,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "ba": 1.0,
+        "person_ba": 1.0,
+        "auc": 1.0,
+        "average_precision": 0.9999999999999998,
+        "brier": 0.08074254007592534,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.04473174667528681,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.1114185302367712,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.07271639503315985,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.057274712975317756,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 2,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.03725649065816772,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": 0.038461538461538436,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "S_NUISANCE": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8791208791208791,
+        "average_precision": 0.9281118881118879,
+        "brier": 0.1389411895446116,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.23651142403075578,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0022394009669291196,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.17494713050241298,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.46869920040732865,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3131831000045417,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      },
+      "versus_shuffle": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "draws": 2740
+      }
+    },
+    "SH_NUISANCE": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.9010989010989011,
+        "average_precision": 0.9357859531772574,
+        "brier": 0.12141844717823772,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.19087011327215228,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0029401685968175086,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.14604113925650905,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.45407090644516535,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.30788130488051074,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "CAM10_TREE": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8736263736263736,
+        "average_precision": 0.8927388850465774,
+        "brier": 0.19092083229635112,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.15627740022471495,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.15422801173977377,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.2014108314835137,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.3844804728517167,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.27187526737961426,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "CAM43_LR": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.8333333333333333,
+        "auc": 0.9560439560439561,
+        "average_precision": 0.9706959706959706,
+        "brier": 0.06514060123593064,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.02904800488558276,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.010501246763514927,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.02242887160338702,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.0058737808392887465,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.6570241913008421,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "CAM43_TREE": {
+      "all": {
+        "n": 27,
+        "people": 5,
+        "tp": 11,
+        "fn": 2,
+        "fp": 0,
+        "tn": 14,
+        "recall": 0.8461538461538461,
+        "fpr": 0.0,
+        "ba": 0.9230769230769231,
+        "person_ba": 0.75,
+        "auc": 0.8021978021978022,
+        "average_precision": 0.6979579746548072,
+        "brier": 0.1854580962009663,
+        "by_person": {
+          "2": {
+            "n": 3,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 3,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.07503996113729458,
+            "by_person": {}
+          },
+          "4": {
+            "n": 10,
+            "people": 1,
+            "tp": 10,
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "recall": 1.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.11238349782795673,
+            "by_person": {}
+          },
+          "6": {
+            "n": 11,
+            "people": 1,
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 11,
+            "recall": null,
+            "fpr": 0.0,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": null,
+            "brier": 0.2678626977018562,
+            "by_person": {}
+          },
+          "7": {
+            "n": 1,
+            "people": 1,
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.0,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.31420968847205477,
+            "by_person": {}
+          },
+          "9": {
+            "n": 2,
+            "people": 1,
+            "tp": 1,
+            "fn": 1,
+            "fp": 0,
+            "tn": 0,
+            "recall": 0.5,
+            "fpr": null,
+            "ba": null,
+            "person_ba": null,
+            "auc": null,
+            "average_precision": 1.0,
+            "brier": 0.19885718627108234,
+            "by_person": {}
+          }
+        }
+      },
+      "versus_camera": {
+        "delta": -0.038461538461538436,
+        "ci95": [
+          -0.5,
+          0.0
+        ],
+        "draws": 2740
+      },
+      "new_positive": {
+        "n": 0
+      },
+      "t120": {
+        "n": 0
+      }
+    },
+    "PAST_HUMAN_STATE_DIAGNOSTIC": {
+      "all": {
+        "n": 0
+      },
+      "limitation": "Only where a past human5s rating exists; not available to a camera product"
+    }
+  },
+  "source_sha": "9e7aa5107fd63a350fb8156b3617dc3d1d2f69259eb944f865c50f3b4b767591",
+  "source_feature_finite_fraction": {
+    "EYE": 0.8148148148148148,
+    "EEG": 0.7037037037037037,
+    "EOG": 0.7037037037037037,
+    "EMG": 0.7037037037037037,
+    "ECG": 0.7037037037037037,
+    "PVT": 0.7037037037037037,
+    "KSS": 0.8888888888888888,
+    "PHYSIO": 0.7037037037037037,
+    "NUISANCE": 1.0
+  },
+  "limitation": "Selected reviewed scopes and repeatedly reused people; O and notes are appearance labels, not physiological sleep or event onset."
+}

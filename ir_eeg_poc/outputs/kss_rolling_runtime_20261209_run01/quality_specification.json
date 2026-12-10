@@ -1,0 +1,10 @@
+{
+  "stage": "before_rolling_results",
+  "quality": {
+    "edge_tolerance_s": 0.25,
+    "maximum_sample_gap_s": 1.0,
+    "minimum_observed_per_60s": 360,
+    "minimum_valid_fraction": 0.5
+  },
+  "reason": "Guard source-clock coverage and webcam sampling; unknown is never low. References retain historical formula."
+}

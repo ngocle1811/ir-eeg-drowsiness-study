@@ -1,0 +1,8 @@
+{
+  "expected_people": 3,
+  "expected_sessions": 9,
+  "eligible_people": 3,
+  "eligible_sessions": 9,
+  "excluded_people": [],
+  "extraction_failures": []
+}

@@ -1,0 +1,69 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "protected_files_unchanged",
+      "count": 228,
+      "passed": true
+    },
+    {
+      "name": "all_fit_person_separation",
+      "count": 3380,
+      "passed": true
+    },
+    {
+      "name": "student_soft_target_pools",
+      "count": 156,
+      "passed": true
+    },
+    {
+      "name": "old_camera_exact_control_replay",
+      "max_error": 0.0,
+      "passed": true
+    },
+    {
+      "name": "all_saved_primary_models_replay",
+      "max_error": 3.885780586188048e-15,
+      "passed": true
+    },
+    {
+      "name": "all_metrics_recomputed",
+      "passed": true
+    },
+    {
+      "name": "all_causal_rank_scores_replayed",
+      "passed": true
+    },
+    {
+      "name": "causal_raw_and_feature_prefix_checks",
+      "raw": 3,
+      "features": 29,
+      "passed": true
+    },
+    {
+      "name": "raw_edf_sources_unchanged",
+      "count": 29,
+      "passed": true
+    },
+    {
+      "name": "final_primary_metrics_recomputed",
+      "methods": 14,
+      "passed": true
+    },
+    {
+      "name": "final_revised_metrics_recomputed",
+      "methods": 5,
+      "passed": true
+    },
+    {
+      "name": "final_no_ecg_models_replayed",
+      "max_error": 1.8431436932253575e-18,
+      "passed": true
+    },
+    {
+      "name": "final_rank_replayed",
+      "passed": true
+    }
+  ],
+  "independent_agent_review": false
+}

@@ -1,0 +1,16 @@
+CHẠY KIỂM TRA HAI ĐIỂM KSS CỦA PHONG TRÊN KAGGLE — 03/12/2026
+
+1. Tải PHONG_KSS_KAGGLE_NHO.ipynb và phong_kaggle_payload.zip về máy. Notebook cũ nhúng mô hình bị Kaggle từ chối vì vượt 1 MB; bản mới đã tách mô hình ra ZIP.
+2. Trong Kaggle tạo Notebook, chọn File > Import Notebook (hoặc Upload Notebook), chọn PHONG_KSS_KAGGLE_NHO.ipynb. Có thể thay notebook lỗi hiện tại bằng bản mới; notebook chưa chạy nên không có kết quả cần giữ.
+3. Settings: chọn GPU T4/P100 và bật Internet.
+4. Ở khung Input, bấm Upload, tải phong_kaggle_payload.zip lên thành dataset riêng tư rồi gắn nó vào notebook. Chương trình đọc được cả ZIP nguyên và thư mục Kaggle giải nén. Add Input thêm dataset DROZY của bạn, đã giải nén. Thư mục chứa KSS.txt cần có videos_i8/, timestamps/, annotations-auto/, psg/, pvt-rt/. Không phải dataset chỉ ảnh mắt MRL. Gói ZIP mô hình không kèm video/sinh lý DROZY.
+5. Run All. Nếu tự tìm dữ liệu thất bại, điền DATA_ROOT ở bước 2 bằng đường dẫn thư mục có KSS.txt và chạy tiếp.
+6. Khi xong tải phong_results.zip gửi lại để kiểm tra; giữ phong_features.zip để không cần trích lại. Nếu lỗi, bước chạy vẫn cố đóng gói log để tải xuống. Save Version/Save & Run All để giữ outputs; tệp working không tự còn lại khi khởi tạo một phiên Kaggle mới.
+
+Tệp ipynb nhỏ và gói ZIP mã/mô hình là hai phần cần dùng cùng nhau. Không cần đưa pfld.onnx riêng lên Kaggle vì nó đã nằm trong ZIP.
+
+Notebook trích 36 phiên bằng mã extract.py gốc, 12Hz, YuNet 2023mar ngưỡng 0,60, đệm 640x640, lấy hộp mặt thật. PFLD dùng tệp D:/pfld.onnx người dùng cung cấp; chưa đối chiếu trọng số với pfld_pruned16.onnx của Phong. Nếu có features gốc của Phong thì điền FEATURES_ROOT để dùng trực tiếp.
+Huấn luyện dùng nguyên distill2.py và quy trình verify.py: 18 cấu hình có thầy, 3 cấu hình không thầy; mỗi vòng giữ riêng một người, chọn cấu hình bên trong tập học. Giữ cả trọng số và hiệu chỉnh nền gốc để kiểm tra đúng báo cáo. Không thay công thức để ép trùng số.
+Điểm chấm theo phiên: đúng cân bằng = trung bình tỷ lệ nhận đúng KSS<=5 và KSS>=6. Kiểm tra 0,844 (không thầy), 0,894 (có thầy), thêm mốc thầy 0,925. Khớp khi làm tròn ba chữ số được ghi rõ trong metrics.json; dự đoán từng phiên ở predictions.csv; cấu hình từng vòng ở selected_configs.json.
+GPU chỉ hỗ trợ PFLD. Đọc video, YuNet và các mô hình hồi quy thầy–trò chạy CPU; không bảo đảm GPU làm toàn quy trình nhanh hơn theo một hệ số cố định.
+Chưa chạy thực tế trên Kaggle GPU tại thời điểm bàn giao. Đã kiểm tra mã, nguồn, lưới chọn cấu hình và đầu vào cục bộ; phiên bản thư viện gốc của Phong chưa biết. Khớp hai điểm chưa xác nhận mô hình trích trùng trọng số; khác điểm chưa đủ bác bỏ báo cáo. Không chạy lại kiểm định hoán vị p=0,048 trong gói này.

@@ -1,0 +1,13 @@
+{
+  "reviewer_type": "machine",
+  "human_confirmed": false,
+  "viewed": [
+    "geometry_review_1.png",
+    "geometry_review_2.png"
+  ],
+  "frames": 48,
+  "finding": "Các điểm nằm quanh hai mắt và khoảng cách giảm ở các ảnh mí hạ. Khi mắt gần khép, bộ điểm vẫn thường cho khoảng cách 2–4 pixel; đây là đại lượng hình học ước lượng, không phải phép đo mí chuẩn hay nhãn đóng mắt.",
+  "limitation": "Ảnh nhỏ, có kính và ảnh thưa; chưa kiểm chính xác từng chớp hay toàn bộ video. Không có nhãn người mới.",
+  "decision": "Dùng làm nhánh thăm dò hình học với giới hạn công khai; không gọi là bộ đo CNN nguyên bản Massoz.",
+  "changed_after_review": false
+}

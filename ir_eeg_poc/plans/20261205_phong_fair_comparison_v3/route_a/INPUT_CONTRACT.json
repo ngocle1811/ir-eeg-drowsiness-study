@@ -1,0 +1,17 @@
+{
+  "purpose": "Contract for parent input acquisition; this is an example, not input provenance.",
+  "sidecar_filename": "study_bags.provenance.json (next to study_bags.pkl)",
+  "required_sidecar": {
+    "schema_version": 1,
+    "bags_sha256": "SHA256 of the trusted local pickle bytes",
+    "source_manifest_sha256": "SHA256 of unchanged V2 source_manifest.json bytes",
+    "feature_names": "ordered list distill.ALL (33 names, not a string)",
+    "loader": "distill.load(2)",
+    "normalization": "enroll",
+    "trusted_local": true,
+    "synthetic": false,
+    "provenance_note": "Describe actual local generation, input archive hash and extraction evidence. Attestation is not proof of extraction correctness."
+  },
+  "cli": "python route_a.py --bags PATH/study_bags.pkl --source-v2 PATH/20261203_phong_kaggle_full_v2 --out PATH --profile full --jobs 2",
+  "notes": "CLI accepts only real 36-session bags for both profiles. Synthetic fixtures are used through test code, never accepted as real study results. --out must be a dedicated new output directory; use the same directory only to resume the identical run. Parent owns real input acquisition and launch."
+}

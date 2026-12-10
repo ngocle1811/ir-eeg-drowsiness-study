@@ -1,0 +1,29 @@
+{
+  "groups": {
+    "auxiliary_common217": 14,
+    "auxiliary_expanded422": 14,
+    "auxiliary_latest_common217": 14,
+    "auxiliary_latest_expanded422": 14,
+    "events/hybrid30_60": 30,
+    "events/hybrid5_10": 30,
+    "events/hybrid5_30": 30,
+    "events/machine5_10": 30,
+    "events_cameraonly/blink1_5": 18,
+    "events_cameraonly/hybrid5_10": 18,
+    "events_cameraonly/hybrid5_30": 18,
+    "human/notes_blink_lead30": 33,
+    "human/notes_blink_lead60": 33,
+    "human/notes_latest_lead30": 33,
+    "human/notes_latest_lead60": 33,
+    "human/notes_lead30": 33,
+    "human/notes_lead60": 33,
+    "human/O_ge1_lead30": 33,
+    "human/O_ge1_lead60": 33,
+    "human/O_O2_lead30": 33,
+    "human/O_O2_lead60": 33
+  },
+  "groups_count": 21,
+  "model_group_comparisons": 560,
+  "table_rows_including_subgroups": 1312,
+  "note": "Correlated arms/subsets, not independent studies or independent samples."
+}

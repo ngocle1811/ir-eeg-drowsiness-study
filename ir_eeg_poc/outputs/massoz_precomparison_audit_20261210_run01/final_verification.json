@@ -1,0 +1,15 @@
+{
+  "source_files_verified_unchanged": 742,
+  "changed_sources": [],
+  "all_audit_python_files_parse": true,
+  "original_code_matches_verified_snapshot": true,
+  "selection_protocol_and_16_cases_verified": true,
+  "raw_labels_eye6_and_image_paths_verified": true,
+  "C_training_only_membership_verified": true,
+  "local_document_links_checked": 28,
+  "training_executed": false,
+  "prepare_executed": false,
+  "human_labels_modified": false,
+  "scope": "No new model fits; limited machine image review, reused existing full-cohort feature and EEG checks.",
+  "passed": true
+}

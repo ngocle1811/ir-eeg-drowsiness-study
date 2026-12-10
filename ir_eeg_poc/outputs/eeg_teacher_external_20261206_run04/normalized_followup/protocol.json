@@ -1,0 +1,25 @@
+{
+  "status": "registered_after_phase1_before_any_normalized_followup_fit",
+  "client_date": "2026-12-06",
+  "reason": "Phase1 raw EEG teachers were weak, and future EEG auxiliary error exceeded a training-mean predictor. Roughly80% of log-power variance is between people on the exposed development cohort; this does not prove artifact, but motivates one fixed within-session reference subtraction.",
+  "single_change": "Replace each EEG24 feature by its difference from the same-session cached EEG24 in camera interval[30,60). Apply the same reference subtraction to EOG controls. No assumption that this reference is alert.",
+  "reference_source": "fc_eeg_m0 and fc_eog_m0 at M1a_forecast_<key>_m060_120; these entries actually observe[30,60). All29 cohort sessions have the cached reference. Verify metadata and end<=t before fitting.",
+  "data": "All248 rows unchanged; future auxiliary mask still243. Reference EEG/EOG used only to build training teacher/auxiliary information. Camera-only inference has no reference-EEG input.",
+  "family_A": {
+    "owner": "Sol A",
+    "scope": "future_aux/anchor_followup/",
+    "arms": ["A_FUTURE_EEG24_DELTA", "A_FUTURE_EEG24_DELTA_SHUFFLED", "A_FUTURE_EOG17_DELTA"],
+    "recipe": "Exact phase1 MLP/core initialization, optimization, weights, splits, thresholds and donor mappings. Use delta future targets instead of absolute targets. Reuse cached A_HARD/A_SMOOTH30 and all phase1 results; do not refit controls.",
+    "controls": "A_HARD, A_SMOOTH30, new matched EEG-delta shuffle, new EOG-delta; also compare absolute EEG."
+  },
+  "family_B": {
+    "owner": "Sol B",
+    "scope": "past_distill/anchor_followup/",
+    "teacher_sources": ["EEG24_DELTA", "EEG24_DELTA_SHUFFLED", "PVT4_EEG24_DELTA", "PVT4_EEG24_DELTA_SHUFFLED", "PVT4_EOG17_DELTA"],
+    "recipe": "Exact phase1 C=.3 teachers and nested crossfit, beta=.30 camera student, original10 and optional fixed50/50 C_tree fusion. Reuse hard camera, smoothing and PVT-only scores. EEG/EOG delta computed before applying existing training-only donor permutations. PVT unchanged.",
+    "controls": "Corresponding hard camera, smoothing, matched delta shuffle, PVT-only and EOG-delta; also compare original absolute EEG."
+  },
+  "selection": "Use the unchanged staged_protocol.json screen, all arms and both already registered threshold policies. This is an adaptive development follow-up, never independent confirmation.",
+  "stop_rule": "No parameter search or additional representation variants in this round. If these do not establish a promising EEG contribution, report the limitation and move to the documented data/endpoint decision. Hardware stays secondary.",
+  "scientific_limit": "Reference subtraction can remove real stable vigilance differences as well as nuisance amplitude. Testing the hypothesis does not establish why a model changes."
+}

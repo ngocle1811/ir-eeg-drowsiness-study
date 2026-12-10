@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "rows": 217,
+  "people": 13,
+  "methods_replayed": 14,
+  "replay_max_error": 0.0,
+  "held_person_label_flip_no_effect": true,
+  "held_person_features_not_used_for_scaling": true,
+  "historical_source_hashes_unchanged": true,
+  "elapsed_s": 5.75
+}

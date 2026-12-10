@@ -1,0 +1,87 @@
+SOL 3 — NGHIÊN CỨU VÀ DỮ LIỆU CHO CẢNH BÁO BUỒN NGỦ
+06/12/2026 | Báo cáo nghiên cứu, chưa có phép đo hay huấn luyện mới
+
+KẾT LUẬN CHO KẾ HOẠCH CHUNG
+
+Ưu tiên 1 là cải thiện phép đo mắt trên camera và kiểm đồng thời hai đường. Đường an toàn bắt nhắm mắt kéo dài hoặc gật đầu đã bắt đầu. Đường theo diễn biến đọc chuỗi quá khứ để ước lượng trạng thái hiện tại và nguy cơ tương lai bằng hai đầu ra riêng. Một cảnh báo nhanh đủ điều kiện được phát độc lập. Đo báo nhầm của cả hệ sau khi gộp cảnh báo. [1, 2, 4]
+
+Ưu tiên 2 là thử dự báo phản ứng chậm bằng DROZY và tạo thêm nhãn có mốc khởi phát qua người chấm. Hiện có đủ loại tín hiệu để kiểm tra hợp đồng thời gian của bài PVT, còn nhãn O2 chỉ có 10 đợt có cơ hội báo trước theo kiểm tra sơ bộ. Ưu tiên 3 là thử thầy điện não hoặc lịch sử PVT có chọn lọc, sau khi có trò chỉ dùng camera và thầy được kiểm trên đúng đích. Chưa có căn cứ chọn thầy làm mặc định. [3–8, R1–R4]
+
+1. BA ĐÍCH CHẤM KHÁC NHAU
+
+• Phát hiện biểu hiện hiện tại. Chấm sự kiện nhắm mắt kéo dài hoặc gật đầu theo đầu và cuối do người chấm xác nhận. Ví dụ bắt đầu nhắm ở giây 120, đủ điều kiện sau 1,2 giây, báo ở 121,5. Độ trễ là 1,5 giây từ khi bắt đầu nhắm và 0,3 giây từ khi đủ điều kiện. Mốc 1,2 giây là ứng viên của kế hoạch repo. Nhắm kéo dài là nhãn quan sát được. Gọi đó là cơn ngủ thoáng qua (microsleep) theo nghĩa sinh lý cần tiêu chuẩn và cách chấm riêng. [4, 5, R1]
+• Phân loại đoạn/phiên. Câu hỏi là đoạn hoặc phiên thuộc nhóm nào. Điểm KSS (Karolinska Sleepiness Scale, tự chấm mức buồn ngủ từ 1 đến 9), nhãn tự báo cả video UTA và mức biểu hiện O do người xem chấm là các đích riêng. Cắt video UTA thành các cửa sổ 30 giây rồi gán nhãn video cho mỗi cửa sổ chỉ tạo nhãn yếu, nghĩa là đáp án ở mức thô hơn dữ liệu đầu vào. Phát hiện biểu hiện nhẹ trong đoạn hiện tại cũng thuộc bài nhận biết hiện tại. [2, 3, R2]
+• Dự báo tương lai. Tại t, dùng dữ liệu có sẵn trước t. Ví dụ đọc camera giây 60–120, phát dự đoán ở giây 120, đợt O2 mới bắt đầu ở giây 138. Nếu cảnh báo thực sự phát ở giây 121 thì báo trước 17 giây. Khoảng dự báo 30 giây là phạm vi tìm sự kiện, còn độ sớm là số giây đo từ lúc phát cảnh báo đến lúc sự kiện bắt đầu. Dự báo trung bình phản ứng PVT của khoảng tương lai cũng hợp lệ nếu giữ ranh giới thời gian. Đích đó đo hiệu suất phản ứng. [3, 4, 6, R1–R2]
+
+2. CHÍN NGUỒN GỐC VÀ PHÉP THỬ CÓ THỂ DÙNG
+
+[1] Dinges, Mallis, Maislin và Powell, 1998. Evaluation of techniques for ocular measurement as an index of fatigue and as the basis for alertness management.
+Nhãn/dữ liệu: nghiên cứu phòng thí nghiệm có thiếu ngủ, đối chiếu số đo mắt từ video với phản ứng chậm trong PVT (Psychomotor Vigilance Test, bài bấm khi thấy kích thích). PERCLOS đo tỷ lệ thời gian mí mắt che đồng tử tới ngưỡng đã định, chẳng hạn mức che 80% trong biến thể P80. Áp dụng: dựng mốc camera với PERCLOS trên thời gian quan sát được, độ dài lần nhắm và chớp mắt. Ngưỡng đóng mí đo bằng camera dự án phải được kiểm trên video mục tiêu. Báo cáo gốc chưa cho ngưỡng cảnh báo, số báo nhầm/giờ hay mốc khởi phát dùng được ngay cho hệ này.
+https://rosap.ntl.bts.gov/view/dot/2518
+
+[2] Ghoddoosian, Galib và Athitsos, 2019. A Realistic Dataset and Baseline Temporal Model for Early Drowsiness Detection.
+Nhãn/dữ liệu: UTA-RLDD có 60 người, 180 clip màu tự quay, khoảng 10 phút/clip. Mỗi video nhận một mã tự báo theo trạng thái chủ đạo: 0 tỉnh, 5 giảm tỉnh táo, 10 buồn ngủ. Tác giả dùng mô tả KSS để hướng dẫn chọn lớp (1–3, 6–7, 8–9). Bộ phát hành có mã lớp cả video, thiếu điểm KSS 1–9 đo riêng và thiếu mốc khởi phát. Ba clip có thể quay khác thời điểm. Đóng góp: mô hình chuỗi nhiều thang thời gian dựa trên chớp mắt, có phép chia theo người. Áp dụng: so mốc Phong với đặc trưng mắt và chuỗi trên người giữ riêng, chấm nhóm 5 và 10 riêng. “Early” trong bài là nhận ra trạng thái nhẹ. Nhãn gốc chỉ hỗ trợ chấm nhóm video, thiếu căn cứ để tính báo nhầm/giờ hoặc độ sớm của sự kiện.
+https://openaccess.thecvf.com/content_CVPRW_2019/html/AMFG/Ghoddoosian_A_Realistic_Dataset_and_Baseline_Temporal_Model_for_Early_Drowsiness_Detection_CVPRW_2019_paper.html
+https://sites.google.com/view/utarldd/home
+
+[3] Massoz, Langohr, François và Verly, 2016. The ULg Multimodality Drowsiness Database (called DROZY) and Examples of Use.
+Nhãn/dữ liệu: 14 người, dự kiến ba bài PVT 10 phút mỗi người, 36 phiên video còn lại. KSS được hỏi ở đầu mỗi PVT theo bài gốc. KSS.txt cho một điểm/phiên, thiếu mốc đo chính xác, mã 0 của 7-1 là thiếu. Tệp pvt-rt có mốc bắt đầu bài và các cặp thời điểm kích thích/bấm. Hiệu hai mốc là thời gian phản ứng (RT). Tệp ghi đa tín hiệu sinh lý (PSG) có điện não đồ (EEG), điện nhãn đồ (EOG, tín hiệu liên quan chuyển động mắt), xung Cam-Sync và kênh PVT. Video cận hồng ngoại có mốc theo khung, có phiên 15 khung/giây và khung thiếu. Áp dụng: kiểm lệch đồng hồ và khung rơi trước khi ghép, dùng mốc kích thích làm mốc chấm PVT khi quy ước đã khóa. Nội suy có dùng khung sau t phải loại khỏi đầu vào tại t. Phiên thiếu ngủ trong phòng thí nghiệm và KSS đầu bài chưa xác định lúc buồn ngủ bắt đầu.
+https://orbi.uliege.be/handle/2268/191620
+https://www.drozy.ulg.ac.be/
+
+[4] Makowski, Prasse, Jäger và Scheffer, 2024. Detection of Drowsiness and Impending Microsleep from Eye Movements.
+Nhãn/dữ liệu: 47 người, buổi nghỉ đủ và buổi thiếu ngủ, tín hiệu hướng nhìn và độ nhắm, KSS, PVT. Bài gọi nhắm liên tục từ 1.000 mili giây là microsleep theo định nghĩa vận hành. Dùng 60 giây tín hiệu để dự báo sự kiện trong 10 giây tiếp theo, chia theo người và chấm riêng ca chưa có lần nhắm dài trong lịch sử. Áp dụng: học hợp đồng trước/sau t và phép chấm ca khó đó. Họ dùng thiết bị theo dõi mắt, đầu vào mô hình 200 mẫu/giây và đo theo các mốc cách 5 giây. Chưa có số báo nhầm/giờ ở camera dự án, chưa có chứng cứ tương đương chẩn đoán qua EEG. Một mô hình nhìn hai chiều trong một cửa sổ đã kết thúc có thể hợp lệ tại t, nhưng mọi đầu ra phải được kiểm về dữ liệu thực sự xem.
+https://proceedings.mlr.press/v226/makowski24a.html
+https://proceedings.mlr.press/v226/makowski24a/makowski24a.pdf
+
+[5] Anderson, Wales và Horne, 2010. PVT Lapses Differ According to Eyes Open, Closed, or Looking Away.
+Nhãn/dữ liệu: video hai góc khi làm PVT. Các lần RT từ 500 mili giây được tách theo mắt mở, mắt nhắm hoặc quay đầu khỏi nhiệm vụ. Đóng góp: cho thấy cùng nhãn phản ứng chậm có nhiều biểu hiện. Áp dụng: lấy mẫu kiểm tay các ca PVT chậm có mắt mở, mắt nhắm và nhìn lệch. Ghi chất lượng ảnh, tách dấu hiệu phân tâm nếu xác định được. Chưa có căn cứ quy mọi lần phản ứng chậm thành ngủ thoáng qua, hoặc đòi camera bắt được mọi lần PVT chậm.
+https://academic.oup.com/sleep/article-pdf/33/2/197/13665102/sleep-33-2-197.pdf
+
+[6] Golz, Sommer và Krajewski, 2016. Prediction of immediately occurring microsleep events from brain electric signals.
+Nhãn/dữ liệu: lái mô phỏng qua đêm, 16 người. Chuyên gia dùng video, lệch làn và điện nhãn đồ để đánh dấu sự kiện hành vi. Bài so EEG 8 giây nằm hoàn toàn trước sự kiện với EEG quanh sự kiện. Áp dụng: kiểm thầy EEG trên đoạn trước mốc, so lại với cửa sổ đồng thời để phân biệt hai đích. “8 giây” là chiều dài đầu vào, chưa chứng minh báo trước 8 giây. Phép phân loại trên các đoạn được chọn quanh mốc chưa cho biết báo nhầm/giờ khi chạy liên tục hoặc khả năng giúp trò camera dự án.
+https://doi.org/10.1515/cdbme-2016-0035
+
+[7] Lopez-Paz, Bottou, Schölkopf và Vapnik, 2016, bản thảo 2015. Unifying Distillation and Privileged Information.
+Nhãn/dữ liệu: khung phương pháp và thí nghiệm gồm dữ liệu mô phỏng, ảnh và hồi quy. Thông tin đặc quyền là dữ liệu chỉ có lúc huấn luyện. Chưng cất (distillation) cho mô hình trò học cả nhãn gốc và xác suất mềm do mô hình thầy đưa ra. Áp dụng: trò camera học với thầy có EEG/PVT, lúc chấm trò chỉ nhận camera. Bài này cung cấp đối chứng phương pháp, chưa kiểm bài toán buồn ngủ, hiệu quả của thầy trên người mới hay một trọng số tối ưu cho repo.
+https://leon.bottou.com/papers/lopez-paz-2016
+https://arxiv.org/abs/1511.03643
+
+[8] Martínez-García, Inza và Lozano, 2025. Teacher privileged distillation: How to deal with imperfect teachers?
+Nhãn/dữ liệu: các bộ phân loại có thông tin phụ, gồm bộ tổng hợp và bộ thực. Bài dùng nhãn thật để xử lý khác nhau khi thầy đoán đúng hoặc sai. Áp dụng: dùng làm căn cứ thử giảm ảnh hưởng của thầy ở đoạn thầy kém tin cậy. Trong repo chỉ đánh giá thầy đúng/sai ở độ phân giải có nhãn thật. Ví dụ KSS đầu phiên chưa đủ để gọi thầy sai ở giây 45. Quy tắc dùng chất lượng đồng bộ, nhiễu EEG và xác suất đã hiệu chỉnh là đề xuất của Sol 3, cần đối chứng tại repo.
+https://doi.org/10.1016/j.knosys.2025.113338
+https://files.core.ac.uk/download/667937152.pdf
+
+[9] Bodaghi và cộng sự, 2026. A multimodal drowsiness dataset using video, biometric, and behavioral data.
+Nhãn/dữ liệu: UL-DD có 19 người trong mô phỏng, video mặt màu/cận hồng ngoại/độ sâu và KSS tự báo mỗi bốn phút. Hồ sơ công khai, tệp hạn chế truy cập. Áp dụng nếu có quyền: kiểm chuyển camera và so điểm trạng thái trên cửa sổ kết thúc trước lúc hỏi KSS. Phải xác minh đồng hồ và độ phủ sau khi có tệp. Hai lần hỏi cách bốn phút chỉ khoanh khoảng thay đổi theo lần tự báo. Chúng chưa đủ để định mốc khởi phát ở độ phân giải 10–30 giây. Muốn chấm sự kiện ở độ phân giải đó cần thêm nhãn có thời điểm.
+https://www.nature.com/articles/s41597-025-06540-1
+https://zenodo.org/records/17978727
+
+3. BA HƯỚNG THEO THỨ TỰ ƯU TIÊN
+
+1) Mắt + chuỗi chỉ đọc quá khứ. Trước tiên đo độ chính xác trạng thái mí, thời lượng nhắm và độ phủ trên các đoạn IR có kính, lệch góc, phản quang, cúi/nhìn xuống và chớp bình thường. Hai người chấm độc lập một phần đoạn, ghi lệch mốc và phân xử trước khi mở điểm mô hình. Thêm ca lấy ngẫu nhiên ngoài các đoạn máy báo để tìm bỏ sót. So luật nhắm dài, mốc PERCLOS/độ dài chớp và một mô hình chuỗi nhỏ. Giữ mốc Phong, đối chiếu mắt riêng và mắt + miệng/đầu trên cùng đầu vào hợp lệ. Thử so với bản tóm tắt cùng cửa sổ để biết trật tự thời gian có giúp. Bật riêng đường báo an toàn khi đạt điều kiện chất lượng của chính nó. Đường nguy cơ có thể báo riêng hoặc ghi chưa đủ tín hiệu. So từng đường và cả hệ theo cùng quy tắc gộp cảnh báo. Nếu mắt đo sai theo điều kiện quay, xử lý đo mắt trước khi tăng độ phức tạp mô hình. [1, 2, 4, R1, R3]
+
+2) Camera dự báo trước thời điểm, hai đích tách biệt. Với DROZY hiện có, kiểm trước giao thức C1: cửa sổ camera [t−60,t), trung bình RT của các kích thích trong [t+30,t+60), cần ít nhất ba phản ứng hợp lệ theo bản kế hoạch. Khóa cách tính RT, kích thích/bấm sát ranh, phản ứng quá sớm và hết giờ. Đếm thiếu riêng. Chấm từng đích theo đúng cách tính đã khóa. Có thể dùng RT liên tục và báo sai số tính bằng mili giây. Nếu đánh giá sự kiện PVT chậm thì đăng ký mốc kích thích và ngưỡng riêng, ví dụ RT ≥500 mili giây, dựa trên đáp ứng thu được sau kích thích. Với C2, dùng O2 là biểu hiện mạnh do người quan sát chấm. Giữ đợt O2 đơn lẻ, ghi đợt mới khi đoạn ngay trước đã chấm O0/O1. Chấm dự báo trong 30 giây và thêm nhóm chưa có sự kiện tương tự trong cửa sổ quan sát. Bổ sung nhãn liên tục trên nhiều người trước phép chấm cuối, gồm cả giờ bình thường. Nhãn 5 giây cho khoảng bất định tới 5 giây, nên báo khoảng thời gian báo trước và số ca đủ chắc dương. [3–6, R1–R2]
+
+3) Chưng cất có kiểm độ tin cậy. So cùng trò camera, người, cửa sổ, nhãn và ngân sách chỉnh: không thầy, làm mềm nhãn không thầy, thầy camera, thầy camera + EEG và thầy camera + PVT quá khứ. Chỉ ghép EEG và PVT khi phép so riêng cho căn cứ. PVT quá khứ chỉ dùng các phản ứng đã kết thúc trước t. PVT tương lai là đáp án hoặc nhiệm vụ phụ trong lúc học, mọi dữ liệu sau t nằm ngoài đầu vào của cả mô hình dự báo trò và thầy dùng để so công bằng. Thầy tạo xác suất cho người thầy chưa học, rồi kiểm độ tin cậy trên người phát triển giữ riêng, ví dụ nhóm dự đoán 70% có xảy ra gần 7/10 lần hay không. So trọng số thầy cố định với trọng số giảm khi thiếu kênh, lệch đồng hồ, nhiễu mắt/cơ hoặc xác suất thiếu tin cậy. Trò vẫn học nhãn gốc khi trọng số thầy bằng 0. Xem riêng chất lượng EEG và đối chứng EOG để phân biệt khả năng tín hiệu mắt đi vào EEG. Nếu thầy thiếu lợi ích trên đích tương lai hoặc làm tăng bỏ sót ở cùng mức báo nhầm, ưu tiên trò camera. [3, 5–8, R1, R4]
+
+4. ĐIỂM XUẤT PHÁT VÀ KIỂM TRA TRÊN NGƯỜI MỚI
+
+• DROZY cục bộ có 36 video, mốc video, PSG và các tệp PVT theo phiên. Số phiên đồng bộ đủ chất lượng cần xác minh riêng. Ở bộ kiểm kê O2, 88 đoạn O2 dài 5 giây thuộc 2 người, có 10 đợt đủ điều kiện sơ bộ để xem cơ hội báo sớm. Chúng hữu ích để thử định nghĩa và quy tắc ghép. Quá ít người có sự kiện để khẳng định khả năng dự báo ở người chưa gặp. [R1–R2]
+• Kết quả UTA ngày 06/12 đã có 19 người, 57 video, dùng video tỉnh đã biết làm mốc riêng. M0 bắt 18/38 video nhóm 5+10, báo sai 2/19 video tỉnh. M1 bắt 17/38, báo sai 1/19. M1 được hướng dẫn bởi camera+PVT khi học. M0/M1 có 10 đặc trưng động miệng, đầu/chuyển động và lông mày. Kết quả cho thấy cần đo bỏ sót riêng và thử thêm mắt có đối chứng. Chưa chứng minh lợi ích ổn định của thầy hoặc hiệu quả mới của mắt. Dùng 19 người để tìm lỗi, xác minh lịch sử sử dụng danh tính và bản dẫn xuất trước khi chọn người UTA khác cho kiểm tra cuối. [R3–R4]
+• Kiểm độc lập đúng đích: ứng viên UL-DD dành cho KSS theo thời điểm nếu có quyền truy cập. UTA dành cho nhãn video và chỉ chấm theo video. Đích sự kiện cần người mới với phiên camera IR liên tục trong bối cảnh thử có kiểm soát, có mốc sự kiện do người chấm xác nhận, đủ đoạn bình thường và điều kiện khó. Một nhóm nhỏ để kiểm kỹ thuật chỉ dùng chỉnh giao thức. Chốt số người, số đợt thật và giờ chấm được theo độ chính xác cần cho khoảng ước lượng trước kiểm cuối. Khóa mô hình, ngưỡng, chế độ có/không mốc tỉnh được biết trước và điều kiện chất lượng. Khi mốc cá nhân dùng hai phút đầu, chỉ được chấm điểm dùng mốc sau khi hai phút đó đã có. [2, 3, 9, R1, R3]
+
+5. GIAO THỨC CHẤM LIÊN TỤC
+
+• Độ nhạy theo đợt (recall) bằng số đợt đúng đã bắt chia số đợt thật đủ điều kiện chấm. Ví dụ bắt 18/20 là 90%, bỏ sót 2 đợt. Mỗi cảnh báo mới ghép tối đa một đợt, mỗi đợt có tối đa một lần bắt đúng. Với Tầng 1, khóa cửa sổ ghép quanh lúc bắt đầu và báo độ trễ. Với dự báo, ghép cảnh báo còn hiệu lực với đợt mới kế tiếp trong phạm vi dự báo. Dùng thời điểm phát thực tế sau mọi xử lý. Báo ở hoặc sau mốc là phát hiện muộn/hiện tại. Báo số đợt đạt độ sớm tối thiểu, chẳng hạn ≥5 và ≥10 giây, và trung vị/phân vị độ sớm trong số đã bắt cùng mẫu số đợt thật. Chấm riêng ca đầu tiên hoặc sau khoảng nghỉ đã định và ca lặp.
+• Báo nhầm mỗi giờ bằng số lượt cảnh báo mới không ghép được chia số giờ liên tục đủ nhãn và đủ điều kiện chấm. Ví dụ 3 báo nhầm trong 6 giờ là 0,5/giờ. Khóa quy tắc cắt đợt báo và thời gian chờ trước báo tiếp. Báo kèm thời gian đang báo, lượt lặp, giờ không quan sát được và đợt thật bị mất quan sát. Khoảng tương lai thiếu nhãn là chưa chấm được. Độ nhạy trên phần quan sát được cần đi cùng số đợt bỏ lỡ vì mất tín hiệu, để việc từ chối dự đoán không làm điểm đẹp giả. Với UTA báo tỷ lệ video tỉnh bị gán dương và độ nhạy riêng nhóm 5/10.
+• Chọn ngưỡng trên người phát triển. Mốc nghiên cứu đề xuất 1 báo nhầm/giờ, kèm đường đánh đổi ở 0,5 và 2/giờ và các điểm dò độ nhạy 90%, 95%. Báo thẳng nếu không đạt điểm vận hành đã định. So với luôn báo, giữ nguyên trạng thái gần nhất và luật sự kiện hiện tại đem đi dự báo. Tính khoảng bất định bằng lấy mẫu lại theo người, giữ các phiên cùng người đi cùng nhau, kèm tổng giờ/sự kiện và kết quả theo người. Ví dụ 0 báo nhầm trên 3 giờ cho cận trên một phía 95% khoảng 1/giờ nếu coi cảnh báo là lượt độc lập với tốc độ ổn định. Tụ cụm theo người có thể làm cận này quá lạc quan.
+• Chống rò rỉ thời gian và người. Chia người trước khi cắt cửa sổ, giữ chung mọi buổi/ảnh cắt cùng người, kiểm nguồn dữ liệu từng dùng để học. Trong so sánh phụ chia theo thời gian, chỉ giữ mẫu có toàn bộ lịch sử và khoảng tạo nhãn nằm trọn một phía ranh giới. Học chuẩn hóa, quy tắc nền, phép điền thiếu, ngưỡng và trọng số thầy bằng dữ liệu phát triển. Kiểm bằng cách cắt hoặc thay toàn bộ dữ liệu sau t và đối chiếu đầu ra tại t. Soát riêng lọc hai chiều, cửa sổ có tâm, nội suy nhìn khung tương lai, trung bình cả phiên, nhãn người chấm vô tình kéo lùi mốc và PVT còn đang chờ bấm. Khóa nhãn sự kiện độc lập với dự đoán mô hình. Đặt mốc khởi phát và sai số thời gian trước khi chấm.
+
+TÀI LIỆU NỘI BỘ ĐÃ ĐỐI CHIẾU
+
+Các đường dẫn dưới đây tính từ D:/test_cam/ir_eeg_poc/.
+[R1] plans/20261127_v3_two_tier_dms_eeg_kaggle/PLAN_V3_TWO_TIER_DMS_EEG_KAGGLE.md
+[R2] outputs/early_warning_01_20261111_run01/KET_QUA.md và target_contract.json cùng thư mục
+[R3] outputs/new_people_validation_20261205/uta_gpu_results_review_20261206/KET_QUA_VA_BUOC_TIEP_THEO.txt
+[R4] outputs/dynamic_teacher_audit_20261202_run01/FINAL_REPORT.md và outputs/phong_fair_comparison_v3_20261205/TONG_HOP_ASTRA.txt

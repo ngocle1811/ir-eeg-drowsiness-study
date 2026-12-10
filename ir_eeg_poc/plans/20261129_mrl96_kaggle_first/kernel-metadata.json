@@ -1,0 +1,15 @@
+{
+  "id": "b22dcvt377lminhngc/mrl96-eye-v31-train",
+  "title": "MRL Eye 96x96 IR Classifier & Embedding (v3.1 Round 1)",
+  "code_file": "mrl96_kaggle_train.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

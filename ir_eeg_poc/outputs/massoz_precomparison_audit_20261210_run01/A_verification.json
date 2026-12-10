@@ -1,0 +1,8 @@
+{
+  "saved_train_membership_checked": true,
+  "thresholds_reproduced": true,
+  "common_evaluation_ids_checked": true,
+  "n_folds": 13,
+  "n_C_scopes": 52,
+  "training_executed": false
+}

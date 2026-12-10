@@ -1,0 +1,261 @@
+[
+  {
+    "session": "._2-3",
+    "published_exists": false,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4096
+  },
+  {
+    "session": "1-1",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4729
+  },
+  {
+    "session": "1-2",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4825
+  },
+  {
+    "session": "1-3",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": true,
+    "local_bytes": 4440
+  },
+  {
+    "session": "10-1",
+    "published_exists": true,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4489
+  },
+  {
+    "session": "10-3",
+    "published_exists": true,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4633
+  },
+  {
+    "session": "11-1",
+    "published_exists": false,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4345
+  },
+  {
+    "session": "11-2",
+    "published_exists": true,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4489
+  },
+  {
+    "session": "11-3",
+    "published_exists": true,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4583
+  },
+  {
+    "session": "12-1",
+    "published_exists": true,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4585
+  },
+  {
+    "session": "13-1",
+    "published_exists": true,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4345
+  },
+  {
+    "session": "13-2",
+    "published_exists": true,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 5113
+  },
+  {
+    "session": "14-1",
+    "published_exists": true,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4489
+  },
+  {
+    "session": "14-2",
+    "published_exists": false,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4345
+  },
+  {
+    "session": "14-3",
+    "published_exists": false,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4919
+  },
+  {
+    "session": "2-1",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4345
+  },
+  {
+    "session": "2-2",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": true,
+    "local_bytes": 4728
+  },
+  {
+    "session": "2-3",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": true,
+    "local_bytes": 4775
+  },
+  {
+    "session": "3-1",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4729
+  },
+  {
+    "session": "3-2",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4969
+  },
+  {
+    "session": "3-3",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4393
+  },
+  {
+    "session": "4-1",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4249
+  },
+  {
+    "session": "4-2",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4153
+  },
+  {
+    "session": "4-3",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": true,
+    "local_bytes": 4199
+  },
+  {
+    "session": "5-1",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": true,
+    "local_bytes": 4679
+  },
+  {
+    "session": "5-2",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4537
+  },
+  {
+    "session": "5-3",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": true,
+    "local_bytes": 4295
+  },
+  {
+    "session": "6-1",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4441
+  },
+  {
+    "session": "6-2",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4393
+  },
+  {
+    "session": "6-3",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4441
+  },
+  {
+    "session": "7-2",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4441
+  },
+  {
+    "session": "7-3",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4393
+  },
+  {
+    "session": "8-1",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4585
+  },
+  {
+    "session": "8-2",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4633
+  },
+  {
+    "session": "8-3",
+    "published_exists": true,
+    "byte_identical": true,
+    "lf_identical": false,
+    "local_bytes": 4633
+  },
+  {
+    "session": "9-2",
+    "published_exists": false,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4489
+  },
+  {
+    "session": "9-3",
+    "published_exists": false,
+    "byte_identical": false,
+    "lf_identical": false,
+    "local_bytes": 4440
+  }
+]

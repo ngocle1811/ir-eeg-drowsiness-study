@@ -1,0 +1,27 @@
+{
+  "status": "locked_before_followup_fit",
+  "target": "machine complete closure>=1s onset1-10s after forecast",
+  "history": "exact enrolled10 trailing120s with retained causal reference",
+  "grid_s": 1,
+  "teachers": [
+    "EYE",
+    "EEG",
+    "EOG",
+    "EMG",
+    "ECG",
+    "PVT",
+    "PHYSIO"
+  ],
+  "student": "same10 logistic C=.3, alpha=.25",
+  "thresholds": "inner3 subject folds; false episodes<=5 per proxy-negative hour, active<=20%; maximize mean-person event recall",
+  "split": "outer whole-person heldout; teacher crossfit3 inside every inner/final student scope",
+  "min_opportunity_points": 4,
+  "merge_gap_s": 3,
+  "negative_guard_s": 10,
+  "proxy_only": true,
+  "human_negative_hours": null,
+  "uncertainty": "person clustered fixed predictions; exploratory, no independent confirmation",
+  "exploratory_followup": true,
+  "reason": "Test a shorter usable lead; do not relabel it as5s advance",
+  "parent_feature_source": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast120_research_20261209_run01\\events\\dataset.npz"
+}

@@ -1,0 +1,12 @@
+{
+  "at_utc": "2026-12-06T11:26:12.140817+00:00",
+  "rationale": "C_tree_context improved missed-window count; need one control to distinguish nonlinear learner from added context. Weighted logistic and context tree recover different positives.",
+  "C_tree_base": "Identical fixed ExtraTrees and group-class weights as C_tree, but only original X1 10 features. No depth/leaf/seed changes.",
+  "F_MEAN": "0.5*C_weighted + 0.5*C_tree for both inner and outer probability vectors; no learned blending weights",
+  "policies": [
+    "ba",
+    "recall_near_ba"
+  ],
+  "scope": "Adaptive followup on same exploratory development people; no independent confirmation",
+  "stop": "After these two recipes, no additional model/parameter variants in this round"
+}

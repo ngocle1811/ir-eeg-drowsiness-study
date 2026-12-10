@@ -1,0 +1,23 @@
+BÁO CÁO VÒNG 03 ĐÃ HOÀN TẤT - 06/12/2026
+
+MỞ TRƯỚC
+report/BAO_CAO_CANH_BAO_SOM.html: bản dễ đọc, sơ đồ, bảng, nguồn và phụ lục toàn bộ điểm vận hành.
+report/output/pdf/BAO_CAO_CANH_BAO_SOM_20261206.pdf: bản 7 trang để đọc/in/chia sẻ.
+report/BAO_CAO_CANH_BAO_SOM.txt: nội dung dạng văn bản.
+
+KẾT LUẬN
+1. F_MEAN vẫn là mốc BA theo người tốt nhất quan sát trên 248 đoạn: 70,05%, bỏ sót 15/51, báo nhầm 57/197. Đây là ghép hai mô hình camera không thầy, dùng lông mày, miệng và mắt; không dùng đầu.
+2. Không cách học mới nào đồng thời giảm bỏ sót và đạt BA theo người ít nhất bằng mốc này. Học tỷ lệ phản ứng >=500ms có số lỗi gộp tốt hơn (14 bỏ sót, 52 báo nhầm) nhưng BA theo người thấp hơn (59,97%); không được giấu mặt cải thiện hoặc đổi thước đo để gọi là thắng.
+3. Trên nhóm riêng gồm 219 đoạn: mốc 30 giây bỏ sót 14/43; báo ở 30 rồi kiểm tra bổ sung ở 10 giảm xuống 7/43, tăng báo nhầm 51 lên 74/176. BA theo người 59,18% lên 60,25%; mốc 10 riêng đạt 61,70% với 11 bỏ sót.
+4. Khoảng 95% theo trọn người cho tăng BA hai mốc so chỉ 30 là -5,06 đến +10,49 điểm phần trăm. Lợi ích còn chưa chắc chắn, bảy đoạn bắt thêm ở ba người. Đã kiểm lại số liệu và quy tắc bằng các dự đoán cố định, không học thêm.
+5. Đích là trung bình phản ứng PVT tương lai >=450ms, không là khởi phát ngủ. Mốc 30/10 là khoảng đến đầu đoạn PVT trước khi tính độ trễ xử lý. Chưa có bằng chứng xác nhận đây là thời gian cảnh báo an toàn.
+
+BƯỚC SAU ĐƯỢC ĐỀ XUẤT, CHƯA CHẠY
+Khóa công thức, kiểm trên người mới có đúng dữ liệu đồng bộ; bổ sung nhãn sự kiện nếu muốn chấm cảnh báo trước khởi phát. Tái dùng số đo đã có, thử đích học phù hợp trước khi mở thêm thầy hay mạng lớn. Xem trang 6 của PDF để biết điều kiện đi tiếp và cách xử lý khi chưa đạt.
+
+HỒ SƠ
+report/final_analysis.json: 46 điểm vận hành gốc, 21 điểm của phép so thời điểm, thay đổi theo người và khoảng bất định.
+verification/verification_warning.json, lapse/verification.json, policy/transition_review.json: kiểm độc lập.
+report/consolidate_results.py: tính lại và kiểm phép ghép, không huấn luyện.
+research/NGHIEN_CUU_CANH_BAO_SOM.txt và research/sources.json: tám nguồn gốc và giới hạn của chứng cứ.
+execution_status.json: trạng thái hoàn tất và mã kiểm toàn vẹn.

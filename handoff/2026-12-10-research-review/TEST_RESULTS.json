@@ -1,0 +1,63 @@
+{
+  "scope": "Existing checks run from the isolated snapshot using synthetic fixtures; no original dataset or physical webcam used; no research model retraining.",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "opencv": "5.1.0"
+  },
+  "tests": [
+    {
+      "suite": "machine_event_forecast",
+      "command": "D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe -X utf8 -B -m unittest discover -s ir_eeg_poc/tools/machine_event_forecast -p test_forecast.py",
+      "cwd": "C:\\Users\\ADMIN\\.codex\\worktrees\\research-review-20261210\\ir-eeg-drowsiness-study",
+      "exit_code": 0,
+      "output": "........\r\n----------------------------------------------------------------------\r\nRan 8 tests in 0.021s\r\n\r\nOK\r\n"
+    },
+    {
+      "suite": "machine_event_forecast_followup",
+      "command": "D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe -X utf8 -B -m unittest discover -s ir_eeg_poc/tools/machine_event_forecast_followup -p test_followup.py",
+      "cwd": "C:\\Users\\ADMIN\\.codex\\worktrees\\research-review-20261210\\ir-eeg-drowsiness-study",
+      "exit_code": 0,
+      "output": "..........\r\n----------------------------------------------------------------------\r\nRan 10 tests in 0.014s\r\n\r\nOK\r\n"
+    },
+    {
+      "suite": "event_label_audit",
+      "command": "D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe -u -X utf8 -B -m unittest discover -v -s ir_eeg_poc/tools/event_label_audit -p test_audit.py",
+      "cwd": "C:\\Users\\ADMIN\\.codex\\worktrees\\research-review-20261210\\ir-eeg-drowsiness-study",
+      "exit_code": 0,
+      "output": "Ran 26 tests in 6.132s\nOK\n"
+    },
+    {
+      "suite": "assisted_event_review",
+      "command": "D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe -X utf8 -B -m unittest tools.assisted_event_review.test_proposals",
+      "cwd": "C:\\Users\\ADMIN\\.codex\\worktrees\\research-review-20261210\\ir-eeg-drowsiness-study\\ir_eeg_poc",
+      "exit_code": 0,
+      "output": "........\r\n----------------------------------------------------------------------\r\nRan 8 tests in 0.003s\r\n\r\nOK\r\n"
+    },
+    {
+      "suite": "kss_future_combination_synthetic",
+      "command": "D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe -X utf8 -B -m unittest test_semantics.Semantics.test_reference_must_be_complete test_semantics.Semantics.test_prior_session_reference_is_available test_semantics.Semantics.test_future_window_does_not_change_prefix test_semantics.Semantics.test_matched_or_against_exhaustive_decisions test_semantics.Semantics.test_person_balancing_differs_from_pooled",
+      "cwd": "C:\\Users\\ADMIN\\.codex\\worktrees\\research-review-20261210\\ir-eeg-drowsiness-study\\ir_eeg_poc\\tools\\kss_future_combination",
+      "exit_code": 0,
+      "output": ".....\r\n----------------------------------------------------------------------\r\nRan 5 tests in 0.026s\r\n\r\nOK\r\n"
+    },
+    {
+      "suite": "forecast120_research_synthetic",
+      "command": "D:/test_cam/ir_eeg_poc/.venv/Scripts/python.exe -X utf8 -B -m unittest verify.Invariants.test_soft_zero_equals_hard verify.Invariants.test_unknown_and_near_onset_excluded verify.Invariants.test_alarm_one_to_one_and_min_lead",
+      "cwd": "C:\\Users\\ADMIN\\.codex\\worktrees\\research-review-20261210\\ir-eeg-drowsiness-study\\ir_eeg_poc\\tools\\forecast120_research",
+      "exit_code": 0,
+      "output": "...\r\n----------------------------------------------------------------------\r\nRan 3 tests in 0.061s\r\n\r\nOK\r\n"
+    }
+  ],
+  "passed": 60,
+  "all_passed": true,
+  "execution_note": "The first event_label_audit invocation was stopped while unable to create its fixtures in the restricted checkout. The same suite then passed with checkout write permission; no test source was changed.",
+  "not_run": [
+    "Full dataset and prediction regeneration",
+    "kss_future_combination dataset-dependent test",
+    "forecast120_research two dataset-dependent tests",
+    "Physical camera, ESP32-P4 and independent participants"
+  ]
+}

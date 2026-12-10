@@ -1,0 +1,5 @@
+{
+  "reason": "Use past median and target-specific single-reaction sensitivity in alternate label definitions",
+  "before_new_model_results": true,
+  "base_features_and_labels_unchanged": true
+}

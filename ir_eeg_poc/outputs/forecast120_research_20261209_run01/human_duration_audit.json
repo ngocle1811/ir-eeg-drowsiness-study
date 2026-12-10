@@ -1,0 +1,17 @@
+{
+  "confirmed": 38,
+  "duration_ge1": 26,
+  "duration_ge1p2": 16,
+  "below1": 12,
+  "sessions": [
+    "S04",
+    "S05"
+  ],
+  "sides": {
+    "unknown": 38
+  },
+  "source_sha": "e1793b8361eb15fbde725598f2cc1ba9cf617949b6da306230a90d237f8242d0",
+  "source": "D:\\test_cam\\ir_eeg_poc\\outputs\\early_warning_01_20261111_run01\\expression_labels.json",
+  "negative_hours": null,
+  "meaning": "Durations from saved source-time marks, no new visual confirmation; side unknown cannot claim independent bilateral validation"
+}

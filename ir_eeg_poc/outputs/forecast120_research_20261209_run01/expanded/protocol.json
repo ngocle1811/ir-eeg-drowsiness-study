@@ -1,0 +1,21 @@
+{
+  "status": "locked_before_fit",
+  "reason": "Original217 inherits eye/EEG availability; count and use all valid camera10 and timed PVT responses",
+  "grid_s": 30,
+  "range_s": [
+    120,
+    540
+  ],
+  "target": "same mean future RT>=450ms in [t+30,t+60); >=3 responses RT>=100ms",
+  "selection": "camera120 quality + existing sync criteria + >=3 past PVT responses; no EEG/eye feature gate",
+  "teachers": [
+    "PVT",
+    "KSS",
+    "NUISANCE"
+  ],
+  "learners": [
+    "same10 LR",
+    "same10 ExtraTreesRegressor"
+  ],
+  "limitation": "Overlapping inputs and same13 people; extra rows are not new independent subjects. Teacher matrix uses original217 for cross-sensor comparability."
+}

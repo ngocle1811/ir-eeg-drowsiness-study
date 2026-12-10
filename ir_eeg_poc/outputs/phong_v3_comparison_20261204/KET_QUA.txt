@@ -1,0 +1,13 @@
+KẾT QUẢ KIỂM TRA HAI SỐ PHONG BÁO CÁO
+
+Hai điểm trò có khớp khi làm tròn 3 chữ số: True
+
+student_teacher: đúng cân bằng 89.375%; nguồn 89.4%; khớp=True
+student_no_teacher: đúng cân bằng 84.375%; nguồn 84.4%; khớp=True
+teacher: đúng cân bằng 92.500%; nguồn 92.5%; khớp=True
+
+Khoảng chênh lệch có thầy − không thầy (lấy mẫu lại theo người): 0.00 đến 11.36 điểm phần trăm.
+Điểm đúng cân bằng là trung bình tỷ lệ nhận đúng nhóm KSS<=5 và KSS>=6; đơn vị chấm là phiên.
+Giữ nguyên mã học và quy trình nguồn, gồm cả hiệu chỉnh nền và trọng số. Đã dùng PFLD pruned16 bạn Phong cung cấp; trọng số mắt và phiên bản thư viện gốc chưa đối chiếu.
+Khớp số chưa tự chứng minh tái hiện hoàn toàn hoặc EEG/PVT là nguyên nhân giúp tăng. Không khớp chưa đủ bác bỏ số gốc.
+Không chạy hoán vị 20 lần vì mục tiêu lượt này chỉ kiểm tra hai điểm; không tuyên bố tái hiện p=0.048.

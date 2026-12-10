@@ -1,0 +1,110 @@
+KẾT QUẢ ROUTE A — NGUỒN THẦY VÀ CÁCH CHỌN CẤU HÌNH
+
+Lượt full đầu tiên ở outputs/phong_fair_comparison_v3_20261205/route_a đã
+hoàn thành trong 53,79 giây. Đủ 39 quy trình, mỗi quy trình có 36 dự đoán
+giữ ngoài trên 14 người, tổng cộng 1.404 dự đoán. Trong lưới đã thử, không
+dòng thầy nào vượt mốc không thầy cùng K về độ đúng cân bằng. Quy trình
+được tự chọn nguồn cũng có điểm thấp hơn 2,50 điểm phần trăm so với quy
+trình chỉ chọn trong nhóm không thầy. Kết quả áp dụng cho mô hình trò hồi
+quy logistic (LR) với 10 đặc trưng dynamic và cho điều kiện có đoạn nền
+hiệu chỉnh của người mới.
+
+1. A1 — ĐỔI NGUỒN THẦY Ở CÙNG K VÀ BETA
+
+Độ đúng cân bằng là trung bình tỷ lệ nhận đúng hai nhóm KSS. KSS là điểm tự
+đánh giá buồn ngủ cả phiên, từ 6 trở lên thuộc nhóm cao. Cả hai mốc không
+thầy đạt 86,875%. Bảng dưới là chênh lệch độ đúng cân bằng so với mốc không
+thầy cùng K, tính bằng điểm phần trăm. K là số cửa sổ gom vào một đoạn.
+Beta là tỷ lệ nhãn đoạn do thầy suy ra được đưa vào nhãn học của trò.
+
+    K    Beta       Camera       PVT        EEG       PVT+EEG
+    2     25%        0,000      0,000     -2,500      -2,500
+    2     50%       -2,500     -2,500     -2,500      -2,500
+    2     75%       -2,500     -2,500     -5,000      -5,000
+    2    100%       -2,500     -2,500     -7,500      -7,500
+    4     25%       -2,500      0,000      0,000       0,000
+    4     50%       -3,125      0,000      0,000       0,000
+    4     75%        0,000     -5,625      0,000       0,000
+    4    100%        0,000     -5,625     -3,125      -3,125
+
+PVT là bài kiểm tra thời gian phản ứng. EEG là điện não đồ. Mọi thầy trong
+bảng đều có camera. Dòng giảm nhiều nhất là K=2, beta=100% của EEG và PVT+EEG.
+Cả hai giảm 7,50 điểm so với không thầy, khoảng 95% từ -18,75 đến 0 điểm.
+Đối chứng làm mềm nhãn đạt 84,375% ở K=2 và 86,875% ở K=4. Một vài dòng thầy
+vượt đối chứng làm mềm 2,50 điểm ở K=2, trong khi bằng mốc không thầy.
+Cả 108 khoảng ước lượng xuất ra đều chứa 0, kể cả các cặp trực tiếp giữa nguồn.
+
+Ở K=4, beta=50%, PVT, EEG và PVT+EEG đều đạt 86,875% và cho cùng lớp dự đoán
+ở cả 36 phiên với không thầy. Mỗi nhánh hơn thầy chỉ có camera 3,125 điểm
+(khoảng 95% từ 0 đến 9,375) nhờ đúng thêm một phiên. Phiên 6-1, KSS=2, có
+xác suất lớp cao 51,14% từ camera, so với 42,37% từ PVT, 32,59% từ EEG,
+27,20% từ PVT+EEG và 18,93% từ không thầy. C, mức phạt của hồi quy logistic,
+ở phiên này là 1 cho camera/PVT/EEG và 0,1 cho PVT+EEG/không thầy. So với
+camera, C được chọn khác ở lần lượt 7, 3 và 4 trên 14 người. Vì vậy mức
+chênh là của cả quy trình đổi nguồn rồi chọn C bên trong.
+
+Ba nhánh PVT, EEG và PVT+EEG tại K=4, beta=50% có log loss thấp hơn mốc không
+thầy (0,449 / 0,457 / 0,471 so với 0,507). AUC của ba nhánh là
+0,881 / 0,878 / 0,884, thấp hơn 0,906 của không thầy. Brier của cả ba cũng
+cao hơn mốc không thầy (0,141 / 0,138 / 0,138 so với 0,132). AUC đo khả năng
+xếp hạng phiên KSS cao trên phiên KSS thấp. Log loss và Brier đều đo sai số
+xác suất, càng thấp càng tốt. Các thước đo cho thấy đánh đổi ngay cả khi
+hệ thống xếp cùng lớp cho tất cả phiên.
+
+2. A2 — CHỌN K, BETA, C VÀ NGUỒN BÊN TRONG
+
+    Phạm vi chọn      Đúng cân bằng   Nhận đúng thấp/cao    AUC    Log loss   Brier
+    Mọi nguồn + none      84,375%       93,75% / 75,00%    0,913    0,430    0,131
+    Chỉ không thầy        86,875%       93,75% / 80,00%    0,913    0,511    0,136
+    Chỉ thầy camera       86,875%       93,75% / 80,00%    0,894    0,463    0,137
+
+Quy trình chọn rộng có 6 phiên sai, gồm 1 báo nhầm và 5 bỏ sót KSS cao. Hai
+quy trình đối chiếu cùng có 5 phiên sai, gồm 1 báo nhầm và 4 bỏ sót. Cả hai
+chênh lệch của quy trình chọn rộng là -2,50 điểm, khoảng 95% từ -8,82 đến 0.
+Phiên duy nhất đổi lớp ở cả hai cặp là 13-1, KSS=6. Xác suất lớp cao giảm
+từ 57,84% của không thầy và 63,18% của thầy camera xuống 40,07% khi chọn
+rộng. Người 13 được chọn K=2, PVT+EEG, beta=75%, C=1. Của hai quy trình
+đối chiếu lần lượt là 1 và 0,1. Ba xác suất này đều cách ngưỡng 50% hơn
+5 điểm. Trên toàn bộ 14 người, C đổi ở 6 người so với quy trình chỉ không
+thầy và ở 3 người so với quy trình chỉ có thầy camera.
+
+Quy trình chọn rộng chọn không thầy 7/14 người, thầy camera 4/14 và mỗi
+nhánh PVT, EEG, PVT+EEG 1/14. K=2 được chọn 12/14 người, beta=100% được
+chọn 0/14. Đây là kết quả của quy trình chọn trong lưới kss_split đã định,
+với nhãn do thầy suy ra cho từng đoạn. Các dòng điểm cao đồng hạng ở A1
+được dùng để mô tả độ nhạy, không dùng để chọn lại cấu hình chấm A2.
+
+Khoảng 95% dùng 2.000 lượt lấy mẫu theo người, giữ nguyên các dự đoán đã
+huấn luyện. Khoảng [0, 0] ở một số cặp phản ánh hai nhánh đã dự đoán cùng
+lớp trên các phiên quan sát. Tập dữ liệu 36 phiên đã được xem trước đây.
+Phân tích này chưa xác nhận suy rộng sang nhóm người độc lập.
+
+3. KIỂM TRA KHỚP V2 TRÊN WINDOWS VÀ CHÊNH LỆCH VỚI KAGGLE
+
+Đối chiếu sáu nhánh dynamic K=4 trên cùng study_bags.pkl, gồm không thầy,
+làm mềm nhãn và bốn nguồn thầy ở beta=50%. Chạy lại thân hàm study.fold
+của V2 trong môi trường Windows, bỏ phần tạo thư mục và ghi kết quả.
+Cả 84 lượt người–nhánh khớp toàn bộ điểm chọn C và giá trị C của Route A.
+Sai khác xác suất lớn nhất trong 216 dự đoán là 2,22×10⁻¹⁶.
+
+Khi dùng C đã lưu trong 84 lượt Kaggle và huấn luyện lại trên đúng người
+tương ứng, cả 216 xác suất khớp trong sai số tối đa 2,85×10⁻¹⁴. Dấu nhận
+dạng dữ liệu và nhãn của Kho lưu Kaggle khớp đầu vào. Sai khác điểm giữa
+lượt Kaggle và Windows xuất hiện ở bước chọn bên trong. Ví dụ người 1,
+nhánh không thầy, các điểm bên trong theo C=0,1 / 0,3 / 1,0 là
+0,79444 / 0,79444 / 0,82222 trên Kaggle, chọn C=1,0, và
+0,71111 / 0,73889 / 0,70556 trên Windows, chọn C=0,3.
+
+GroupKFold trong phiên bản thư viện dùng np.argsort mặc định để xếp số
+phiên, không ấn định thứ tự giữa những người có cùng số phiên. Windows
+tạo cùng nhóm khi tắt AVX2 và các cờ AVX-512 cho bốn người kiểm tra. Máy
+này có AVX2 và không có AVX-512. Kho lưu Kaggle chỉ có điểm và C từng
+lượt, thiếu danh sách nhóm bên trong để xác nhận giả thuyết thứ tự khi
+bằng nhau. Thư mục lưu đệm V2 cũng dùng dấu nhận dạng đánh giá để tiếp
+tục, nên dấu này chưa xác định được môi trường đã sinh từng nhóm.
+
+Route A hiện ấn định số phiên giảm dần rồi mã người giảm dần. Quy tắc
+này khớp chính xác cả 14 lượt ngoài và 42 nhóm bên trong của lượt Windows
+đã báo ở trên. SPLIT_MANIFEST.json ghi các nhóm đã dùng, cùng dấu nhận
+dạng dữ liệu và mã lần chạy đó. Route B dùng chung hàm chia này. Mã đổi
+dấu nhận dạng, nên lượt chạy mới lưu sang thư mục riêng.

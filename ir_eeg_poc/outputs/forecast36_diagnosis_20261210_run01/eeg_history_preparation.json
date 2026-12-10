@@ -1,0 +1,212 @@
+{
+  "checks": [
+    {
+      "key": "10-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "10-3",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "11-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "11-2",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "11-3",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "12-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "13-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "13-2",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "14-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "14-2",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "14-3",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "2-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "2-2",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "2-3",
+      "future_poison_pass": true,
+      "rows": 4,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "3-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "3-2",
+      "future_poison_pass": true,
+      "rows": 7,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "3-3",
+      "future_poison_pass": true,
+      "rows": 7,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "4-1",
+      "future_poison_pass": true,
+      "rows": 7,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "4-3",
+      "future_poison_pass": true,
+      "rows": 7,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "5-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "5-2",
+      "future_poison_pass": true,
+      "rows": 5,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "6-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "6-2",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "7-2",
+      "future_poison_pass": true,
+      "rows": 5,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "7-3",
+      "future_poison_pass": true,
+      "rows": 7,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "8-1",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "8-3",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "9-2",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    },
+    {
+      "key": "9-3",
+      "future_poison_pass": true,
+      "rows": 8,
+      "max_initial_pad_samples": 2
+    }
+  ],
+  "original_30s_exact_replays": 217,
+  "sources": {
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\10-1.edf": "48d67daaef453eb25386a85ee1c6a16fb7365deeef0708347b0981961ea84d3c",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\10-3.edf": "5f4653bdc76b66b386c919c42dde40e83d4cb9bfa5678ba3ddc6ac828629955c",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\11-1.edf": "f4ecde0bc4fdcb7decbf913678c66f400922f6cebfd019c79205370ccc816d03",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\11-2.edf": "dec43ea29455f5b74080bbb3a5b68a1688d32eafd1215b51f70e46d87fdd3a7f",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\11-3.edf": "fb90140f230df5333e8cbba20723bcc9ec2f17c7dc51010620b1b37e27326a76",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\12-1.edf": "22e0e213a46fa0411fb52866f823f6bafd54fe008b2295e5a7c4cfe524d10db5",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\13-1.edf": "0b51b4fc9f2e0118460a6e48e6a508938b0f4ea91a5f67bf12ee8b66c8d0f929",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\13-2.edf": "d41eca6dabdc3d2171f201efe2ced799ce3f58cd3ce41c4cf3d84a56597cc451",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\14-1.edf": "1d8c11990542e622cc8f1a24660cf647a418a1c8248937096cc95443320e15dd",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\14-2.edf": "7537dec3a4e0e7637a1f4b2bb08993d108406100f401475559437d6c93ba0d1e",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\14-3.edf": "5216aa48092129d21720f9e35091f57d0ae7ff5e690efcc92426760e594e1b31",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\2-1.edf": "86cbcfed4574d9bd1c42b905d5fef7c82bcbf8a6815bacc80c6bb80e7096f9ac",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\2-2.edf": "a43583d18edaef25a95df3434c50bab4117e00a510c70bf61d21b4bf6a8b5a0a",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\2-3.edf": "054d5ad9bdb80dbb848494eca7e86e6b952dd29e859359b17dd3e6060310d0b4",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\3-1.edf": "6e4c8fa7fbd2f249c40f412f0ea84d732723d713abfbfa3b715bf0fb44e3b021",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\3-2.edf": "567924d2a3c43f5e904decce473a294027522d72ce47bc4955b7b2fce0fcb82c",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\3-3.edf": "a396fc852aa5af5291ff9ccadcc8286ad43cfd3bffad0312d86cb172f901fd1d",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\4-1.edf": "a38dbf6ad4c81aa4d7ae40166a00555da76a254c2bdeaecf3cbef27baef47215",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\4-3.edf": "9183ae39d08b90d32830fb6a032e9aaf6df0c7a1b272970371ee15639cdc6b29",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\5-1.edf": "d7df470a68996ca74f6c9650af1aaeda8b071ab6452f6276764594ab4d28cd5d",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\5-2.edf": "548f73670c270e5f52a1ff4d12ff411f4a4b9e00af7b85c999d5e818ec96bb27",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\6-1.edf": "bb692e0f528003095e45470b2d43db3b4774c32a3063b3d58dcbfd5fbcacae7d",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\6-2.edf": "d80e8a784a730f1150b110043395f427dc6e20cbe4a72738525546ef49189008",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\7-2.edf": "196b8afd48c8e17cd743829dd972495ec36d188cd13c23a4fff52c56d680fc48",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\7-3.edf": "0c7bfbde37f77d769db131238517592cd97ac72e9b0f79a085c9b03b32c90207",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\8-1.edf": "dd05f7e401be3ce87376f3483037a95b46faae1aeafbe8ee39a56d0f4556f682",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\8-3.edf": "4879c01731db2804cbf6991ea9e850b76b55ac3b1329dd135764a5286729865a",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\9-2.edf": "86745e8ccffb8e44bea3b22d19779b3d17639f28fe5e6e97215e2abd0c843e0a",
+    "D:\\test_cam\\ir_eeg_poc\\data\\DROZY\\psg\\9-3.edf": "aaeecaf987df664db70a2542d91be4a9f2aaea9183544d63282d0d4065cebaaa"
+  },
+  "recipe": "Four ordered 30s blocks, each 24 no-explicit-Fz log powers; pooled24 and ordered96.",
+  "boundary": "At t120, repeat 1-2 first samples at 128Hz if shifted source start is slightly negative; no future samples used."
+}

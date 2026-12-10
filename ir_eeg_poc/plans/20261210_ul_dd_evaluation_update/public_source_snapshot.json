@@ -1,0 +1,52 @@
+{
+  "checked_client_date": "2026-12-10",
+  "timezone": "Asia/Bangkok",
+  "source_url": "https://zenodo.org/records/17978727",
+  "retrieved_url": "https://zenodo.org/api/records/17978727",
+  "retrieval": "successful_public_https_json_read",
+  "record_id": 17978727,
+  "title": "UL-DD: A multimodal drowsiness dataset using video, biometric, and behavioral data",
+  "doi": "10.5281/zenodo.17978727",
+  "public_access_right": "restricted",
+  "user_access_status": "user_reported_granted_in_this_chat",
+  "user_access_report_client_date": "2026-12-10",
+  "authorized_package_inspected": false,
+  "public_metadata_facts": {
+    "participants_described": 19,
+    "self_report": "Karolinska Sleepiness Scale",
+    "reported_interval_minutes": 4,
+    "session_duration_described_minutes": 40,
+    "total_recording_described_minutes": 1400,
+    "modalities_described": [
+      "3D facial video",
+      "infrared footage",
+      "posture video",
+      "heart rate",
+      "electrodermal activity",
+      "blood oxygen saturation",
+      "skin temperature",
+      "accelerometer",
+      "grip sensor",
+      "telemetry"
+    ]
+  },
+  "public_files_list_returned": [],
+  "empty_files_list_interpretation": "Unauthenticated public response; not evidence that the restricted dataset has no files.",
+  "not_verified_from_authorized_package": [
+    "actual participant and session counts",
+    "actual file inventory and available face-video channels",
+    "KSS question wording and reference interval",
+    "question-onset and answer-completion timestamps",
+    "camera-to-label synchronization error",
+    "individual PVT stimuli and responses",
+    "EEG recordings",
+    "human eye-event annotations and reviewed negative duration"
+  ],
+  "research_article_url": "https://www.nature.com/articles/s41597-025-06540-1",
+  "article_fulltext_read_this_update": false,
+  "retrieval_notes": [
+    "web.run returned route_not_found; public Zenodo metadata was subsequently read successfully through HTTPS.",
+    "Europe PMC full-text request timed out; no full-text claims were added from that request.",
+    "Metadata quantities describe the repository, not a local usable evaluation cohort."
+  ]
+}

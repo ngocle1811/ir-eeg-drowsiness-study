@@ -1,0 +1,890 @@
+[
+  {
+    "name": "CAM36_LR",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "SMOOTH_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.1,
+    "mode": "smooth"
+  },
+  {
+    "name": "SMOOTH_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.25,
+    "mode": "smooth"
+  },
+  {
+    "name": "SMOOTH_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.5,
+    "mode": "smooth"
+  },
+  {
+    "name": "TRUE_EEG_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.1,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.1,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.5,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.5,
+    "mode": "shuffle"
+  },
+  {
+    "name": "SESSION_SHUFFLE_EEG_LR",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.25,
+    "mode": "session_shuffle"
+  },
+  {
+    "name": "DIRECT_CAM36_EEG_LR",
+    "model": "LR",
+    "feature": "X36+EEG",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_EOG_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.1,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EOG_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.1,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EOG_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EOG_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EOG_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.5,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EOG_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.5,
+    "mode": "shuffle"
+  },
+  {
+    "name": "SESSION_SHUFFLE_EOG_LR",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.25,
+    "mode": "session_shuffle"
+  },
+  {
+    "name": "DIRECT_CAM36_EOG_LR",
+    "model": "LR",
+    "feature": "X36+EOG",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_PVT_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.1,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.1,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_PVT_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_PVT_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.5,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.5,
+    "mode": "shuffle"
+  },
+  {
+    "name": "SESSION_SHUFFLE_PVT_LR",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.25,
+    "mode": "session_shuffle"
+  },
+  {
+    "name": "DIRECT_CAM36_PVT_LR",
+    "model": "LR",
+    "feature": "X36+PVT",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_KSS_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.1,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_KSS_LR_0.1",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.1,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_KSS_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_KSS_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_KSS_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.5,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_KSS_LR_0.5",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.5,
+    "mode": "shuffle"
+  },
+  {
+    "name": "SESSION_SHUFFLE_KSS_LR",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.25,
+    "mode": "session_shuffle"
+  },
+  {
+    "name": "DIRECT_CAM36_KSS_LR",
+    "model": "LR",
+    "feature": "X36+KSS",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_EEG_TREE_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_TREE",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_TREE_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_TREE",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_PVT_TREE_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT_TREE",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_TREE_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "PVT_TREE",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_SHAPE_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_SHAPE",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_SHAPE_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_SHAPE",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_DELTA_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_DELTA",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_DELTA_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_DELTA",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_RICH_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_RICH",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_RICH_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_RICH",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_RICH_TREE_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_RICH_TREE",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_RICH_TREE_LR_0.25",
+    "model": "LR",
+    "feature": "X36",
+    "teacher": "EEG_RICH_TREE",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "CONTROL_X10_LR",
+    "model": "LR",
+    "feature": "X10",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CONTROL_X30_LR",
+    "model": "LR",
+    "feature": "X30",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CONTROL_EYE6_LR",
+    "model": "LR",
+    "feature": "EYE6",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CONTROL_FROZEN36_LR",
+    "model": "LR",
+    "feature": "FROZEN36",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CONTROL_NUISANCE_LR",
+    "model": "LR",
+    "feature": "NUISANCE",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CAM36_TREE",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "SMOOTH_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.1,
+    "mode": "smooth"
+  },
+  {
+    "name": "SMOOTH_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.25,
+    "mode": "smooth"
+  },
+  {
+    "name": "SMOOTH_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.5,
+    "mode": "smooth"
+  },
+  {
+    "name": "TRUE_EEG_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.1,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.1,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.5,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.5,
+    "mode": "shuffle"
+  },
+  {
+    "name": "SESSION_SHUFFLE_EEG_TREE",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.25,
+    "mode": "session_shuffle"
+  },
+  {
+    "name": "DIRECT_CAM36_EEG_TREE",
+    "model": "TREE",
+    "feature": "X36+EEG",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_EOG_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.1,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EOG_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.1,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EOG_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EOG_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EOG_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.5,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EOG_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.5,
+    "mode": "shuffle"
+  },
+  {
+    "name": "SESSION_SHUFFLE_EOG_TREE",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EOG",
+    "alpha": 0.25,
+    "mode": "session_shuffle"
+  },
+  {
+    "name": "DIRECT_CAM36_EOG_TREE",
+    "model": "TREE",
+    "feature": "X36+EOG",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_PVT_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.1,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.1,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_PVT_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_PVT_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.5,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.5,
+    "mode": "shuffle"
+  },
+  {
+    "name": "SESSION_SHUFFLE_PVT_TREE",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.25,
+    "mode": "session_shuffle"
+  },
+  {
+    "name": "DIRECT_CAM36_PVT_TREE",
+    "model": "TREE",
+    "feature": "X36+PVT",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_KSS_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.1,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_KSS_TREE_0.1",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.1,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_KSS_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_KSS_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_KSS_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.5,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_KSS_TREE_0.5",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.5,
+    "mode": "shuffle"
+  },
+  {
+    "name": "SESSION_SHUFFLE_KSS_TREE",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "KSS",
+    "alpha": 0.25,
+    "mode": "session_shuffle"
+  },
+  {
+    "name": "DIRECT_CAM36_KSS_TREE",
+    "model": "TREE",
+    "feature": "X36+KSS",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_EEG_TREE_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_TREE",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_TREE_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_TREE",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_PVT_TREE_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT_TREE",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_TREE_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "PVT_TREE",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_SHAPE_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_SHAPE",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_SHAPE_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_SHAPE",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_DELTA_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_DELTA",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_DELTA_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_DELTA",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_RICH_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_RICH",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_RICH_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_RICH",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_EEG_RICH_TREE_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_RICH_TREE",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_RICH_TREE_TREE_0.25",
+    "model": "TREE",
+    "feature": "X36",
+    "teacher": "EEG_RICH_TREE",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "CONTROL_X10_TREE",
+    "model": "TREE",
+    "feature": "X10",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CONTROL_X30_TREE",
+    "model": "TREE",
+    "feature": "X30",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CONTROL_EYE6_TREE",
+    "model": "TREE",
+    "feature": "EYE6",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CONTROL_FROZEN36_TREE",
+    "model": "TREE",
+    "feature": "FROZEN36",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CONTROL_NUISANCE_TREE",
+    "model": "TREE",
+    "feature": "NUISANCE",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "CAM36_RBF",
+    "model": "RBF",
+    "feature": "X36",
+    "teacher": null,
+    "alpha": 0.0,
+    "mode": "true"
+  },
+  {
+    "name": "TRUE_EEG_RBF_0.25",
+    "model": "RBF",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_EEG_RBF_0.25",
+    "model": "RBF",
+    "feature": "X36",
+    "teacher": "EEG",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  },
+  {
+    "name": "TRUE_PVT_RBF_0.25",
+    "model": "RBF",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.25,
+    "mode": "true"
+  },
+  {
+    "name": "SHUFFLE_PVT_RBF_0.25",
+    "model": "RBF",
+    "feature": "X36",
+    "teacher": "PVT",
+    "alpha": 0.25,
+    "mode": "shuffle"
+  }
+]

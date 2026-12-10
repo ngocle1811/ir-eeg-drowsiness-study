@@ -1,0 +1,111 @@
+NGÀY 08/12/2026 — CẢNH BÁO THEO KSS VÀ DỰ BÁO PHẢN ỨNG TƯƠNG LAI
+
+Việc nên làm trước mắt
+
+Ưu tiên kiểm phương án bạn vừa nêu, trước khi mở thêm các thầy điện não hoặc học lại dự báo khép mắt. Giữ hai mục đích riêng: cảnh báo phòng ngừa theo mức buồn ngủ ước lượng và dự báo nguy cơ phản ứng chậm trong khoảng tương lai. Hai nhánh có thể bổ trợ; hiện chưa có phép thử chứng minh kết hợp tốt hơn từng nhánh.
+
+Phong là ứng viên dự phòng có căn cứ cho bài toán KSS theo phiên. Chưa thể gọi mô hình hiện có là hệ thống cảnh báo trực tuyến đã được kiểm chứng. Nếu dự báo tương lai không cho ích lợi thêm, có thể thu hẹp sản phẩm nghiên cứu về cảnh báo theo trạng thái, với đánh giá riêng đúng mục tiêu đó. Không chuyển tên một kết quả KSS thành kết quả báo trước 30 giây.
+
+Lượt này đã nghiên cứu tài liệu, kiểm mã thời gian, đối chiếu bảng KSS và kết quả PVT cũ, rồi lập phương pháp bên dưới. Chưa học mô hình mới, chưa ghép hai nhánh để chấm hiệu quả, chưa thay các ngưỡng cũ. Không có agent độc lập tham gia lượt này. Dữ liệu và dự đoán trước chỉ được đọc; đầu ra mới nằm riêng trong thư mục kế hoạch này.
+
+Suy nghĩ của bạn đúng ở đâu?
+
+KSS (Karolinska Sleepiness Scale) là thang người tham gia tự báo mức buồn ngủ từ 1 đến 9. PVT (Psychomotor Vigilance Test) là bài bấm nút khi thấy kích thích, cho thời gian phản ứng. Một bên đo cảm giác buồn ngủ, một bên đo khả năng phản ứng. Chúng liên quan nhưng không là cùng một đáp án.
+
+Một người ở KSS 6 không nhất thiết sau đó lên 8 hoặc 9. Trong KSS.txt của chính DROZY, người 13 có ba điểm 6, 3, 7; người 2 có 3, 7, 6. Đó là thay đổi giữa các phiên, không phải đường diễn biến liên tục từng giây. Nó đủ bác giả định mọi người chỉ tăng KSS theo thời gian, nhưng không đủ để ước lượng xác suất hồi tỉnh trong 30 giây.
+
+Trong 248 đoạn thuộc phép thử PVT cũ, có 20 đoạn từ dưới ngưỡng chuyển chậm, 31 đoạn chậm ở cả quá khứ và tương lai, 12 đoạn từ chậm về dưới ngưỡng, 185 đoạn ở dưới ngưỡng cả hai phía. Ngưỡng ở đây là thời gian phản ứng trung bình 450 mili giây. Những chuyển đổi này chịu cả dao động và nhiễu đo trong các cửa sổ ngắn; không tự chứng minh đã hết buồn ngủ. F_MEAN báo nhầm 6/12 đoạn về dưới ngưỡng. Đây là một nhóm lỗi cụ thể cần kiểm khi kết hợp, không phải vấn đề giả định.
+
+Nghiên cứu nói gì?
+
+[1] Kaida và cộng sự, 2006, kiểm 16 người trong nhiều lượt đo: KSS có liên hệ với điện não và hiệu suất PVT; tương quan trung bình với số lần phản ứng chậm là 0,56. Đây là bằng chứng hai đại lượng liên quan, không là phép chứng minh chuyển mức trong tương lai.
+https://pubmed.ncbi.nlm.nih.gov/16679057/
+https://doi.org/10.1016/j.clinph.2006.03.011
+Đã đọc tóm tắt nghiên cứu qua Europe PMC, không đọc toàn văn trả phí.
+
+[2] Doran, Van Dongen và Dinges, 2001: nhóm thiếu ngủ kéo dài có phản ứng đúng nhanh xen kẽ phản ứng lỗi/chậm; hiệu suất có thể dao động ở thang giây. Điều kiện thí nghiệm gồm 88 giờ, không được suy thẳng mức nguy cơ cho người dùng bình thường. Bài này hỗ trợ việc không ép mô hình đi theo một chiều xấu dần.
+https://pubmed.ncbi.nlm.nih.gov/11330205/
+Đã đọc tóm tắt qua Europe PMC.
+
+[3] Åkerstedt và cộng sự, 2014, tổng quan KSS: thời điểm trong ngày và hoàn cảnh tác động mạnh tới điểm; ánh sáng, hoạt động và tương tác xã hội có thể làm điểm giảm. Điểm cao liên quan nhiều hơn với suy giảm, nhưng không định ra quy luật chắc chắn cho từng người.
+https://doi.org/10.1111/jsr.12158
+https://pubmed.ncbi.nlm.nih.gov/24750198/
+Đã đọc tóm tắt qua Europe PMC.
+
+[4] Anderson và cộng sự, 2023: 16 người làm ca lái xe trên đường thử, tự báo mỗi 15 phút. Điểm KSS liên quan các kết cục trong 15 phút kế tiếp; mức phân biệt khác nhau đáng kể giữa gần va chạm, lệch làn và giấc ngủ rất ngắn. Đây là căn cứ cho cảnh báo phòng ngừa theo trạng thái. Mẫu nhỏ, ngưỡng được phân tích trong nghiên cứu và người tự báo trực tiếp; không chuyển hiệu quả đó sang KSS do camera ước lượng hay khẳng định máy của mình báo trước 15 phút. Đã đọc toàn văn XML, đặc biệt phần kết quả và giới hạn.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10636256/
+https://doi.org/10.1093/sleep/zsad136
+
+[5] Massoz và cộng sự, 2016, mô tả DROZY: hỏi KSS trước mỗi PVT, quay trong bài; 14 người được đo trong điều kiện thiếu ngủ tăng dần. Đã đọc văn bản và xem trang 2 của PDF. Thiết kế này không cung cấp KSS thật tại từng giây và không đại diện đầy đủ cho mọi bối cảnh sinh hoạt.
+https://orbi.uliege.be/handle/2268/191620
+https://doi.org/10.1109/WACV.2016.7477715
+
+Ngưỡng >5 có nghĩa gì?
+
+Với KSS nguyên từ 1 đến 9, >5 chính là >=6, trùng cách chia thấp/cao trong bài của Phong. Đây là ngưỡng định nghĩa lớp của dự án. Ngưỡng 0,5 trong tệp mô hình là ngưỡng điểm máy để chọn lớp; hai ngưỡng này khác nhau. Mô hình hai lớp chưa phân biệt riêng mức 6 với 8 hay 9. Không dùng >5 như một mốc an toàn phổ quát đã được chứng minh.
+
+Ba bài toán phải được giữ riêng
+
+A. KSS theo phiên: camera của phiên -> lớp KSS <=5 hay >=6. Kết quả Phong đầy đủ đạt độ chính xác cân bằng 89,375% trên 36 phiên/14 người, bỏ sót 3/20 phiên cao và báo nhầm 1/16 phiên thấp. Độ chính xác cân bằng là trung bình tỷ lệ nhận đúng của hai lớp. So đồng cấu hình, không thầy và các nhánh thêm thầy đều đạt 86,875%; lợi ích thêm thầy chưa ổn định. Các con số thuộc dữ liệu đã dùng phát triển. Không có số giây báo trước hợp lệ từ bảng này.
+
+B. PVT tương lai: camera [t-60,t), kèm mốc tham chiếu đã hoàn tất, -> phản ứng trung bình >=450 ms trong [t+30,t+60), cần >=3 phản ứng hợp lệ. Ví dụ xuất điểm tại 120 giây, dùng camera 60-120 giây, chấm phản ứng 150-180 giây. Khoảng trống 30 giây không là thời gian báo trước lúc bắt đầu ngủ gật. F_MEAN giữ làm mốc: 36/51 đoạn chậm được bắt; 57/197 đoạn còn lại bị báo nhầm; độ chính xác cân bằng theo người 70,05%. Không so trực tiếp số này với 89,375% vì khác đáp án, đơn vị và bộ mẫu.
+
+C. Khép mắt tương lai: các bảng 5/70, 6/70 hôm qua dự báo sự kiện mắt do máy xác định trong 10 giây tới. Chúng không phải kết quả của F_MEAN. Giả định bạn cho phép coi nhãn mắt máy là đúng chỉ áp dụng thăm dò nhánh C, không biến nó thành KSS/PVT thật hay nhãn ngủ gật xác nhận.
+
+Điểm kỹ thuật phải xử lý trước khi lấy Phong làm cảnh báo trực tuyến
+
+- features.py dùng cửa sổ dài 60 giây, dịch 30 giây. train.py lấy trung vị ba cửa sổ hợp lệ đầu của phiên sớm nhất làm nền riêng. Nếu không mất cửa sổ, ba khoảng là 0-60, 30-90, 60-120: phải quan sát đủ 120 giây mới có nền đầu tiên. Nếu mất dữ liệu, phải chờ lâu hơn. Phiên sau có thể dùng nền đã hoàn tất ở phiên trước.
+- distill2.py khi chấm lấy trung bình đặc trưng cả phiên; phiên chuẩn là 600 giây. prepare_models.py xuất đúng ý nghĩa đầu vào đó. Bảng 89,375% chưa đo chất lượng cảnh báo ở phút 1, phút 2 hoặc phút 3. Các mô hình xuất đã học từ người cũ cũng không được dùng để chấm chính những người đó như người giữ ngoài.
+- Nền độ mở miệng dùng 720 mẫu hợp lệ đầu, không cắt cứng đúng giây 60. Khi mất mặt, nền có thể cần dữ liệu về sau. Phải tính mốc có đủ nền thật và cấm xuất điểm dùng nền chưa hoàn tất.
+- Phiên sớm nhất không tự là tỉnh; người 13 có KSS đầu 6. Trừ nền có thể xóa mất dấu hiệu buồn ngủ có sẵn. Cần một đối chứng không trừ nền cá nhân, với phép đổi thang chỉ học từ nhóm huấn luyện.
+- Nhãn KSS thu trước phiên. Chấm điểm từ phần đầu video vẫn là nhận diện lớp KSS đầu phiên qua quan sát tiếp theo. Không chứng minh KSS hiện tại mỗi 30 giây. Nếu cần xác nhận trạng thái thay đổi trong phiên, về sau phải có tự báo tại các mốc tương ứng; không cần mở lại việc chấm video bằng tay trong lượt hiện tại.
+
+Phương pháp kết hợp đề xuất
+
+Camera có mốc giờ và kiểm chất lượng -> số đo mặt từ quá khứ -> hai điểm riêng -> bộ quyết định có ghi nguyên nhân cảnh báo.
+
+Nhánh trạng thái dùng công thức KSS làm mốc khởi đầu, được học/chấm lại bằng dữ liệu đã có tại thời điểm xuất. Trong giai đoạn chỉ có nhãn đầu phiên, tên đúng là điểm nguy cơ theo KSS đầu phiên; không hiển thị KSS=8 liên tục khi chưa kiểm được điều đó.
+
+Nhánh tương lai giữ định nghĩa F_MEAN. Nó học trực tiếp đáp án PVT sau mốc xuất điểm. Mắt, miệng và lông mày đều có thể được dùng từ quá khứ; không cần giả định KSS tăng dần. Điểm tương lai thấp không có nghĩa người đang buồn ngủ trở nên an toàn.
+
+Quy tắc đầu tiên để thử là nhắc phòng ngừa khi nhánh trạng thái đủ cao; cảnh báo dự báo khi nhánh tương lai đủ cao; ghi cả hai nguyên nhân khi cả hai cùng cao. Nhánh tương lai được quyền cảnh báo dù trạng thái chưa cao. Không lấy trung bình số KSS 1-9 với điểm xác suất 0-1. Quy tắc báo khi một trong hai nhánh cao có thể tăng bắt đúng lẫn báo nhầm, nên phải được chấm như một ứng viên, không mặc định là tốt hơn.
+
+Điểm được cập nhật từ cửa sổ quá khứ. Cơ chế giảm báo chập chờn dùng ngưỡng bật cao hơn ngưỡng tắt và điều kiện duy trì qua các lần cập nhật hợp lệ. Những tham số này phải chọn trong nhóm phát triển. Khi ảnh xấu, báo không đủ dữ liệu; không hiểu im lặng là tỉnh. Khi điểm giảm, chỉ mô tả nguy cơ ước lượng giảm; không khẳng định đã hồi phục sinh lý.
+
+Phép thử tiếp theo: nhỏ, có đối chứng và tiêu chí dừng
+
+Chặng 1 — Khóa thời gian và kiểm tính sẵn có, chưa mở lưới thầy.
+Lập danh sách thời điểm chung mà cả KSS, F_MEAN, nền cá nhân và nhãn PVT đều đủ dữ liệu. Tái dùng 248 đoạn làm danh mục bắt đầu; số đủ điều kiện cuối có thể ít hơn. Dùng mốc cập nhật 30 giây để khớp phép trích hiện có trong lượt đầu; đó là lựa chọn kỹ thuật, chưa phải nhịp đã tối ưu. Kiểm riêng mốc 120/180/300 giây để mô tả tốc độ có thông tin, không chọn mốc đẹp nhất sau khi xem người chấm. Xóa/thay toàn bộ dữ liệu từ t trở đi phải không thay đổi đầu ra ở t. Kiểm đồng bộ và chỉ dùng phản ứng đã kết thúc trước t cho đối chứng PVT quá khứ.
+
+Chặng 2 — So ba ứng viên trên cùng người, cùng thời điểm, cùng đáp án PVT tương lai.
+A chỉ dùng điểm KSS sẵn có tại t; B chỉ F_MEAN; C dùng hai nhánh. Học và chọn ngưỡng lại trong từng nhóm người huấn luyện; người chấm ngoài không được tham gia bất cứ mô hình con, đổi thang, hiệu chỉnh điểm hoặc chọn ngưỡng nào. Nếu dùng điểm KSS làm đầu vào học ghép, phải tạo điểm cho từng người huấn luyện bằng mô hình chưa học người đó. Không tái dùng điểm dự đoán KSS cả phiên làm điểm ở t.
+
+Đối chứng cần có: đoán lớp phổ biến; dự đoán tương lai giống trạng thái phản ứng quá khứ; và điểm camera học phản ứng hiện tại rồi dùng nguyên điểm đó dự báo tương lai. PVT quá khứ là đối chứng chẩn đoán vì khi chạy chỉ camera không có bài bấm nút. Các đối chứng giúp phân biệt giá trị dự báo với việc nhận ra người vốn đang chậm. Có thể dùng KSS tự báo thật trước phiên làm đối chứng nghiên cứu riêng, không coi đó là khả năng camera.
+
+Báo số bắt đúng, số bỏ sót, báo nhầm, độ chính xác cân bằng theo người và độ phủ. Đặc biệt tách bốn nhóm chuyển trạng thái đã nêu. Nhóm 20 đoạn mới chậm hiện rất nhỏ, không được lặp cửa sổ để giả tăng số người. So các chính sách ở mức báo nhầm tương đương, đồng thời trình bày đường đánh đổi để giữ ưu tiên giảm bỏ sót của bạn. Lấy mẫu lại theo trọn người để mô tả khoảng bất định. Chỉ gọi ích lợi kết hợp là được chứng minh khi có chênh lệch đủ chắc chắn và không tập trung ở một người.
+
+Chặng 3 — Chỉ triển khai ứng viên đáng giữ.
+Nếu C bắt thêm các đoạn mới chậm ở gánh nặng báo nhầm tương đương, giữ để kiểm tiếp. Nếu tăng bắt chỉ nhờ báo nhiều hơn, hoặc chỉ tốt ở người vốn chậm, chưa đủ lý do giữ C. Nếu dự báo tương lai không hơn phương án hiện tại, giữ nhánh KSS theo phạm vi đã xác nhận và báo rõ chưa chứng minh dự báo chuyển trạng thái. Nếu KSS phần đầu cũng yếu, không gọi nó là dự phòng đã sẵn sàng chỉ vì bảng cả phiên cao.
+
+Sau khi chọn trên dữ liệu cũ, đánh giá lại trên người chưa từng dùng để phát triển, với camera/PVT đồng bộ. Nếu cần chứng minh KSS thay đổi, hỏi điểm ở những mốc an toàn đã định trước; không tạo nhãn liên tục từ một điểm đầu phiên. Webcam màu khác camera hồng ngoại nên phải kiểm đặc trưng trước. UTA hiện có nhãn trạng thái video, không thay được KSS tự báo hay PVT tương lai. Không yêu cầu bạn duyệt video thêm để thực hiện hai chặng đầu.
+
+Khi thử cảnh báo chạy liên tục, đếm lượt báo/giờ, phút đang cảnh báo, khoảng mất tín hiệu và độ trễ xử lý thật. 57/197 đoạn báo nhầm không đổi trực tiếp thành 57 lần/giờ. Nhắc phòng ngừa vì KSS cao có thể hợp lý cho mục tiêu trạng thái nhưng vẫn là báo không khớp đối với đáp án PVT tương lai nếu phản ứng sau đó không chậm; hai sổ chấm phải riêng. Nếu cảnh báo làm người đó thay đổi hành vi, việc họ không chậm sau đó chưa chứng minh cảnh báo sai hoặc có tác dụng; cần đánh giá can thiệp riêng, không suy từ dữ liệu dự báo quan sát.
+
+Quan hệ với hướng hôm qua
+
+Giữ ý tưởng dùng nền riêng có mốc thời gian rõ, nhưng không mặc định nền là tỉnh. Giữ mục tiêu báo trước tối thiểu 5 giây cho nghiên cứu sự kiện mắt riêng; không áp điều kiện đó vào bài KSS phiên hay tráo với khoảng PVT +30 đến +60 giây. Tạm xếp thầy điện não liên kênh và các thầy mới sau phép so KSS/F_MEAN. Đây là thay đổi thứ tự ưu tiên dựa trên câu hỏi mới và các giới hạn đã kiểm, không phải rút lại kết quả cũ.
+
+Tệp để tra cứu
+
+EVIDENCE.json: các chuyển đổi KSS/PVT, kiểm mã thời gian và mã SHA-256 của nguồn cũ đã đọc.
+audit_existing_evidence.py: tái tạo bảng bằng kiểm tra đọc dữ liệu, không học mô hình.
+sources/: bản nguồn đọc được và hồ sơ truy xuất; một số lần HTTPS ban đầu hết thời gian, các bài chính đã lấy thành công ở lần truy vấn tiếp theo. Công cụ web trả lỗi route_not_found; nghiên cứu dùng HTTPS trực tiếp tới Europe PMC và kho trường đại học.
+
+Nguồn nội bộ chính:
+plans/20261207_webcam_eeg_next_stage/sol_kss/KSS_REVIEW.txt
+outputs/early_warning_recall_20261206_run03/report/BAO_CAO_CANH_BAO_SOM.txt
+outputs/early_warning_recall_20261206_run03/report/final_analysis.json
+plans/20261203_phong_kaggle_full_v2/original/{features.py,train.py,distill2.py}
+plans/20261205_new_people_validation/prepare_models.py
+
+Các đường dẫn nội bộ ở trên tương đối với D:/test_cam/ir_eeg_poc.

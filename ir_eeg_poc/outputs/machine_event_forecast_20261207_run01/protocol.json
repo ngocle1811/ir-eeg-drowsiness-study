@@ -1,0 +1,22 @@
+{
+  "role": "exploratory_machine_target_not_human_validation",
+  "authorization": "User asked to assume machine proposals correct and proceed without further manual review.",
+  "human_records_edited": false,
+  "subjects": "DROZY development subjects 2-14; keep Person 1 excluded",
+  "target": "Existing camera score recipe: support>=0.20, peak>=0.35, clean status 0, gap<=0.20s; complete run duration>=1.0s",
+  "horizon_s": 10,
+  "history_s": 10,
+  "grid_s": 1,
+  "temporal_rule": "Features strictly before forecast time; labels may use future only for scoring",
+  "model": "StandardScaler plus logistic regression C=1; no model grid search",
+  "outer_split": "Leave one whole person out",
+  "inner_split": "Three deterministic groups of remaining people; threshold from held-out inner scores only",
+  "operating_points_false_alarms_per_proxy_negative_hour": [1,5],
+  "warning_merge_s": 3,
+  "minimum_available_pre_event_grid_points": 8,
+  "negative_guard_s": 10,
+  "methods": ["camera","camera_eog","camera_eeg_all","camera_eeg_no_fz","camera_eeg_no_fz_shuffled"],
+  "sensitivity": "Rescore same predictions at 1.2s minimum duration; report excluding person 4 and dominant event contributor without refitting",
+  "limitations": ["Machine-derived negative time is not human-confirmed negative time","Camera predicts future output of the same frozen eye reader","Not confirmed sleep onset; no deployment or distillation claim"],
+  "seed": 20261207
+}

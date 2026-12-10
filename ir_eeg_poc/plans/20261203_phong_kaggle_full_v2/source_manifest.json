@@ -1,0 +1,28 @@
+{
+  "version": "full-v2-pruned16-py311",
+  "commit": "49b6bbe7af103aac383b3a7d609eb7e997941aec",
+  "files_sha256": {
+    "distill.py": "d26a3ca914a45d44a15b04eb86260ce49e47eb20b382b979e440abfd7fea1227",
+    "distill2.py": "49c6498e839644275ed9fa31cac2d74416b77813bfd5981799e0fd1be5f0730c",
+    "extract.py": "8be2d17718d8b798030ae6ef981c69fe52f0b2a4ccad532e990772e49e0cf8f5",
+    "features.py": "054f08abdd4884652015beed2c8b8599f1ac8c61275dfeef96b36857a476db76",
+    "privileged.py": "e3a687586f0ab74c7231acbbfa0fecee0494dd90f90762af41b5cdc3898809aa",
+    "train.py": "811cae8fbb5a3322d16721ec03cc56b57b4ef21d073d8bab6709a48b397b3a99",
+    "verify.py": "648a4df116e62a7e50b9a9f7edbd4876bb38528324d6744ca1c3d48a299b9824"
+  },
+  "models_sha256": {
+    "face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "open_closed_eye_logits.onnx": "5b955d35c26bfee839aa9ccc3cb90c2cda065130f40d4679a2c314daf486e739",
+    "pfld_pruned16.onnx": "a392fc03fbdbef4cf9a77d3a8bc90a166baa2cba83b968494b38dcfefb5330af"
+  },
+  "wrapper_sha256": {
+    "runtime.py": "66d18159efcb6c84272b78c5761cfe0a14d18b642a8bfc36cf56dc465f802efe",
+    "accelerated.py": "3c42d82e3a34fcc8b1d65ece3cd4ae4e62ab49e5cc18bd12daf11f5e6681e905",
+    "study.py": "e45a35d233d37b8cb901164a2294ab5fb2f5bbb8d352b0177768f1c15ee0c194",
+    "legacy_runner.py": "012303b849ecb7348730530a09414f36fa75b9a45e20487bf33bfcff6427b9d6",
+    "launch.py": "223ad3d3c727219ccec1f8803c7f82c8f61ed949e510e7ef684c178b8427eb2a"
+  },
+  "pfld_origin": "friend supplied C:/Users/ADMIN/Downloads/pfld_pruned16.onnx",
+  "runtime": "Python3.11; no torch import: exact AST definitions of logistic helpers only",
+  "scope": "Original two-score replication plus 26 controlled branches. Does not rerun historical MRL CNN/ResNet image or PVT studies."
+}

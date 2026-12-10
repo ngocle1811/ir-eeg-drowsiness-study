@@ -1,0 +1,920 @@
+[
+  {
+    "method": "matched",
+    "policy": "roll180",
+    "paired_timepoints": 502,
+    "candidate": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 17,
+      "fn": 3,
+      "fp": 2,
+      "tn": 14,
+      "person_recall": 0.8333333333333334,
+      "person_fpr": 0.15384615384615385,
+      "person_ba": 0.8397435897435899,
+      "pooled_ba": 0.8625,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.006249999999999978,
+      "ci95": [
+        -0.09162946428571428,
+        0.07499999999999996
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 1.0,
+    "availability": 0.9296296296296296,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "matched",
+    "policy": "roll300",
+    "paired_timepoints": 354,
+    "candidate": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 17,
+      "fn": 3,
+      "fp": 3,
+      "tn": 13,
+      "person_recall": 0.8333333333333334,
+      "person_fpr": 0.17948717948717946,
+      "person_ba": 0.826923076923077,
+      "pooled_ba": 0.83125,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.03749999999999998,
+      "ci95": [
+        -0.11913633241758241,
+        0.049535603715170295
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.5,
+    "availability": 0.8939393939393939,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "matched",
+    "policy": "roll480",
+    "paired_timepoints": 147,
+    "candidate": {
+      "n": 30,
+      "positive": 15,
+      "negative": 15,
+      "tp": 11,
+      "fn": 4,
+      "fp": 2,
+      "tn": 13,
+      "person_recall": 0.7727272727272727,
+      "person_fpr": 0.16666666666666666,
+      "person_ba": 0.803030303030303,
+      "pooled_ba": 0.8,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 30,
+      "positive": 15,
+      "negative": 15,
+      "tp": 9,
+      "fn": 6,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.5909090909090909,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.7537878787878788,
+      "pooled_ba": 0.7666666666666666,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": 0.033333333333333326,
+      "ci95": [
+        -0.07692307692307698,
+        0.15384615384615385
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 1.0,
+    "availability": 0.8166666666666667,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "matched",
+    "policy": "roll600",
+    "paired_timepoints": 29,
+    "candidate": {
+      "n": 29,
+      "positive": 15,
+      "negative": 14,
+      "tp": 11,
+      "fn": 4,
+      "fp": 2,
+      "tn": 12,
+      "person_recall": 0.7727272727272727,
+      "person_fpr": 0.18181818181818182,
+      "person_ba": 0.7954545454545454,
+      "pooled_ba": 0.7952380952380952,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 29,
+      "positive": 15,
+      "negative": 14,
+      "tp": 8,
+      "fn": 7,
+      "fp": 1,
+      "tn": 13,
+      "person_recall": 0.5454545454545454,
+      "person_fpr": 0.09090909090909091,
+      "person_ba": 0.7272727272727273,
+      "pooled_ba": 0.730952380952381,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": 0.06428571428571439,
+      "ci95": [
+        -0.06493506493506496,
+        0.1875
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.625,
+    "availability": 0.8055555555555556,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": true,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "matched",
+    "policy": "grow",
+    "paired_timepoints": 544,
+    "candidate": {
+      "n": 35,
+      "positive": 20,
+      "negative": 15,
+      "tp": 14,
+      "fn": 6,
+      "fp": 2,
+      "tn": 13,
+      "person_recall": 0.6666666666666666,
+      "person_fpr": 0.16666666666666666,
+      "person_ba": 0.7499999999999999,
+      "pooled_ba": 0.7833333333333333,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 35,
+      "positive": 20,
+      "negative": 15,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.75,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.8333333333333334,
+      "pooled_ba": 0.8666666666666667,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.08333333333333337,
+      "ci95": [
+        -0.19167572463768115,
+        0.02777777777777768
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.3125,
+    "availability": 0.8888888888888888,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": false,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_none",
+    "policy": "roll120",
+    "paired_timepoints": 582,
+    "candidate": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 3,
+      "tn": 13,
+      "person_recall": 0.7916666666666666,
+      "person_fpr": 0.19230769230769232,
+      "person_ba": 0.7996794871794871,
+      "pooled_ba": 0.80625,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.0625,
+      "ci95": [
+        -0.1685073757763975,
+        0.0444551282051283
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.375,
+    "availability": 0.9509803921568627,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": true,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_none",
+    "policy": "roll180",
+    "paired_timepoints": 502,
+    "candidate": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 2,
+      "tn": 14,
+      "person_recall": 0.7916666666666666,
+      "person_fpr": 0.15384615384615385,
+      "person_ba": 0.8189102564102564,
+      "pooled_ba": 0.8375,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.03125,
+      "ci95": [
+        -0.125,
+        0.0625
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.75,
+    "availability": 0.9296296296296296,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_none",
+    "policy": "roll300",
+    "paired_timepoints": 354,
+    "candidate": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 17,
+      "fn": 3,
+      "fp": 2,
+      "tn": 14,
+      "person_recall": 0.8333333333333334,
+      "person_fpr": 0.15384615384615385,
+      "person_ba": 0.8397435897435899,
+      "pooled_ba": 0.8625,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.006249999999999978,
+      "ci95": [
+        -0.09455128205128194,
+        0.07697368421052656
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 1.0,
+    "availability": 0.8939393939393939,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_none",
+    "policy": "roll480",
+    "paired_timepoints": 147,
+    "candidate": {
+      "n": 30,
+      "positive": 15,
+      "negative": 15,
+      "tp": 13,
+      "fn": 2,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.8636363636363636,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.8901515151515152,
+      "pooled_ba": 0.9,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 30,
+      "positive": 15,
+      "negative": 15,
+      "tp": 9,
+      "fn": 6,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.5909090909090909,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.7537878787878788,
+      "pooled_ba": 0.7666666666666666,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": 0.1333333333333333,
+      "ci95": [
+        0.0357142857142857,
+        0.23529411764705888
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.125,
+    "availability": 0.8166666666666667,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": true,
+      "no_tp_loss": true,
+      "no_fp_increase": true,
+      "availability95": false,
+      "ci_positive": true,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_none",
+    "policy": "roll600",
+    "paired_timepoints": 29,
+    "candidate": {
+      "n": 29,
+      "positive": 15,
+      "negative": 14,
+      "tp": 12,
+      "fn": 3,
+      "fp": 2,
+      "tn": 12,
+      "person_recall": 0.8181818181818182,
+      "person_fpr": 0.1212121212121212,
+      "person_ba": 0.8484848484848486,
+      "pooled_ba": 0.8285714285714285,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 29,
+      "positive": 15,
+      "negative": 14,
+      "tp": 8,
+      "fn": 7,
+      "fp": 1,
+      "tn": 13,
+      "person_recall": 0.5454545454545454,
+      "person_fpr": 0.09090909090909091,
+      "person_ba": 0.7272727272727273,
+      "pooled_ba": 0.730952380952381,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": 0.09761904761904772,
+      "ci95": [
+        -0.010274122807017502,
+        0.21875
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.375,
+    "availability": 0.8055555555555556,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": true,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_none",
+    "policy": "grow",
+    "paired_timepoints": 544,
+    "candidate": {
+      "n": 35,
+      "positive": 20,
+      "negative": 15,
+      "tp": 12,
+      "fn": 8,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.625,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.7708333333333334,
+      "pooled_ba": 0.7666666666666666,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 35,
+      "positive": 20,
+      "negative": 15,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.75,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.8333333333333334,
+      "pooled_ba": 0.8666666666666667,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.09999999999999998,
+      "ci95": [
+        -0.24,
+        0.03125
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.375,
+    "availability": 0.8888888888888888,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": false,
+      "no_fp_increase": true,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_teacher",
+    "policy": "roll120",
+    "paired_timepoints": 582,
+    "candidate": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 2,
+      "tn": 14,
+      "person_recall": 0.7916666666666666,
+      "person_fpr": 0.15384615384615385,
+      "person_ba": 0.8189102564102564,
+      "pooled_ba": 0.8375,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.03125,
+      "ci95": [
+        -0.125,
+        0.0625
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.75,
+    "availability": 0.9509803921568627,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": true,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_teacher",
+    "policy": "roll180",
+    "paired_timepoints": 502,
+    "candidate": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 2,
+      "tn": 14,
+      "person_recall": 0.7916666666666666,
+      "person_fpr": 0.15384615384615385,
+      "person_ba": 0.8189102564102564,
+      "pooled_ba": 0.8375,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.03125,
+      "ci95": [
+        -0.125,
+        0.0625
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.75,
+    "availability": 0.9296296296296296,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_teacher",
+    "policy": "roll300",
+    "paired_timepoints": 354,
+    "candidate": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 17,
+      "fn": 3,
+      "fp": 2,
+      "tn": 14,
+      "person_recall": 0.8333333333333334,
+      "person_fpr": 0.15384615384615385,
+      "person_ba": 0.8397435897435899,
+      "pooled_ba": 0.8625,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 36,
+      "positive": 20,
+      "negative": 16,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 15,
+      "person_recall": 0.75,
+      "person_fpr": 0.07692307692307693,
+      "person_ba": 0.8365384615384616,
+      "pooled_ba": 0.86875,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.006249999999999978,
+      "ci95": [
+        -0.09455128205128194,
+        0.07697368421052656
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 1.0,
+    "availability": 0.8939393939393939,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_teacher",
+    "policy": "roll480",
+    "paired_timepoints": 147,
+    "candidate": {
+      "n": 30,
+      "positive": 15,
+      "negative": 15,
+      "tp": 10,
+      "fn": 5,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.7272727272727273,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.821969696969697,
+      "pooled_ba": 0.8,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 30,
+      "positive": 15,
+      "negative": 15,
+      "tp": 9,
+      "fn": 6,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.5909090909090909,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.7537878787878788,
+      "pooled_ba": 0.7666666666666666,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": 0.033333333333333215,
+      "ci95": [
+        -0.14293154761904764,
+        0.19458333333333402
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 1.0,
+    "availability": 0.8166666666666667,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": true,
+      "no_fp_increase": true,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_teacher",
+    "policy": "roll600",
+    "paired_timepoints": 29,
+    "candidate": {
+      "n": 29,
+      "positive": 15,
+      "negative": 14,
+      "tp": 10,
+      "fn": 5,
+      "fp": 1,
+      "tn": 13,
+      "person_recall": 0.7272727272727273,
+      "person_fpr": 0.09090909090909091,
+      "person_ba": 0.8181818181818182,
+      "pooled_ba": 0.7976190476190477,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 29,
+      "positive": 15,
+      "negative": 14,
+      "tp": 8,
+      "fn": 7,
+      "fp": 1,
+      "tn": 13,
+      "person_recall": 0.5454545454545454,
+      "person_fpr": 0.09090909090909091,
+      "person_ba": 0.7272727272727273,
+      "pooled_ba": 0.730952380952381,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": 0.06666666666666665,
+      "ci95": [
+        -0.05882352941176472,
+        0.19999999999999996
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.625,
+    "availability": 0.8055555555555556,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": true,
+      "no_tp_loss": true,
+      "no_fp_increase": true,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  },
+  {
+    "method": "phong_teacher",
+    "policy": "grow",
+    "paired_timepoints": 544,
+    "candidate": {
+      "n": 35,
+      "positive": 20,
+      "negative": 15,
+      "tp": 12,
+      "fn": 8,
+      "fp": 3,
+      "tn": 12,
+      "person_recall": 0.625,
+      "person_fpr": 0.20833333333333334,
+      "person_ba": 0.7083333333333334,
+      "pooled_ba": 0.7,
+      "unknown_sessions": 0
+    },
+    "baseline": {
+      "n": 35,
+      "positive": 20,
+      "negative": 15,
+      "tp": 16,
+      "fn": 4,
+      "fp": 1,
+      "tn": 14,
+      "person_recall": 0.75,
+      "person_fpr": 0.08333333333333333,
+      "person_ba": 0.8333333333333334,
+      "pooled_ba": 0.8666666666666667,
+      "unknown_sessions": 0
+    },
+    "uncertainty": {
+      "delta_session_ba": -0.16666666666666663,
+      "ci95": [
+        -0.3133139741403808,
+        -0.023678085199824173
+      ],
+      "resamples": 3000,
+      "limitation": "Conditional person-cluster bootstrap of fixed predictions; no model refits or multiplicity correction"
+    },
+    "signflip_p": 0.09375,
+    "availability": 0.8888888888888888,
+    "holm_p": 1.0,
+    "gate": {
+      "delta5": false,
+      "no_tp_loss": false,
+      "no_fp_increase": false,
+      "availability95": false,
+      "ci_positive": false,
+      "holm05": false
+    },
+    "gate_passed": false
+  }
+]

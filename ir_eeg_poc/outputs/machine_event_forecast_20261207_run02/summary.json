@@ -1,0 +1,20 @@
+{
+  "state": "completed_local_analysis",
+  "early_warning_ready": false,
+  "model_promoted": false,
+  "independent_sol_agents": false,
+  "primary_events": 70,
+  "revised_events": 77,
+  "fits": 3380,
+  "final_result": "Camera temporal nonlinear probe improves spread and lead time, not overall event recall; teacher student remains concentrated in person14.",
+  "files": [
+    "KET_LUAN_ASTRA.txt",
+    "BAO_CAO.html",
+    "NGHIEN_CUU_TAI_LIEU.txt",
+    "final_results.json",
+    "final_revised_results.json",
+    "verification.json"
+  ],
+  "local_experiments_complete": true,
+  "unfulfilled_request": "Independent Sol-agent execution unavailable in this session"
+}

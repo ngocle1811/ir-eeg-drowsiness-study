@@ -1,0 +1,63 @@
+ĐÃ LÀM TRƯỚC KHI CÓ NHÃN — ASTRA TỔNG HỢP 3 SOL
+07/12/2026 · Ngày bạn dự kiến duyệt và quay: 08/12/2026
+
+NGÀY MAI BẠN CHỈ CẦN LÀM
+1. Nhấp đúp D:/test_cam/MO_CHAM_SU_KIEN.cmd, chọn A nếu bạn là người chấm thứ nhất.
+   Điền mã, ví dụ NGOC_A. Xem video, lấy mốc bắt đầu/kết thúc, thêm hành vi và bấm Lưu.
+   Có 33 đoạn, tổng thời lượng phát khoảng 28 phút 29 giây mỗi người; chấm sẽ lâu hơn vì cần xem lại.
+   Không rõ thì đánh dấu không rõ. Không cần chấm hết một lần; có thể đóng rồi mở lại tiếp.
+   “Xuất phiếu đã lưu” tạo tệp để bàn giao; lịch sử được giữ ở outputs/blind_event_review_20261207.
+   Người chấm thứ hai dùng B và tự chấm riêng. Bạn làm cả A và B vẫn chỉ là một người chấm.
+2. Nếu quay webcam, dùng D:/test_cam/MO_QUAY_WEBCAM_PVT.cmd.
+   Kiểm camera 2 phút → tập bấm 1 phút → bài chính 10 phút. Giữ cả thư mục phiên.
+   Chi tiết vẫn ở QUAY_NGAY_MAI.txt. Buổi tự quay của bạn dùng kiểm cách thu và cách đọc ảnh.
+
+NHỮNG GÌ ĐÃ THỰC HIỆN
+• Sol A: bộ kiểm phiếu, lưu bản nhập không ghi đè, ghép giây trình phát về giây video nguồn,
+  đối chiếu hai người và liệt kê chỗ cần thống nhất. Không tự chọn ai đúng.
+• Astra: giao diện xem/chấm/lưu/xuất riêng từng người, không hiện nhãn cũ hoặc dự đoán.
+  23 kiểm tra phần mềm đạt bằng video giả lập trên Chrome, không dùng nhãn người thật.
+• Sol C: bộ ghép thời gian webcam đạt 39 kiểm tra giả lập.
+  Dùng giờ ghi thật của từng khung; chỗ thiếu video hoặc chưa quan sát tương lai giữ là chưa biết.
+• Sol B: xuất 8 bản mô hình từ 36 phiên DROZY cũ của 14 người, cùng một công thức đã khóa.
+  Mỗi bản trò khớp một lần; không quét lại nhiều tham số để chọn kết quả đẹp.
+  Tệp xuất cho đúng đầu ra như mô hình gốc trên 86 đầu vào mỗi bản.
+• Chưa bật camera, chưa tạo nhãn người thật, chưa có kết quả độ đúng mới hoặc người mới được chấm.
+
+PHÁT HIỆN ĐÁNG DÙNG CHO HƯỚNG TIẾP
+EEG là điện não đồ; PVT là bài đo phản ứng khi thấy tín hiệu; EOG là điện nhãn đồ, đo điện liên quan đến mắt.
+KSS là điểm buồn ngủ 1–9 do người tham gia tự báo.
+Tám bản xuất chỉ có năm công thức dự đoán khác nhau:
+  — Nhãn gốc, làm mềm nhãn và thầy camera: ba bản khác nhau.
+  — Thầy camera+EEG, camera+EEG+PVT và camera+EEG bị xáo thời gian: trùng đầu ra.
+  — Thầy camera+PVT và camera+EOG: trùng đầu ra.
+Đây là so toàn bộ hệ số và cách đổi thang, không chỉ trùng vài quyết định trên dữ liệu.
+
+Ở đối chứng xáo EEG, 645 cửa sổ đã đổi dữ liệu nhưng cả 144 nhóm học vẫn giữ nhãn.
+Mã cũ lấy gợi ý KSS của thầy, chỉnh về mức KSS của phiên, làm tròn rồi chia thành hai lớp.
+Ví dụ minh họa: gợi ý 5,2 và 5,4 đều thành 5, nên trò nhận cùng hướng dẫn.
+Bước này có thể làm mất khác biệt nhỏ của thầy. Chưa lưu điểm thầy trước làm tròn nên chưa xác định
+bao nhiêu do mất thông tin ở bước chia lớp, bao nhiêu do thầy vốn cho gợi ý yếu.
+Xáo trong phiên vẫn giữ phân bố EEG của phiên; phép này chưa xóa hết quan hệ EEG–KSS.
+Vì vậy chưa thể kết luận EEG vô ích, hoặc EEG nhiễu là nguyên nhân duy nhất.
+
+GIỮ RIÊNG HAI CÂU HỎI
+Bộ tám bản vừa xuất phục vụ so KSS cho cả phiên theo cách cũ, có đặc trưng chuyển động đầu.
+K4 nghĩa là gom bốn cửa sổ vào một nhóm học, không phải luôn chia video thành bốn đoạn.
+Bộ này không thay mốc F_MEAN bỏ tín hiệu đầu đang dùng cho câu hỏi PVT tương lai.
+Các điểm 86,875% trước đây thuộc quy trình lịch sử; không gán chúng cho bản xuất chung tham số hôm nay.
+Đạt kiểm phần mềm chưa chứng minh webcam và OV5647 NoIR cho ảnh tương đương.
+
+SAU KHI BẠN DUYỆT
+Phiếu A + phiếu B → kiểm mốc/đổi đồng hồ → giải quyết bất đồng → khóa nhãn → mới đo các phương án.
+Nếu mốc rõ và có sự kiện ở nhiều người: kiểm EEG/EOG quanh cùng sự kiện trên dữ liệu sẵn có,
+rồi khóa phép so thầy với không thầy và đối chứng. Mốc nhắm hai mắt ≥1 giây và báo trước 10 giây
+là câu hỏi hành vi đã định; không gọi đó là đã xác nhận ngủ hay thời điểm bắt đầu ngủ.
+Nếu ít sự kiện, mốc chưa rõ hoặc tập trung ở một người: bổ sung đúng phần thiếu, giữ unknown;
+chưa mở thêm lưới học hoặc tuyên bố hiệu quả cảnh báo sớm.
+
+Ở nhánh KSS, ưu tiên phép thử tiếp giữ điểm hướng dẫn liên tục của thầy thay vì làm tròn quá sớm.
+Đó mới là hướng đề xuất, chưa huấn luyện hoặc có kết quả. Cần giữ cùng trò, dữ liệu và cách tách người;
+đối chiếu cả không thầy, làm mềm nhãn, thầy camera và EEG/EOG. Nhánh EEG+PVT phải được so với PVT.
+Các bản trùng hệ số chỉ cần tính một lần khi dự đoán và gán lại đúng tên; không coi là các bằng chứng độc lập.
+Ưu tiên trước mắt vẫn là dữ liệu và nhãn dùng được, không thêm nhiều tên mô hình.

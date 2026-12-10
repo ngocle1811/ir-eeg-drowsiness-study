@@ -1,0 +1,85 @@
+KẾ HOẠCH CHỐT HƯỚNG CẢNH BÁO TRONG 3–7 NGÀY
+Ngày lập: 08/12/2026. Người dùng xác nhận thời gian còn lại: 3–7 ngày.
+Trạng thái: đề xuất thực hiện dựa trên kết quả đã kiểm; chưa triển khai demo hoặc xuất mô hình mới trong lượt lập kế hoạch này.
+
+QUYẾT ĐỊNH ĐỀ XUẤT
+Chốt nguyên mẫu cảnh báo phòng ngừa dựa trên trạng thái buồn ngủ ước lượng qua camera. Giữ dự báo phản ứng chậm tương lai như một nhánh nghiên cứu riêng để báo cáo bằng chứng và giới hạn. Dừng thêm mô hình, thầy và phép ghép trong đợt hoàn thiện này.
+Sản phẩm có thể hoàn thành gồm quy trình xử lý đúng thời gian, demo có nhật ký, bảng đánh giá và kết luận kiểm chứng được. Thời hạn ngắn không bảo đảm có bằng chứng máy báo trước ngủ gật 5–10 giây hoặc dự báo tốt trên người mới. Nếu yêu cầu bắt buộc của đề tài là chứng minh đúng một số giây báo trước sự kiện, phải ghi phần đó chưa đạt; KSS không thay thế bằng chứng ấy.
+
+1. GIỮ NHỮNG GÌ
+
+A1. Giữ bản Phong đánh giá KSS cả phiên trong phần nghiên cứu chính
+Phần này trình bày quy trình thầy–trò và vai trò EEG, tức điện não đồ. Trong các nhánh có EEG, mô hình thầy dùng thêm thông tin điện não để hướng dẫn mô hình trò camera khi học; mô hình trò chỉ cần camera khi dự đoán. Không bỏ phần EEG đã làm khỏi báo cáo.
+Kết quả bản Phong đầy đủ đã kiểm dùng số đo camera tổng hợp cả phiên, thường khoảng 10 phút, để phân loại nhãn KSS hỏi trước phiên. Đây là bài theo phiên; không đồng nghĩa có KSS thật tại từng thời điểm hoặc cảnh báo ngay từ đầu phiên.
+Kết quả quy trình đầy đủ là BA 89,375%, nhận ra 17/20 phiên cao và báo nhầm 1/16 phiên thấp. BA là độ chính xác cân bằng giữa hai lớp. Đây là kết quả lịch sử trên nhóm đã dùng phát triển; không thay cho phép kiểm ở 120 giây.
+Khi giữ cùng cấu hình trong phép so riêng, không thầy và thầy camera+EEG đều đạt BA 86,875%, nhận ra 16/20 phiên cao và báo nhầm 1/16 phiên thấp. Vì vậy trình bày được nghiên cứu vai trò EEG, nhưng chưa kết luận EEG tạo lợi ích ổn định. Bản Phong đầy đủ và bản hai phút khác thời lượng, cách học và quy tắc ngưỡng; chênh lệch giữa chúng không cô lập tác động EEG.
+Không phải mọi mô hình có thầy đều dùng EEG: bản xuất M1 hiện có dùng thầy camera+PVT, không dùng EEG. Phải ghi đúng cấu hình của từng bảng và từng bản xuất.
+Trong báo cáo: đặt cạnh nhau A1 “KSS cả phiên và nghiên cứu thầy–trò” và A2 “KSS từ phần đầu phiên để nhắc phòng ngừa”. Khi phát lại video, kết quả cả phiên chỉ được xuất sau khi đã quan sát đủ phần video mà nó sử dụng. Không gộp hai đầu ra thành một cảnh báo mới trong đợt 3–7 ngày này.
+Nguồn kiểm: D:/test_cam/ir_eeg_poc/plans/20261207_webcam_eeg_next_stage/sol_kss/KSS_REVIEW.txt.
+
+A2. Nhánh KSS hai phút làm phần trình diễn cảnh báo phòng ngừa
+Đây là mô hình camera học trực tiếp nhãn KSS, chưa có thầy EEG trong lượt thử hai phút. Nó kế thừa nhóm đặc trưng và ý tưởng nền cá nhân từ quy trình Phong, không phải bản Phong đầy đủ chỉ cắt ngắn video.
+KSS là điểm buồn ngủ người tham gia tự báo. Giữ hai lớp KSS≤5 và KSS≥6; không cần dự đoán riêng mức 6 hay 8–9.
+Giữ 10 số đo camera đã trừ nền cá nhân, mốc quan sát 120 giây, cách trích và mô hình hồi quy logistic đã kiểm. Nền cá nhân là mức đo đầu của chính người đó, không được gọi là nền tỉnh đã xác nhận.
+Đề xuất dùng quy tắc chọn ngưỡng ưu tiên bắt được phiên cao nhưng giới hạn tỷ lệ báo nhầm 20% trong phần dữ liệu chọn ngưỡng. Đây là quy tắc kỹ thuật được giữ cố định, không phải đảm bảo an toàn hoặc một ngưỡng điểm duy nhất lấy tùy ý từ một người.
+Kết quả ngoài người học ở 120 giây: nhận ra 14/20 phiên cao, báo nhầm 3/16 phiên thấp. Giữ dòng ngưỡng cũ 12/20 và 1/16 trong báo cáo để người đọc thấy đánh đổi; không lựa chọn lại ngưỡng theo nhãn của người đang trình diễn.
+Ngôn ngữ phù hợp trong demo: “Có dấu hiệu nguy cơ buồn ngủ — cân nhắc nghỉ”. Khi không đủ ảnh/nền, ghi “Chưa đủ dữ liệu”. Đầu ra thấp chỉ là chưa vượt ngưỡng mô hình, không là chứng nhận tỉnh táo.
+KSS của DROZY được hỏi trước phiên. Kết quả 120 giây đối chiếu nhãn trước phiên; không được hiển thị như KSS thật tại mọi thời điểm. 120 giây là thời gian quan sát, không là số giây báo trước ngủ.
+Giới hạn demo cốt lõi ở quyết định sau 120 giây. Chưa biến đầu vào tích lũy 120 giây thành cửa sổ trượt ở mọi thời điểm; phép đổi này cần đánh giá riêng. Kiểmrun03 cho thấy dùng đến 180 giây có thể làm tỷ lệ báo nhầm tăng.
+
+B. Nhánh F_MEAN giữ trong phần nghiên cứu dự báo tương lai
+PVT là bài bấm nút khi thấy kích thích. F_MEAN dùng camera trong[t−60,t) và nền đã hoàn tất để dự đoán thời gian phản ứng trung bình≥450 ms trong[t+30,t+60), cần ít nhất 3 phản ứng hợp lệ.
+Trên 235 đoạn/29 phiên/13 người của bảng so sánh chung: bắt 35/51 đoạn chậm, báo không khớp 64/184 đoạn không chậm; bắt 12/20 đoạn mới chuyển chậm. Những số này đủ để trình bày một phép dự báo có kết quả, nhưng báo không khớp còn nhiều và chưa xác nhận trên người mới.
+Ví dụ xuất dự báo ở 120 giây thì đích là phản ứng 150–180 giây. Chỉ gọi đúng là dự báo phản ứng trong vùng tương lai; không gọi là đã báo trước ngủ gật 30 giây.
+Nếu cần minh họa, dùng bảng/timeline riêng với điểm dự báo và vùng đáp án được mở sau đó. Chưa dùng nó làm điều kiện bật cảnh báo chính hoặc ghép OR với KSS.
+
+2. TẠM DỪNG NHỮNG GÌ VÀ VÌ SAO
+- Nhánh 20 đầu vào: lợi thế phụ thuộc người 9, báo nhầm 4/16 ở 120 giây theo cùng quy tắc.
+- Nhánh 18 bỏ dấu hiệu há miệng: đạt 15/20 và 3/16 ở 120 giây, nhưng bỏ người 9 thì kém bản 10; dùng mô hình 120 với ảnh đến 180 chỉ còn 13/20 và 5/16. Chưa đủ lý do thay bản tham chiếu.
+- Thêm thầy EEG, ECG, EMG, mạng mới hoặc tìm nhiều tham số: chưa có cơ chế đủ chắc để ưu tiên trong 3–7 ngày; tăng số cách đã thử trên cùng nhóm không tạo người kiểm mới. EEG/ECG/EMG lần lượt là tín hiệu điện não/điện tim/điện cơ.
+- Ghép hai nhánh bằng “một nhánh báo thì báo”: bắt 44/51 nhưng báo không khớp 96/184; tăng gánh nặng cảnh báo rõ. Bản ghép có học cũng chưa hơn mốc.
+- Dự báo sự kiện khép mắt tương lai: giữ bảng kết quả và giả định nhãn máy trong phụ lục. Không mở lại yêu cầu người dùng chấm video; không đổi nhãn máy thành ngủ gật được xác nhận.
+- Xin bộ dữ liệu mới lớn hoặc thay phần cứng: có thể là hướng dài hạn, không đặt tiến độ bàn giao 3 ngày phụ thuộc việc này.
+
+3. ĐẦU RA BẮT BUỘC TRONG 3 NGÀY
+
+Ngày 1 — Chốt đúng một cấu hình và khả năng phát lại
+Ghi cấu hình 10 đầu vào, 120 giây, cách lấy nền, chất lượng ảnh, chia lớp và quy tắc chọn ngưỡng. Xuất mô hình cho demo từ nhóm phát triển; ngưỡng phải chọn qua các lượt tách người trong chính nhóm phát triển. Kiểm đầu ra lưu/tải khớp.
+Để minh họa trên 36 phiên đã có, dùng dự đoán của lượt mà người đó đã được giữ ngoài học. Không dùng mô hình học cả 14 người để chấm lại 14 người rồi gọi là kiểm tra độc lập.
+Đầu ra: tệp cấu hình/mô hình có mã kiểm nội dung, danh sách nguồn và một bảng tái tạo kết quả đã công bố.
+
+Ngày 2 — Demo phát lại video trước, đo khả năng chạy với camera sau
+Demo phải thể hiện: thời gian video đã được quan sát, thời gian chờ đủ nền, chất lượng ảnh, kết quả tại 120 giây và lý do nhắc. Kết quả dự báo tương lai nếu hiển thị phải ở phần riêng.
+Ghi thời điểm dữ liệu cuối, thời điểm xuất quyết định và thời gian xử lý; không suy độ trễ từ chỉ số khung hình. Chọn ví dụ theo nhóm đúng/sai đã định trước, có cả bỏ sót và báo nhầm.
+Công cụ webcam hiện có chỉ ghi video/PVT/KSS trước-sau phiên; chưa thực hiện suy luận cảnh báo. Cần nối bộ trích và mô hình, đo tốc độ thật rồi mới gọi là chạy trực tiếp. Nếu nối camera chưa ổn trong thời gian cho phép, bàn giao bản phát lại có ghi rõ chế độ, không mô tả như cảnh báo trực tiếp đã hoàn thiện.
+Không thêm cơ chế báo liên tiếp/ngưỡng tắt/bật rồi dùng nguyên điểm chấm cũ để khẳng định cơ chế mới tốt. Nếu thêm chỉ để trình diễn phải đánh dấu chưa được đánh giá riêng.
+
+Ngày 3 — Hoàn thiện bảng, biểu đồ và phần bảo vệ
+Bảng chính: KSS 120 giây, đủ số người/phiên và hai lớp, bản tham chiếu cùng các thử nghiệm âm. Bảng phụ: F_MEAN và các đối chứng trên cùng 235 đoạn. Không so trực tiếp BA của hai bảng như cùng bài toán. BA là độ chính xác cân bằng giữa hai lớp.
+Giữ đối chứng chỉ theo thứ tự phiên trong phần thảo luận: nó đạt điểm cao trong DROZY vì lịch thí nghiệm; không triển khai nó. Điều này cho thấy cần người/bối cảnh mới, không chỉ một điểm gộp đẹp.
+Chuẩn bị sơ đồ camera → đặc trưng quá khứ → điểm KSS → nhắc phòng ngừa, cùng sơ đồ riêng camera → dự báo PVT tương lai. Trả lời rõ sự khác nhau giữa thời gian quan sát, khoảng cách tới vùng đích và thời gian báo trước một sự kiện.
+Đầu ra: demo ổn định, báo cáo ngắn, bảng kết quả có thể kiểm lại, danh sách giới hạn. Phần dự báo tương lai chưa đạt yêu cầu nào thì ghi nguyên trạng.
+
+4. NẾU CÒN NGÀY 4–7
+Ưu tiên kiểm kỹ thuật trên một số người mới sẵn có: camera, mốc thời gian, tỷ lệ đủ ảnh và độ trễ. Số người nhỏ không phải xác nhận độ chính xác; nếu tất cả KSS thấp thì không tính được tỷ lệ bắt nhóm cao.
+Nếu thu thêm KSS, ghi điểm trước phiên và điểm hỏi thật tại mốc đánh giá cùng thời gian bắt đầu hỏi/trả lời. Điểm hỏi sau khi thu đủ ảnh gần mốc 120 phục vụ câu hỏi trạng thái tại mốc đó; phải tách với nhãn trước phiên.
+Giữ mô hình/ngưỡng trước khi xem các nhãn mới. Nếu dùng các người mới để sửa hệ thống, họ trở thành nhóm phát triển. Không ép có nhãn buồn ngủ cao, không dùng diễn xuất nhắm mắt/ngáp làm KSS.
+Nếu không có người phù hợp hoặc ảnh không tương thích, dùng thời gian còn lại hoàn thiện tái tạo kết quả, độ bền phần mềm và tài liệu; không mở thêm mô hình để chạy theo điểm số.
+
+5. TIÊU CHÍ BÀN GIAO
+- Chạy lại được từ dữ liệu đến quyết định; chỉ dùng dữ liệu đã có tại thời điểm xuất.
+- Kết quả mô hình được lưu/tải tái tạo, có nhật ký và mã nguồn.
+- Có phân biệt dữ liệu chưa đủ với dự đoán thấp.
+- Số liệu theo đúng mẫu số: phiên KSS hoặc đoạn PVT; không đổi báo nhầm theo đoạn thành báo nhầm/giờ.
+- Nêu đúng toàn bộ 14 người đã từng được dùng phát triển; chưa có bằng chứng xác nhận ngoài nhóm này.
+- Sản phẩm được gọi là nguyên mẫu nghiên cứu cảnh báo phòng ngừa; dự báo tương lai là kết quả thăm dò riêng.
+
+NGUỒN BẰNG CHỨNG NỘI BỘ ĐÃ ĐỌC
+D:/test_cam/ir_eeg_poc/outputs/kss_stability_20261208_run03/summary.json
+D:/test_cam/ir_eeg_poc/outputs/kss_stability_20261208_run03/KET_QUA_VA_HUONG_TIEP.txt
+D:/test_cam/ir_eeg_poc/outputs/kss_future_combination_20261208_run01/KET_QUA_VA_HUONG_TIEP.txt
+D:/test_cam/ir_eeg_poc/outputs/kss_future_combination_20261208_run01/diagnostic_controls.json
+D:/test_cam/ir_eeg_poc/tools/webcam_pvt_capture/capture_app.py
+D:/test_cam/ir_eeg_poc/tools/webcam_pvt_capture/capture_core.py
+
+Các ngày trên là thứ tự ưu tiên dự kiến, không phải cam kết thời gian chạy đã đo. Trong lượt này chỉ chốt đề xuất và lưu kế hoạch; chưa học mới, sửa công cụ quay, bật cảnh báo hoặc thu người mới.

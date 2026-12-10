@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "fits": {
+    "matched": 336,
+    "phong": 280,
+    "teacher": 434
+  },
+  "elapsed_s": 4.144792099978076,
+  "exact_120_decisions": true,
+  "roll120_max_probability_difference": 0.0
+}
