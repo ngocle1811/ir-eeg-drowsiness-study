@@ -3,11 +3,16 @@ import csv
 from datetime import datetime,timedelta
 from pathlib import Path
 import sys
+import importlib.util
 import numpy as np
 import torch
 from data import ROOT,PREP,POC,OLD,read,dump,sha
 from train import transform,preprocessing,groups,threshold
-from analyze import bootstrap_values,report_metric,ARMS
+analysis_spec=importlib.util.spec_from_file_location("massoz_execution_analysis",ROOT/"analyze.py")
+analysis_module=importlib.util.module_from_spec(analysis_spec)
+analysis_spec.loader.exec_module(analysis_module)
+bootstrap_values=analysis_module.bootstrap_values
+ARMS=analysis_module.ARMS
 sys.path.insert(0,str(PREP))
 from massoz_models import MassozInspiredForecast120
 

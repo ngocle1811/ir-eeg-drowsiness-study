@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../2026-12-10-massoz-completed/README.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Chạy lại và phạm vi kiểm tra
 
 Việc làm ngay từ GitHub là kiểm tính toàn vẹn bản chép, đọc code và đối chiếu số liệu tổng hợp. **Không cần và không nên chạy thẳng các script huấn luyện lịch sử chỉ để mở báo cáo.**

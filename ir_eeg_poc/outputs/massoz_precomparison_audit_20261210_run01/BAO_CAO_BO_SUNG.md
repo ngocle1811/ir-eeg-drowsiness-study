@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../massoz_forecast120_20261210_run01/execution_v1/BAO_CAO_SO_SANH.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Bổ sung Massoz và hai kiểm chứng A/B — 10/12/2026
 
 **Kết luận dùng ngay:** Có thêm bằng chứng rằng quy tắc kiểm mốc kích thích cần được rà lại. Chưa tách được tác động của đồng bộ khỏi tác động mất mẫu/thay thành phần học. Các nhãn trong lô nhỏ tính đúng từ nhật ký phản ứng; điều đó không chứng minh mọi mốc đo vật lý đều đúng. Kết luận về lợi ích chưa ổn định của thầy trong báo cáo cũ vẫn giữ nguyên.

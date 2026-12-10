@@ -1,33 +1,20 @@
 {
-  "captured_at": "2026-12-10T17:25:33+07:00",
+  "captured_at": "2026-12-10T20:32:26+07:00",
   "timezone": "Asia/Bangkok",
-  "base_commit": "b81b244431e19bcab7d873d021897e9fcfd9ea3d",
+  "reviewed_parent_commit": "7933c91d643432b68812e28debac077253e3d4da",
   "massoz": {
-    "training_completion_present": false,
-    "saved_progress": {
-      "completed_people": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "legacy_running_people": [],
-      "fresh_running_people": [
-        13,
-        14
-      ],
-      "pending_people": []
-    },
-    "final_results_present": false,
-    "meaning": "Historical snapshot only; this packaging task did not run or monitor training."
+    "training_completion_present": true,
+    "final_results_present": true,
+    "state": "completed",
+    "completed_people": 13,
+    "arms": 3,
+    "eligible_samples": 215,
+    "actual_result_files": [
+      "analysis.json",
+      "results.csv"
+    ],
+    "meaning": "Completed historical training. This update only exports, documents and rechecks saved predictions."
   },
-  "ul_dd": "Plan only: method selection and independent evaluation not completed.",
-  "research_execution_in_this_task": false
+  "new_training": false,
+  "ul_dd": "Unchanged plan; no independent evaluation claimed"
 }

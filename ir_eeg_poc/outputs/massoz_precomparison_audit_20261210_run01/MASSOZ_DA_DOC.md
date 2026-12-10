@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../massoz_forecast120_20261210_run01/execution_v1/BAO_CAO_SO_SANH.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Massoz 2018: phần đã đọc và có thể áp dụng
 
 Nguồn chính: [Massoz, Verly & Van Droogenbroeck, Sensors 2018, 18(9), 2801](https://pmc.ncbi.nlm.nih.gov/articles/PMC6165048/), DOI 10.3390/s18092801. Đã tái sử dụng phần đọc phương pháp, nhãn, đánh giá ở lượt trước và đối chiếu mã công khai trong lượt này. Không chỉ dựa vào phần tóm tắt của bài.

@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](execution_v1/BAO_CAO_SO_SANH.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Những phần có thể viết vào quyển ngay
 
 Trạng thái khi lập tài liệu: đã có kết quả camera và học từ thầy; đã đọc và đối chiếu cách làm của Massoz; **chưa có kết quả so sánh thực nghiệm Massoz–camera36**. Không ghi số dự kiến vào bảng kết quả.

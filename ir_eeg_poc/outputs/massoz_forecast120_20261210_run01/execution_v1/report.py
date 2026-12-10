@@ -17,6 +17,8 @@ def delta(x):
     return f"{100*x:+.1f}".replace(".",",")
 
 def main():
+    from completion_guard import require_complete
+    require_complete(ROOT)
     verified=read(ROOT/"final_verification.json")
     assert verified["passed"]
     analysis=read(ROOT/"analysis.json");rows=analysis["results"]
@@ -35,6 +37,10 @@ def main():
                      f"{r['auc']:.3f} | {fmt(r['ba'])} |")
     g=result["GEOMETRIC"];c=result["CAM36"];a=result["AUTHORSEQ"]
     gap=diffs["GEOMETRIC","ba"]
+    new_gap=diffs["GEOMETRIC","new_slow_recall"]
+    author_gap=diffs["AUTHORSEQ","ba"]
+    within={r["method"]:r for r in csv.DictReader((ROOT/"within_session.csv").open(encoding="utf-8-sig"))
+            if r["session"]=="UNWEIGHTED_MEAN"}
     if gap["low"]>0:
         judgement="Biến thể dùng điểm mí dự án đạt độ đúng cân bằng cao hơn camera36 trong phép so này; khoảng bất định theo người cũng nằm trên 0."
     elif gap["high"]<0:
@@ -66,6 +72,8 @@ Ví dụ: tại giây 300, mô hình chỉ xem camera từ giây 180 đến trư
 
 {chr(10).join(table)}
 
+**Đọc trực tiếp kết quả:** nhánh điểm mí phát hiện ít hơn camera {c['tp']-g['tp']} khoảng chậm, đồng thời báo nhầm ít hơn {c['fp']-g['fp']} khoảng không chậm. Nhánh chuỗi tác giả phát hiện thêm {a['tp']-c['tp']} khoảng chậm và thêm {a['new_slow_tp']-c['new_slow_tp']} khoảng mới chuyển chậm, nhưng tăng {a['fp']-c['fp']} báo nhầm. Vì vậy không thể chỉ nhìn số phát hiện cao nhất để chọn bên tốt nhất.
+
 Phát hiện chậm càng cao càng tốt; báo nhầm càng thấp càng tốt. AUC là khả năng xếp khoảng chậm có điểm nguy cơ cao hơn khoảng không chậm; 0,5 tương đương không phân biệt được. Độ đúng cân bằng là trung bình tỷ lệ phát hiện chậm và tỷ lệ nhận đúng không chậm.
 
 Mỗi tỷ lệ tính trên **khoảng thời gian**, không phải số người. Quy tắc báo nhầm ≤20% chỉ dùng chọn ngưỡng từ người ở vòng trong; tỷ lệ báo nhầm trên người được chấm có thể cao hơn 20%. Không chỉnh ngưỡng sau khi thấy điểm của người đó.
@@ -75,6 +83,10 @@ Khoảng bất định 95% bên dưới ước lượng độ dao động khi l�
 **{judgement}** Chênh lệch độ đúng cân bằng của nhánh điểm mí so với camera là {delta(gap['difference'])} điểm phần trăm, khoảng bất định 95% [{delta(gap['low'])}; {delta(gap['high'])}].
 
 Về chuyển trạng thái: camera phát hiện {c['new_slow_tp']}/18; nhánh điểm mí {g['new_slow_tp']}/18; nhánh chuỗi tác giả {a['new_slow_tp']}/18. Đây là con số cần tách riêng khi nói về báo trước, vì phát hiện tình trạng chậm kéo dài dễ bị hiểu thành dự báo khởi phát.
+
+Riêng nhánh điểm mí, chênh lệch phát hiện mới chuyển chậm so với camera là {delta(new_gap['difference'])} điểm phần trăm, khoảng bất định 95% [{delta(new_gap['low'])}; {delta(new_gap['high'])}]. Khoảng này nằm dưới 0 trong phép lấy lại theo người hiện tại: kết quả về chuyển trạng thái của nhánh này thấp hơn camera trong lượt thử này. Chưa tách được nguyên nhân do bộ đo mí, biểu diễn hay cách học.
+
+Nhánh chuỗi tác giả có độ đúng cân bằng cao hơn camera {delta(author_gap['difference'])} điểm phần trăm, nhưng khoảng [{delta(author_gap['low'])}; {delta(author_gap['high'])}] còn chứa 0; **chưa chứng minh cải thiện ổn định**. Trong những lần phát hiện chậm đúng, {c['tp']-c['new_slow_tp']}/{c['tp']} của camera, {g['tp']-g['new_slow_tp']}/{g['tp']} của nhánh điểm mí và {a['tp']-a['new_slow_tp']}/{a['tp']} của chuỗi tác giả thuộc nhóm đã chậm từ trước. Khả năng dự báo chuyển trạng thái vẫn là hạn chế cần nêu rõ.
 
 ## 2. Hai nhánh Massoz khác nhau ở đâu?
 
@@ -118,6 +130,8 @@ Phân tích phụ trên giao với tập đạt đồng bộ nghiêm cũ:
 {chr(10).join(strict_lines)}
 
 Phân tích phụ này giữ mô hình đã học trên 215 mẫu, chọn ngưỡng bằng các hàng đạt đồng bộ ở vòng trong và chỉ chấm các hàng đạt đồng bộ ngoài. Không phải thí nghiệm học lại sau khi lọc đồng bộ.
+
+Trong {within['CAM36']['n']} phiên có cả khoảng chậm và không chậm, AUC được tính riêng từng phiên rồi lấy trung bình là {float(within['CAM36']['auc']):.3f} cho camera, {float(within['GEOMETRIC']['auc']):.3f} cho điểm mí và {float(within['AUTHORSEQ']['auc']):.3f} cho chuỗi tác giả. Vì vậy điểm AUC gộp cao hơn của chuỗi tác giả chưa đồng nghĩa theo dõi biến động trong cùng phiên tốt hơn camera. [Kết quả trong từng phiên](within_session.csv) · [Chia theo trạng thái trước đó](transitions.csv).
 
 Kiểm tra cuối: tái nạp và đối chiếu {verified['neural_checkpoint_replays']} mô hình mạng đã lưu; kiểm {verified['inner_scope_checks']} phạm vi chia người bên trong; kiểm mốc tham chiếu cá nhân cho {verified['reference_availability_checks']} thời điểm; {verified['source_files_unchanged']} tệp nguồn/kết quả cũ không đổi.
 

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "files": 1212,
+  "python_syntax_checked": 379,
+  "json_parsed": 592,
+  "current_document_links_checked": 48,
+  "locked_code_hashes_checked": 7,
+  "unpublished_locked_data": [
+    "ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/execution_v1/dataset.npz"
+  ],
+  "completion_gate_checked": true,
+  "errors": [],
+  "new_training": false,
+  "limits": "Integrity/publication check only; other inherited files and links in historical reports are outside this link scan. Common secret-pattern scan is not exhaustive."
+}

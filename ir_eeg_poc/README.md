@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../handoff/2026-12-10-massoz-completed/README.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Nhận diện trạng thái buồn ngủ từ video hồng ngoại
 
 Cập nhật ngày **19/11/2026**, gồm kết quả sau lượt duyệt nhãn và phép thử dữ liệu mắt công khai MRL/UTA.

@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../2026-12-10-massoz-completed/README.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Phương pháp, kết quả và giới hạn tại bản chép 10/12/2026
 
 Việc cần quyết định là **chọn một đóng góp chính có đối chứng đủ rõ**, rồi mới kiểm chứng độc lập. Nghiên cứu đã có code và một hệ thống phép so đáng kể; điều đó chưa tự chứng minh lợi ích ổn định của học từ thầy, hoặc hiệu quả cảnh báo ở người mới.

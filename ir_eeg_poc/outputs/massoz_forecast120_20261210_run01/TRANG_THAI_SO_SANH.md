@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](execution_v1/BAO_CAO_SO_SANH.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Trạng thái phép so Massoz–camera36
 
 **Chưa có kết quả thực nghiệm và chưa khởi chạy huấn luyện.** Mã mạng đã được chuyển sang Python để kiểm tra, nhưng đầu vào chưa vượt qua điều kiện dùng cho phép so dự báo chỉ nhận quá khứ. Không có tác vụ huấn luyện chạy nền.

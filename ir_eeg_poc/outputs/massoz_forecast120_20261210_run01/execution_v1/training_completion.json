@@ -1,0 +1,25 @@
+{
+  "state": "completed",
+  "people": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "arms": [
+    "CAM36",
+    "GEOMETRIC",
+    "AUTHORSEQ"
+  ],
+  "execution": "fresh_process_per_person_after_pool_thread_initialization_failure",
+  "locked_training_code_unchanged": true
+}

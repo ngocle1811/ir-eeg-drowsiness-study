@@ -7,3 +7,5 @@ Cách khắc phục chỉ thay bộ điều phối: `resume_pending.py` chạy m
 Tiến trình gốc sau đó kết thúc với mã 1 và đúng lỗi `cannot set number of interop threads after parallel work has started or set_num_interop_threads called` tại `train.py:91`. Trước khi thoát, cả người 2, 3, 4, 5 đều hoàn tất ba nhánh. Lỗi xảy ra lúc bắt đầu người kế tiếp, không phải lỗi số trong mô hình đang học. Các lượt 6–14 được bộ tiếp tục xử lý; không gọi lại bộ điều phối gây lỗi.
 
 Bộ tiếp tục kiểm mã băm nguồn trước khi khởi chạy và sau khi đủ kết quả; `verify_results.py` kiểm lại mã học đã khóa và tái tạo dự báo từ mô hình lưu. Nhật ký từng người tiếp tục ở `execution_logs/`; trạng thái ở `resume_progress.json`. Chỉ khi đủ 39 kết quả người–nhánh và 26 tệp trọng số mạng mới tạo `training_completion.json` để mở bước tổng hợp, kiểm cuối và xuất báo cáo.
+
+Sau khi đủ 39 kết quả, bước phân tích chạy xong nhưng bước kiểm cuối nạp nhầm tệp `analyze.py` của thư mục công cụ camera do trùng tên mô-đun. Đã sửa riêng `verify_results.py` để nạp đúng tệp phân tích mới bằng đường dẫn đầy đủ; chạy lại bước kiểm và xuất báo cáo, không huấn luyện lại.

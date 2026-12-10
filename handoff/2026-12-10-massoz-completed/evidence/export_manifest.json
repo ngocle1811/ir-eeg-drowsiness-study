@@ -1,0 +1,124 @@
+{
+  "exports": [
+    {
+      "group": "main",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/main/predictions.npz",
+      "source_sha256": "4137bb9dc8916ad4971d2ce2cf5208c77a2cb54ff4bd3ff3ea53c932fd52b9df",
+      "export": "main_predictions.csv",
+      "export_sha256": "3bad39bd081fa8b05de6f6f1220aec2e30f21aed28e65fed3aea983245dfc2d6",
+      "samples": 217,
+      "methods": 129,
+      "rows": 27993,
+      "eligible_samples": 217
+    },
+    {
+      "group": "label400",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/label400/predictions.npz",
+      "source_sha256": "ead65af2c99269af5fe47e902877c330c00529dd4a1655fae320b088fa9759d6",
+      "export": "label400_predictions.csv",
+      "export_sha256": "e79750303edc3ec70c033609621f77ada830dae2eefff35793d8f1b05de5dc48",
+      "samples": 217,
+      "methods": 9,
+      "rows": 1953,
+      "eligible_samples": 217
+    },
+    {
+      "group": "label500",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/label500/predictions.npz",
+      "source_sha256": "2d80f5e4da21adc549547eba61c2cf07b117e72f934b368c06f5a693c486fa4c",
+      "export": "label500_predictions.csv",
+      "export_sha256": "00a67c9aa59ea57657ddf611327f207b6247b51bd6f6d18cb6fb15fa7e3c9f3e",
+      "samples": 217,
+      "methods": 9,
+      "rows": 1953,
+      "eligible_samples": 217
+    },
+    {
+      "group": "median450",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/median450/predictions.npz",
+      "source_sha256": "6519e4936d0f83355fd41a8ea0701af43ff9ebdcf0644e97157d2201a24d4a65",
+      "export": "median450_predictions.csv",
+      "export_sha256": "b670291ea3f8a3c7411af585278ea5eb33a011cca0d6777a235a45275c4d9f42",
+      "samples": 217,
+      "methods": 9,
+      "rows": 1953,
+      "eligible_samples": 217
+    },
+    {
+      "group": "strict_sync",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/strict_sync/predictions.npz",
+      "source_sha256": "64dca28eb01a9e0fbff81e88ab4ecd832f0c948145dda14ec881b0e852913c58",
+      "export": "strict_sync_predictions.csv",
+      "export_sha256": "a3b2ed5c4a2ca05c04aacd1fdc12fb7e88f01d2862dd2e6cfaf185fe442be2a2",
+      "samples": 189,
+      "methods": 9,
+      "rows": 1701,
+      "eligible_samples": 189
+    },
+    {
+      "group": "stable_train",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/stable_train/predictions.npz",
+      "source_sha256": "30f9a250c3c6fd531fde8fc53170f4df26f22cfedcf9b489f1163089e59fc080",
+      "export": "stable_train_predictions.csv",
+      "export_sha256": "0644ddc15bf9616d49ea99f9d4b1ebf7b09caca2a8796f0b31f7b6fa0d2aaed8",
+      "samples": 217,
+      "methods": 9,
+      "rows": 1953,
+      "eligible_samples": 217
+    },
+    {
+      "group": "expanded",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/expanded/predictions.npz",
+      "source_sha256": "8464ef3aafc7a232d9ee1bdf896ee8a3bb263479f72b6ad7a424ac5743a8252d",
+      "export": "expanded_predictions.csv",
+      "export_sha256": "312675a6534633af98108f7588ac715676f1ee07165fa34807a3e88ae57d15e4",
+      "samples": 419,
+      "methods": 16,
+      "rows": 6704,
+      "eligible_samples": 419
+    },
+    {
+      "group": "shuffle_seeds",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/shuffle_seeds/predictions.npz",
+      "source_sha256": "d70559cb9dd453da67d6b64f23251a05862b325d28abd70b173e3ba4904cd11f",
+      "export": "shuffle_seeds_predictions.csv",
+      "export_sha256": "4a7be8b0785e975f0e725bd6403df6106c7b8e261bf2565910ce6f1c5217fc7b",
+      "samples": 217,
+      "methods": 29,
+      "rows": 6293,
+      "eligible_samples": 217
+    },
+    {
+      "group": "eeg_history",
+      "source": "ir_eeg_poc/outputs/forecast36_diagnosis_20261210_run01/eeg_history/predictions.npz",
+      "source_sha256": "877be7c994b88591e47babc4da5889eb1d765d1c9c16d12d5267a889574b9249",
+      "export": "eeg_history_predictions.csv",
+      "export_sha256": "fec2737b8bec68ba72a2b1da6f526993b16740dd00a1ac4f2ce7d89a20ea7704",
+      "samples": 217,
+      "methods": 12,
+      "rows": 2604,
+      "eligible_samples": 217
+    },
+    {
+      "group": "massoz215",
+      "source": "ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/execution_v1/predictions.npz",
+      "source_sha256": "ec3edbd89cf7189da68639a4cd31b09e65ac9b17781cf8d51eb6d2a45c97fd2d",
+      "export": "massoz215_predictions.csv",
+      "export_sha256": "e9088ab5a164db895ef5acc44b03f25ffe88f42fb3bb626a3d8b5af325bfd03c",
+      "samples": 217,
+      "methods": 3,
+      "rows": 651,
+      "eligible_samples": 215
+    }
+  ],
+  "training_executed": false,
+  "included": "Pseudonymous sample metadata and saved outer-person scores/thresholds only",
+  "excluded": [
+    "images",
+    "raw video",
+    "EEG",
+    "feature arrays",
+    "weights",
+    "inner predictions"
+  ]
+}

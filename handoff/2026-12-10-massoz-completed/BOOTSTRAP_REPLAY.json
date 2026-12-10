@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "intervals_checked": 60,
+  "errors": [],
+  "new_training": false,
+  "scope": "All Massoz intervals/differences; original four LR teacher comparisons and nuisance control vs CAM36, including reported family-adjusted BA intervals. Conditional on fixed predictions."
+}

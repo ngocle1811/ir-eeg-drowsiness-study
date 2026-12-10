@@ -1,0 +1,92 @@
+{
+  "parent_commit": "7933c91d643432b68812e28debac077253e3d4da",
+  "captured_at": "2026-12-10T20:32:26+07:00",
+  "changes": [
+    {
+      "path": "ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/execution_v1/report.py",
+      "before_sha256": "35038211e8ddf8c2e602280dcf784c7873da43773980c82a37e0000a7bc9265d",
+      "after_sha256": "385b7fab060fbc74a0263f31733a6b2d40495c36f8339e74878d31b99e8a5238",
+      "original": "handoff/2026-12-10-massoz-completed/historical/report_before_completion_guard.py",
+      "meaning": "Publication-only completion gate. Training code/protocol and historical generated results unchanged."
+    },
+    {
+      "path": "handoff/2026-12-10-research-review/README.md",
+      "before_sha256": "9cb86324fc963e4fc04fca3f7cdbe8043b5d85a268a95e121f2173002bf84d81",
+      "after_sha256": "3cc411de014cac9fc66d8886d7a5dc2c46dd464c34187e4c227a41cc66e1294e",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/handoff/2026-12-10-research-review/README.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "handoff/2026-12-10-research-review/METHODS_RESULTS.md",
+      "before_sha256": "d5b686aa6d5a7364dcc0903d7bea334f1e466109119aecac6acbfe61f785d483",
+      "after_sha256": "b43251cde3464e62270c788bb2c53baf49e87fbc8432e18e08e34ae93253ece8",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/handoff/2026-12-10-research-review/METHODS_RESULTS.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "handoff/2026-12-10-research-review/CODE_EVIDENCE_MAP.md",
+      "before_sha256": "1180bb66a95fcd1a82e699e580ccd92cf34f9c77525ef8dd2d9b6be6ccfcaef7",
+      "after_sha256": "22e138372a010909871dcb92e222837261f41f6c27517fe89df887ab20dd491b",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/handoff/2026-12-10-research-review/CODE_EVIDENCE_MAP.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "handoff/2026-12-10-research-review/REPRODUCIBILITY.md",
+      "before_sha256": "f6fca2ba05ae5bb0051b7f5d89a5413de28226b66b5701f958232bab73cff6e4",
+      "after_sha256": "faf2b19df712f94d1bb55a3eb0a286aa445f8001b25952078ce3f06be5e8c51f",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/handoff/2026-12-10-research-review/REPRODUCIBILITY.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "handoff/2026-12-10-research-review/PROMPT_AGENT.md",
+      "before_sha256": "272da05172001d3b07eb902b607ccd1a0ee3e2b70474e4754486971d071d8143",
+      "after_sha256": "56278c81cfea4c4e1d1bc951ea9883066503c12d8c24a870da1a1ebebfae45b1",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/handoff/2026-12-10-research-review/PROMPT_AGENT.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/TRANG_THAI_SO_SANH.md",
+      "before_sha256": "4af03e02232be531e954685450eea517b5873e0ab2f33a3bcaa2c7907db5dd02",
+      "after_sha256": "6effe2cae4a4105a1e600f7d6846f0e6724331d060d707759404e536e62db8a4",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/TRANG_THAI_SO_SANH.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/VIET_QUYEN_TRUOC.md",
+      "before_sha256": "4952b6a66afed9fa9d7d915494d79bc7f5c3a1760b31ccfc600cea6d1097454c",
+      "after_sha256": "34ac5f629f19006593557eb8037583e5fcc04212c54630ea7f832d2adf9d8e76",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/VIET_QUYEN_TRUOC.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/BAO_CAO_BO_SUNG.md",
+      "before_sha256": "fdecddccbffac63fb2a288eda7e8feadb028269c57a4e347049dd4609867a5e1",
+      "after_sha256": "a24020d2a239ccc43b43eec2761f93c322e94583c00628d1ba0913c3f9ee3762",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/BAO_CAO_BO_SUNG.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/MASSOZ_DA_DOC.md",
+      "before_sha256": "f6611fd6bca33d1500c04a03e8c0214452bc313289f8cf7d1941fa045072b63d",
+      "after_sha256": "b8f254e8bbfd1ed78dc6b8cfc7a9ea5168b32bfce71647ebfec3800b3f1446a6",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/MASSOZ_DA_DOC.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/PHUONG_AN_SO_SANH.md",
+      "before_sha256": "743cb7060f786817e1df1b195f75e7060b4cb0ff6246bc4da8136160e5daa8c4",
+      "after_sha256": "52382579eba705ff7731dd1ab641ce504b0b05b3c17c1a07faa745df1b63253e",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/ir_eeg_poc/outputs/massoz_precomparison_audit_20261210_run01/PHUONG_AN_SO_SANH.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    },
+    {
+      "path": "ir_eeg_poc/README.md",
+      "before_sha256": "5b580c659232591c12a901e423a33191c258d4885d2da643a11997c41ba1e538",
+      "after_sha256": "e5fbe0b7a59b4df1a749038b0d5b66f0ea4cb08ddf7e797ee90e37fb8fd16ee6",
+      "original": "handoff/2026-12-10-massoz-completed/historical/original_docs/ir_eeg_poc/README.md",
+      "meaning": "Visible historical notice; original text retained below it"
+    }
+  ],
+  "original_experiment_artifact_hashes": "Apply to the original run; report.py original retained in historical/",
+  "no_training_code_or_labels_changed": true
+}

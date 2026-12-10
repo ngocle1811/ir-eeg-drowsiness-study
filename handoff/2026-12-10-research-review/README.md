@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../2026-12-10-massoz-completed/README.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Đọc trước khi review
 
 Mục tiêu của gói này là để một agent khác trả lời có căn cứ: **những gì đã làm đủ ổn ở mức nào, còn điểm yếu nào ảnh hưởng kết luận, và việc gì đáng làm tiếp nhất?** Lượt đóng gói chỉ đọc kết quả đã lưu, bổ sung chỉ dẫn, kiểm code/bản chép và đẩy Git; không huấn luyện, sửa nhãn hay thực hiện một cuộc review khoa học độc lập thay agent nhận bàn giao.

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "completed_people": 13,
+  "arms": 3,
+  "neural_checkpoint_replays": 26,
+  "maximum_replay_difference": 0.0,
+  "inner_scope_checks": 117,
+  "reference_availability_checks": 217,
+  "source_files_unchanged": 742,
+  "code_and_protocol_unchanged": true,
+  "bootstrap_auc_checked_against_direct": true,
+  "primary_representation_time_verified": true,
+  "author_input_raw_time_verified": false,
+  "original_Massoz_reproduction": false,
+  "independent_new_people_validation": false
+}

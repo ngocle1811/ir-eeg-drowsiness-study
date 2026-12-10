@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../massoz_forecast120_20261210_run01/execution_v1/BAO_CAO_SO_SANH.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Phương án so Massoz với camera 36 số — chưa huấn luyện
 
 **Đề xuất:** dùng một biến thể dự báo lấy cảm hứng từ Massoz, cùng 120 giây quan sát và cùng đích phản ứng chậm với camera 36 số. Không gọi đây là tái hiện nguyên bản, không dùng độ đúng công bố của bài làm điểm đối thủ trên dữ liệu của mình.

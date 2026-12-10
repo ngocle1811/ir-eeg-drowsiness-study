@@ -1,0 +1,3 @@
+﻿method,inner_fits,maximum_epochs,inner_fits_reached_cap,inner_best_at_cap,final_epochs_min,final_epochs_median,final_epochs_max
+GEOMETRIC,39,60,0,0,2,7.0,25
+AUTHORSEQ,39,60,0,0,2,9.0,13

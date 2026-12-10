@@ -1,0 +1,39 @@
+Báo cáo đầy đủ: PHAN_BIEN_IR_EEG_20261210.md. Tôi đã đọc đúng commit 7933c91d643432b68812e28debac077253e3d4da, nhánh codex/research-review-20261210.
+
+Kết luận ngắn
+Kiểm quy trình: đã vững. Người đánh giá được tách khỏi mọi khâu học và chọn ngưỡng. Code trong repo khớp mã băm với code đã sinh kết quả. Tôi dựng lại nhãn PVT từ tệp phản ứng gốc và quy tắc đúng như mô tả. Điều kiện "phản ứng phải xong trước t+60" chỉ đổi 1 nhãn.
+Học từ thầy: kết quả âm có đối chứng tốt, có thể bảo vệ trong đồ án. Tôi thêm một lý giải: tính trong từng phiên, khả năng xếp hạng của cả bốn thầy chỉ quanh mức ngẫu nhiên (AUC 0,46–0,51). Thầy gần như không có thông tin về thời điểm trong phiên, nên không có gì để truyền cho việc báo trước.
+"Camera dự báo phản ứng chậm": chưa đủ căn cứ. Ba bằng chứng nằm ngay trong bảng đã lưu:
+Mô hình chỉ dùng giây trong phiên và số thứ tự phiên xếp hạng tốt hơn camera 36 số: AUC 0,782 so với 0,673, chênh +0,109 [0,016; 0,250]. Ở DROZY, số thứ tự phiên gắn với mức thiếu ngủ.
+Ở các thời điểm quá khứ chưa chậm, camera gần ngẫu nhiên (AUC 0,523). Trên tập mở rộng 419 khoảng còn 0,424. Kết quả trên tập 419 khoảng này không có trong báo cáo chính.
+Bỏ 4 phiên lệch đồng bộ khỏi tập học thì AUC còn 0,499.
+Triển khai thực tế: chưa có số đo nào. Bảng đo ESP32-P4 chỉ có dòng tiêu đề.
+Có 231 tổ hợp phương pháp–tập chấm, nhưng đều dùng lại 13 người, nên chưa có xác nhận độc lập.
+Các phát hiện quan trọng nhất
+Phát hiện	Chắc chắn
+Tập chính đã mất 32 trong 79 khoảng chậm trước khi chấm, tôi tính lại từ 264 khoảng gốc. Nếu mất mặt/mắt là do buồn ngủ thì bảng đang bỏ đúng những lúc cần báo.	Cao về số đếm, trung bình về nguyên nhân
+Bốn phiên lệch mốc kích thích chứa 21/47 khoảng chậm. Thời gian phản ứng tính từ mốc kích thích trong CSV, nên nếu mốc lệch thì nhãn có thể sai.	Rủi ro cần kiểm bằng EDF
+Biểu diễn 36 số được chọn sau khi xem kết quả của 8 biến thể. Riêng 6 số về mắt đã đạt tương đương.	Cao
+Nhánh sự kiện mắt: nhãn máy và đặc trưng mắt tính từ cùng một xác suất nhắm mắt; vùng chưa ai xem bị tính là âm; 25/28 sự kiện thuộc một người. Kết quả 10/28 giảm còn 6/28 khi gộp các lần báo sát nhau.	Cao
+KSS 120 giây: chỉ cần biết phiên có dùng mốc nền của phiên trước hay không đã đạt 18/20 phiên cao, báo nhầm 4/16 phiên thấp.	Cao
+Massoz chưa có kết quả cuối. report.py chứa sẵn câu "đã chạy xong cả 13 lượt", và TRANG_THAI_SO_SANH.md còn ghi "chưa khởi chạy".	Cao
+Theo bản tóm tắt arXiv, UL-DD chỉ có nhãn KSS, nên không xác nhận được đích PVT.	Trung bình, chưa kiểm gói dữ liệu
+Ba cải thiện, theo thứ tự ưu tiên
+Kiểm giá trị tăng thêm so với bối cảnh. Chi phí vài giờ CPU, dùng dữ liệu sẵn có. So EYE6 + t và CAM36 + t với mốc chỉ dùng giây trong phiên. Chỉ số chính là AUC ở nhóm quá khứ chưa chậm và AUC trong phiên, kiểm bằng hoán vị đảo dấu theo người, chấm trên cả tập 217 và 419. Nếu không đạt thì dừng mọi biến thể đặc trưng và thầy trên DROZY.
+Kiểm nhãn và phễu chọn mẫu.
+So từng kích thích giữa CSV và EDF.
+Lập bảng 264 → 217 theo lý do loại và theo nhãn.
+Chấm lại, coi thiếu camera là không báo.
+
+Không sửa nhãn lịch sử. Nếu thấy lệch thì báo song song hai bộ nhãn, với quy tắc khóa trước.
+
+Xác nhận độc lập đúng loại đáp án. Kiểm kê gói UL-DD trước. Chỉ thu dữ liệu có PVT ở người mới khi cải thiện 1 đã qua cổng.
+
+Hiện chưa có cải thiện thuật toán nào đủ căn cứ. Nên giữ camera đơn giản và sửa thiết kế đánh giá trước khi mở rộng mô hình hay thêm thầy.
+
+Giới hạn của lượt review này
+Chưa tính lại AUC hay khoảng bất định: repo không có tệp dự báo hay dữ liệu gốc, nên mọi AUC trong báo cáo là số đã lưu.
+Chưa chạy được các bộ kiểm đơn vị vì máy này thiếu SciPy. verify_pack.py có chạy và đạt, nhưng nó chỉ kiểm mã băm, cú pháp và số học tổng hợp.
+Phần Massoz/UL-DD và phần sự kiện mắt/KSS do hai tác tử phụ đọc. Tôi đã tự kiểm lại các điểm then chốt.
+
+Nếu bạn muốn gửi báo cáo cho giảng viên hoặc nhóm, tôi có thể đăng thành trang chia sẻ riêng tư.

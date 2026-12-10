@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../2026-12-10-massoz-completed/README.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 # Bản đồ đọc code và đối chiếu bằng chứng
 
 Đọc hàng đầu tiên trước, sau đó đi theo câu hỏi cần kiểm. Đường dẫn đều từ gốc repo. Các báo cáo/JSON là kết quả đã lưu của lượt nghiên cứu, không phải tất cả được chạy lại lúc xuất GitHub.

@@ -1,0 +1,33 @@
+{
+  "captured_at": "2026-12-10T17:25:33+07:00",
+  "timezone": "Asia/Bangkok",
+  "base_commit": "b81b244431e19bcab7d873d021897e9fcfd9ea3d",
+  "massoz": {
+    "training_completion_present": false,
+    "saved_progress": {
+      "completed_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "legacy_running_people": [],
+      "fresh_running_people": [
+        13,
+        14
+      ],
+      "pending_people": []
+    },
+    "final_results_present": false,
+    "meaning": "Historical snapshot only; this packaging task did not run or monitor training."
+  },
+  "ul_dd": "Plan only: method selection and independent evaluation not completed.",
+  "research_execution_in_this_task": false
+}

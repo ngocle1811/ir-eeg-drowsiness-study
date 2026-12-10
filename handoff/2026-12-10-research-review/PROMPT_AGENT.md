@@ -1,3 +1,5 @@
+> **Tài liệu lịch sử:** nội dung bên dưới phản ánh mốc trước. [Trạng thái và kết quả hiện hành](../2026-12-10-massoz-completed/README.md). Không dùng câu “chưa chạy” hoặc kết luận cũ thay kết quả hoàn tất.
+
 Bạn là người phản biện độc lập về học máy và nghiên cứu dự báo suy giảm tỉnh táo. Hãy review phương pháp, code và kết quả của tôi, rồi đề xuất những cải thiện thực sự hữu ích. Không mặc định học từ thầy EEG phải có ích; không tìm cách làm đẹp kết quả.
 
 Kho: https://github.com/ngocle1811/ir-eeg-drowsiness-study

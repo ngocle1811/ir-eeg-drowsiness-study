@@ -1,0 +1,33 @@
+{
+  "methods": {
+    "CAM36": {
+      "folds": 13,
+      "sum_elapsed_minutes": 0.02110000000011496,
+      "minimum_minutes": 0.0010333333333619522,
+      "median_minutes": 0.0015666666666826737,
+      "maximum_minutes": 0.002333333333323632
+    },
+    "GEOMETRIC": {
+      "folds": 13,
+      "sum_elapsed_minutes": 107.22633333333336,
+      "minimum_minutes": 4.061450000000028,
+      "median_minutes": 8.51198333333335,
+      "maximum_minutes": 14.606766666666651
+    },
+    "AUTHORSEQ": {
+      "folds": 13,
+      "sum_elapsed_minutes": 103.80676666666665,
+      "minimum_minutes": 4.352083333333334,
+      "median_minutes": 7.959116666666644,
+      "maximum_minutes": 12.065616666666696
+    }
+  },
+  "scope": "Sum of elapsed arm durations across concurrently executed people; not end-to-end wall time.",
+  "excludes": [
+    "eye image extraction",
+    "eye regressor training",
+    "human labels",
+    "preprocessing recovery"
+  ],
+  "hardware": "Prior run: CPU, PyTorch 2.13.0+cpu, up to four people concurrently; no CUDA"
+}

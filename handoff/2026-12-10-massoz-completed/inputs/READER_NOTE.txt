@@ -1,0 +1,11 @@
+Có dấu hiệu chuỗi mí của tác giả hữu ích hơn cách đo hình học ở dòng 2, và có thể dùng lại bộ đọc của họ. Nhưng bảng hiện tại chưa chứng minh bộ đọc ấy đo mí chính xác hơn: nó đo kết quả dự báo cuối cùng, trong đó phát hiện chậm tăng từ 16 lên 28/47, đồng thời báo nhầm tăng từ 16 lên 35/168.
+
+Trong dự án đã có mã và trọng số bộ đọc mí của tác giả — trọng số là những gì mạng đã học. Tuy nhiên, dòng 3 vừa chạy chỉ lấy chuỗi số tác giả cung cấp sẵn, chưa chạy bộ đọc đó trực tiếp trên video của bạn.
+
+Chỗ còn thiếu để dùng lại đúng là:
+- Cắt và xử lý ảnh giống lúc mạng được học. Chưa xác minh được thông số chuẩn hóa độ sáng ảnh; đưa ảnh vào khác cách ban đầu có thể khiến kết quả đo sai dù dùng đúng trọng số.
+- Kiểm tra trên ảnh mắt thật. Mã chuyển sang Python đã được kiểm phép tính, nhưng chưa chứng minh đọc đúng độ mở mí trên ảnh thực tế. [Bằng chứng kiểm tra hiện có](D:/test_cam/ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/port_verification.json).
+- Làm rõ người từng xuất hiện khi học bộ đọc. Nếu tác giả đã dùng ảnh của người đang được chấm, kết quả chưa đủ chứng minh hiệu quả trên người hoàn toàn mới. [Giới hạn đã ghi nhận (line 36)](D:/test_cam/ir_eeg_poc/outputs/massoz_forecast120_20261210_run01/execution_v1/BAO_CAO_SO_SANH.md:36).
+Bước tiếp theo nên là khôi phục cách xử lý ảnh rồi thử bộ đọc có sẵn trên một nhóm ảnh mắt, gồm mắt mở, khép một phần và gần đóng. So cả hai cách đo với khoảng cách mí được người đánh dấu trên cùng ảnh; như vậy mới trực tiếp biết bên nào đọc mí tốt hơn.
+
+Bước này không cần huấn luyện mới: chỉ cho mạng đã học đọc ảnh. Nếu kết quả tốt, sau đó mới tính đến việc thay đầu vào và huấn luyện lại bộ dự báo. Hiện chưa thể hứa rằng dùng lại bộ đọc sẽ tái tạo đúng kết quả của dòng 3.

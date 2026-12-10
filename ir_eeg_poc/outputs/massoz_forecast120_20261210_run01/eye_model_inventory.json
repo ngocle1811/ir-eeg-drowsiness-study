@@ -1,0 +1,1769 @@
+{
+  "type": "nn.Sequential",
+  "version": 1,
+  "output": {
+    "shape": [
+      0
+    ],
+    "dtype": "float32",
+    "mean": null
+  },
+  "gradInput": {
+    "shape": [
+      0
+    ],
+    "dtype": "float32",
+    "mean": null
+  },
+  "modules": [
+    {
+      "type": "nn.SpatialConvolution",
+      "version": 1,
+      "padW": 1,
+      "nInputPlane": 1,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 20.25
+      },
+      "dW": 1,
+      "nOutputPlane": 32,
+      "output_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "groups": 1,
+      "dH": 1,
+      "output_offset": 18432,
+      "bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": -0.036515481770038605
+      },
+      "kH": 3,
+      "weight_offset": 288,
+      "padH": 1,
+      "input_offset": 576,
+      "weight": {
+        "shape": [
+          32,
+          1,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": 0.037871599197387695
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          32,
+          1,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -0.004563985858112574
+      },
+      "input_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "kW": 3,
+      "gradBias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": -0.007327687926590443
+      }
+    },
+    {
+      "type": "nn.ReLU",
+      "version": 1,
+      "threshold": 0,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "inplace": true,
+      "nElem": 589824,
+      "val": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialBatchNormalization",
+      "version": 2,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 28.0
+      },
+      "affine": true,
+      "scaleT": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": 1.0
+      },
+      "gradBias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 0.0010340414009988308
+      },
+      "bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 0.047976668924093246
+      },
+      "running_var": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 0.017328502610325813
+      },
+      "momentum": 0.1,
+      "weight": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 0.4717680811882019
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": -0.0003882103192154318
+      },
+      "running_mean": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 0.07892659306526184
+      },
+      "save_mean": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "save_std": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "eps": 1e-05
+    },
+    {
+      "type": "nn.SpatialConvolution",
+      "version": 1,
+      "padW": 1,
+      "nInputPlane": 32,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 28.0
+      },
+      "dW": 1,
+      "nOutputPlane": 32,
+      "output_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "groups": 1,
+      "dH": 1,
+      "output_offset": 18432,
+      "bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": -0.23108649253845215
+      },
+      "kH": 3,
+      "weight_offset": 9216,
+      "padH": 1,
+      "input_offset": 18432,
+      "weight": {
+        "shape": [
+          32,
+          32,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -0.013617525808513165
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          32,
+          32,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -8.026013529160991e-05
+      },
+      "input_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "kW": 3,
+      "gradBias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": -0.00015194941079244018
+      }
+    },
+    {
+      "type": "nn.ReLU",
+      "version": 1,
+      "threshold": 0,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "inplace": true,
+      "nElem": 589824,
+      "val": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialBatchNormalization",
+      "version": 2,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 28.0
+      },
+      "affine": true,
+      "scaleT": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": 1.0
+      },
+      "gradBias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": -0.00036867501330561936
+      },
+      "bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": -0.004608331248164177
+      },
+      "running_var": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 4.757926940917969
+      },
+      "momentum": 0.1,
+      "weight": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 0.45843949913978577
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 9.671610314399004e-06
+      },
+      "running_mean": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "mean": 1.0145208835601807
+      },
+      "save_mean": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "save_std": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "eps": 1e-05
+    },
+    {
+      "type": "nn.SpatialMaxPooling",
+      "version": 1,
+      "padW": 0,
+      "dW": 2,
+      "kW": 2,
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 28.0
+      },
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "indices": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "dH": 2,
+      "ceil_mode": false,
+      "kH": 2,
+      "padH": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialConvolution",
+      "version": 1,
+      "padW": 1,
+      "nInputPlane": 32,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 22.0
+      },
+      "dW": 1,
+      "nOutputPlane": 64,
+      "output_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "groups": 1,
+      "dH": 1,
+      "output_offset": 9216,
+      "bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": -0.14652380347251892
+      },
+      "kH": 3,
+      "weight_offset": 18432,
+      "padH": 1,
+      "input_offset": 4608,
+      "weight": {
+        "shape": [
+          64,
+          32,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -0.020108243450522423
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          64,
+          32,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": 1.9836259525618516e-05
+      },
+      "input_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "kW": 3,
+      "gradBias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 7.576208736281842e-05
+      }
+    },
+    {
+      "type": "nn.ReLU",
+      "version": 1,
+      "threshold": 0,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "inplace": true,
+      "nElem": 294912,
+      "val": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialBatchNormalization",
+      "version": 2,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 30.0
+      },
+      "affine": true,
+      "scaleT": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": 1.0
+      },
+      "gradBias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": -7.967853161972016e-05
+      },
+      "bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 0.10795460641384125
+      },
+      "running_var": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 3.5568296909332275
+      },
+      "momentum": 0.1,
+      "weight": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 0.6247459650039673
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": -9.434472303837538e-05
+      },
+      "running_mean": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 0.8749487400054932
+      },
+      "save_mean": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "save_std": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "eps": 1e-05
+    },
+    {
+      "type": "nn.SpatialConvolution",
+      "version": 1,
+      "padW": 1,
+      "nInputPlane": 64,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 30.0
+      },
+      "dW": 1,
+      "nOutputPlane": 64,
+      "output_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "groups": 1,
+      "dH": 1,
+      "output_offset": 9216,
+      "bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": -0.19770072400569916
+      },
+      "kH": 3,
+      "weight_offset": 36864,
+      "padH": 1,
+      "input_offset": 9216,
+      "weight": {
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -0.029424985870718956
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -1.454268567613326e-05
+      },
+      "input_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "kW": 3,
+      "gradBias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 4.6553548600059e-05
+      }
+    },
+    {
+      "type": "nn.ReLU",
+      "version": 1,
+      "threshold": 0,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "inplace": true,
+      "nElem": 294912,
+      "val": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialBatchNormalization",
+      "version": 2,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 30.0
+      },
+      "affine": true,
+      "scaleT": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": 1.0
+      },
+      "gradBias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 0.0001475847966503352
+      },
+      "bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": -0.14128121733665466
+      },
+      "running_var": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 4.995731353759766
+      },
+      "momentum": 0.1,
+      "weight": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 0.5319124460220337
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": -0.000173004693351686
+      },
+      "running_mean": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "mean": 0.9145998954772949
+      },
+      "save_mean": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "save_std": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "eps": 1e-05
+    },
+    {
+      "type": "nn.SpatialMaxPooling",
+      "version": 1,
+      "padW": 0,
+      "dW": 2,
+      "kW": 2,
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 30.0
+      },
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "indices": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "dH": 2,
+      "ceil_mode": false,
+      "kH": 2,
+      "padH": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialConvolution",
+      "version": 1,
+      "padW": 1,
+      "nInputPlane": 64,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 27.0
+      },
+      "dW": 1,
+      "nOutputPlane": 128,
+      "output_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "groups": 1,
+      "dH": 1,
+      "output_offset": 4608,
+      "bias": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": -0.1831078678369522
+      },
+      "kH": 3,
+      "weight_offset": 73728,
+      "padH": 1,
+      "input_offset": 2304,
+      "weight": {
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -0.030256573110818863
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": 1.560997930027952e-06
+      },
+      "input_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "kW": 3,
+      "gradBias": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": -1.5328574590967037e-05
+      }
+    },
+    {
+      "type": "nn.ReLU",
+      "version": 1,
+      "threshold": 0,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "inplace": true,
+      "nElem": 147456,
+      "val": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialBatchNormalization",
+      "version": 2,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 43.0
+      },
+      "affine": true,
+      "scaleT": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": 1.0
+      },
+      "gradBias": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 0.00020953624334651977
+      },
+      "bias": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 0.054154496639966965
+      },
+      "running_var": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 6.323695659637451
+      },
+      "momentum": 0.1,
+      "weight": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 0.5533277988433838
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": -4.384862040751614e-05
+      },
+      "running_mean": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 1.0346693992614746
+      },
+      "save_mean": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "save_std": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "eps": 1e-05
+    },
+    {
+      "type": "nn.SpatialConvolution",
+      "version": 1,
+      "padW": 1,
+      "nInputPlane": 128,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 43.0
+      },
+      "dW": 1,
+      "nOutputPlane": 128,
+      "output_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "groups": 1,
+      "dH": 1,
+      "output_offset": 4608,
+      "bias": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": -0.20772114396095276
+      },
+      "kH": 3,
+      "weight_offset": 147456,
+      "padH": 1,
+      "input_offset": 4608,
+      "weight": {
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -0.019404834136366844
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -1.2725706710625673e-06
+      },
+      "input_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "kW": 3,
+      "gradBias": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": -1.7592466974747367e-05
+      }
+    },
+    {
+      "type": "nn.ReLU",
+      "version": 1,
+      "threshold": 0,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "inplace": true,
+      "nElem": 147456,
+      "val": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialBatchNormalization",
+      "version": 2,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 43.0
+      },
+      "affine": true,
+      "scaleT": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": 1.0
+      },
+      "gradBias": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 0.00046796424430795014
+      },
+      "bias": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": -0.11016947776079178
+      },
+      "running_var": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 10.893423080444336
+      },
+      "momentum": 0.1,
+      "weight": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 0.5144757628440857
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 0.0002127141342498362
+      },
+      "running_mean": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "mean": 1.6600730419158936
+      },
+      "save_mean": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "save_std": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "eps": 1e-05
+    },
+    {
+      "type": "nn.SpatialMaxPooling",
+      "version": 1,
+      "padW": 0,
+      "dW": 2,
+      "kW": 2,
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 43.0
+      },
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "indices": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "dH": 2,
+      "ceil_mode": false,
+      "kH": 2,
+      "padH": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialConvolution",
+      "version": 1,
+      "padW": 1,
+      "nInputPlane": 128,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 41.5
+      },
+      "dW": 1,
+      "nOutputPlane": 256,
+      "output_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "groups": 1,
+      "dH": 1,
+      "output_offset": 2304,
+      "bias": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": -0.10693284869194031
+      },
+      "kH": 3,
+      "weight_offset": 294912,
+      "padH": 1,
+      "input_offset": 1152,
+      "weight": {
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -0.04816032201051712
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": -3.002989842570969e-06
+      },
+      "input_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "kW": 3,
+      "gradBias": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": -1.2156278899055906e-05
+      }
+    },
+    {
+      "type": "nn.ReLU",
+      "version": 1,
+      "threshold": 0,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "inplace": true,
+      "nElem": 73728,
+      "val": 0,
+      "train": false
+    },
+    {
+      "type": "nn.SpatialBatchNormalization",
+      "version": 2,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 73.5
+      },
+      "affine": true,
+      "scaleT": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": 1.0
+      },
+      "gradBias": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": 0.004928174428641796
+      },
+      "bias": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": -0.0003602131619118154
+      },
+      "running_var": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": 37.67348098754883
+      },
+      "momentum": 0.1,
+      "weight": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": 0.16967631876468658
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": -0.00461776927113533
+      },
+      "running_mean": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": 2.414093494415283
+      },
+      "save_mean": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "save_std": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "eps": 1e-05
+    },
+    {
+      "type": "nn.SpatialConvolution",
+      "version": 1,
+      "padW": 1,
+      "nInputPlane": 256,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "iSize": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "mean": 73.5
+      },
+      "dW": 1,
+      "nOutputPlane": 256,
+      "output_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "groups": 1,
+      "dH": 1,
+      "output_offset": 2304,
+      "bias": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": -0.3077111840248108
+      },
+      "kH": 3,
+      "weight_offset": 589824,
+      "padH": 1,
+      "input_offset": 2304,
+      "weight": {
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": 0.033362530171871185
+      },
+      "train": false,
+      "gradWeight": {
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "dtype": "float32",
+        "mean": 2.541911271691788e-06
+      },
+      "input_slice": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "kW": 3,
+      "gradBias": {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "mean": -0.00041245142347179353
+      }
+    },
+    {
+      "type": "nn.ReLU",
+      "version": 1,
+      "threshold": 0,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "inplace": true,
+      "nElem": 73728,
+      "val": 0,
+      "train": false
+    },
+    {
+      "type": "nn.Max",
+      "version": 1,
+      "train": false,
+      "dimension": 3,
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "_output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "nInputDims": 3,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      }
+    },
+    {
+      "type": "nn.Max",
+      "version": 1,
+      "train": false,
+      "dimension": 2,
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "_output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "nInputDims": 2,
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      }
+    },
+    {
+      "type": "nn.Linear",
+      "version": 1,
+      "gradBias": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": -0.22328096628189087
+      },
+      "output": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "gradInput": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "weight": {
+        "shape": [
+          1,
+          256
+        ],
+        "dtype": "float32",
+        "mean": 0.0009798575192689896
+      },
+      "gradWeight": {
+        "shape": [
+          1,
+          256
+        ],
+        "dtype": "float32",
+        "mean": -0.028173450380563736
+      },
+      "addBuffer": {
+        "shape": [
+          0
+        ],
+        "dtype": "float32",
+        "mean": null
+      },
+      "bias": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "mean": 0.46480661630630493
+      },
+      "train": false
+    }
+  ],
+  "train": false
+}

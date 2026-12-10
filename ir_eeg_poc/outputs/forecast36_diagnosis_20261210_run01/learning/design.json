@@ -1,0 +1,1400 @@
+{
+  "before_learning_curve_fits": true,
+  "arms": [
+    {
+      "name": "CAM36_LR",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": null,
+      "alpha": 0.0,
+      "mode": "true"
+    },
+    {
+      "name": "TRUE_EEG_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_EEG_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "EEG",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    },
+    {
+      "name": "TRUE_PVT_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "true"
+    },
+    {
+      "name": "SHUFFLE_PVT_LR_0.25",
+      "model": "LR",
+      "feature": "X36",
+      "teacher": "PVT",
+      "alpha": 0.25,
+      "mode": "shuffle"
+    }
+  ],
+  "design": [
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 2,
+      "train_people": [
+        9,
+        11,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_2.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 3,
+      "train_people": [
+        5,
+        8,
+        9,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_3.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 4,
+      "train_people": [
+        3,
+        7,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_4.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 5,
+      "train_people": [
+        6,
+        7,
+        9,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_5.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 6,
+      "train_people": [
+        2,
+        7,
+        10,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_6.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 7,
+      "train_people": [
+        2,
+        9,
+        10,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_7.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 8,
+      "train_people": [
+        5,
+        6,
+        7,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_8.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 9,
+      "train_people": [
+        5,
+        8,
+        10,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_9.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 10,
+      "train_people": [
+        2,
+        8,
+        11,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_10.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 11,
+      "train_people": [
+        7,
+        10,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_11.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 12,
+      "train_people": [
+        6,
+        8,
+        10,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_12.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 13,
+      "train_people": [
+        6,
+        8,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_13.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 0,
+      "person": 14,
+      "train_people": [
+        4,
+        7,
+        8,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r0\\fold_14.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 2,
+      "train_people": [
+        4,
+        6,
+        10,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_2.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 3,
+      "train_people": [
+        2,
+        4,
+        5,
+        10
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_3.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 4,
+      "train_people": [
+        3,
+        5,
+        10,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_4.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 5,
+      "train_people": [
+        2,
+        4,
+        7,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_5.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 6,
+      "train_people": [
+        4,
+        10,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_6.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 7,
+      "train_people": [
+        6,
+        9,
+        10,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_7.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 8,
+      "train_people": [
+        9,
+        10,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_8.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 9,
+      "train_people": [
+        2,
+        7,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_9.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 10,
+      "train_people": [
+        5,
+        7,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_10.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 11,
+      "train_people": [
+        4,
+        9,
+        10,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_11.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 12,
+      "train_people": [
+        3,
+        4,
+        7,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_12.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 13,
+      "train_people": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_13.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 1,
+      "person": 14,
+      "train_people": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r1\\fold_14.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 2,
+      "train_people": [
+        3,
+        4,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_2.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 3,
+      "train_people": [
+        2,
+        4,
+        5,
+        9
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_3.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 4,
+      "train_people": [
+        5,
+        7,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_4.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 5,
+      "train_people": [
+        8,
+        9,
+        11,
+        12
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_5.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 6,
+      "train_people": [
+        4,
+        8,
+        10,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_6.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 7,
+      "train_people": [
+        4,
+        8,
+        10,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_7.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 8,
+      "train_people": [
+        2,
+        5,
+        7,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_8.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 9,
+      "train_people": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_9.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 10,
+      "train_people": [
+        2,
+        3,
+        4,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_10.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 11,
+      "train_people": [
+        2,
+        7,
+        9,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_11.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 12,
+      "train_people": [
+        4,
+        7,
+        8,
+        9
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_12.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 13,
+      "train_people": [
+        9,
+        10,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_13.npz"
+    },
+    {
+      "size": 4,
+      "repeat": 2,
+      "person": 14,
+      "train_people": [
+        2,
+        3,
+        5,
+        9
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n4_r2\\fold_14.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 2,
+      "train_people": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_2.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 3,
+      "train_people": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_3.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 4,
+      "train_people": [
+        3,
+        5,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_4.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 5,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_5.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 6,
+      "train_people": [
+        2,
+        4,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_6.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 7,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_7.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 8,
+      "train_people": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_8.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 9,
+      "train_people": [
+        2,
+        4,
+        5,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_9.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 10,
+      "train_people": [
+        2,
+        3,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_10.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 11,
+      "train_people": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_11.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 12,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_12.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 13,
+      "train_people": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_13.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 0,
+      "person": 14,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r0\\fold_14.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 2,
+      "train_people": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_2.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 3,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_3.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 4,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        9,
+        10,
+        11,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_4.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 5,
+      "train_people": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_5.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 6,
+      "train_people": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_6.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 7,
+      "train_people": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_7.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 8,
+      "train_people": [
+        2,
+        4,
+        6,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_8.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 9,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_9.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 10,
+      "train_people": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_10.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 11,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        9,
+        10,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_11.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 12,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_12.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 13,
+      "train_people": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_13.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 1,
+      "person": 14,
+      "train_people": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r1\\fold_14.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 2,
+      "train_people": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_2.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 3,
+      "train_people": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_3.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 4,
+      "train_people": [
+        3,
+        5,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_4.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 5,
+      "train_people": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_5.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 6,
+      "train_people": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_6.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 7,
+      "train_people": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_7.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 8,
+      "train_people": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_8.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 9,
+      "train_people": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_9.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 10,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        11,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_10.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 11,
+      "train_people": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_11.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 12,
+      "train_people": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_12.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 13,
+      "train_people": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_13.npz"
+    },
+    {
+      "size": 8,
+      "repeat": 2,
+      "person": 14,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n8_r2\\fold_14.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 2,
+      "train_people": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_2.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 3,
+      "train_people": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_3.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 4,
+      "train_people": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_4.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 5,
+      "train_people": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_5.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 6,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_6.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 7,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_7.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 8,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_8.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 9,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_9.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 10,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_10.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 11,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_11.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 12,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_12.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 13,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_13.npz"
+    },
+    {
+      "size": 12,
+      "repeat": 0,
+      "person": 14,
+      "train_people": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "file": "D:\\test_cam\\ir_eeg_poc\\outputs\\forecast36_diagnosis_20261210_run01\\learning\\n12_r0\\fold_14.npz"
+    }
+  ],
+  "caveat": "Three fixed subsamples are sensitivity checks, not independent datasets; never stratified using test labels."
+}
